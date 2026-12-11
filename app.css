@@ -99,6 +99,7 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 .news .meta{font-size:13px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap}
 .tag{font-weight:800;color:var(--ink)}
 .rx{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}.rx.up{color:light-dark(#0a7a3d,#4ade80)}.rx.dn{color:var(--hi)}.big{background:var(--y);color:#101418;border-radius:4px;padding:0 6px;font-weight:800;font-size:12px}
+.big.bmj{background:#dc2626;color:#fff}
 .nf{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.nf button{font:600 14px Manrope,sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.nf button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .empty{color:var(--mute);font-size:14px;padding:12px 0}
 .legend{font-size:13px;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap;margin-bottom:4px}
