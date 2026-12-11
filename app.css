@@ -364,3 +364,8 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 .pos .psp{margin-top:8px}.pos .psp small{color:var(--mute);font-size:12px}.pos .psp .spk{width:100%;height:54px;display:block;color:var(--ink)}
 .wbk{background:var(--y);color:#101418;border-radius:6px;padding:2px 8px;font-size:14px}
 .cbppl{list-style:none;padding:0;margin:6px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 14px;font-size:14px}.cbppl li{display:flex;flex-direction:column;border-left:3px solid var(--y);padding-left:8px}.cbppl span{color:var(--mute);font-size:13px}
+.cbed{border:0;background:none;cursor:pointer;font-size:12px;padding:0 2px;opacity:.55}.cbed:hover{opacity:1}
+.cbdl dd.mine,.cbppl.mine li{color:light-dark(#6d28d9,#c4b5fd)}.cbppl.mine li{border-left-color:#8b5cf6}.mtag{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:#fff;background:#8b5cf6;border-radius:4px;padding:0 5px}
+.cbnote{margin:12px 0;padding:10px 12px;border-radius:10px;background:light-dark(#f5f3ff,#1f1a33);border:1px solid light-dark(#ddd6fe,#3b2f63)}.cbnote label{font-weight:700;display:block;margin-bottom:6px}
+.cbnote textarea,.cbedit textarea{width:100%;box-sizing:border-box;font:15px/1.45 Manrope,sans-serif;border-radius:8px;border:1px solid var(--line);padding:8px;background:var(--bg);color:light-dark(#6d28d9,#c4b5fd);resize:vertical}
+.cbeb{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
