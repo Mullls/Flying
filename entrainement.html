@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entraînement Forex</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un simulateur calme, comme un carnet de trading qu'on rejoue.
+   IDEA: le magnétoscope du marché : on choisit une date, on avance bougie par bougie, le futur reste caché.
+   PICTURE: le graphique en chandeliers, grand, avec la barre de lecture dessous.
+   COLOUR and TYPE: même charte que le terminal (en-tête sombre, jaune, une couleur par devise), Manrope.
+   LAYOUT: réglages, graphique + panneau de données à droite, journal des trades en bas. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef0f2);--mute:light-dark(#5b6570,#9aa3ad);--line:light-dark(#e3e6ea,#262c33);--soft:light-dark(#f4f5f7,#181d23);--y:#ffd84a;--up:light-dark(#0a7a3d,#4ade80);--dn:light-dark(#c8102e,#ff6b6b);--blue:#2563eb;
+--EUR:#2f6fe4;--USD:#109a68;--GBP:#8a4fe0;--CHF:#e0304a;--AUD:#e98a00;--CAD:#d0337f;--NZD:#0aa0b4}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:#101418;color:#f4f5f7;padding:18px max(4vw,16px)}
+header .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline}
+h1{margin:0;font-size:clamp(26px,3.5vw,36px);font-weight:800;line-height:1.05}h1 em{font-style:normal;color:var(--y)}
+header p{margin:0;color:#aab3bd;font-size:14px;flex:1 1 300px}
+header a{color:#f4f5f7;font-weight:700;font-size:14px}
+main{max-width:1240px;margin:0 auto;padding:18px max(4vw,16px) 40px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
+label{font-size:12px;font-weight:700;color:var(--mute);display:block;margin-bottom:3px}
+select,input{font:16px Manrope,sans-serif;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px}
+button{font:700 15px Manrope,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+button.buy{background:var(--up);border-color:var(--up);color:#fff}button.sell{background:var(--dn);border-color:var(--dn);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+.now{background:var(--y);color:#101418;border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;margin-bottom:12px}
+.now b{font-size:clamp(20px,3vw,28px);font-weight:800}.now span{font-size:14px}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px}
+@media(max-width:960px){.lay{grid-template-columns:minmax(0,1fr)}}
+#chart{height:min(60vh,520px);min-height:320px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.play{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.panel h2{font-size:17px;margin:0 0 8px;display:flex;align-items:center;gap:8px}.panel h2::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--y)}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px;background:light-dark(#fbfcfe,#151a20)}
+.pill{display:inline-block;color:#fff;font-weight:800;font-size:12px;border-radius:6px;padding:1px 7px}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}.row span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.sm{font-size:12px;color:var(--mute);font-weight:500}
+.u{color:var(--up)}.d{color:var(--dn)}
+.trade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.trade input{width:100%}
+.pos{font-size:14px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-size:12px;color:var(--mute);text-align:left;padding:6px 8px;border-bottom:2px solid var(--ink)}
+td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 10px;font-size:14px}.stats b{font-size:20px;display:block}
+.note{font-size:13px;color:var(--mute)}
+.empty{color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Entraînement <em>Forex</em></h1>
+  <p>Choisis une paire et une date, puis avance bougie par bougie. Les prix, les données éco et le COT s'arrêtent à la date affichée : la suite reste cachée.</p>
+  <a href="./">← Retour au terminal</a>
+</div></header>
+<main>
+  <div class="ctl">
+    <div><label for="pair">Paire</label><select id="pair"></select></div>
+    <div><label for="tf">Unité de temps</label><select id="tf"><option value="d1">Journalier</option><option value="h1">1 heure</option></select></div>
+    <div><label for="start">Date de départ</label><input type="date" id="start"></div>
+    <button id="rand">Date au hasard</button>
+    <button class="pri" id="go">Démarrer</button>
+  </div>
+  <p class="note" id="status">Chargement de l'historique…</p>
+  <div class="now" id="now" hidden></div>
+  <div class="lay">
+    <div>
+      <div id="chart"></div>
+      <div class="play">
+        <button id="s1" disabled>+1 bougie</button><button id="s10" disabled>+10</button><button id="s50" disabled>+50</button>
+        <button id="auto" disabled>Lecture auto</button>
+      </div>
+      <div class="box" style="margin-top:14px">
+        <div class="panel"><h2>Passer un trade</h2></div>
+        <div class="trade">
+          <div><label for="sl">Stop (pips)</label><input id="sl" type="number" min="1" value="30" inputmode="numeric"></div>
+          <div><label for="tp">Objectif (pips)</label><input id="tp" type="number" min="1" value="60" inputmode="numeric"></div>
+          <button class="buy" id="buy" disabled>Acheter</button><button class="sell" id="sell" disabled>Vendre</button>
+        </div>
+        <div><label for="why" style="margin-top:8px">Pourquoi ce trade ? (facultatif)</label><input id="why" style="width:100%" placeholder="ex. CPI plus fort que prévu, ADX en hausse"></div>
+        <div class="pos" id="pos"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Tendance (DMI)</h2><div class="box" id="dmi"><p class="empty">Démarre une session.</p></div>
+      <h2>Données éco connues</h2><div id="eco"><p class="empty">Démarre une session.</p></div>
+      <h2>Positionnement (COT)</h2><div class="box" id="cot"><p class="empty">Démarre une session.</p></div>
+    </div>
+  </div>
+  <h2 style="font-size:20px;margin:24px 0 6px">Journal des trades</h2>
+  <div class="stats" id="stats"></div>
+  <div class="scroll"><table id="jr"></table></div>
+  <p class="note">Les dates de publication des données éco sont estimées (fin de période + délai habituel de chaque pays). Sources : Yahoo Finance (prix), FRED (données éco), CFTC (COT). Le journal reste enregistré sur cet appareil.</p>
+</main>
+<script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+<script>
+{
+const ORD=['EUR','GBP','AUD','NZD','USD','CAD','CHF'],PAIRS=[];
+for(let i=0;i<ORD.length;i++)for(let j=i+1;j<ORD.length;j++)PAIRS.push(ORD[i]+ORD[j]);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+const pill=c=>`<span class="pill" style="background:var(--${c})">${c}</span>`;
+const PIP=0.0001;
+let ECO={},COT={},BARS=[],cur=0,pair='EURUSD',tf='d1',timer=null,pos=null;
+let JR=[];try{JR=JSON.parse(localStorage.getItem('fx-bt-journal'))||[]}catch(e){}
+const saveJ=()=>{try{localStorage.setItem('fx-bt-journal',JSON.stringify(JR))}catch(e){}};
+$('pair').innerHTML=PAIRS.map(p=>`<option value="${p}">${p.slice(0,3)}/${p.slice(3)}</option>`).join('');
+try{const s=JSON.parse(localStorage.getItem('fx-bt-set'));if(s){$('pair').value=s.pair;$('tf').value=s.tf;$('start').value=s.start}}catch(e){}
+if(!$('start').value)$('start').value='2022-01-03';
+const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'long',year:'numeric'});
+const fDH=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const ymd=ts=>new Date(ts*1000).toISOString().slice(0,10);
+async function j(f){const r=await fetch('data/bt/'+f+'?v='+Date.now().toString().slice(0,7));if(!r.ok)throw new Error(f);return r.json()}
+Promise.all([j('eco.json').catch(()=>({})),j('cot.json').catch(()=>({}))]).then(([e,c])=>{ECO=e;COT=c;$('status').textContent='Prêt. Choisis une paire et une date, puis Démarrer.'});
+// --- graphique ---
+let chart=null,cs=null,m20=null,m50=null;
+function mkChart(){
+ const dark=matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light'||document.documentElement.dataset.theme==='dark';
+ $('chart').innerHTML='';
+ chart=LightweightCharts.createChart($('chart'),{autoSize:true,layout:{background:{color:'transparent'},textColor:dark?'#cfd5db':'#3b444d',fontFamily:'Manrope'},grid:{vertLines:{color:dark?'#1f262e':'#eef1f4'},horzLines:{color:dark?'#1f262e':'#eef1f4'}},timeScale:{timeVisible:tf==='h1',rightOffset:6},rightPriceScale:{borderVisible:false}});
+ cs=chart.addCandlestickSeries({upColor:'#16a34a',downColor:'#dc2626',borderVisible:false,wickUpColor:'#16a34a',wickDownColor:'#dc2626',priceFormat:{type:'price',precision:5,minMove:0.00001}});
+ m20=chart.addLineSeries({color:'#2563eb',lineWidth:1.5,priceLineVisible:false,lastValueVisible:false});
+ m50=chart.addLineSeries({color:'#e98a00',lineWidth:1.5,priceLineVisible:false,lastValueVisible:false});
+}
+const sma=(n)=>{const out=[];let s=0;for(let i=0;i<=cur;i++){s+=BARS[i][4];if(i>=n)s-=BARS[i-n][4];if(i>=n-1)out.push({time:BARS[i][0],value:s/n})}return out};
+function draw(full){
+ const vis=BARS.slice(0,cur+1).map(b=>({time:b[0],open:b[1],high:b[2],low:b[3],close:b[4]}));
+ if(full){cs.setData(vis);m20.setData(sma(20));m50.setData(sma(50));chart.timeScale().setVisibleLogicalRange({from:Math.max(0,cur-120),to:cur+6})}
+ else{cs.update(vis[vis.length-1]);const a=sma(20),b=sma(50);if(a.length)m20.update(a[a.length-1]);if(b.length)m50.update(b[b.length-1])}
+ if(pos){cs.setMarkers([{time:BARS[pos.i][0],position:pos.side>0?'belowBar':'aboveBar',color:pos.side>0?'#16a34a':'#dc2626',shape:pos.side>0?'arrowUp':'arrowDown',text:pos.side>0?'Achat':'Vente'}])}else cs.setMarkers([]);
+ panels();
+}
+// --- DMI au curseur ---
+function dmi(n=14){const H=[],L=[],C=[];for(let i=Math.max(0,cur-300);i<=cur;i++){H.push(BARS[i][2]);L.push(BARS[i][3]);C.push(BARS[i][4])}
+ if(C.length<n*3)return null;let sT=0,sP=0,sM=0,adx=null,pd=0,md=0;const dx=[];
+ for(let i=1;i<C.length;i++){const up=H[i]-H[i-1],dn=L[i-1]-L[i],p=up>dn&&up>0?up:0,m=dn>up&&dn>0?dn:0,t=Math.max(H[i]-L[i],Math.abs(H[i]-C[i-1]),Math.abs(L[i]-C[i-1]));
+  if(i<=n){sT+=t;sP+=p;sM+=m;if(i<n)continue}else{sT=sT-sT/n+t;sP=sP-sP/n+p;sM=sM-sM/n+m}
+  pd=100*sP/sT;md=100*sM/sT;const x=100*Math.abs(pd-md)/(pd+md||1);dx.push(x);if(dx.length===n)adx=dx.reduce((a,b)=>a+b)/n;else if(dx.length>n)adx=(adx*(n-1)+x)/n}
+ return adx==null?null:{adx,pd,md}}
+function panels(){
+ const b=BARS[cur],day=ymd(b[0]),A=pair.slice(0,3),B=pair.slice(3);
+ $('now').hidden=false;
+ $('now').innerHTML=`<b>${(tf==='h1'?fDH:fD).format(new Date(b[0]*1000))}</b><span>${pair.slice(0,3)}/${pair.slice(3)} · clôture ${b[4].toFixed(5)}</span><span>Bougie ${cur+1} sur ${BARS.length} disponibles</span>`;
+ const x=dmi();
+ $('dmi').innerHTML=x?`<div class="row"><span>ADX (force de tendance)</span><span>${x.adx.toFixed(1)}</span></div><div class="row"><span>+DI / −DI</span><span>${x.pd.toFixed(1)} / ${x.md.toFixed(1)}</span></div><div class="row"><span>Lecture</span><span class="${x.adx>=25?(x.pd>x.md?'u':'d'):''}">${x.adx>=25?(x.pd>x.md?'Haussière':'Baissière'):'Sans tendance nette'}</span></div><p class="sm">Bleu : moyenne mobile 20. Orange : moyenne mobile 50.</p>`:'<p class="empty">Pas assez de bougies.</p>';
+ $('eco').innerHTML=[A,B].map(c=>{const ss=ECO[c]||[];return `<div class="box"><div style="margin-bottom:4px">${pill(c)}</div>${ss.map(s=>{const k=s.vals.filter(v=>v[1]<=day);if(!k.length)return '';const l=k[k.length-1],p=k[k.length-2];const ch=p?l[2]-p[2]:0;
+  return `<div class="row"><span>${esc(s.label)}<br><span class="sm">${l[0].length===10&&s.lag<=1?'en vigueur depuis le '+esc(l[0]):'période '+esc(l[0].slice(0,7))}${p?` · avant ${p[2]}${s.unit==='k'?' k':' %'}`:''}${day>ymd(Date.parse(l[1])/1000+400*86400)?' · <b>série arrêtée</b>':''}</span></span><span>${l[2]}${s.unit==='k'?' k':' %'} ${ch>0?'↑':ch<0?'↓':''}</span></div>`}).join('')||'<p class="empty">Pas de données pour cette période.</p>'}</div>`}).join('');
+ $('cot').innerHTML=[A,B].map(c=>{const r=(COT[c]||[]).filter(v=>v[1]<=day);if(!r.length)return `<p class="empty">${pill(c)} pas de COT à cette date.</p>`;const l=r[r.length-1],p=r[r.length-2];
+  const f=(v,o)=>`${Math.round(v/1000)} k${o!=null?` <span class="sm">(${v-o>=0?'+':''}${Math.round((v-o)/1000)} k)</span>`:''}`;
+  return `<div style="margin:6px 0 2px">${pill(c)} <span class="sm">rapport du ${esc(l[0])}</span></div><div class="row"><span>Institutionnels (net)</span><span>${f(l[2],p&&p[2])}</span></div><div class="row"><span>Fonds spéculatifs (net)</span><span>${f(l[3],p&&p[3])}</span></div><div class="row"><span>Petits porteurs (net)</span><span>${f(l[4],p&&p[4])}</span></div>`}).join('');
+ // position
+ if(pos){const pl=(b[4]-pos.e)/PIP*pos.side;$('pos').innerHTML=`Position ouverte : <b>${pos.side>0?'achat':'vente'}</b> à ${pos.e.toFixed(5)}, stop ${pos.sl.toFixed(5)}, objectif ${pos.tp.toFixed(5)} · <b class="${pl>=0?'u':'d'}">${pl>=0?'+':''}${pl.toFixed(1)} pips</b> <button id="close" style="min-height:36px;margin-left:6px">Clôturer</button>`;$('close').onclick=()=>closePos(b[4],'manuel')}
+ else $('pos').innerHTML='<span class="sm">Aucune position ouverte.</span>';
+ $('buy').disabled=$('sell').disabled=!!pos||cur>=BARS.length-1;
+ ['s1','s10','s50','auto'].forEach(id=>$(id).disabled=cur>=BARS.length-1);
+}
+function closePos(px,why){const pips=(px-pos.e)/PIP*pos.side;JR.unshift({pair,tf,side:pos.side,d:BARS[pos.i][0],x:BARS[cur][0],e:pos.e,o:px,pips:+pips.toFixed(1),r:+(pips/pos.risk).toFixed(2),why:pos.why,out:why});pos=null;saveJ();journal();panels()}
+function step(n){for(let k=0;k<n&&cur<BARS.length-1;k++){cur++;const b=BARS[cur];
+  if(pos){const hitSL=pos.side>0?b[3]<=pos.sl:b[2]>=pos.sl,hitTP=pos.side>0?b[2]>=pos.tp:b[3]<=pos.tp;
+   if(hitSL){draw(false);closePos(pos.sl,'stop');continue}if(hitTP){draw(false);closePos(pos.tp,'objectif');continue}}
+  draw(false)}
+ if(cur>=BARS.length-1&&timer){clearInterval(timer);timer=null;$('auto').textContent='Lecture auto'}}
+function open(side){const b=BARS[cur],sl=+$('sl').value||30,tp=+$('tp').value||60;pos={side,i:cur,e:b[4],sl:b[4]-side*sl*PIP,tp:b[4]+side*tp*PIP,risk:sl,why:$('why').value.trim()};$('why').value='';draw(false)}
+function journal(){const n=JR.length,w=JR.filter(t=>t.pips>0).length,tot=JR.reduce((a,t)=>a+t.pips,0),r=JR.reduce((a,t)=>a+t.r,0);
+ $('stats').innerHTML=n?`<span><b>${n}</b>trades</span><span><b>${Math.round(100*w/n)} %</b>gagnants</span><span><b class="${tot>=0?'u':'d'}">${tot>=0?'+':''}${tot.toFixed(1)}</b>pips au total</span><span><b class="${r>=0?'u':'d'}">${r>=0?'+':''}${r.toFixed(2)} R</b>en multiples du risque</span>`:'<span class="empty">Pas encore de trade. Ouvre une session et passe ton premier trade.</span>';
+ $('jr').innerHTML=n?`<thead><tr><th>Paire</th><th>Sens</th><th>Entrée</th><th>Sortie</th><th>Pips</th><th>R</th><th>Sortie par</th><th>Raison</th></tr></thead><tbody>${JR.slice(0,100).map(t=>`<tr><td>${t.pair.slice(0,3)}/${t.pair.slice(3)}</td><td class="${t.side>0?'u':'d'}">${t.side>0?'Achat':'Vente'}</td><td>${ymd(t.d)} · ${t.e.toFixed(5)}</td><td>${ymd(t.x)} · ${t.o.toFixed(5)}</td><td class="${t.pips>=0?'u':'d'}">${t.pips>=0?'+':''}${t.pips}</td><td>${t.r}</td><td>${esc(t.out)}</td><td style="white-space:normal;min-width:160px">${esc(t.why||'')}</td></tr>`).join('')}</tbody>`:'';}
+async function start(){
+ pair=$('pair').value;tf=$('tf').value;const sd=$('start').value;
+ try{localStorage.setItem('fx-bt-set',JSON.stringify({pair,tf,start:sd}))}catch(e){}
+ if(pos)closePos(BARS[cur][4],'nouvelle session');
+ $('status').textContent='Chargement des prix…';
+ try{BARS=await j(`px-${pair}-${tf}.json`)}catch(e){$('status').textContent='Historique de prix pas encore disponible pour cette paire. Le robot le construit, réessaie dans quelques minutes.';return}
+ const t0=new Date(sd+'T00:00:00Z').getTime()/1000;let i=BARS.findIndex(b=>b[0]>=t0);
+ if(i<0){$('status').textContent=`Pas de données à cette date. Historique disponible du ${ymd(BARS[0][0])} au ${ymd(BARS[BARS.length-1][0])}.`;return}
+ if(i<60){i=Math.min(60,BARS.length-1);$('status').textContent=`Début décalé au ${ymd(BARS[i][0])} pour avoir assez d'historique.`}else $('status').textContent='Session en cours. Avance avec les boutons ou les flèches → du clavier.';
+ cur=i;mkChart();draw(true)}
+$('go').onclick=start;
+$('rand').onclick=()=>{const a=new Date('2012-01-01').getTime(),b=Date.now()-120*864e5;$('start').value=new Date(a+Math.random()*(b-a)).toISOString().slice(0,10)};
+$('s1').onclick=()=>step(1);$('s10').onclick=()=>step(10);$('s50').onclick=()=>step(50);
+$('auto').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('auto').textContent='Lecture auto'}else{timer=setInterval(()=>step(1),400);$('auto').textContent='Pause'}};
+$('buy').onclick=()=>open(1);$('sell').onclick=()=>open(-1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'&&BARS.length){e.preventDefault();step(1)}});
+journal();
+}
+</script>
+</body>
+</html>
