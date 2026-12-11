@@ -303,3 +303,8 @@ a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hove
 .rleg{display:flex;gap:12px;font-size:11px;color:var(--mute)}.rleg i{display:inline-block;width:10px;height:3px;margin-right:4px;vertical-align:middle}
 .rnote{font-size:13px;margin:8px 0 0;padding:6px 8px;border-radius:8px;background:light-dark(#fef9c3,#3f3a12)}
 .rcard .rtop>div{flex:1;min-width:0}.rz{flex-shrink:0}.rz-n{background:light-dark(#e5e7eb,#3f3f46);color:inherit}
+.rkf{font:inherit;font-size:12px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:2px 9px 2px 4px;margin:4px 4px 0 0;cursor:pointer}
+.rkf i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--rkc);margin:0 5px;vertical-align:-1px}
+.rkf.off{opacity:.4;text-decoration:line-through}
+#recap[data-hide~="nw"] li.rk-nw,#recap[data-hide~="pv"] li.rk-pv,#recap[data-hide~="yd"] li.rk-yd{display:none}
+#recap li.rlk{cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,.08)}#recap .src a{display:inline-block;padding:4px 0}
