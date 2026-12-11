@@ -41,7 +41,18 @@ const NEWS_FEEDS = [
   { src: 'Investing.com', url: 'https://www.investing.com/rss/news_1.rss' },
   { src: 'FXEmpire', url: 'https://www.fxempire.com/api/v1/en/articles/rss/news' },
   { src: 'investingLive', url: 'https://investinglive.com/feed/news' },
+  { src: 'Financial Juice', url: 'https://www.financialjuice.com/feed.ashx?xy=rss' },
+  { src: 'Myfxbook', url: 'https://www.myfxbook.com/rss/latest-forex-news' },
 ];
+// Monde et géopolitique (pas lié à une devise précise).
+const WORLD_FEEDS = [
+  { src: 'Google News Monde', url: 'https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en' },
+  { src: 'Google News Géopolitique', url: 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent('(geopolitics OR sanctions OR tariffs OR war OR election OR earthquake OR summit) when:1d') },
+  { src: 'BBC World', url: 'https://feeds.bbci.co.uk/news/world/rss.xml' },
+  { src: 'Al Jazeera', url: 'https://www.aljazeera.com/xml/rss/all.xml' },
+];
+// Mots qui signalent une actu majeure susceptible de faire bouger tout le marché.
+const MAJOR = /\b(breaking|invasion|invades|declares war|missile strike|airstrikes?|nuclear|earthquake|tsunami|hurricane|coup|assassinat\w*|terror\w* attack|emergency (rate )?cut|intervention|intervenes|default|bank run|collapse|tariffs? (on|hike)|sanctions? on|ceasefire|martial law|impeach\w*|resigns?|snap election|shutdown|cyberattack|pandemic)\b/i;
 // Google News : une recherche par devise (les titres sont ensuite rattachés à cette devise).
 const GN = {
   EUR: '"EUR/USD" OR ECB OR Lagarde OR "eurozone" OR "euro zone"', USD: '"US dollar" OR Fed OR FOMC', GBP: '"GBP/USD" OR "Bank of England" OR sterling',
@@ -152,6 +163,15 @@ async function main() {
     if (list.length > 40) list.splice(0, list.length - 40);
   }
   await writeFile(HIST, JSON.stringify(hist));
+  // Archive : on garde tous les événements passés pour la vue mensuelle.
+  const ARCH = new URL('../data/archive.json', import.meta.url);
+  let arch = [];
+  try { arch = JSON.parse(await readFile(ARCH, 'utf8')); } catch {}
+  { const key = e => e.d + '|' + e.c + '|' + e.t, m = new Map(arch.map(e => [key(e), e]));
+    for (const e of events) m.set(key(e), { d: e.d, c: e.c, i: e.i, t: e.t, f: e.f, p: e.p });
+    const lim = new Date(Date.now() - 400 * 864e5).toISOString();
+    arch = [...m.values()].filter(e => new Date(e.d).toISOString() > lim).sort((x, y) => new Date(x.d) - new Date(y.d));
+    await writeFile(ARCH, JSON.stringify(arch)); }
   const seen = new Set();
   events = events.filter(e => { const k = e.d + e.c + e.t; if (seen.has(k)) return false; seen.add(k); return true; })
     .sort((a, b) => new Date(a.d) - new Date(b.d));
@@ -257,6 +277,33 @@ async function main() {
   for (const s of dmiSrc) sources.splice(sources.indexOf(s), 1);
   sources.push({ label: 'DMI (Yahoo Finance)', ok: dmiSrc.some(s => s.ok), err: dmiSrc.every(s => s.ok) ? undefined : `${dmiSrc.filter(s => !s.ok).length} requêtes en échec` });
 
+  // --- Monde / géopolitique ---
+  let world = [];
+  for (const f of WORLD_FEEDS) {
+    const x = await get(f.url, f.src);
+    if (x) world.push(...parseFeed(x).slice(0, 40).map(n => { const m = /google/i.test(f.src) && n.t.match(/^(.*) - ([^-]{2,40})$/); return m ? { ...n, t: m[1], s: m[2] } : { ...n, s: f.src }; }));
+  }
+  { const k = new Set(); world = world.filter(n => !k.has(n.t.toLowerCase()) && k.add(n.t.toLowerCase())).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120); }
+  for (const n of world) n.rx = ['USD', 'EUR', 'CHF'].map(c => reaction(c, n.d)).filter(Boolean);
+
+  // --- Actus majeures + alerte push (ntfy) ---
+  const day = Date.now() - 864e5;
+  const majors = [...news, ...world].filter(n => n.d && new Date(n.d).getTime() > day && (MAJOR.test(n.t) || (n.s === 'Financial Juice' && /^(\*|!|breaking)/i.test(n.t))));
+  for (const n of majors) n.major = 1;
+  let sent = [];
+  try { sent = JSON.parse(await readFile(new URL('../data/alerts.json', import.meta.url), 'utf8')); } catch {}
+  const topic = process.env.NTFY_TOPIC;
+  const fresh = majors.filter(n => !sent.includes(n.u) && new Date(n.d).getTime() > Date.now() - 3 * 36e5);
+  if (topic && sent.length) for (const n of fresh.slice(0, 5)) {
+    try {
+      await fetch('https://ntfy.sh/' + topic, { method: 'POST', body: n.t, headers: { Title: 'Actu majeure · ' + (n.s || ''), Click: n.u, Priority: 'high', Tags: 'rotating_light' } });
+    } catch (e) { console.warn('ntfy', e.message); }
+  }
+  // Au tout premier passage on ne fait que mémoriser, pour ne pas envoyer d'un coup les actus déjà sorties.
+  sent = [...new Set([...fresh.map(n => n.u), ...majors.map(n => n.u), ...sent])].slice(0, 500);
+  if (!sent.length) sent = ['init'];
+  await writeFile(new URL('../data/alerts.json', import.meta.url), JSON.stringify(sent));
+
   const cb = {};
   for (const f of CB_FEEDS) {
     const x = await get(f.url, 'Banque centrale ' + f.c);
@@ -273,8 +320,8 @@ async function main() {
   }
 
   if (old) { if (!Object.values(cot).some(v => v.length) && old.cot) Object.assign(cot, old.cot); if (!Object.keys(sentiment).length && old.sentiment) Object.assign(sentiment, old.sentiment); }
-  const body = { events, news, cb, cot, sentiment, tech };
-  if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb, cot: old.cot, sentiment: old.sentiment, tech: old.tech }) === JSON.stringify(body)) {
+  const body = { events, news, world, cb, cot, sentiment, tech };
+  if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb, world: old.world, cot: old.cot, sentiment: old.sentiment, tech: old.tech }) === JSON.stringify(body)) {
     console.log('Aucun changement.');
     return;
   }

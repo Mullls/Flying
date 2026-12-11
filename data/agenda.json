@@ -1,0 +1,579 @@
+{
+"updated": "2026-12-11",
+"note": "Liste tenue à jour à la main et par le récap Claude. Dates vérifiées sur les sites officiels.",
+"items": [
+{
+"d": "2026-12-14",
+"t": "Sommet du G20 à Miami",
+"cat": "sommet",
+"c": [
+"EUR",
+"USD",
+"GBP",
+"CHF",
+"AUD",
+"CAD",
+"NZD"
+],
+"u": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
+"end": "2026-12-15"
+},
+{
+"d": "2026-12-17T12:00:00+00:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2026-12-17T14:15:00+01:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-01-18",
+"t": "Forum économique mondial de Davos",
+"cat": "sommet",
+"c": [
+"EUR",
+"USD",
+"GBP",
+"CHF",
+"AUD",
+"CAD",
+"NZD"
+],
+"u": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027",
+"end": "2027-01-22"
+},
+{
+"d": "2027-01-27T09:45:00-05:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-01-27T14:00:00-05:00",
+"t": "Fed : décision de taux (FOMC)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-02-04T12:00:00+00:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-02-04T14:15:00+01:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-02-09T14:30:00+11:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-02-10T14:00:00+13:00",
+"t": "RBNZ : décision de taux",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-03-03T09:45:00-05:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-03-17T14:00:00+13:00",
+"t": "RBNZ : décision de taux et rapport de politique monétaire",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-03-17T14:00:00-04:00",
+"t": "Fed : décision de taux (FOMC)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-03-18T09:30:00+01:00",
+"t": "BNS : évaluation de politique monétaire",
+"cat": "bc",
+"c": [
+"CHF"
+],
+"u": "https://www.snb.ch/en/ifor/media/id/media_events"
+},
+{
+"d": "2027-03-18T12:00:00+00:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-03-18T14:15:00+01:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-03-23T14:30:00+11:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-04-18",
+"t": "France : présidentielle, 1er tour",
+"cat": "politique",
+"c": [
+"EUR"
+],
+"u": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+},
+{
+"d": "2027-04-28T09:45:00-04:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-04-28T14:00:00-04:00",
+"t": "Fed : décision de taux (FOMC)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-04-29T12:00:00+01:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-04-29T14:15:00+02:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-05-02",
+"t": "France : présidentielle, 2nd tour",
+"cat": "politique",
+"c": [
+"EUR"
+],
+"u": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+},
+{
+"d": "2027-05-04T14:30:00+10:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-05-05T14:00:00+12:00",
+"t": "RBNZ : décision de taux",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-06-02T09:45:00-04:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-06-06",
+"t": "OPEP+ : réunion ministérielle (pétrole)",
+"cat": "energie",
+"c": [
+"CAD",
+"USD",
+"NZD",
+"AUD"
+],
+"u": "https://energynews.pro/en/opec-postpones-to-june-2027-production-baselines-contested-by-iraq"
+},
+{
+"d": "2027-06-09T14:00:00-04:00",
+"t": "Fed : décision de taux (FOMC)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-06-10T14:15:00+02:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-06-16T14:00:00+12:00",
+"t": "RBNZ : décision de taux et rapport de politique monétaire",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-06-17T12:00:00+01:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-06-22T14:30:00+10:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-06-24T09:30:00+02:00",
+"t": "BNS : évaluation de politique monétaire",
+"cat": "bc",
+"c": [
+"CHF"
+],
+"u": "https://www.snb.ch/en/ifor/media/id/media_events"
+},
+{
+"d": "2027-07-21T09:45:00-04:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-07-22T14:15:00+02:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-07-28T14:00:00-04:00",
+"t": "Fed : décision de taux (FOMC)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-07-29T12:00:00+01:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-08-04T14:00:00+12:00",
+"t": "RBNZ : décision de taux",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-08-10T14:30:00+10:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-09-08T09:45:00-04:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-09-09T14:15:00+02:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-09-14",
+"t": "ONU : ouverture de la 82e Assemblée générale (date approximative)",
+"cat": "sommet",
+"c": [
+"EUR",
+"USD",
+"GBP",
+"CHF",
+"AUD",
+"CAD",
+"NZD"
+],
+"u": "https://sdg.iisd.org/events/82nd-session-of-the-un-general-assembly-unga-82",
+"approx": 1
+},
+{
+"d": "2027-09-15T14:00:00+12:00",
+"t": "RBNZ : décision de taux et rapport de politique monétaire",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-09-15T14:00:00-04:00",
+"t": "Fed : décision de taux (FOMC)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-09-16T12:00:00+01:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-09-23T09:30:00+02:00",
+"t": "BNS : évaluation de politique monétaire",
+"cat": "bc",
+"c": [
+"CHF"
+],
+"u": "https://www.snb.ch/en/ifor/media/id/media_events"
+},
+{
+"d": "2027-09-28T14:30:00+10:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-10-24",
+"t": "Suisse : élections fédérales",
+"cat": "politique",
+"c": [
+"CHF"
+],
+"u": "https://www.ch.ch/fr/elections2027/calendrier-electoral/"
+},
+{
+"d": "2027-10-27T09:45:00-04:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-10-27T14:00:00+13:00",
+"t": "RBNZ : décision de taux",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-10-27T14:00:00-04:00",
+"t": "Fed : réunion stratégie (pas de décision de taux)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-10-28T14:15:00+02:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+},
+{
+"d": "2027-11-02T14:30:00+11:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-11-04T12:00:00+00:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-11-17T14:00:00-05:00",
+"t": "Fed : décision de taux (FOMC)",
+"cat": "bc",
+"c": [
+"USD"
+],
+"u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+},
+{
+"d": "2027-12-08T09:45:00-05:00",
+"t": "Banque du Canada : décision de taux",
+"cat": "bc",
+"c": [
+"CAD"
+],
+"u": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/"
+},
+{
+"d": "2027-12-08T14:00:00+13:00",
+"t": "RBNZ : décision de taux et rapport de politique monétaire",
+"cat": "bc",
+"c": [
+"NZD"
+],
+"u": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028"
+},
+{
+"d": "2027-12-14T14:30:00+11:00",
+"t": "RBA : décision de taux",
+"cat": "bc",
+"c": [
+"AUD"
+],
+"u": "https://www.rba.gov.au/schedules-events/calendar/"
+},
+{
+"d": "2027-12-16T09:30:00+01:00",
+"t": "BNS : évaluation de politique monétaire",
+"cat": "bc",
+"c": [
+"CHF"
+],
+"u": "https://www.snb.ch/en/ifor/media/id/media_events"
+},
+{
+"d": "2027-12-16T12:00:00+00:00",
+"t": "Banque d'Angleterre : décision de taux",
+"cat": "bc",
+"c": [
+"GBP"
+],
+"u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+},
+{
+"d": "2027-12-16T14:15:00+01:00",
+"t": "BCE : décision de taux et conférence de presse",
+"cat": "bc",
+"c": [
+"EUR"
+],
+"u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+}
+]
+}
