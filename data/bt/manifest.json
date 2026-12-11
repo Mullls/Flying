@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:09:51.652Z",
+ "updated": "2026-12-11T10:24:41.570Z",
  "px": {
   "EURGBP": {
    "d1": 3908,
@@ -112,6 +112,14 @@
   "LRHUTTTTNZQ156S",
   "IRSTCI01NZM156N"
  ],
+ "decisions": {
+  "USD": 32,
+  "EUR": 38,
+  "GBP": 34,
+  "AUD": 0,
+  "CAD": 33,
+  "CHF": 12
+ },
  "cot": {
   "EUR": 883,
   "GBP": 883,
