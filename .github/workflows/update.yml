@@ -1,6 +1,6 @@
 name: Mise à jour des données
 # GitHub ne déclenche pas les « schedule » sur ce dépôt : le robot tourne donc en boucle
-# (une mise à jour toutes les 15 min pendant ~5 h 45), puis se relance lui-même.
+# (une mise à jour toutes les 5 min pendant ~5 h 45, pour des alertes rapides), puis se relance lui-même.
 on:
   schedule:
     - cron: '*/15 * * * *'   # filet de sécurité si GitHub se met à les déclencher
@@ -23,14 +23,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Boucle de mise à jour (toutes les 15 min)
+      - name: Boucle de mise à jour (toutes les 5 min)
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for i in $(seq 1 23); do
+          for i in $(seq 1 69); do
             t0=$(date +%s)
             git pull -q --rebase -X theirs origin main || true
             node scripts/fetch.mjs || echo "fetch en échec"
@@ -45,9 +45,9 @@ jobs:
               done
             fi
             # Archive des news de l'entraînement : toutes les 2 h environ.
-            if [ $((i % 8)) -eq 1 ]; then gh workflow run news-archive.yml --ref main || true; fi
-            [ "$i" -eq 23 ] && break
-            el=$(( $(date +%s) - t0 )); [ $el -lt 900 ] && sleep $((900 - el))
+            if [ $((i % 24)) -eq 1 ]; then gh workflow run news-archive.yml --ref main || true; fi
+            [ "$i" -eq 69 ] && break
+            el=$(( $(date +%s) - t0 )); [ $el -lt 300 ] && sleep $((300 - el))
           done
       - name: Relancer le robot
         if: always()
