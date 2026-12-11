@@ -121,11 +121,38 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 @media(max-width:720px){.ev{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 10px}.ev>.ttl{grid-column:1/-1}.ev .n{text-align:left;font-size:13px}.ev .n::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute);font-weight:500}.ev .n.na:empty{display:none}.ev.hd{display:none}}
 @media(max-width:600px){.pairs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.pairs a,.pairs span{flex:none}.slab{grid-template-columns:minmax(0,1fr)}.slab .c{text-align:left}.sep{display:none}}
 @media(prefers-reduced-motion:no-preference){.ev,.news li,.cb{animation:in .25s ease}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+:root{--EUR:#2f6fe4;--USD:#109a68;--GBP:#8a4fe0;--CHF:#e0304a;--AUD:#e98a00;--CAD:#d0337f;--NZD:#0aa0b4}
+.chip[data-c=EUR][aria-pressed=true]{background:var(--EUR);border-color:var(--EUR);color:#fff}.c-EUR{color:var(--EUR)}.p-EUR{background:var(--EUR)}
+.chip[data-c=USD][aria-pressed=true]{background:var(--USD);border-color:var(--USD);color:#fff}.c-USD{color:var(--USD)}.p-USD{background:var(--USD)}
+.chip[data-c=GBP][aria-pressed=true]{background:var(--GBP);border-color:var(--GBP);color:#fff}.c-GBP{color:var(--GBP)}.p-GBP{background:var(--GBP)}
+.chip[data-c=CHF][aria-pressed=true]{background:var(--CHF);border-color:var(--CHF);color:#fff}.c-CHF{color:var(--CHF)}.p-CHF{background:var(--CHF)}
+.chip[data-c=AUD][aria-pressed=true]{background:var(--AUD);border-color:var(--AUD);color:#fff}.c-AUD{color:var(--AUD)}.p-AUD{background:var(--AUD)}
+.chip[data-c=CAD][aria-pressed=true]{background:var(--CAD);border-color:var(--CAD);color:#fff}.c-CAD{color:var(--CAD)}.p-CAD{background:var(--CAD)}
+.chip[data-c=NZD][aria-pressed=true]{background:var(--NZD);border-color:var(--NZD);color:#fff}.c-NZD{color:var(--NZD)}.p-NZD{background:var(--NZD)}
+header.band,.bar{background:#101418;color:#f4f5f7}
+header.band .sub{color:#aab3bd}header.band h1 em{font-style:normal;color:var(--y)}
+.status{border-color:#2e3640}
+header .tg,.bar .tg{background:#1d242c;color:#f4f5f7;border-color:#2e3640}
+.bar{border-bottom:0;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.chip{background:#1d242c;color:#cfd5db;border-color:#2e3640}
+.pill{display:inline-block;color:#fff;font-weight:800;font-size:12px;border-radius:6px;padding:1px 7px;line-height:1.5}
+.filt button[data-i=High][aria-pressed=true]{background:var(--hi);border-color:var(--hi);color:#fff}
+.filt button[data-i=Medium][aria-pressed=true]{background:var(--md);border-color:var(--md);color:#101418}
+.filt button[data-i=Low][aria-pressed=true]{background:#7b8794;border-color:#7b8794;color:#fff}
+.filt button[data-i=Holiday][aria-pressed=true]{background:#2563eb;border-color:#2563eb;color:#fff}
+.filt button[data-i=High]{color:var(--hi);border-color:color-mix(in srgb,var(--hi) 45%,transparent)}
+.filt button[data-i=Medium]{color:light-dark(#b45309,var(--md));border-color:color-mix(in srgb,var(--md) 50%,transparent)}
+.filt button[data-v][aria-pressed=true],.filt button[data-t][aria-pressed=true],.nf button[aria-pressed=true]{background:#2563eb;border-color:#2563eb;color:#fff}
+.day{border-bottom-color:#2563eb;color:light-dark(#1e3a8a,#93c5fd)}
+h2{display:flex;align-items:center;gap:10px}h2::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--y);flex:none}
+.card,.cb{background:light-dark(#fbfcfe,#151a20)}
+.pairs a{background:light-dark(#f1f5ff,#18202b);border-color:light-dark(#d7e2ff,#26344a)}
+.mc.sel .num{background:#2563eb;color:#fff}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <h1>Terminal Forex</h1>
+  <h1>Terminal <em>Forex</em></h1>
   <p class="sub">Calendrier, banques centrales et news, filtrés sur tes devises. Heures affichées dans ton fuseau horaire.</p>
   <span class="status" id="status">Chargement des données…</span> <button class="tg" id="reload" style="min-height:32px;margin-left:6px">Actualiser</button>
 </div></header>
@@ -230,13 +257,13 @@ function scHtml(e,id){const p=getPlan(e),st=e.st||{},filled=p.up||p.dn;
 const nf0=v=>Math.round(v/1000).toLocaleString('fr-FR')+' k';
 function cotHtml(c){const r=COT[c];if(!r||!r.length)return '';const a=r[0],b=r[1];
  const G=[['am','Institutionnels'],['lm','Fonds spéculatifs'],['nr','Petits porteurs']];
- return `<div class="card"><h3><span>${c}${c==='USD'?' (indice dollar)':''}</span><small>au ${esc(a.d)}</small></h3>${G.map(([k,l])=>{const[L,S]=a[k],t=L+S||1,net=L-S,pn=b?b[k][0]-b[k][1]:null;const ch=pn==null?'':` (${net-pn>=0?'+':''}${nf0(net-pn)} sur 1 sem.)`;
+ return `<div class="card"><h3><span><span class="pill p-${c}">${c}</span>${c==='USD'?' indice dollar':''}</span><small>au ${esc(a.d)}</small></h3>${G.map(([k,l])=>{const[L,S]=a[k],t=L+S||1,net=L-S,pn=b?b[k][0]-b[k][1]:null;const ch=pn==null?'':` (${net-pn>=0?'+':''}${nf0(net-pn)} sur 1 sem.)`;
   return `<div class="grp"><b>${l}</b><span>${Math.round(100*L/t)} % achat · net ${nf0(net)}${ch}</span></div><div class="split"><i class="L" style="width:${100*L/t}%"></i><i class="S" style="width:${100*S/t}%"></i></div>`}).join('')}</div>`}
 const trd=x=>{if(!x)return '<span class="tr-no">–</span>';const up=x.pdi>x.mdi,str=x.adx>=25;return `<span class="${str?(up?'tr-up':'tr-dn'):'tr-no'}">${str?(up?'Haussière':'Baissière'):'Sans tendance'}</span> <small>ADX ${x.adx} · +DI ${x.pdi} / −DI ${x.mdi}</small>`};
 document.getElementById('fview').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;save();render()});
 const CATL={bc:'Banque centrale',politique:'Politique',sommet:'Sommet',energie:'Énergie'};
 function agHtml(a){return `<a class="agi" href="${safeUrl(a.u)}" target="_blank" rel="noopener"><span class="tm">${a.all?'':fT.format(a.d)}</span><span><span class="k">${esc(CATL[a.cat]||a.cat)} · ${a.c.length>=7?'toutes devises':a.c.map(esc).join(' ')}</span><br>${esc(a.t)}${a.approx?' <span class="ql">date approximative</span>':''}</span></a>`}
-function evRow(e,now){return `<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}</span>${cells(e)}</a>`}
+function evRow(e,now){return `<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur c-${esc(e.c)}">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}</span>${cells(e)}</a>`}
 function renderMonth(now){
  const box=document.getElementById('month');
  if(!mref)mref=new Date(now.getFullYear(),now.getMonth(),1);
@@ -303,21 +330,21 @@ function render(){
  const nx=ev.find(e=>e.i==='High'&&e.d>now)||ev.find(e=>e.d>now);
  const slab=document.getElementById('next');
  if(nx){const ms=nx.d-now,h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);
-  slab.innerHTML=`<div><div class="k">Prochain événement${nx.i==='High'?' à fort impact':''}</div><div class="t">${esc(nx.c)} · ${esc(FR(nx.t))}</div><div class="m">${esc(fD.format(nx.d))} à ${fT.format(nx.d)}${nx.f?' · prévision '+esc(nx.f):''}</div></div><div class="c">dans ${h>=24?Math.floor(h/24)+' j '+h%24+' h':h+' h '+String(m).padStart(2,'0')}</div>`}
+  slab.innerHTML=`<div><div class="k">Prochain événement${nx.i==='High'?' à fort impact':''}</div><div class="t"><span class="pill p-${esc(nx.c)}" style="font-size:.6em;vertical-align:middle">${esc(nx.c)}</span> ${esc(FR(nx.t))}</div><div class="m">${esc(fD.format(nx.d))} à ${fT.format(nx.d)}${nx.f?' · prévision '+esc(nx.f):''}</div></div><div class="c">dans ${h>=24?Math.floor(h/24)+' j '+h%24+' h':h+' h '+String(m).padStart(2,'0')}</div>`}
  else slab.innerHTML=`<div><div class="k">Prochain événement</div><div class="t">${sel.size?'Rien de prévu dans les données chargées':'Choisis au moins une devise'}</div></div>`;
  const s=ORD.filter(c=>sel.has(c)),pr=[];
  for(let i=0;i<s.length;i++)for(let j=i+1;j<s.length;j++)pr.push(s[i]+s[j]);
  document.getElementById('pairs').innerHTML=pr.length?`<span style="color:var(--mute)">Graphiques :</span>`+pr.map(p=>`<a href="https://www.tradingview.com/chart/?symbol=FX:${p}" target="_blank" rel="noopener">${p.slice(0,3)}/${p.slice(3)}</a>`).join(''):'';
  const tk=dk(now);let last='',h='';
  ev.forEach(e=>{const k=dk(e.d);if(k!==last){last=k;h+=`<div class="day${k===tk?' today':''}"><span>${esc(fD.format(e.d))}</span>${k===tk?'<span>Aujourd\'hui</span>':''}</div>`}
-  h+=`<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}" title="${LBL[e.i]||''}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}${e.rx?' <span class="ql">réaction '+rxh(e.rx)+'</span>':''}</span>${cells(e)}</a>`;
+  h+=`<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur c-${esc(e.c)}">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}" title="${LBL[e.i]||''}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}${e.rx?' <span class="ql">réaction '+rxh(e.rx)+'</span>':''}</span>${cells(e)}</a>`;
   if(e.i==='High'&&e.q)h+=scHtml(e,(e.c+e.t+e.d.getTime()).replace(/[^A-Za-z0-9]/g,''));});
  if(h)h=`<div class="ev hd"><span>Heure</span><span></span><span>Événement</span><span class="n">Précédent</span><span class="n">Prévision</span><span class="n">Fourchette</span><span class="n">Surprise</span></div>`+h;
  if(!document.getElementById('cal').contains(document.activeElement))document.getElementById('cal').innerHTML=h||'<p class="empty">Aucun événement pour cette sélection.</p>';
  document.getElementById('cb').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(c=>{const b=BANKS[c];
   const it=EV.filter(e=>e.c===c&&CBRE.test(e.t)&&!/treasury/i.test(e.t)&&e.d>now-864e5).sort((a,b)=>a.d-b.d).slice(0,5);
   const pr=(CB[c]||[]).slice(0,3);
-  return `<div class="cb"><h3><span>${c} · ${esc(b.n)}</span><a href="${b.u}" target="_blank" rel="noopener">Site officiel ↗</a></h3><ul>${it.length?it.map(e=>`<li${e.d<now?' style="opacity:.6"':''}><span class="tm">${esc(fS.format(e.d))}</span><span>${esc(FR(e.t))}${e.f?' · prévu '+esc(e.f):''}${e.a?' · <b>publié '+esc(e.a)+'</b>':''}</span></li>`).join(''):'<li class="empty">Aucune décision ni discours prévu.</li>'}${pr.map(p=>`<li><span class="tm">${p.d?esc(fN.format(new Date(p.d))):''}</span><a href="${safeUrl(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a></li>`).join('')}</ul></div>`}).join(''):'<p class="empty">Aucune devise choisie.</p>';
+  return `<div class="cb"><h3><span><span class="pill p-${c}">${c}</span> ${esc(b.n)}</span><a href="${b.u}" target="_blank" rel="noopener">Site officiel ↗</a></h3><ul>${it.length?it.map(e=>`<li${e.d<now?' style="opacity:.6"':''}><span class="tm">${esc(fS.format(e.d))}</span><span>${esc(FR(e.t))}${e.f?' · prévu '+esc(e.f):''}${e.a?' · <b>publié '+esc(e.a)+'</b>':''}</span></li>`).join(''):'<li class="empty">Aucune décision ni discours prévu.</li>'}${pr.map(p=>`<li><span class="tm">${p.d?esc(fN.format(new Date(p.d))):''}</span><a href="${safeUrl(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a></li>`).join('')}</ul></div>`}).join(''):'<p class="empty">Aucune devise choisie.</p>';
  document.getElementById('cot').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(cotHtml).join('')||'<p class="empty">Pas encore de données COT.</p>':'<p class="empty">Aucune devise choisie.</p>';
  const tp=pr.filter(p=>TECH[p]);
  document.getElementById('dmi').innerHTML=tp.length?`<thead><tr><th>Paire</th><th>Prix</th><th>Journalier</th><th>4 heures</th></tr></thead><tbody>${tp.map(p=>{const t=TECH[p];return `<tr><td><b>${p.slice(0,3)}/${p.slice(3)}</b></td><td>${t.px?(+t.px).toFixed(p.includes('JPY')?3:5):'–'}</td><td>${trd(t.d1)}</td><td>${trd(t.h4)}</td></tr>`}).join('')}</tbody>`:'<tbody><tr><td class="empty">Choisis au moins deux devises pour voir des paires.</td></tr></tbody>';
@@ -327,7 +354,7 @@ const day=now-864e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b
  document.getElementById('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='soir'?'Récap du soir':'Récap du matin')} · ${esc(fS.format(new Date(RC.at)))}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>`<li>${esc(p.t)}${p.c&&p.c.length?' <span class="tag">'+p.c.map(esc).join(' · ')+'</span>':''}</li>`).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (matin ou soir).</p>';
  document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===nf));
  const nw=NW.filter(n=>n.c.some(c=>sel.has(c))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&Math.abs(r.v)>=BIG))).slice(0,50);
- document.getElementById('news').innerHTML=nw.length?nw.map(n=>`<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta"><span class="tag">${n.c.map(esc).join(' · ')}</span>${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s)}</span></div>${(n.rx||[]).filter(r=>sel.has(r.c)).length?'<div class="meta">'+n.rx.filter(r=>sel.has(r.c)).map(rxh).join(' · ')+'</div>':''}</li>`).join(''):'<li class="empty">Aucune news pour cette sélection.</li>';
+ document.getElementById('news').innerHTML=nw.length?nw.map(n=>`<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta"><span class="tag">${n.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' ')}</span>${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s)}</span></div>${(n.rx||[]).filter(r=>sel.has(r.c)).length?'<div class="meta">'+n.rx.filter(r=>sel.has(r.c)).map(rxh).join(' · ')+'</div>':''}</li>`).join(''):'<li class="empty">Aucune news pour cette sélection.</li>';
 }
 document.getElementById('reload').addEventListener('click',load);
 const cal=document.getElementById('cal');

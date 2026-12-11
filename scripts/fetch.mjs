@@ -52,7 +52,7 @@ const WORLD_FEEDS = [
   { src: 'Al Jazeera', url: 'https://www.aljazeera.com/xml/rss/all.xml' },
 ];
 // Mots qui signalent une actu majeure susceptible de faire bouger tout le marché.
-const MAJOR = /\b(breaking|invasion|invades|declares war|missile strike|airstrikes?|nuclear|earthquake|tsunami|hurricane|coup|assassinat\w*|terror\w* attack|emergency (rate )?cut|intervention|intervenes|default|bank run|collapse|tariffs? (on|hike)|sanctions? on|ceasefire|martial law|impeach\w*|resigns?|snap election|shutdown|cyberattack|pandemic)\b/i;
+const MAJOR = /(^breaking\b|^urgent\b|\binvasion\b|\binvades\b|declares? war|missile (strike|attack)s?|nuclear (strike|attack|test)|\b[6-9](\.\d)?[- ]magnitude|magnitude [6-9]|\btsunami\b|\bcoup\b|assassinat\w*|terror\w* attack|emergency (rate )?cut|(fx|currency|yen) intervention|\bintervenes\b|sovereign default|bank run|tariffs? (on|hike)|sanctions? on|\bceasefire\b|martial law|\bimpeach\w*|(president|prime minister|chancellor|governor|chair) resigns|snap election|government shutdown|cyberattack)/i;
 // Google News : une recherche par devise (les titres sont ensuite rattachés à cette devise).
 const GN = {
   EUR: '"EUR/USD" OR ECB OR Lagarde OR "eurozone" OR "euro zone"', USD: '"US dollar" OR Fed OR FOMC', GBP: '"GBP/USD" OR "Bank of England" OR sterling',
