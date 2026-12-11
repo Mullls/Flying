@@ -104,7 +104,7 @@ function render(){
   <div class="dns">${S.n?`<div>${donut(S.w,S.l,'réussite')}<small>Taux de réussite<br><i class="lg g"></i>${S.w} gagnants · <i class="lg r"></i>${S.l} perdants</small></div><div>${donut(S.G,S.L,'des montants')}<small>Gains / pertes<br><i class="lg g"></i>${fR(S.G,false)} · <i class="lg r"></i>${fR(S.L,false)}</small></div>`:''}</div>`;
  $('mini').innerHTML=`<div><span>Jours avec résultats</span><b>${S.days}</b></div><div><span>Plus faible journée</span><b class="${cl(S.worstDay)}">${S.days?fR(S.worstDay):'–'}</b></div><div><span>Respect du plan</span><b>${S.plan==null?'–':Math.round(S.plan*1000)/10+' %'}</b><small>${S.planN} évalué${S.planN>1?'s':''}</small></div>`;
  // calendrier
- const st=new Date(m0);st.setDate(1-((m0.getDay()+6)%7));let c='<div class="cg">'+['L','M','M','J','V','S','D'].map(x=>`<div class="ch2">${x}</div>`).join('');let pos=0,neg=0;
+ const st=new Date(m0);st.setDate(1-((m0.getDay()+6)%7));let c=`<div class="cmh"><button type="button" class="cmv" data-mv="-1" aria-label="Mois précédent">‹</button><b>${fM.format(m0).replace(/^./,x=>x.toUpperCase())}</b><button type="button" class="cmv" data-mv="1" aria-label="Mois suivant">›</button></div>`+'<div class="cg">'+['L','M','M','J','V','S','D'].map(x=>`<div class="ch2">${x}</div>`).join('');let pos=0,neg=0;
  for(let d=new Date(st);d<m1||((d.getDay()+6)%7)!==0;d.setDate(d.getDate()+1)){const k=ymd(d),inm=d.getMonth()===m0.getMonth(),v=S.byDay[k];if(inm&&v>0)pos++;if(inm&&v<0)neg++;
   const nt=mt.filter(t=>ymd(t.d)===k).length;
   c+=`<button type="button" class="cd${inm?'':' out'}${v>0?' p':v<0?' n':''}${selDay===k?' on':''}" data-k="${k}" ${inm?'':'disabled'}><b>${d.getDate()}</b><small>${v!=null?fR(v):nt?nt+' en cours':'·'}</small></button>`}
@@ -148,7 +148,7 @@ async function show(t){const r=resR(t);$('vbody').innerHTML=`<h3>${esc(t.pair||'
 $('prev').onclick=()=>{mref=new Date(mref.getFullYear(),mref.getMonth()-1,1);selDay=null;render()};
 $('next').onclick=()=>{mref=new Date(mref.getFullYear(),mref.getMonth()+1,1);selDay=null;render()};
 $('add').onclick=()=>openForm();
-$('cal').addEventListener('click',e=>{const b=e.target.closest('.cd');if(!b||b.disabled)return;selDay=selDay===b.dataset.k?null:b.dataset.k;render();$('lhd').scrollIntoView({behavior:'smooth',block:'start'})});
+$('cal').addEventListener('click',e=>{const mv=e.target.closest('.cmv');if(mv){mref=new Date(mref.getFullYear(),mref.getMonth()+(+mv.dataset.mv),1);selDay=null;render();return}const b=e.target.closest('.cd');if(!b||b.disabled)return;selDay=selDay===b.dataset.k?null:b.dataset.k;render();$('lhd').scrollIntoView({behavior:'smooth',block:'start'})});
 $('lhd').addEventListener('click',e=>{if(e.target.id==='alld'){selDay=null;render()}});
 $('list').addEventListener('click',e=>{const b=e.target.closest('.tr');if(b)show(T.find(t=>t.id===b.dataset.id))});
 $('bars').addEventListener('click',e=>{const g=e.target.closest('.bar');if(!g)return;const m0=mref,m1=new Date(m0.getFullYear(),m0.getMonth()+1,1);const S=stats(live().filter(t=>{const d=new Date(t.d);return d>=m0&&d<m1}));show(S.c[+g.dataset.i])});

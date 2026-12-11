@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261212a">
+<link rel="stylesheet" href="app.css?v=20261212b">
 <style>
 .jtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
 .mnav{display:flex;align-items:center;gap:8px}.mnav button,.jb{font:inherit;font-weight:800;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:inherit;cursor:pointer}
@@ -51,6 +51,7 @@ dialog.jd{width:min(760px,96vw);max-height:92dvh;border:1px solid var(--line);bo
 .sync{font-size:13px;color:var(--mute)}.sync.bad{color:#e5484d}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:18px}.tools label.jb{display:inline-flex;align-items:center}
 @media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}.kps{grid-template-columns:repeat(2,minmax(0,1fr))}.tr{grid-template-columns:minmax(0,1fr) auto}.tr .td{grid-column:1/-1}.tr .ts,.tr .tpl,.tr .tim{display:none}.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.mnav h1{min-width:0}}
 h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;font-size:.95em;line-height:1}
+.cmh{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}.cmh b{font-size:16px}.cmv{min-width:40px;min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 18px Manrope,sans-serif;cursor:pointer}
 </style>
 </head>
 <body data-page="journal">
@@ -94,7 +95,7 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 </form></dialog>
 <dialog class="jd" id="view"><div class="vb"><div id="vbody"></div><div class="fbt"><button type="button" class="jb" id="vedit">Modifier</button><button type="button" class="jb" id="vclose">Fermer</button></div></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261212a"></script>
-<script src="journal.js?v=20261212a"></script>
+<script src="alerts.js?v=20261212b"></script>
+<script src="journal.js?v=20261212b"></script>
 </body>
 </html>
