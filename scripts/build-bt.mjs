@@ -99,10 +99,10 @@ try { dec.EUR = { bank: 'BCE', rate: 'Taux de dépôt', ch: changes(await fredDa
 try { const t = await get('https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2008&Dateto=now&SeriesCodes=IUDBEDR&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N');
   const rows = t.trim().split('\n').slice(1).map(l => l.split(',')).map(([d, v]) => { const m = d.trim().match(/(\d{2}) (\w{3}) (\d{4})/); return m ? [`${m[3]}-${MON[m[2]]}-${m[1]}`, +v] : null; }).filter(x => x && !isNaN(x[1])).sort((a, b) => a[0].localeCompare(b[0]));
   dec.GBP = { bank: 'Banque d\'Angleterre', rate: 'Bank Rate', ch: changes(rows) }; } catch { log.push({ url: 'BoE IUDBEDR', err: 'format' }); }
-try { const t = await get('https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv');
+try { const t = await get('https://www.rba.gov.au/statistics/tables/csv/f1-data.csv');
   const L = t.split(/\r?\n/).map(l => l.split(',').map(x => x.trim().replace(/^"|"$/g, ''))); const hi = L.findIndex(r => r[0] === 'Series ID'); const col = L[hi].indexOf('FIRMMCRTD');
-  const rows = L.slice(hi + 1).filter(r => r[col] && /\d{2}-\w{3}-\d{4}/.test(r[0])).map(r => { const [d, m, y] = r[0].split('-'); return [`${y}-${MON[m]}-${d}`, +r[col]]; }).filter(x => !isNaN(x[1]) && x[0] >= '2008');
-  console.log('RBA debug', hi, col, JSON.stringify(L.slice(0, 12).map(r => r.slice(0, 3))), rows.length);
+  const rows = L.slice(hi + 1).filter(r => r[col] && /^\d{2}[\/-]/.test(r[0])).map(r => { const [d, m, y] = r[0].split(/[\/-]/); return [`${y}-${MON[m] || m}-${d}`, +r[col]]; }).filter(x => !isNaN(x[1]) && x[0] >= '2008');
+  console.log('RBA', hi, col, rows.length);
   if (rows.length) dec.AUD = { bank: 'RBA', rate: 'Taux cible (cash rate)', ch: changes(rows) }; } catch (e) { log.push({ url: 'RBA f1.1', err: 'format ' + e.message }); }
 if (!dec.AUD || !dec.AUD.ch.length) { const r = await fredDaily('IRSTCB01AUM156N'); if (r.length) dec.AUD = { bank: 'RBA', rate: 'Taux directeur (mensuel)', ch: changes(r) }; }
 try { const t = await get('https://www.bankofcanada.ca/valet/observations/V39079/json?start_date=2008-01-01');
