@@ -175,7 +175,7 @@ async function main() {
         const tw = new Set(norm(title));
         const sc = cands.map(e => [e, norm(e.t).filter(w => tw.has(w)).length]).sort((a2, b2) => b2[1] - a2[1]);
         const ev = cands.length === 1 ? cands[0] : (sc[0] && sc[0][1] > 0 && (!sc[1] || sc[1][1] < sc[0][1]) ? sc[0][0] : null);
-        if (ev) { ev.a = am[1].replace(/\s+/g, ''); n++; }
+        if (ev) { ev.a = am[1].replace(/(NZ\$|A\$|C\$|US\$|CHF|[£$€¥])/g, '').replace(/\s+/g, ''); n++; }
       }
       console.log('Chiffres publiés rapprochés :', n, 'sur', items.length, 'éléments');
     }
