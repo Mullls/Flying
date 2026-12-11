@@ -16,7 +16,7 @@ async function chart(sym, range = '1y', interval = '1d') {
   const j = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=${interval}&range=${range}`, sym);
   try {
     const r = j.chart.result[0], q = r.indicators.quote[0];
-    const pts = r.timestamp.map((t, i) => [t * 1000, q.close[i], q.high?.[i]]).filter(p => p[1] != null);
+    const pts = r.timestamp.map((t, i) => [t * 1000, q.close[i], q.high?.[i], q.open?.[i], q.low?.[i]]).filter(p => p[1] != null);
     return { meta: r.meta, pts };
   } catch { return null; }
 }
@@ -53,6 +53,8 @@ async function main() {
     btc.ma200 = C.length >= 200 ? Math.round(C.slice(-200).reduce((a, b) => a + b, 0) / 200) : null;
     btc.hi52 = Math.round(Math.max(...d.pts.map(p => p[2] ?? p[1]))); btc.lo52 = Math.round(Math.min(...C));
   }
+  const d2 = await chart('BTC-USD', '2y', '1d');
+  if (d2 && d2.pts.length) btc.ohlc = d2.pts.filter(p => p[2] != null && p[3] != null && p[4] != null).map(p => [Math.floor(p[0] / 1000), Math.round(p[3]), Math.round(p[2]), Math.round(p[4]), Math.round(p[1])]);
   const w = await chart('BTC-USD', 'max', '1wk');
   if (w && w.pts.length) { let m = w.pts[0]; for (const p of w.pts) if ((p[2] ?? p[1]) > (m[2] ?? m[1])) m = p; btc.ath = Math.round(m[2] ?? m[1]); btc.athD = new Date(m[0]).toISOString().slice(0, 10); }
   const e = await chart('BTC-EUR', '5d', '1d'); if (e) btc.eur = Math.round(e.meta.regularMarketPrice ?? e.pts.at(-1)[1]);
@@ -85,7 +87,7 @@ async function main() {
   const back = d => { const t = Date.now() - d * 864e5; const x = h3.filter(p => p[0] <= t).at(-1); return x && t - x[0] < 2 * 864e5 ? x[1] : null; };
   if (t3.v) { t3.ch1 = pc(t3.v, back(1)); t3.ch7 = pc(t3.v, back(7)); t3.ch30 = pc(t3.v, back(30)); }
   t3.h = h3;
-  if (old?.btc) for (const k of ['fng', 'fees', 'hash', 'dom', 'height', 'halving', 'ath', 'athD']) if (btc[k] == null && old.btc[k] != null) btc[k] = old.btc[k];
+  if (old?.btc) for (const k of ['fng', 'fees', 'hash', 'dom', 'height', 'halving', 'ath', 'athD', 'ohlc']) if (btc[k] == null && old.btc[k] != null) btc[k] = old.btc[k];
 
   const body = { indices: indices.length ? indices : old?.indices || [], risk: risk.length ? risk : old?.risk || [], sectors: sectors.length ? sectors : old?.sectors || [], stocks: stocks.length ? stocks : old?.stocks || [], btc: btc.px ? btc : old?.btc || {}, eth: eth.px ? eth : old?.eth || {}, t3: t3.v ? t3 : old?.t3 || {} };
   const ok = s => src.filter(x => s(x.label)); const summary = [

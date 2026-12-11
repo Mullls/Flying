@@ -56,12 +56,25 @@ function renderActions(now){
  $('sec').innerHTML=`<div class="str">${S.map(x=>`<a class="sr wide lnk" href="${tvs(x.s)}" target="_blank" rel="noopener"><span class="sl2">${esc(x.n)} <small>${esc(x.s)}</small></span><span class="track"><span class="mid"></span><i class="${x[sk]>=0?'pos':'neg'}" style="width:${50*Math.abs(x[sk])/mx}%"></i></span><b class="${x[sk]>=0?'u':'d'}">${x[sk]>0?'+':''}${nf(x[sk])} %</b></a>`).join('')}</div>`;
  $('stus').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='US'));$('steu').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='EU'&&(asel.has('EU')||/\.PA$/.test(x.s))));
 }
+let bch=null,bcs=null,bm=[],bfirst=true,brange=365;
+function drawBtc(b){
+ const box=$('btcchart');if(!window.LightweightCharts){box.innerHTML='<p class="empty">Graphique indisponible (bibliothèque non chargée).</p>';return}
+ const O=b.ohlc||[];if(!O.length){box.innerHTML='<p class="empty">Les bougies arrivent au prochain passage du robot (moins de 15 minutes).</p>';return}
+ if(!bch){const dark=matchMedia('(prefers-color-scheme: dark)').matches;
+  bch=LightweightCharts.createChart(box,{autoSize:true,layout:{background:{color:'transparent'},textColor:dark?'#cfd5db':'#3b444d',fontFamily:'Manrope'},grid:{vertLines:{color:dark?'#1f262e':'#eef1f4'},horzLines:{color:dark?'#1f262e':'#eef1f4'}},timeScale:{rightOffset:6},rightPriceScale:{borderVisible:false}});
+  bcs=bch.addCandlestickSeries({upColor:'#16a34a',downColor:'#dc2626',borderVisible:false,wickUpColor:'#16a34a',wickDownColor:'#dc2626',priceFormat:{type:'price',precision:0,minMove:1}});
+  bm=[[20,'#2563eb'],[50,'#e98a00'],[200,'#8a4fe0']].map(([n,c])=>({n,s:bch.addLineSeries({color:c,lineWidth:n===200?2:1.5,priceLineVisible:false,lastValueVisible:false})}))}
+ bcs.setData(O.map(x=>({time:x[0],open:x[1],high:x[2],low:x[3],close:x[4]})));
+ bm.forEach(({n,s})=>{const out=[];let t=0;O.forEach((x,i)=>{t+=x[4];if(i>=n)t-=O[i-n][4];if(i>=n-1)out.push({time:x[0],value:t/n})});s.setData(out)});
+ if(bfirst){setRange();bfirst=false}
+}
+function setRange(){if(!bch)return;const n=(M.btc.ohlc||[]).length;bch.timeScale().setVisibleLogicalRange({from:Math.max(0,n-brange),to:n+4});document.querySelectorAll('#fbr button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===brange))}
 function renderBtc(now){
  if(!M||!M.btc||!M.btc.px){$('btop').innerHTML='<p class="empty">Les données Bitcoin arrivent au prochain passage du robot (moins de 15 minutes).</p>';return}
  const b=M.btc;
  $('btop').href=tvu('BITSTAMP:BTCUSD');$('btop').innerHTML=`<div class="bt1"><span class="k">Bitcoin (BTC) · graphique TradingView ↗</span><b>${nf(b.px,0)} $</b>${b.eur?`<span class="eur">${nf(b.eur,0)} €</span>`:''}</div><div class="bt2"><span>24 h ${pc(b.ch1)}</span><span>7 j ${pc(b.ch7)}</span><span>30 j ${pc(b.ch30)}</span><span>1 an ${pc(b.ch365)}</span></div>`;
  const ma=b.cl.map((_,i)=>i<199?null:Math.round(b.cl.slice(i-199,i+1).reduce((a,c)=>a+c,0)/200));
- $('bchart').innerHTML=`<a class="lnk" href="https://www.tradingview.com/chart/?symbol=BITSTAMP:BTCUSD" target="_blank" rel="noopener" title="Ouvrir le graphique sur TradingView">`+spark(b.cl,800,260,{c:'#e98a00',sw:2.2,series:[{v:ma,c:'#2f6fe4',dash:'6 4'}]})+`<div class="lg"><span><i style="background:#e98a00"></i>Cours sur 1 an</span><span><i style="background:#2f6fe4"></i>Moyenne 200 jours${b.ma200?' : '+nf(b.ma200,0)+' $':''}</span><span>${fD.format(new Date(b.t0))} → aujourd'hui · Yahoo Finance · TradingView ↗</span></div></a>`;
+ drawBtc(b);
  const dATH=b.ath?((b.px/b.ath-1)*100):null;
  const tiles=[
   ['Plus haut historique',b.ath?nf(b.ath,0)+' $':'–',b.ath?`le ${esc(fD.format(new Date(b.athD)))} · ${pc(dATH)} depuis`:''],
@@ -107,6 +120,7 @@ function render(){const now=new Date();
 async function load(){let ag;[M,D,ag]=await Promise.all([opt('markets.json'),opt('data.json'),PAGE==='actions'?opt('agenda.json'):null]);AGD=ag&&ag.items;render()}
 $('fsec').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sk=b.dataset.k;render()});
 $('reload').addEventListener('click',load);
+$('fbr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;brange=+b.dataset.r;setRange()});
 $('frdv').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rv=b.dataset.v;render()});
 {const bar=document.querySelector('.bar'),hdr=document.querySelector('header');if(bar&&hdr){const st=()=>bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=hdr.offsetHeight+1);addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st()}}
 render();load();setInterval(render,60000);setInterval(load,300000);

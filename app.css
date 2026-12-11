@@ -282,3 +282,5 @@ a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hove
 [hidden]{display:none!important}
 .grid2e:has(>[hidden]),.grid2:has(>[hidden]){grid-template-columns:minmax(0,1fr)}
 .p-ALL{background:#5b6570}
+#btcchart{height:min(60vh,480px);min-height:320px}
+.bch-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}.bch-h .filt{margin:0}.bch-h .lg a{font-weight:700;color:light-dark(#1d4ed8,#93c5fd);text-decoration:none}
