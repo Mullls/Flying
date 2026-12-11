@@ -225,3 +225,9 @@ header.band{padding-top:14px;padding-bottom:12px}
 .dns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
 .dnut svg{width:min(100%,92px);height:auto;display:block;margin:0 auto 4px;transform:none}
 .dnut b{display:block;font-size:13px}.dnut small{display:block;font-size:11px;color:var(--mute);line-height:1.3}
+.bar{transition:background-color .18s,box-shadow .18s}
+.bar.stuck{background:#101418;color:#f4f5f7;border-bottom-color:#101418;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.bar.stuck .tg{background:#1d242c;color:#f4f5f7;border-color:#2e3640}
+.bar.stuck .status{border-color:#2e3640;color:#aab3bd}
+.bar.stuck .chip:not([aria-pressed=true]){background:#1d242c;color:#8a96a3;border-color:#2e3640}
+.bar.stuck .vsep{background:#2e3640}

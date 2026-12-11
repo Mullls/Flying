@@ -211,6 +211,7 @@ $('histbtn').addEventListener('click',()=>{const all=[...MJ.map(n=>({...n,d:new 
  hd.querySelector('.hb').innerHTML=h||'<p class="empty">Pas encore d\'historique. Le robot enregistre chaque actu majeure à partir de maintenant (60 jours gardés).</p>';
  hd.showModal()});
 hd.addEventListener?.('click',e=>{if(e.target===hd||e.target.closest('.x'))hd.close()});
+{const bar=document.querySelector('.bar'),hdr=document.querySelector('header');if(bar&&hdr){const st=()=>bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=hdr.offsetHeight+1);addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st()}}
 render();load();
 const tick=setInterval(render,60000),poll=setInterval(load,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
