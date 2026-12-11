@@ -283,6 +283,8 @@ async function main() {
     const x = await get(f.url, f.src);
     if (x) world.push(...parseFeed(x).slice(0, 40).map(n => { const m = /google/i.test(f.src) && n.t.match(/^(.*) - ([^-]{2,40})$/); return m ? { ...n, t: m[1], s: m[2] } : { ...n, s: f.src }; }));
   }
+  const NOISE = /\b(nba|nfl|nhl|mlb|fifa|world cup|premier league|champions league|lakers|olympic|tennis|golf|f1|grand prix|oscars?|grammys?|celebrity|royal family|harry|meghan|kardashian|recipe|tomatoes)\b/i;
+  world = world.filter(n => !NOISE.test(n.t));
   { const k = new Set(); world = world.filter(n => !k.has(n.t.toLowerCase()) && k.add(n.t.toLowerCase())).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120); }
   for (const n of world) n.rx = ['USD', 'EUR', 'CHF'].map(c => reaction(c, n.d)).filter(Boolean);
 
