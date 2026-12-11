@@ -79,11 +79,12 @@ const pDay=d=>new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(
 const fHM=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'});
 function rcTag(p){
  if(!RC||!RC.at)return null;const old=RH.filter(r=>r.at<RC.at);if(!old.length)return null;
- const k=rkw(p.t),us=new Set((p.s||[]).map(x=>x.u));const today=pDay(RC.at);let yd=null,pv=null;
+ const k=rkw(p.t),us=new Set((p.s||[]).map(x=>x.u));const last=old[old.length-1];let inLast=false,inOld=null;
  for(const r of old)for(const q of r.p||[]){const kq=rkw(q.t);let n=0;for(const w of k)if(kq.has(w))n++;
   const m=(q.u||[]).some(u=>us.has(u))||(Math.min(k.size,kq.size)>0&&n/Math.min(k.size,kq.size)>=.4);
-  if(m){if(pDay(r.at)<today)yd=r;else pv=r}}
- if(yd)return{c:'yd',l:'Déjà la veille'};if(pv)return{c:'pv',l:'Déjà au récap de '+fHM.format(new Date(pv.at)).replace(':','h')};return{c:'nw',l:'Nouveau'};
+  if(m){if(r===last)inLast=true;else if(!inOld)inOld=r}}
+ const lb=r=>(pDay(r.at)<pDay(RC.at)?'la veille ':'')+fHM.format(new Date(r.at)).replace(':','h');
+ if(inOld)return{c:'yd',l:'Déjà au récap de '+lb(inOld)};if(inLast)return{c:'pv',l:'Déjà au récap précédent'};return{c:'nw',l:'Nouveau'};
 }
 function renderMonth(now){
  const box=$('month');
@@ -174,7 +175,7 @@ function render(){
 const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
  $('alerts').innerHTML=maj.map(n=>`<a class="alert" href="${safeUrl(n.u)}" target="_blank" rel="noopener"><b>Actu majeure · ${esc(fS.format(n.d))} · ${esc(n.s||'')}</b><span>${esc(n.t)}</span></a>`).join('');
  $('world').innerHTML=WD.slice(0,30).map(n=>{const rx=(n.rx||[]).filter(r=>r.c==='CAC'||sel.has(r.c));return `<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${n.major?'<span class="big">majeure</span> ':''}${esc(n.t)}</a><div class="meta">${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s||'')}</span></div>${rx.length?'<div class="meta">'+rx.map(rxh).join(' · ')+'</div>':''}</li>`}).join('')||'<li class="empty">Pas encore de données.</li>';
- $('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='manuel'?'Récap à la demande':'Récap automatique')} · ${esc(fS.format(new Date(RC.at)))}${RH.some(r=>r.at<RC.at)?' · <span class="rkl"><i class="rk-nw"></i>nouveau <i class="rk-pv"></i>déjà dans un récap précédent du jour <i class="rk-yd"></i>déjà la veille</span>':''}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>{const g=rcTag(p);return `<li${g?` class="rk rk-${g.c}"`:''}>${g?`<span class="rkb">${esc(g.l)}</span> `:''}${esc(p.t)}${p.c&&p.c.length?' '+p.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' '):''}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`}).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (toutes les 6 heures : 1 h 42, 7 h 42, 13 h 42, 19 h 42).</p>';
+ $('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='manuel'?'Récap à la demande':'Récap automatique')} · ${esc(fS.format(new Date(RC.at)))}${RH.some(r=>r.at<RC.at)?' · <span class="rkl"><i class="rk-nw"></i>nouveau <i class="rk-pv"></i>déjà au récap précédent <i class="rk-yd"></i>déjà dans un récap plus ancien</span>':''}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>{const g=rcTag(p);return `<li${g?` class="rk rk-${g.c}"`:''}>${g?`<span class="rkb">${esc(g.l)}</span> `:''}${esc(p.t)}${p.c&&p.c.length?' '+p.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' '):''}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`}).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (toutes les 6 heures : 1 h 42, 7 h 42, 13 h 42, 19 h 42).</p>';
  renderExtra(now,pr,s);
  document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===nf));
  const nw=[...NW.filter(n=>(n.c.some(c=>sel.has(c))||(n.rx||[]).some(r=>GRP.includes(r.c)&&sel.has(r.c)&&big(r)))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&big(r)))),...(PAGE==='home'?AN.filter(n=>n.c.some(c=>sel.has(c))&&(nf==='all'||(n.rx||[]).some(r=>big(r)))):[])].sort((a,b)=>(b.d||0)-(a.d||0)).slice(0,60);
