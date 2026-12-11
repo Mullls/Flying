@@ -1,41 +1,56 @@
 name: Mise à jour des données
+# GitHub ne déclenche pas les « schedule » sur ce dépôt : le robot tourne donc en boucle
+# (une mise à jour toutes les 15 min pendant ~5 h 45), puis se relance lui-même.
 on:
   schedule:
-    - cron: '*/15 * * * *'   # toutes les 15 min (GitHub peut décaler de quelques minutes)
+    - cron: '*/15 * * * *'   # filet de sécurité si GitHub se met à les déclencher
   workflow_dispatch:
   push:
     branches: [main]
     paths-ignore: ['data/**']
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: data
   cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node scripts/fetch.mjs
+      - name: Boucle de mise à jour (toutes les 15 min)
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-      - run: node scripts/markets.mjs
-        continue-on-error: true
-      - run: node scripts/retail.mjs
-        continue-on-error: true
-      - name: Enregistrer si les données ont changé
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet && exit 0
-          git commit -m "Données : mise à jour"
-          # Plusieurs écritures peuvent arriver en même temps : on réessaie quelques fois.
-          for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs && git push && exit 0
-            sleep $((i * 7))
+          for i in $(seq 1 23); do
+            t0=$(date +%s)
+            git pull -q --rebase -X theirs origin main || true
+            node scripts/fetch.mjs || echo "fetch en échec"
+            node scripts/markets.mjs || true
+            node scripts/retail.mjs || true
+            git add data/
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Données : mise à jour"
+              for k in 1 2 3 4 5; do
+                git pull -q --rebase -X theirs origin main && git push -q && break
+                sleep $((k * 7))
+              done
+            fi
+            # Archive des news de l'entraînement : toutes les 2 h environ.
+            if [ $((i % 8)) -eq 1 ]; then gh workflow run news-archive.yml --ref main || true; fi
+            [ "$i" -eq 23 ] && break
+            el=$(( $(date +%s) - t0 )); [ $el -lt 900 ] && sleep $((900 - el))
           done
-          exit 1
+      - name: Relancer le robot
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref main
