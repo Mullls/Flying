@@ -156,7 +156,7 @@ async function main() {
     if (x) {
       const items = [...x.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => m[1]);
       if (items[0]) console.log('Exemple Myfxbook :', items[0].replace(/\s+/g, ' ').slice(0, 700));
-      let n = 0;
+      let n = 0; const found = new Map();
       const CTRY = [['United States', 'USD'], ['Euro Area', 'EUR'], ['European Union', 'EUR'], ['Germany', 'EUR'], ['France', 'EUR'], ['Italy', 'EUR'], ['Spain', 'EUR'],
         ['United Kingdom', 'GBP'], ['Switzerland', 'CHF'], ['Australia', 'AUD'], ['Canada', 'CAD'], ['New Zealand', 'NZD']];
       const ent = t => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&');
@@ -173,18 +173,23 @@ async function main() {
         const cands = events.filter(e => e.c === cm[1] && Math.abs(new Date(e.d) - d) < 6e4 * 2 && !e.a && (e.f || e.p));
         const norm = t => t.toLowerCase().replace(/inflation rate|consumer price index/g, 'cpi').replace(/\bmom\b/g, 'm/m').replace(/\byoy\b/g, 'y/y').replace(/[^a-z0-9/ ]/g, ' ').split(/\s+/).filter(w => w.length > 1);
         const tw = new Set(norm(title));
-        const sc = cands.map(e => [e, norm(e.t).filter(w => tw.has(w)).length]).sort((a2, b2) => b2[1] - a2[1]);
         // Règles strictes pour ne jamais afficher un mauvais chiffre :
         // même période (m/m, y/y, q/q…), au moins 2 mots en commun, meilleur score unique, valeur plausible.
         const per = w => w.filter(x => /^(m\/m|y\/y|q\/q|3m\/3m)$/.test(x)).sort().join();
-        const ok = sc.filter(([e, k]) => k >= 2 && per(norm(e.t)) === per([...tw]));
-        let ev = ok[0] && (!ok[1] || ok[1][1] < ok[0][1]) ? ok[0][0] : null;
-        if (ev) { const a = parseFloat(act.replace(/[^0-9.+-]/g, '')), f = parseFloat(ev.f), pv = parseFloat(ev.p);
-          const sameUnit = /%/.test(act) === /%/.test(ev.f || ev.p || '') && (act.match(/[KMBT]$/i) || [''])[0].toUpperCase() === ((ev.f || ev.p || '').match(/[KMBT]$/i) || [''])[0].toUpperCase();
+        const ADJ = /^(french|german|italian|spanish|swiss|british|australian|canadian|final|prelim|flash|revised|sa|nsa)$/;
+        // Tous les mots importants du titre ForexFactory doivent se retrouver dans le titre Myfxbook.
+        const fits = e => { const w = norm(e.t); return per(w) === per([...tw]) && w.filter(x => !ADJ.test(x) && !/^(m\/m|y\/y|q\/q|3m\/3m)$/.test(x)).every(x => tw.has(x)); };
+        for (const e of cands.filter(fits)) {
+          const a = parseFloat(act.replace(/[^0-9.+-]/g, '')), f = parseFloat(e.f), pv = parseFloat(e.p);
+          const sameUnit = /%/.test(act) === /%/.test(e.f || e.p || '') && (act.match(/[KMBT]$/i) || [''])[0].toUpperCase() === ((e.f || e.p || '').match(/[KMBT]$/i) || [''])[0].toUpperCase();
           const ref = !isNaN(f) ? f : pv, spread = Math.max(Math.abs((isNaN(f) ? pv : f) - (isNaN(pv) ? f : pv)), Math.abs(ref) * 0.5, 0.5);
-          if (!sameUnit || isNaN(a) || isNaN(ref) || Math.abs(a - ref) > 4 * spread) ev = null; }
-        if (ev) { ev.a = am[1].replace(/(NZ\$|A\$|C\$|US\$|CHF|[£$€¥])/g, '').replace(/\s+/g, ''); n++; }
+          if (!sameUnit || isNaN(a) || isNaN(ref) || Math.abs(a - ref) > 4 * spread) continue;
+          const v = act.replace(/(NZ\$|A\$|C\$|US\$|CHF|[£$€¥])/g, '').replace(/\s+/g, '');
+          (found.get(e) || found.set(e, new Set()).get(e)).add(v);
+        }
       }
+      // On n'affiche un chiffre que si toutes les correspondances trouvées donnent la même valeur.
+      for (const [e, vs] of found) if (vs.size === 1 && !e.a) { e.a = [...vs][0]; n++; }
       console.log('Chiffres publiés rapprochés :', n, 'sur', items.length, 'éléments');
     }
   }
