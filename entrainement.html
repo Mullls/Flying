@@ -74,6 +74,12 @@ header,header.band{position:sticky;top:0;z-index:6}
 .chips .sep{flex:1}.chips .hint{font-size:13px;color:var(--mute)}.bar.stuck .hint{color:#aab3bd}
 @media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips>*{flex:none}.chips .sep,.chips .hint{display:none}}
 [hidden]{display:none!important}
+.nl{list-style:none;margin:0;padding:0}.nl li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.35}.nl li:last-child{border-bottom:0}
+.nl a{color:inherit;text-decoration:none;font-weight:600}.nl a:hover{text-decoration:underline}.nl small{display:block;color:var(--mute);font-size:12px;font-weight:500;margin-top:2px}
+.wcat{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:var(--mute);margin:10px 0 2px}.wday{font-weight:800;margin:4px 0}
+.srow{display:grid;grid-template-columns:46px minmax(0,1fr) 64px 64px;gap:8px;align-items:center;font-size:14px;padding:4px 0}.srow .bw{height:8px;border-radius:4px;background:var(--line);position:relative}.srow .bw i{position:absolute;top:0;bottom:0;border-radius:4px}
+.srow b{text-align:right;font-variant-numeric:tabular-nums}.srow.h{font-size:12px;color:var(--mute)}
+.news2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0 20px;align-items:start}.news2 .box{max-height:560px;overflow:auto}
 </style>
 </head>
 <body>
@@ -119,6 +125,12 @@ header,header.band{position:sticky;top:0;z-index:6}
       <h2>Positionnement (COT)</h2><div class="box" id="cot"><p class="empty">Démarre une session.</p></div></div>
       <div><h2>Banques centrales</h2><div class="box" id="dec"><p class="empty">Démarre une session.</p></div></div>
       <div><h2>Données éco connues</h2><div id="eco"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2>Force des devises</h2><div class="box" id="str"><p class="empty">Démarre une session.</p></div>
+      <h2>Taux directeurs à cette date</h2><div class="box" id="rates"><p class="empty">Démarre une session.</p></div></div>
+    </div>
+    <div class="panel news2">
+      <div><h2>News Forex (7 derniers jours)</h2><div class="box" id="nws"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2>Monde et géopolitique</h2><div class="box" id="wld"><p class="empty">Démarre une session.</p></div></div>
     </div>
   </div>
   <h2 style="font-size:20px;margin:24px 0 6px">Journal des trades</h2>
@@ -148,6 +160,47 @@ const fDH=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'
 const ymd=ts=>new Date(ts*1000).toISOString().slice(0,10);
 async function j(f){const r=await fetch('data/bt/'+f+'?v='+Date.now().toString().slice(0,7));if(!r.ok)throw new Error(f);return r.json()}
 Promise.all([j('eco.json').catch(()=>({})),j('cot.json').catch(()=>({})),j('decisions.json').catch(()=>({}))]).then(([e,c,d])=>{ECO=e;COT=c;DEC=d;$('status').textContent='Prêt. Choisis une date (et une paire si tu veux trader), puis Démarrer.'});
+
+const KW={EUR:/\b(euro|ecb|eur\/|\/eur|german|germany|lagarde|draghi|eurozone|eu)\b/i,USD:/\b(us dollar|dollar|usd|fed|federal reserve|fomc|us|u\.s\.|treasury|powell|yellen|bernanke|payrolls?|nfp)\b/i,GBP:/\b(pound|sterling|gbp|boe|bank of england|carney|bailey|uk|britain|british|brexit)\b/i,CHF:/\b(swiss|snb|franc|chf)\b/i,AUD:/\b(australian|australia|aud|rba|aussie)\b/i,CAD:/\b(canadian|canada|cad|boc|bank of canada|loonie|oil|crude)\b/i,NZD:/\b(nzd|rbnz|new zealand|kiwi)\b/i};
+const NEWS={},WIKI={};let PXU=null;
+const simEnd=()=>BARS[cur][0]+(tf==='d1'?86400:3600);
+async function newsYear(y){if(!(y in NEWS)){NEWS[y]=null;try{NEWS[y]=await j('news/'+y+'.json')}catch(e){NEWS[y]={}}}return NEWS[y]}
+async function loadPXU(){if(PXU)return PXU;const P={EUR:['EURUSD',1],GBP:['GBPUSD',1],AUD:['AUDUSD',1],NZD:['NZDUSD',1],CAD:['USDCAD',-1],CHF:['USDCHF',-1]};const o={};
+ await Promise.all(Object.entries(P).map(async([c,[p,s]])=>{try{const a=await j(`px-${p}-d1.json`);o[c]=a.map(b=>[b[0],s>0?b[4]:1/b[4]])}catch(e){o[c]=[]}}));PXU=o;return o}
+function strengthAt(t,k){if(!PXU)return null;const v={USD:[1,1]};
+ for(const c of Object.keys(PXU)){const a=PXU[c];let i=-1;for(let lo=0,hi=a.length-1;lo<=hi;){const m=(lo+hi)>>1;if(a[m][0]+86400<=t){i=m;lo=m+1}else hi=m-1}if(i<k)return null;v[c]=[a[i][1],a[i-k][1]]}
+ const r={};for(const c of CUR)r[c]=Math.log(v[c][0]/v[c][1]);const out={};for(const c of CUR){let s=0;for(const d of CUR)if(d!==c)s+=r[d];out[c]=100*(r[c]-s/6)}return out}
+async function wikiDay(d){if(d in WIKI)return WIKI[d];WIKI[d]=null;const dt=new Date(d+'T12:00:00Z');const name=`Portal:Current events/${dt.getUTCFullYear()} ${dt.toLocaleString('en-US',{month:'long',timeZone:'UTC'})} ${dt.getUTCDate()}`;
+ try{const r=await fetch('https://en.wikipedia.org/w/api.php?action=parse&format=json&origin=*&prop=text&redirects=1&page='+encodeURIComponent(name));const x=await r.json();if(!x.parse){WIKI[d]={name,cats:[]};return WIKI[d]}
+  const doc=new DOMParser().parseFromString(x.parse.text['*'],'text/html');const box=doc.querySelector('.current-events-content')||doc.body;const cats=[];let cat=null;
+  for(const el of box.children){if(el.matches('p,div[role=heading],.current-events-content-heading')){const t=el.textContent.trim();if(t){cat={t,it:[]};cats.push(cat)}}
+   else if(el.tagName==='UL'){if(!cat){cat={t:'',it:[]};cats.push(cat)}const walk=(ul,ctx)=>{for(const li of ul.children){const sub=li.querySelector(':scope>ul');const own=[...li.childNodes].filter(n=>n!==sub).map(n=>n.textContent).join('').trim();if(sub)walk(sub,ctx?ctx+' › '+own:own);else if(own)cat.it.push((ctx?ctx+' : ':'')+own)}};walk(el,'')}}
+  WIKI[d]={name,cats:cats.filter(c=>c.it.length)}}catch(e){WIKI[d]={name,cats:[],err:1}}return WIKI[d]}
+const wUrl=n=>'https://en.wikipedia.org/wiki/'+encodeURIComponent(n.replace(/ /g,'_')).replace(/%2F/g,'/').replace(/%3A/g,':');
+let extraTok=0;
+async function extras(){const tok=++extraTok,t=simEnd(),CS=LS(),day=ymd(BARS[cur][0]);
+ // Taux directeurs à la date
+ const rr=CS.map(c=>{const D=DEC[c];if(!D)return null;const k=D.ch.filter(d=>d[0]<=day);const l=k[k.length-1];return {c,bank:D.bank,r:l?l[1]:null,d:l?l[0]:null,ch:l?l[2]:0}}).filter(Boolean);
+ $('rates').innerHTML=rr.length?rr.map(x=>`<div class="row"><span>${pill(x.c)} ${esc(x.bank)}<br><span class="sm">${x.d?'depuis le '+esc(x.d):'pas de changement connu avant cette date'}</span></span><span>${x.r!=null?x.r+' %':'–'}</span></div>`).join('')+(pair&&rr.length?(()=>{const a=rr.find(x=>x.c===pair.slice(0,3)),b=rr.find(x=>x.c===pair.slice(3));return a&&b&&a.r!=null&&b.r!=null?`<p class="sm">Écart ${pair.slice(0,3)}/${pair.slice(3)} : <b>${(a.r-b.r>=0?'+':'')+(a.r-b.r).toFixed(2)} pt</b> (positif : l'achat de la paire rapporte en général le swap).</p>`:''})():''):'<p class="empty">Choisis au moins une devise.</p>';
+ // Force des devises
+ await loadPXU();if(tok!==extraTok)return;
+ const s1=strengthAt(t,1),s5=strengthAt(t,5);
+ if(!s1){$('str').innerHTML='<p class="empty">Pas assez d\'historique de prix à cette date.</p>'}else{const o=CUR.slice().sort((a,b)=>s1[b]-s1[a]),mx=Math.max(...CUR.map(c=>Math.abs(s1[c])),.01);
+  $('str').innerHTML=`<div class="srow h"><span></span><span>dernier jour clôturé</span><b>1 j</b><b>5 j</b></div>`+o.map(c=>{const v=s1[c],w=Math.abs(v)/mx*50;return `<div class="srow" style="${sel.has(c)?'':'opacity:.4'}">${pill(c)}<span class="bw"><i style="left:${v>=0?50:50-w}%;width:${w}%;background:${v>=0?'#16a34a':'#dc2626'}"></i></span><b class="${v>=0?'u':'d'}">${v>=0?'+':''}${v.toFixed(2)} %</b><b class="${s5&&s5[c]>=0?'u':'d'}">${s5?(s5[c]>=0?'+':'')+s5[c].toFixed(2)+' %':'–'}</b></div>`}).join('')+'<p class="sm">Variation de chaque devise contre la moyenne des 6 autres (cours Yahoo Finance).</p>'}
+ // News Forex
+ const y=new Date(t*1000).getUTCFullYear();const [A,B]=await Promise.all([newsYear(y),new Date((t-7*86400)*1000).getUTCFullYear()<y?newsYear(y-1):Promise.resolve({})]);if(tok!==extraTok)return;
+ const all=[...Object.values(A||{}),...Object.values(B||{})].flat().filter(n=>n[0]<=t&&n[0]>t-7*86400);
+ const allSel=CS.length===CUR.length;
+ const fx=all.filter(n=>n[4]!=='W').map(n=>({n,c:CUR.filter(c=>KW[c].test(n[1]))})).filter(x=>x.c.some(c=>sel.has(c))||(allSel&&!x.c.length)).sort((a,b)=>b.n[0]-a.n[0]).slice(0,40);
+ const hasY=A&&Object.keys(A).length;
+ $('nws').innerHTML=fx.length?'<ul class="nl">'+fx.map(({n,c})=>`<li><a href="${esc(n[3])}" target="_blank" rel="noopener">${esc(n[1])} ↗</a><small>${fDH.format(new Date(n[0]*1000))} · ${esc(n[2]||'')} ${c.filter(x=>sel.has(x)).map(pill).join(' ')}</small></li>`).join('')+'</ul><p class="sm">Source : recherche Google News datée, archivée par le robot. Seules les news publiées avant le moment du test sont montrées.</p>':`<p class="empty">${hasY?'Aucune news archivée pour ces devises dans les 7 jours précédents.':'Archive des news pas encore construite pour '+y+' : le robot la remplit petit à petit (toutes les 2 h).'}</p>`;
+ // Monde : Wikipedia (jours clôturés) + news géopolitiques archivées
+ const last=tf==='d1'?0:1,days=[0,1,2].map(k=>ymd(BARS[cur][0]-(k+last)*86400));
+ const W=await Promise.all(days.map(wikiDay));if(tok!==extraTok)return;
+ const geo=all.filter(n=>n[4]==='W').sort((a,b)=>b[0]-a[0]).slice(0,12);
+ $('wld').innerHTML=W.map((w,i)=>`<div class="wday"><a href="${wUrl(w.name)}" target="_blank" rel="noopener">${esc(fD.format(new Date(days[i]+'T12:00:00Z')))} ↗</a></div>${w.cats.length?w.cats.map(c=>`${c.t?`<div class="wcat">${esc(c.t)}</div>`:''}<ul class="nl">${c.it.slice(0,8).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`).join(''):'<p class="empty">'+(w.err?'Wikipedia injoignable.':'Rien pour ce jour.')+'</p>'}`).join('')
+  +(geo.length?`<div class="wcat">Presse (géopolitique et marchés)</div><ul class="nl">${geo.map(n=>`<li><a href="${esc(n[3])}" target="_blank" rel="noopener">${esc(n[1])} ↗</a><small>${fDH.format(new Date(n[0]*1000))} · ${esc(n[2]||'')}</small></li>`).join('')}</ul>`:'')
+  +'<p class="sm">Source : Wikipedia, « Current events » (événements du jour, en anglais) et Google News. Seuls les jours déjà terminés au moment du test sont affichés.</p>'}
 // --- graphique ---
 let chart=null,cs=null,m20=null,m50=null;
 function mkChart(){
@@ -195,6 +248,7 @@ function panels(){
  else $('pos').innerHTML='<span class="sm">Aucune position ouverte.</span>';
  $('buy').disabled=$('sell').disabled=!pair||!!pos||cur>=BARS.length-1;
  ['s1','s10','s50','auto'].forEach(id=>$(id).disabled=cur>=BARS.length-1);
+ clearTimeout(panels._t);panels._t=setTimeout(extras,timer?600:150);
 }
 function closePos(px,why){const pips=(px-pos.e)/PIP*pos.side;JR.unshift({pair,tf,side:pos.side,d:BARS[pos.i][0],x:BARS[cur][0],e:pos.e,o:px,pips:+pips.toFixed(1),r:+(pips/pos.risk).toFixed(2),why:pos.why,out:why});pos=null;saveJ();journal();panels()}
 function step(n){for(let k=0;k<n&&cur<BARS.length-1;k++){cur++;const b=BARS[cur];
@@ -218,6 +272,15 @@ async function start(){
  if(i<60){i=Math.min(60,BARS.length-1);$('status').textContent=`Début décalé au ${ymd(BARS[i][0])} pour avoir assez d'historique.`}else $('status').textContent=pair?'Session en cours. Avance avec les boutons ou les flèches → du clavier.':'Session sans paire : avance dans le temps et lis les données des devises choisies. Choisis une paire pour voir le graphique et trader.';
  cur=i;if(pair)mkChart();draw(true)}
 $('go').onclick=start;
+async function switchPair(){if(!BARS.length)return;const np=$('pair').value,ntf=$('tf').value;if(np===pair&&ntf===tf)return;
+ const t=BARS[cur][0]+(tf==='d1'?86400:3600)-1;if(pos)closePos(BARS[cur][4],'changement de paire');
+ let nb;try{nb=await j(`px-${np||'EURUSD'}-${ntf}.json`)}catch(e){$('status').textContent='Historique pas disponible pour cette paire.';$('pair').value=pair;$('tf').value=tf;return}
+ let i=-1;for(let lo=0,hi=nb.length-1;lo<=hi;){const m=(lo+hi)>>1;if(nb[m][0]+(ntf==='d1'?86400:3600)-1<=t){i=m;lo=m+1}else hi=m-1}
+ if(i<0){$('status').textContent='Cette paire n\'a pas de données à la date du test.';$('pair').value=pair;$('tf').value=tf;return}
+ pair=np;tf=ntf;BARS=nb;cur=i;try{const o=JSON.parse(localStorage.getItem('fx-bt-set'))||{};localStorage.setItem('fx-bt-set',JSON.stringify({...o,pair,tf}))}catch(e){}
+ if(pair&&(!sel.has(pair.slice(0,3))||!sel.has(pair.slice(3)))){sel.add(pair.slice(0,3));sel.add(pair.slice(3));saveSel()}
+ $('chart').hidden=!pair;if(pair)mkChart();draw(true);$('status').textContent=pair?`Graphique ${pair.slice(0,3)}/${pair.slice(3)} à la même date. La session continue.`:'Session sans paire : graphique masqué.'}
+$('pair').addEventListener('change',switchPair);$('tf').addEventListener('change',switchPair);
 $('rand').onclick=()=>{const a=new Date('2012-01-01').getTime(),b=Date.now()-120*864e5;$('start').value=new Date(a+Math.random()*(b-a)).toISOString().slice(0,10)};
 $('s1').onclick=()=>step(1);$('s10').onclick=()=>step(10);$('s50').onclick=()=>step(50);
 $('auto').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('auto').textContent='Lecture auto'}else{timer=setInterval(()=>step(1),400);$('auto').textContent='Pause'}};
@@ -226,7 +289,7 @@ document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(
 const chips=$('chips');
 function saveSel(){try{localStorage.setItem('fx-bt-cur',JSON.stringify([...sel]))}catch(e){}paintChips()}
 function paintChips(){CUR.forEach(c=>$('c-'+c).setAttribute('aria-pressed',sel.has(c)))}
-chips.innerHTML=CUR.map(c=>`<button class="chip" id="c-${c}" data-c="${c}" style="--c:var(--${c})">${c}</button>`).join('')+'<span class="sep"></span><span class="hint">Filtre les banques centrales, données éco et COT</span><button class="tg" data-a="1">Toutes</button><button class="tg" data-a="0">Aucune</button>';
+chips.innerHTML=CUR.map(c=>`<button class="chip" id="c-${c}" data-c="${c}" style="--c:var(--${c})">${c}</button>`).join('')+'<span class="sep"></span><span class="hint">Filtre les banques centrales, données éco, COT, taux et news</span><button class="tg" data-a="1">Toutes</button><button class="tg" data-a="0">Aucune</button>';
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.c){sel.has(b.dataset.c)?sel.delete(b.dataset.c):sel.add(b.dataset.c)}else sel=b.dataset.a==='1'?new Set(CUR):new Set();saveSel();if(BARS.length)panels()});
 paintChips();
 {const bar=document.querySelector('.bar'),hdr=document.querySelector('header');const st=()=>bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=hdr.offsetHeight+1);addEventListener('scroll',st,{passive:true});st()}

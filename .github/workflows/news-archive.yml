@@ -1,0 +1,32 @@
+name: Archive des news (entraînement)
+on:
+  schedule:
+    - cron: '37 */2 * * *'   # toutes les 2 h : complète l'archive par morceaux, puis ne fait plus que la semaine en cours
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: news-archive
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/build-news.mjs
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bt/news
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive news : mise à jour"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
