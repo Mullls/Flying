@@ -1,0 +1,125 @@
+{
+ "updated": "2026-12-11T10:09:51.652Z",
+ "px": {
+  "EURGBP": {
+   "d1": 3908,
+   "h1": 17213
+  },
+  "EURAUD": {
+   "d1": 3908,
+   "h1": 17207
+  },
+  "EURNZD": {
+   "d1": 3908,
+   "h1": 17210
+  },
+  "EURUSD": {
+   "d1": 3905,
+   "h1": 17190
+  },
+  "EURCAD": {
+   "d1": 3908,
+   "h1": 17211
+  },
+  "EURCHF": {
+   "d1": 3906,
+   "h1": 17199
+  },
+  "GBPAUD": {
+   "d1": 3908,
+   "h1": 17251
+  },
+  "GBPNZD": {
+   "d1": 3908,
+   "h1": 17250
+  },
+  "GBPUSD": {
+   "d1": 3906,
+   "h1": 17193
+  },
+  "GBPCAD": {
+   "d1": 3908,
+   "h1": 17253
+  },
+  "GBPCHF": {
+   "d1": 3906,
+   "h1": 17199
+  },
+  "AUDNZD": {
+   "d1": 3909,
+   "h1": 17257
+  },
+  "AUDUSD": {
+   "d1": 3905,
+   "h1": 17259
+  },
+  "AUDCAD": {
+   "d1": 3910,
+   "h1": 17258
+  },
+  "AUDCHF": {
+   "d1": 3908,
+   "h1": 17244
+  },
+  "NZDUSD": {
+   "d1": 3906,
+   "h1": 17260
+  },
+  "NZDCAD": {
+   "d1": 3907,
+   "h1": 17256
+  },
+  "NZDCHF": {
+   "d1": 3904,
+   "h1": 17256
+  },
+  "USDCAD": {
+   "d1": 3905,
+   "h1": 17262
+  },
+  "USDCHF": {
+   "d1": 3903,
+   "h1": 17127
+  },
+  "CADCHF": {
+   "d1": 3906,
+   "h1": 17213
+  }
+ },
+ "eco": [
+  "CPIAUCSL",
+  "PAYEMS",
+  "UNRATE",
+  "FEDFUNDS",
+  "RSAFS",
+  "GDPC1",
+  "CP0000EZ19M086NEST",
+  "LRHUTTTTEZM156S",
+  "ECBDFR",
+  "CLVMEURSCAB1GQEA19",
+  "GBRCPIALLMINMEI",
+  "LRHUTTTTGBM156S",
+  "IUDSOIA",
+  "CHECPIALLMINMEI",
+  "IRSTCI01CHM156N",
+  "AUSCPIALLQINMEI",
+  "LRHUTTTTAUM156S",
+  "IRSTCI01AUM156N",
+  "CANCPIALLMINMEI",
+  "LRHUTTTTCAM156S",
+  "IRSTCI01CAM156N",
+  "NZLCPIALLQINMEI",
+  "LRHUTTTTNZQ156S",
+  "IRSTCI01NZM156N"
+ ],
+ "cot": {
+  "EUR": 883,
+  "GBP": 883,
+  "CHF": 883,
+  "AUD": 883,
+  "CAD": 883,
+  "NZD": 883,
+  "USD": 883
+ },
+ "errors": []
+}
