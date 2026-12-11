@@ -1,0 +1,27 @@
+{"at": "2026-12-11T10:40:00Z", "slot": "manuel", "blocks": [
+{"title": "À retenir", "points": [
+{"t": "Le dollar reste près de son plus haut depuis 21 mois après la hausse de taux de la Fed (+0,25 pt à 4–4,25 %) et l'annonce de deux autres hausses en 2027 : la pression baissière reste forte sur EUR/USD (vers 1,07) et AUD/USD (sous 0,65).", "c": ["USD", "EUR", "AUD"]},
+{"t": "Le PIB britannique d'octobre est ressorti à 0 % sur un mois (0,1 % attendu), services en recul : mauvaise nouvelle pour la livre, même si le marché attend toujours une hausse de taux de la BoE le 17 décembre.", "c": ["GBP"]},
+{"t": "Pétrole très agité : chute de 5 % hier sur l'espoir d'une désescalade avec l'Iran (vote du Congrès américain, Eisenkot remplace Netanyahou), mais l'Iran annonce ce matin deux pétroliers touchés par des mines à Ormuz. Le CAD, lié au pétrole, peut réagir vivement dans les deux sens.", "c": ["CAD", "USD"]}
+]},
+{"title": "Géopolitique et monde", "points": [
+{"t": "Israël : Gadi Eisenkot devient Premier ministre et Trump l'a félicité. Le marché y voit une chance de désescalade dans la guerre avec l'Iran, ce qui a fait baisser le pétrole et pourrait soutenir les devises sensibles au risque (AUD, NZD) si cela se confirme.", "c": ["AUD", "NZD", "CAD"]},
+{"t": "Ormuz : la marine des Gardiens de la révolution dit que deux pétroliers ont heurté des mines (TV d'État iranienne, pas encore confirmé ailleurs). Si c'est confirmé, rebond probable du pétrole, soutien pour le CAD et recherche de valeurs refuges (USD, CHF).", "c": ["CAD", "CHF", "USD"]},
+{"t": "La Chambre des représentants américaine a voté une résolution pour mettre fin à la guerre contre l'Iran : signal politique qui pèse sur le prix du pétrole.", "c": ["USD", "CAD"]},
+{"t": "Trump et Xi doivent se parler en Floride, en marge du G20 de Miami (14–15 déc.), juste avant l'échéance de la trêve commerciale. Un échec relancerait le risque de droits de douane, défavorable à l'AUD et au NZD, très liés à la Chine.", "c": ["AUD", "NZD", "USD"]},
+{"t": "Les marchés d'actions chutent dans le monde (peur sur le financement de l'IA et taux plus hauts) ; Trump accuse la Fed de taux « insensés ». Ce climat d'aversion au risque profite au dollar et pèse sur AUD et NZD.", "c": ["USD", "AUD", "NZD"]}
+]},
+{"title": "Banques centrales et macro", "points": [
+{"t": "BNS (10 déc.) : taux inchangé, ton un peu plus ferme, mais le franc a reculé face à un dollar porté par l'écart de taux avec la Fed. Il se reprend légèrement ce matin.", "c": ["CHF"]},
+{"t": "Banque du Canada : hausse à 2,75 % le 9 déc., mais elle laisse entendre une pause. Le CAD reste faible face au USD (USD/CAD en hausse).", "c": ["CAD"]},
+{"t": "BCE (17 déc.) : une dernière hausse de taux est largement attendue. L'inflation française est ressortie un peu sous les prévisions (IPCH 3,1 %), ce qui ne change pas ce scénario mais limite le soutien à l'euro.", "c": ["EUR"]},
+{"t": "BoE : anticipations d'inflation des Britanniques à 3,5 % (contre 3,2 %) et Standard Chartered prévoit une hausse la semaine prochaine. Ce soutien pour la livre est en partie annulé par le PIB faible.", "c": ["GBP"]},
+{"t": "Australie et Nouvelle-Zélande divergent : la RBNZ a monté ses taux (le NZD rebondit au-dessus de 0,5350 après un plus bas de presque 18 ans) tandis que le marché attend des baisses de la RBA. L'AUD baisse face au NZD.", "c": ["AUD", "NZD"]}
+]},
+{"title": "À surveiller dans les 6 prochaines heures", "points": [
+{"t": "14h30 : permis de construire canadiens (faible importance). Le CAD suivra surtout le pétrole et l'actualité d'Ormuz.", "c": ["CAD"]},
+{"t": "15h40 : discours de Barkin et Goolsbee (Fed). Après la hausse de taux, un ton qui confirme d'autres hausses soutiendrait encore le dollar.", "c": ["USD"]},
+{"t": "16h30 : indicateur avancé australien du Conference Board (faible importance).", "c": ["AUD"]},
+{"t": "Plus tard, 20h00 et 20h15 : Waller (importance moyenne) puis Cook (Fed). Vendredi soir, avant le week-end : attention aux mouvements brusques si de nouvelles infos tombent sur l'Iran ou sur la rencontre Trump-Xi.", "c": ["USD"]}
+]}
+]}
