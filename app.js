@@ -266,6 +266,17 @@ async function mrPull(){const u=mrT();if(!u)return;try{const r=await fetch(u+'/j
 const mrClick=e=>{const a=e.target.closest('[data-mu]');if(!a||!e.target.closest('a'))return;const k=a.dataset.mu,nw=!MRD.has(k);MRD.add(k);mrSave();mrPaint();
  const u=mrT();if(u&&nw)fetch(u,{method:'POST',body:k,keepalive:true}).catch(()=>{})};
 ['alerts','world','news'].forEach(id=>{$(id).addEventListener('click',mrClick);$(id).addEventListener('auxclick',mrClick)});
+const mrMark=el=>{const k=el.dataset.mu;if(MRD.has(k))return;MRD.add(k);mrSave();const u=mrT();if(u)fetch(u,{method:'POST',body:k,keepalive:true}).catch(()=>{});
+ el.classList.add('swiped');setTimeout(()=>{el.classList.remove('swiped');el.style.transform='';mrPaint()},220)};
+['alerts','world','news'].forEach(id=>{const box=$(id);let st=null;
+ box.addEventListener('touchstart',e=>{const el=e.target.closest('[data-mu]');if(!el||e.touches.length>1)return;st={el,x:e.touches[0].clientX,y:e.touches[0].clientY,h:null}},{passive:true});
+ box.addEventListener('touchmove',e=>{if(!st)return;const dx=e.touches[0].clientX-st.x,dy=e.touches[0].clientY-st.y;if(st.h===null&&(Math.abs(dx)>8||Math.abs(dy)>8))st.h=Math.abs(dx)>Math.abs(dy)*1.3;
+  if(st.h){e.preventDefault();st.dx=Math.min(0,dx);st.el.style.transition='none';st.el.style.transform=`translateX(${st.dx}px)`;st.el.style.opacity=String(1+st.dx/400)}},{passive:false});
+ box.addEventListener('touchend',()=>{if(!st)return;const {el,dx,h}=st;st=null;el.style.transition='';el.style.opacity='';if(h&&dx<-70)mrMark(el);else el.style.transform=''});
+ // Mac : glisser à deux doigts vers la gauche sur le trackpad
+ let acc=0,tw=null,tel=null;box.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;const el=e.target.closest('[data-mu]');if(!el)return;e.preventDefault();if(el!==tel){acc=0;tel=el}acc+=e.deltaX;
+  el.style.transition='none';el.style.transform=`translateX(${-Math.min(Math.max(acc,0),120)}px)`;clearTimeout(tw);tw=setTimeout(()=>{el.style.transition='';if(acc>90)mrMark(el);else el.style.transform='';acc=0;tel=null},120)},{passive:false});
+});
 if(PAGE==='home'){mrPull();setInterval(mrPull,60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)mrPull()})}
 $('cal').addEventListener('click',e=>{const b=e.target.closest('button[data-w]');if(!b)return;e.preventDefault();const v=+b.dataset.w;if(view==='day')DYO=v===0?0:DYO+v;else WKO=v===0?0:WKO+v;b.blur();render();$('cal').querySelector('.wnav').scrollIntoView({block:'nearest'})});
 }
