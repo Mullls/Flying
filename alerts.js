@@ -10,26 +10,31 @@ const topic=()=>(localStorage.getItem(TK)||'').trim();
 const mins=()=>+(localStorage.getItem(MK)||15);
 const key=e=>e.c+'|'+e.t+'|'+new Date(e.d).toISOString();
 const sid=k=>{let h=5381;for(const ch of k)h=((h<<5)+h+ch.charCodeAt(0))>>>0;return 'fly'+h.toString(36)+k.length};
+const WK='fx-alm-all';const wdef=()=>localStorage.getItem(WK)||'jour';
+const parisTs=(day,h)=>{const [y,m,d]=day.split('-').map(Number);let t=Date.UTC(y,m-1,d,h);for(let k=0;k<2;k++){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',hour:'2-digit',hourCycle:'h23',day:'2-digit'}).formatToParts(new Date(t));const ph=+p.find(x=>x.type==='hour').value,pd=+p.find(x=>x.type==='day').value;t-=((pd-d)*24+(ph-h))*36e5}return t};
+const addDay=(day,n)=>new Date(Date.parse(day+'T12:00:00Z')+n*864e5).toISOString().slice(0,10);
+const fireAt=a=>a.all?(a.w==='veille'?parisTs(addDay(a.day,-1),18):parisTs(a.day,8)):a.d-a.m*60e3;
+const todayP=()=>new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(new Date());
 const fr=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
-function btn(e,now){const d=new Date(e.d);if(d<=(now||new Date()))return '';const k=key(e);EV[k]=e;const on=!!A[k];
- return `<button type="button" class="alm${on?' on':''}" data-alm="${k.replace(/"/g,'&quot;')}" title="${on?'Alerte active : clique pour l\'enlever':'Me prévenir '+mins()+' min avant'}" aria-label="Alerte">⏰</button>`}
-async function send(a){const t=topic();if(!t)return false;const at=Math.round((a.d-a.m*60e3)/1000);
- const q=new URLSearchParams({title:`${a.c} dans ${a.m} min : ${a.n||a.t}`,tags:'alarm_clock',priority:a.i==='High'?'5':'4',click:a.u||'https://mullls.github.io/Flying/forex.html',at:String(at)});
- try{const r=await fetch(NTFY+encodeURIComponent(t)+'/'+a.sid+'?'+q,{method:'POST',body:`${fr.format(new Date(a.d))} (heure de Paris) · importance ${a.i==='High'?'forte':a.i==='Medium'?'moyenne':'faible'}${a.p?' · précédent '+a.p:''}${a.f?' · prévision '+a.f:''}`});return r.ok}catch(x){return false}}
+function btn(e,now){const d=new Date(e.d);if(e.all){if(!e.day||e.day<=todayP())return ''}else if(d<=(now||new Date()))return '';const k=key(e);EV[k]=e;const on=!!A[k];
+ return `<button type="button" class="alm${on?' on':''}" data-alm="${k.replace(/"/g,'&quot;')}" title="${on?'Alerte active : clique pour l\'enlever':e.all?(wdef()==='veille'?'Me prévenir la veille à 18h':'Me prévenir le jour même à 8h'):'Me prévenir '+mins()+' min avant'}" aria-label="Alerte">⏰</button>`}
+async function send(a){const t=topic();if(!t)return false;const at=Math.round(fireAt(a)/1000);
+ const q=new URLSearchParams({title:a.all?`${a.c==='ALL'?'Toutes devises':a.c} ${a.w==='veille'?'demain':'aujourd\'hui'} : ${a.n||a.t}`:`${a.c} dans ${a.m} min : ${a.n||a.t}`,tags:'alarm_clock',priority:a.i==='High'?'5':'4',click:a.u||'https://mullls.github.io/Flying/forex.html',at:String(at)});
+ try{const r=await fetch(NTFY+encodeURIComponent(t)+'/'+a.sid+'?'+q,{method:'POST',body:`${a.all?new Date(a.day+'T12:00:00Z').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})+' (sans heure précise)':fr.format(new Date(a.d))+' (heure de Paris)'} · importance ${a.i==='High'?'forte':a.i==='Medium'?'moyenne':'faible'}${a.p?' · précédent '+a.p:''}${a.f?' · prévision '+a.f:''}`});return r.ok}catch(x){return false}}
 function cancel(a){const t=topic();if(t&&a.st==='sched')fetch(NTFY+encodeURIComponent(t)+'/'+a.sid+'/delete').catch(()=>{})}
 let busy=false;
 async function sync(){if(busy)return;busy=true;A=ld();const now=Date.now();let ch=false;
- for(const [k,a] of Object.entries(A)){const fire=a.d-a.m*60e3;
-  if(a.d<now-864e5){delete A[k];ch=true;continue}
+ for(const [k,a] of Object.entries(A)){const fire=fireAt(a);
+  if((a.all?Date.parse(a.day+'T23:59:00Z'):a.d)<now-864e5){delete A[k];ch=true;continue}
   if(fire<=now+15e3){if(a.st!=='sched'&&a.st!=='late'){a.st='late';ch=true}continue}
   if(a.st!=='sched'&&fire-now<71*36e5&&topic()){if(await send(a)){a.st='sched';a.sat=now;ch=true}else if(a.st!=='err'){a.st='err';ch=true}}}
  if(ch)sv();busy=false;document.dispatchEvent(new Event('fla'))}
 function toggle(k,e){A=ld();if(A[k]){cancel(A[k]);delete A[k];sv();document.dispatchEvent(new Event('fla'));return false}
- const d=new Date(e.d).getTime();A[k]={k,sid:sid(k),c:e.c,t:e.t,n:e.n||(typeof FR==='function'?FR(e.t):e.t),i:e.i,d,u:e.u||'',p:e.p||'',f:e.f||'',m:mins(),st:'wait',add:Date.now()};sv();sync();return true}
+ const d=new Date(e.d).getTime();A[k]={k,sid:sid(k),c:e.c,t:e.t,n:e.n||(typeof FR==='function'?FR(e.t):e.t),i:e.i,d,u:e.u||'',p:e.p||'',f:e.f||'',m:mins(),st:'wait',add:Date.now(),...(e.all?{all:1,day:e.day,w:wdef()}:{})};sv();sync();return true}
 document.addEventListener('click',ev=>{const b=ev.target.closest('button.alm');if(!b)return;ev.preventDefault();ev.stopPropagation();const k=b.dataset.alm,e=EV[k];if(!e&&!A[k])return;
  const on=toggle(k,e||A[k]);b.classList.toggle('on',on);b.title=on?'Alerte active : clique pour l\'enlever':'Me prévenir '+mins()+' min avant';
- toast(on?(topic()?`Alerte ajoutée : notification ${mins()} min avant.`:'Alerte ajoutée. Pour recevoir la notification, indique ton sujet ntfy dans <a href="parametres.html#alertes">Paramètres › Alertes</a>.'):'Alerte enlevée.')},true);
+ const ww=(A[k]||{}).all?((A[k].w==='veille')?'la veille à 18h':'le jour même à 8h'):mins()+' min avant';toast(on?(topic()?`Alerte ajoutée : notification ${ww}.`:'Alerte ajoutée. Pour recevoir la notification, indique ton sujet ntfy dans <a href="parametres.html#alertes">Paramètres › Alertes</a>.'):'Alerte enlevée.')},true);
 function toast(h){let t=document.getElementById('almtoast');if(!t){t=document.createElement('div');t.id='almtoast';document.body.appendChild(t)}t.innerHTML=h;t.className='show';clearTimeout(t._t);t._t=setTimeout(()=>t.className='',4000)}
-window.FLA={btn,sync,toggle,list:()=>(A=ld(),A),save:x=>{A=x;sv()},topic,mins,send,cancel,sid,fr};
+window.FLA={fireAt,wdef,btn,sync,toggle,list:()=>(A=ld(),A),save:x=>{A=x;sv()},topic,mins,send,cancel,sid,fr};
 sync();setInterval(sync,10*60e3);
 })();

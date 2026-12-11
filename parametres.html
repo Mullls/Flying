@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zg">
+<link rel="stylesheet" href="app.css?v=20261211zh">
 </head>
 <body data-page="parametres">
 <header class="band"><div class="wrap">
@@ -29,6 +29,7 @@
   <div class="box almset">
     <label>Sujet ntfy <input id="tp" type="text" autocomplete="off" spellcheck="false" placeholder="ton sujet ntfy"></label>
     <label>Prévenir <select id="mn"><option>5</option><option>10</option><option selected>15</option><option>30</option><option>60</option></select> min avant</label>
+    <label>Sans heure précise <select id="wa"><option value="jour">le jour même à 8h</option><option value="veille">la veille à 18h</option></select></label>
     <button type="button" id="save" class="tg">Enregistrer</button>
     <button type="button" id="test" class="tg">Envoyer une notification test</button>
     <a class="tg" href="https://ntfy.sh/" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Appli ntfy ↗</a>
@@ -39,16 +40,16 @@
 </div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zg"></script>
+<script src="alerts.js?v=20261211zh"></script>
 <script>
 (()=>{const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-$('tp').value=FLA.topic();$('mn').value=String(FLA.mins());
+$('tp').value=FLA.topic();$('mn').value=String(FLA.mins());$('wa').value=FLA.wdef();
 const ST={wait:'en attente (plus de 3 jours)',sched:'programmée ✓',late:'trop tard pour prévenir',err:'échec de l\'envoi, réessai à la prochaine ouverture'};
 function draw(){const A=Object.values(FLA.list()).sort((a,b)=>a.d-b.d);
- $('alist').innerHTML=A.length?'<div class="alst">'+A.map(a=>`<div class="ali${a.d<Date.now()?' past':''}"><span class="pill p-${esc(a.c)}">${esc(a.c)}</span><div><b>${esc(a.n||a.t)}</b><small>${esc(FLA.fr.format(new Date(a.d)))} · ${ST[a.st]||esc(a.st)}${!FLA.topic()?' · <b>sujet ntfy manquant</b>':''}</small></div>${a.u?`<a href="${esc(a.u)}" target="_blank" rel="noopener">ForexFactory ↗</a>`:''}<label class="sm">Prévenir <select data-m="${esc(a.k)}">${[5,10,15,30,60].map(v=>`<option${v===a.m?' selected':''}>${v}</option>`).join('')}</select> min avant</label><button type="button" class="tg" data-del="${esc(a.k)}">Enlever</button></div>`).join('')+'</div>':'<p class="empty">Aucune alerte. Touche le réveil ⏰ à côté d\'un événement sur la page Forex.</p>'}
-$('alist').addEventListener('change',e=>{const m=e.target.closest('select[data-m]');if(!m)return;const A=FLA.list(),a=A[m.dataset.m];if(!a)return;FLA.cancel(a);a.m=+m.value;a.sid=FLA.sid(a.k)+'m'+a.m;a.st='wait';FLA.save(A);FLA.sync()});
+ $('alist').innerHTML=A.length?'<div class="alst">'+A.map(a=>`<div class="ali${a.d<Date.now()?' past':''}"><span class="pill p-${esc(a.c)}">${esc(a.c)}</span><div><b>${esc(a.n||a.t)}</b><small>${a.all?esc(new Date(a.day+'T12:00:00Z').toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'}))+', sans heure':esc(FLA.fr.format(new Date(a.d)))} · ${ST[a.st]||esc(a.st)}${!FLA.topic()?' · <b>sujet ntfy manquant</b>':''}</small></div>${a.u?`<a href="${esc(a.u)}" target="_blank" rel="noopener">ForexFactory ↗</a>`:''}${a.all?`<label class="sm">Prévenir <select data-w="${esc(a.k)}"><option value="jour"${a.w!=='veille'?' selected':''}>le jour même à 8h</option><option value="veille"${a.w==='veille'?' selected':''}>la veille à 18h</option></select></label>`:`<label class="sm">Prévenir <select data-m="${esc(a.k)}">${[5,10,15,30,60].map(v=>`<option${v===a.m?' selected':''}>${v}</option>`).join('')}</select> min avant</label>`}<button type="button" class="tg" data-del="${esc(a.k)}">Enlever</button></div>`).join('')+'</div>':'<p class="empty">Aucune alerte. Touche le réveil ⏰ à côté d\'un événement sur la page Forex.</p>'}
+$('alist').addEventListener('change',e=>{const w=e.target.closest('select[data-w]');if(w){const A=FLA.list(),a=A[w.dataset.w];if(!a)return;FLA.cancel(a);a.w=w.value;a.sid=FLA.sid(a.k)+'w'+a.w[0];a.st='wait';FLA.save(A);FLA.sync();return}const m=e.target.closest('select[data-m]');if(!m)return;const A=FLA.list(),a=A[m.dataset.m];if(!a)return;FLA.cancel(a);a.m=+m.value;a.sid=FLA.sid(a.k)+'m'+a.m;a.st='wait';FLA.save(A);FLA.sync()});
 $('alist').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;const A=FLA.list();const a=A[b.dataset.del];if(a){FLA.cancel(a);delete A[a.k];FLA.save(A)}draw()});
-$('save').onclick=()=>{const old=FLA.topic(),t=$('tp').value.trim();localStorage.setItem('fx-ntfy',t);localStorage.setItem('fx-alm-min',$('mn').value);
+$('save').onclick=()=>{const old=FLA.topic(),t=$('tp').value.trim();localStorage.setItem('fx-ntfy',t);localStorage.setItem('fx-alm-min',$('mn').value);localStorage.setItem('fx-alm-all',$('wa').value);
  const A=FLA.list();for(const a of Object.values(A)){if(t!==old&&a.st==='sched'){a.st='wait'}}FLA.save(A);FLA.sync();$('msg').textContent='Enregistré.';draw()};
 $('test').onclick=async()=>{const t=$('tp').value.trim();if(!t){$('msg').textContent='Indique d\'abord ton sujet ntfy.';return}
  try{const r=await fetch('https://ntfy.sh/'+encodeURIComponent(t)+'?'+new URLSearchParams({title:'Flying : test d\'alerte',tags:'alarm_clock'}),{method:'POST',body:'Si tu lis ceci, les alertes du calendrier fonctionnent.'});$('msg').textContent=r.ok?'Test envoyé : regarde ton téléphone.':'Échec ('+r.status+').'}catch(x){$('msg').textContent='Échec de l\'envoi.'}};
