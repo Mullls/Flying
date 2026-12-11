@@ -272,3 +272,9 @@ a.sr.lnk{display:grid;border-radius:6px}a.sr.lnk:hover{background:var(--soft)}
 .tbl td a{text-decoration:none}.tbl td a:hover{text-decoration:underline}
 a.qc{color:inherit}.sl2 small{font-weight:500;color:var(--mute);font-size:11px}
 a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hover{text-decoration:underline}
+.tvl{font-weight:600;font-size:11px;color:var(--mute);margin-left:4px}
+.ch3 .k{display:block;font-size:13px;font-weight:700;color:var(--mute)}.ch3 b{display:block;font-size:30px;font-weight:800;line-height:1.1}.ch3 .bt2{margin:4px 0 6px;font-size:14px}
+#eth .spk,#t3 .spk{height:140px}
+.mini3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.mini3 a{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg)}.mini3 a:hover{border-color:var(--mute)}
+.mini3 .k{display:block;font-size:12px;font-weight:700;color:var(--mute)}.mini3 b{display:block;font-size:18px}.mini3 small{display:block;font-size:11px;color:var(--mute)}
+@media(max-width:600px){.mini3{grid-template-columns:minmax(0,1fr)}}

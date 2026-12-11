@@ -385,14 +385,14 @@ async function main() {
     { g: 'CRY', src: 'CoinDesk', url: 'https://www.coindesk.com/arc/outboundfeeds/rss/' },
     { g: 'CRY', src: 'Cointelegraph', url: 'https://cointelegraph.com/rss' },
     { g: 'CRY', src: 'Decrypt', url: 'https://decrypt.co/feed' },
-    { g: 'CRY', src: 'Google News', url: 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent('(bitcoin OR BTC) when:2d') },
+    { g: 'CRY', src: 'Google News', url: 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent('(bitcoin OR ethereum OR altcoins OR crypto market) when:2d') },
   ];
   let anews = [];
   for (const f of ASSET_FEEDS) {
     const x = await get(f.url, (f.g === 'STK' ? 'Actions · ' : 'Crypto · ') + f.src);
     if (x) anews.push(...parseFeed(x).slice(0, 25).map(n => { const m = f.src === 'Google News' && n.t.match(/^(.*) - ([^-]{2,40})$/); return m ? { ...n, t: m[1], s: m[2], c: [f.g] } : { ...n, s: f.src, c: [f.g] }; }));
   }
-  { const k = new Set(); anews = anews.filter(n => n.d && (n.c[0] !== 'CRY' || /\b(bitcoin|btc)\b/i.test(n.t)) && !k.has(n.t.toLowerCase()) && k.add(n.t.toLowerCase())).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120); }
+  { const k = new Set(); anews = anews.filter(n => n.d && (n.c[0] !== 'CRY' || /\b(bitcoin|btc|ether|ethereum|eth|altcoins?|crypto market|total3)\b/i.test(n.t)) && !k.has(n.t.toLowerCase()) && k.add(n.t.toLowerCase())).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120); }
   const QUOTES = [['^GSPC', 'S&P 500', 'STK'], ['^IXIC', 'Nasdaq', 'STK'], ['^DJI', 'Dow Jones', 'STK'], ['^FCHI', 'CAC 40', 'STK'], ['^GDAXI', 'DAX', 'STK'], ['^STOXX50E', 'Euro Stoxx 50', 'STK'], ['^VIX', 'VIX (peur)', 'STK'], ['BTC-USD', 'Bitcoin', 'CRY']];
   const quotes = [];
   for (const [sym, n, g] of QUOTES) {

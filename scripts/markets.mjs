@@ -63,9 +63,31 @@ async function main() {
   const fee = await get('https://mempool.space/api/v1/fees/recommended', 'Frais (mempool.space)'); if (fee) btc.fees = { fast: fee.fastestFee, hour: fee.hourFee, eco: fee.economyFee };
   const hr = await get('https://mempool.space/api/v1/mining/hashrate/1m', 'Hashrate (mempool.space)'); if (hr?.currentHashrate) btc.hash = +(hr.currentHashrate / 1e18).toFixed(0);
   const g = await get('https://api.coingecko.com/api/v3/global', 'Dominance (CoinGecko)'); if (g?.data?.market_cap_percentage?.btc) btc.dom = +g.data.market_cap_percentage.btc.toFixed(1);
+
+  // --- Ethereum et TOTAL3 ---
+  const eth = {};
+  const de = await chart('ETH-USD', '1y', '1d');
+  if (de && de.pts.length) {
+    const C = de.pts.map(p => p[1]), px = de.meta.regularMarketPrice ?? C.at(-1);
+    Object.assign(eth, { px: +px.toFixed(2), ch1: pc(px, C.at(-2)), ch7: pc(px, C.at(-8)), ch30: pc(px, C.at(-31)), ch365: pc(px, C[0]), cl: C.map(v => Math.round(v)), t0: de.pts[0][0] });
+    eth.ma200 = C.length >= 200 ? Math.round(C.slice(-200).reduce((a, b) => a + b, 0) / 200) : null;
+    if (btc.px) { eth.ethbtc = +(px / btc.px).toFixed(5); if (btc.cl && btc.cl.length === C.length) eth.ethbtcCl = C.map((v, i) => +(v / btc.cl[i]).toFixed(5)); }
+  }
+  const we = await chart('ETH-USD', 'max', '1wk');
+  if (we && we.pts.length) { let m = we.pts[0]; for (const p of we.pts) if ((p[2] ?? p[1]) > (m[2] ?? m[1])) m = p; eth.ath = Math.round(m[2] ?? m[1]); eth.athD = new Date(m[0]).toISOString().slice(0, 10); }
+  const t3 = {};
+  if (g?.data?.total_market_cap?.usd) {
+    const tot = g.data.total_market_cap.usd, pb = g.data.market_cap_percentage.btc || 0, pe = g.data.market_cap_percentage.eth || 0;
+    t3.v = Math.round(tot * (1 - (pb + pe) / 100)); t3.tot = Math.round(tot); t3.totCh = +(g.data.market_cap_change_percentage_24h_usd || 0).toFixed(2); eth.dom = +pe.toFixed(1);
+  }
+  let h3 = old?.t3?.h || [];
+  if (t3.v) { const hr = Math.floor(Date.now() / 36e5) * 36e5; h3 = h3.filter(x => x[0] !== hr); h3.push([hr, t3.v]); h3 = h3.filter(x => x[0] > Date.now() - 400 * 864e5).sort((a, b) => a[0] - b[0]); }
+  const back = d => { const t = Date.now() - d * 864e5; const x = h3.filter(p => p[0] <= t).at(-1); return x && t - x[0] < 2 * 864e5 ? x[1] : null; };
+  if (t3.v) { t3.ch1 = pc(t3.v, back(1)); t3.ch7 = pc(t3.v, back(7)); t3.ch30 = pc(t3.v, back(30)); }
+  t3.h = h3;
   if (old?.btc) for (const k of ['fng', 'fees', 'hash', 'dom', 'height', 'halving', 'ath', 'athD']) if (btc[k] == null && old.btc[k] != null) btc[k] = old.btc[k];
 
-  const body = { indices: indices.length ? indices : old?.indices || [], risk: risk.length ? risk : old?.risk || [], sectors: sectors.length ? sectors : old?.sectors || [], stocks: stocks.length ? stocks : old?.stocks || [], btc: btc.px ? btc : old?.btc || {} };
+  const body = { indices: indices.length ? indices : old?.indices || [], risk: risk.length ? risk : old?.risk || [], sectors: sectors.length ? sectors : old?.sectors || [], stocks: stocks.length ? stocks : old?.stocks || [], btc: btc.px ? btc : old?.btc || {}, eth: eth.px ? eth : old?.eth || {}, t3: t3.v ? t3 : old?.t3 || {} };
   const ok = s => src.filter(x => s(x.label)); const summary = [
     { label: 'Indices, secteurs, valeurs (Yahoo Finance)', ok: indices.length > 0, err: indices.length ? undefined : 'aucun cours' },
     ...src.filter(x => / \(/.test(x.label))];
