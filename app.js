@@ -83,8 +83,8 @@ function rcTag(p){
  for(const r of old)for(const q of r.p||[]){const kq=rkw(q.t);let n=0;for(const w of k)if(kq.has(w))n++;
   const m=(q.u||[]).some(u=>us.has(u))||(Math.min(k.size,kq.size)>0&&n/Math.min(k.size,kq.size)>=.4);
   if(m){if(r===last)inLast=true;else if(!inOld)inOld=r}}
- const lb=r=>(pDay(r.at)<pDay(RC.at)?'la veille ':'')+fHM.format(new Date(r.at)).replace(':','h');
- if(inOld)return{c:'yd',l:'Déjà au récap de '+lb(inOld)};if(inLast)return{c:'pv',l:'Déjà au récap précédent'};return{c:'nw',l:'Nouveau'};
+ const lb=r=>'du '+new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',weekday:'short',day:'numeric',month:'short'}).format(new Date(r.at))+' à '+fHM.format(new Date(r.at)).replace(':','h');
+ if(inOld)return{c:'yd',l:'Déjà au récap '+lb(inOld)};if(inLast)return{c:'pv',l:'Déjà au récap précédent'};return{c:'nw',l:'Nouveau'};
 }
 function renderMonth(now){
  const box=$('month');
