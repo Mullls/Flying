@@ -1,6 +1,7 @@
 {
 const $=id=>document.getElementById(id)||document.createElement('div');
 const PAGE=document.body.dataset.page||'home';
+const GRP=['STK','CRY'],GL={STK:'Actions',CRY:'Crypto'};
 const CUR=['EUR','USD','GBP','CHF','AUD','CAD','NZD'];
 const BANKS={
  EUR:{n:'BCE',u:'https://www.ecb.europa.eu/press/html/index.fr.html'},
@@ -20,15 +21,15 @@ const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'lo
 const fS=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const fN=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short'});
 const dk=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
-let MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
+let AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
 let sel=new Set(CUR),imp='all',imps=new Set(['High','Medium']),typ='all';
-try{view=localStorage.getItem('fx-view')||'list';const s=JSON.parse(localStorage.getItem('fx-sel'));if(Array.isArray(s))sel=new Set(s.filter(c=>CUR.includes(c)));const i2=JSON.parse(localStorage.getItem('fx-imps'));if(Array.isArray(i2))imps=new Set(i2);typ=localStorage.getItem('fx-typ')||'all'}catch(e){}
+try{view=localStorage.getItem('fx-view')||'list';const s=JSON.parse(localStorage.getItem('fx-sel'));if(Array.isArray(s))sel=new Set(s.filter(c=>CUR.includes(c)||GRP.includes(c)));const i2=JSON.parse(localStorage.getItem('fx-imps'));if(Array.isArray(i2))imps=new Set(i2);typ=localStorage.getItem('fx-typ')||'all'}catch(e){}
 const save=()=>{try{localStorage.setItem('fx-sel',JSON.stringify([...sel]));localStorage.setItem('fx-imps',JSON.stringify([...imps]));localStorage.setItem('fx-typ',typ);localStorage.setItem('fx-view',view)}catch(e){}};
 const chips=$('chips');
-chips.innerHTML=CUR.map(c=>`<button class="chip" id="c-${c}" data-c="${c}">${c}</button>`).join('')+`<span class="sep"></span><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button><button class="tg" id="all">Toutes</button><button class="tg" id="none">Aucune</button>`;
+chips.innerHTML=CUR.map(c=>`<button class="chip" id="c-${c}" data-c="${c}">${c}</button>`).join('')+(PAGE==='home'?'<span class="vsep" aria-hidden="true"></span>'+GRP.map(g=>`<button class="chip g" id="c-${g}" data-c="${g}">${GL[g]}</button>`).join(''):'')+`<span class="sep"></span><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button><button class="tg" id="all">Toutes</button><button class="tg" id="none">Aucune</button>`;
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.id==='reload')return;
  if(b.dataset.c){sel.has(b.dataset.c)?sel.delete(b.dataset.c):sel.add(b.dataset.c)}
- else if(b.id==='all')sel=new Set(CUR);else if(b.id==='none')sel=new Set();
+ else if(b.id==='all')sel=new Set([...CUR,...GRP.filter(g=>sel.has(g))]);else if(b.id==='none')sel=new Set(GRP.filter(g=>sel.has(g)));
  save();render()});
 let nf='all';const BIG=0.15;
 const fp=v=>(v>0?'+':'')+v.toFixed(2).replace('.',',')+' %';
@@ -44,8 +45,9 @@ function scHtml(e,id){const p=getPlan(e),st=e.st||{},filled=p.up||p.dn;
 const nf0=v=>Math.round(v/1000).toLocaleString('fr-FR')+' k';
 function cotHtml(c){const r=COT[c];if(!r||!r.length)return '';const a=r[0],b=r[1];
  const G=[['am','Institutionnels'],['lm','Fonds spéculatifs'],['nr','Petits porteurs']];
- return `<div class="card"><h3><span><span class="pill p-${c}">${c}</span>${c==='USD'?' indice dollar':''}</span><small>au ${esc(a.d)}</small></h3>${G.map(([k,l])=>{const[L,S]=a[k],t=L+S||1,net=L-S,pn=b?b[k][0]-b[k][1]:null;const ch=pn==null?'':` (${net-pn>=0?'+':''}${nf0(net-pn)} sur 1 sem.)`;
-  return `<div class="grp"><b>${l}</b><span>${Math.round(100*L/t)} % achat · net ${nf0(net)}${ch}</span></div><div class="split"><i class="L" style="width:${100*L/t}%"></i><i class="S" style="width:${100*S/t}%"></i></div>`}).join('')}</div>`}
+ return `<div class="card"><h3><span><span class="pill p-${c}">${c}</span>${c==='USD'?' indice dollar':''}</span><small>au ${esc(a.d)}</small></h3><div class="dns">${G.map(([k,l])=>{const[L,S]=a[k],t=L+S||1,net=L-S,pn=b?b[k][0]-b[k][1]:null;const ch=pn==null?'':` (${net-pn>=0?'+':''}${nf0(net-pn)} sur 1 sem.)`;
+  const pl=L/t,R=15.9155,C=100,dl=pl*C;
+  return `<div class="dnut"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="${R}" fill="none" stroke="var(--hi)" stroke-width="6"/><circle cx="21" cy="21" r="${R}" fill="none" stroke="#16a34a" stroke-width="6" stroke-dasharray="${dl.toFixed(2)} ${(C-dl).toFixed(2)}" stroke-dashoffset="25"/><text x="21" y="23.5" text-anchor="middle" font-size="8" font-weight="800" fill="currentColor">${Math.round(100*pl)} %</text></svg><b>${l}</b><small>achat · net ${nf0(net)}${ch}</small></div>`}).join('')}</div></div>`}
 const trd=x=>{if(!x)return '<span class="tr-no">–</span>';const up=x.pdi>x.mdi,str=x.adx>=25;return `<span class="${str?(up?'tr-up':'tr-dn'):'tr-no'}">${str?(up?'Haussière':'Baissière'):'Sans tendance'}</span> <small>ADX ${x.adx} · +DI ${x.pdi} / −DI ${x.mdi}</small>`};
 $('fview').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;save();render()});
 const CATL={bc:'Banque centrale',politique:'Politique',sommet:'Sommet',energie:'Énergie'};
@@ -95,6 +97,7 @@ async function load(){
  try{const r=await fetch('data/data.json?'+Date.now(),{cache:'no-store'});const j=await r.json();
   EV=(j.events||[]).map(e=>({...e,d:new Date(e.d)})).filter(e=>!isNaN(e.d));
   NW=(j.news||[]).map(n=>({...n,d:n.d?new Date(n.d):null,c:[...new Set([...(n.c||[]),...CUR.filter(c=>KW[c].test(n.t))])].filter(c=>CUR.includes(c))}));
+  AN=((j.assets&&j.assets.news)||[]).map(n=>({...n,d:n.d?new Date(n.d):null}));AQ=(j.assets&&j.assets.quotes)||[];
   CB=j.cb||{};COT=j.cot||{};TECH=j.tech||{};
   WD=(j.world||[]).map(n=>({...n,d:n.d?new Date(n.d):null}));
   const opt=async f=>{try{const r=await fetch('data/'+f+'?'+Date.now(),{cache:'no-store'});return r.ok?await r.json():null}catch(x){return null}};
@@ -110,7 +113,7 @@ async function load(){
 }
 function render(){
  const now=new Date();
- CUR.forEach(c=>$('c-'+c).setAttribute('aria-pressed',sel.has(c)));
+ [...CUR,...GRP].forEach(c=>$('c-'+c).setAttribute('aria-pressed',sel.has(c)));
  document.querySelectorAll('#fimp button').forEach(b=>b.setAttribute('aria-pressed',imps.has(b.dataset.i)));
  document.querySelectorAll('#fview button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));
  $('cal').hidden=view!=='list';$('month').hidden=view!=='month';if(view==='month')renderMonth(now);
@@ -141,8 +144,8 @@ const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b
  $('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='manuel'?'Récap à la demande':'Récap automatique')} · ${esc(fS.format(new Date(RC.at)))}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>`<li>${esc(p.t)}${p.c&&p.c.length?' '+p.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' '):''}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (toutes les 6 heures : 1 h 42, 7 h 42, 13 h 42, 19 h 42).</p>';
  renderExtra(now,pr,s);
  document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===nf));
- const nw=NW.filter(n=>n.c.some(c=>sel.has(c))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&Math.abs(r.v)>=BIG))).slice(0,50);
- $('news').innerHTML=nw.length?nw.map(n=>`<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta"><span class="tag">${n.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' ')}</span>${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s)}</span></div>${(n.rx||[]).filter(r=>sel.has(r.c)).length?'<div class="meta">'+n.rx.filter(r=>sel.has(r.c)).map(rxh).join(' · ')+'</div>':''}</li>`).join(''):'<li class="empty">Aucune news pour cette sélection.</li>';
+ const nw=[...NW.filter(n=>n.c.some(c=>sel.has(c))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&Math.abs(r.v)>=BIG))),...(nf==='all'&&PAGE==='home'?AN.filter(n=>n.c.some(c=>sel.has(c))):[])].sort((a,b)=>(b.d||0)-(a.d||0)).slice(0,60);
+ $('news').innerHTML=nw.length?nw.map(n=>`<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta"><span class="tag">${n.c.map(c=>`<span class="pill p-${esc(c)}">${esc(GL[c]||c)}</span>`).join(' ')}</span>${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s)}</span></div>${(n.rx||[]).filter(r=>sel.has(r.c)).length?'<div class="meta">'+n.rx.filter(r=>sel.has(r.c)).map(rxh).join(' · ')+'</div>':''}</li>`).join(''):'<li class="empty">Aucune news pour cette sélection.</li>';
 }
 $('reload').addEventListener('click',load);
 const cal=$('cal');
@@ -186,6 +189,9 @@ function chg(v){return v==null?'<span class="na">–</span>':`<span class="${v>0
 function renderExtra(now,pr,s){
  if(PAGE==='home'){
   $('sess').innerHTML=sessHtml(now);
+  const gs=GRP.filter(g=>sel.has(g)),q=AQ.filter(x=>gs.includes(x.g));
+  const mk=$('mk');mk.hidden=!gs.length;
+  if(gs.length)mk.innerHTML=`<h3>${gs.map(g=>GL[g]).join(' et ')} <small>variation du jour · 5 jours</small></h3>`+(q.length?`<div class="qt">${q.map(x=>`<a class="qc g-${x.g}" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener"><span>${esc(x.n)}</span><b>${x.px!=null?(+x.px).toLocaleString('fr-FR',{maximumFractionDigits:x.px<10?3:x.px<1000?2:0}):'–'}${x.g==='CRY'?' $':''}</b><small>${chg(x.ch1)} · ${chg(x.ch5)}</small></a>`).join('')}</div>`:'<p class="empty">Les cours arrivent au prochain passage du robot (moins de 15 minutes).</p>')+'<p class="legend" style="display:block;margin:10px 0 0">Les news de ces marchés apparaissent dans la colonne News, avec leur étiquette.</p>';
   const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
   if(!maj.length)$('alerts').innerHTML='<p class="calm">Aucune actu majeure ces 12 dernières heures.</p>';
  }

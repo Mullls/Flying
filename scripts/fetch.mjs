@@ -376,18 +376,50 @@ async function main() {
     cb[f.c] = x ? parseFeed(x).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 6) : [];
   }
 
+  // --- Actions et crypto (accueil) ---
+  const ASSET_FEEDS = [
+    { g: 'STK', src: 'CNBC', url: 'https://www.cnbc.com/id/100003114/device/rss/rss.html' },
+    { g: 'STK', src: 'MarketWatch', url: 'https://feeds.content.dowjones.io/public/rss/mw_topstories' },
+    { g: 'STK', src: 'Yahoo Finance', url: 'https://finance.yahoo.com/news/rssindex' },
+    { g: 'STK', src: 'Google News', url: 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent('(stock market OR Wall Street OR S&P 500 OR Nasdaq OR CAC 40 OR DAX OR earnings) when:2d') },
+    { g: 'CRY', src: 'CoinDesk', url: 'https://www.coindesk.com/arc/outboundfeeds/rss/' },
+    { g: 'CRY', src: 'Cointelegraph', url: 'https://cointelegraph.com/rss' },
+    { g: 'CRY', src: 'Decrypt', url: 'https://decrypt.co/feed' },
+    { g: 'CRY', src: 'Google News', url: 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent('(bitcoin OR ethereum OR crypto) when:2d') },
+  ];
+  let anews = [];
+  for (const f of ASSET_FEEDS) {
+    const x = await get(f.url, (f.g === 'STK' ? 'Actions · ' : 'Crypto · ') + f.src);
+    if (x) anews.push(...parseFeed(x).slice(0, 25).map(n => { const m = f.src === 'Google News' && n.t.match(/^(.*) - ([^-]{2,40})$/); return m ? { ...n, t: m[1], s: m[2], c: [f.g] } : { ...n, s: f.src, c: [f.g] }; }));
+  }
+  { const k = new Set(); anews = anews.filter(n => n.d && !k.has(n.t.toLowerCase()) && k.add(n.t.toLowerCase())).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120); }
+  const QUOTES = [['^GSPC', 'S&P 500', 'STK'], ['^IXIC', 'Nasdaq', 'STK'], ['^DJI', 'Dow Jones', 'STK'], ['^FCHI', 'CAC 40', 'STK'], ['^GDAXI', 'DAX', 'STK'], ['^STOXX50E', 'Euro Stoxx 50', 'STK'], ['^VIX', 'VIX (peur)', 'STK'], ['BTC-USD', 'Bitcoin', 'CRY'], ['ETH-USD', 'Ethereum', 'CRY'], ['SOL-USD', 'Solana', 'CRY'], ['XRP-USD', 'XRP', 'CRY']];
+  const quotes = [];
+  for (const [sym, n, g] of QUOTES) {
+    const t = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=1d&range=10d`, 'Cours ' + n);
+    try {
+      const r = JSON.parse(t).chart.result[0], C = r.indicators.quote[0].close.filter(v => v != null), m = r.meta;
+      const px = m.regularMarketPrice ?? C.at(-1), prev = m.chartPreviousClose != null && C.length < 2 ? m.chartPreviousClose : C.at(-2);
+      quotes.push({ s: sym, n, g, px, ch1: prev ? +((px / prev - 1) * 100).toFixed(2) : null, ch5: C.length > 5 ? +((px / C.at(-6) - 1) * 100).toFixed(2) : null, cur: m.currency });
+    } catch {}
+  }
+  { const qs = sources.filter(x => x.label.startsWith('Cours ')); for (const x of qs) sources.splice(sources.indexOf(x), 1); sources.push({ label: 'Cours actions et crypto (Yahoo Finance)', ok: quotes.length > 0, err: quotes.length ? undefined : 'aucun cours' }); }
+  const assets = { news: anews, quotes };
+
   // Si une source échoue, on garde ses anciennes données plutôt que d'afficher du vide.
   let old = null;
   try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
   if (old) {
     if (!events.length && old.events) events = old.events;
     if (!news.length && old.news) news = old.news;
+    if (!assets.news.length && old.assets?.news) assets.news = old.assets.news;
+    if (!assets.quotes.length && old.assets?.quotes) assets.quotes = old.assets.quotes;
     for (const c of CUR) if (!cb[c].length && old.cb?.[c]) cb[c] = old.cb[c];
   }
 
   if (old) { if (!Object.values(cot).some(v => v.length) && old.cot) Object.assign(cot, old.cot); if (!Object.keys(sentiment).length && old.sentiment) Object.assign(sentiment, old.sentiment); }
-  const body = { events, news, world, cb, cot, sentiment, tech };
-  if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb, world: old.world, cot: old.cot, sentiment: old.sentiment, tech: old.tech }) === JSON.stringify(body)) {
+  const body = { events, news, world, cb, cot, sentiment, tech, assets };
+  if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb, world: old.world, cot: old.cot, sentiment: old.sentiment, tech: old.tech, assets: old.assets }) === JSON.stringify(body)) {
     console.log('Aucun changement.');
     return;
   }
