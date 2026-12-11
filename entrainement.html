@@ -64,6 +64,16 @@ header .nav{margin-left:auto}
 header,header.band{position:sticky;top:0;z-index:6}
 @media(max-width:700px){header .nav,header.band .nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%;margin-left:0}header .nav .go{flex:none;min-height:38px;padding:0 12px;font-size:14px}.brand b{font-size:26px!important}.brand svg{width:36px;height:36px}}
 @media(max-width:700px){header .brand small{display:none}header .brand b{font-size:22px!important}header .brand svg{width:32px;height:32px}header.band,header{padding-top:10px!important;padding-bottom:10px!important}header .top,header .in{gap:8px!important}}
+.bar{position:sticky;top:var(--hh,0px);z-index:5;background:light-dark(#fff,#101418);border-bottom:1px solid var(--line);padding:10px max(4vw,16px);transition:background-color .18s}
+.bar.stuck{background:#101418;border-bottom-color:#101418;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;max-width:1240px;margin:0 auto;align-items:center}
+.chip{font:700 16px Manrope,sans-serif;min-height:44px;min-width:64px;padding:0 14px;border-radius:10px;border:2px solid var(--line);background:var(--soft);color:var(--mute);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.bar.stuck .chip:not([aria-pressed=true]){background:#1d242c;color:#8a96a3;border-color:#2e3640}
+.bar .tg{min-height:44px}.bar.stuck .tg{background:#1d242c;color:#f4f5f7;border-color:#2e3640}
+.chips .sep{flex:1}.chips .hint{font-size:13px;color:var(--mute)}.bar.stuck .hint{color:#aab3bd}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips>*{flex:none}.chips .sep,.chips .hint{display:none}}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -75,9 +85,10 @@ header,header.band{position:sticky;top:0;z-index:6}
   </g>
 </svg><span><b>Flying</b><small>Entraînement</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="lexique.html" class="go">Lexique</a><a href="entrainement.html" class="go" aria-current="page">Entraînement</a></nav>
 </div></header>
+<div class="bar"><div class="chips" id="chips" role="group" aria-label="Devises"></div></div>
 <main>
   <div class="ctl">
-    <div><label for="pair">Paire</label><select id="pair"></select></div>
+    <div><label for="pair">Paire (facultatif)</label><select id="pair"></select></div>
     <div><label for="tf">Unité de temps</label><select id="tf"><option value="d1">Journalier</option><option value="h1">1 heure</option></select></div>
     <div><label for="start">Date de départ</label><input type="date" id="start"></div>
     <button id="rand">Date au hasard</button>
@@ -124,17 +135,19 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
 const pill=c=>`<span class="pill" style="background:var(--${c})">${c}</span>`;
 const PIP=0.0001;
+const CUR=['EUR','USD','GBP','CHF','AUD','CAD','NZD'];let sel=new Set(CUR);try{const v=JSON.parse(localStorage.getItem('fx-bt-cur'));if(Array.isArray(v))sel=new Set(v.filter(c=>CUR.includes(c)))}catch(e){}
+const LS=()=>CUR.filter(c=>sel.has(c));
 let DEC={},ECO={},COT={},BARS=[],cur=0,pair='EURUSD',tf='d1',timer=null,pos=null;
 let JR=[];try{JR=JSON.parse(localStorage.getItem('fx-bt-journal'))||[]}catch(e){}
 const saveJ=()=>{try{localStorage.setItem('fx-bt-journal',JSON.stringify(JR))}catch(e){}};
-$('pair').innerHTML=PAIRS.map(p=>`<option value="${p}">${p.slice(0,3)}/${p.slice(3)}</option>`).join('');
+$('pair').innerHTML='<option value="">Aucune : toutes les devises</option>'+PAIRS.map(p=>`<option value="${p}">${p.slice(0,3)}/${p.slice(3)}</option>`).join('');
 try{const s=JSON.parse(localStorage.getItem('fx-bt-set'));if(s){$('pair').value=s.pair;$('tf').value=s.tf;$('start').value=s.start}}catch(e){}
 if(!$('start').value)$('start').value='2022-01-03';
 const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'long',year:'numeric'});
 const fDH=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
 const ymd=ts=>new Date(ts*1000).toISOString().slice(0,10);
 async function j(f){const r=await fetch('data/bt/'+f+'?v='+Date.now().toString().slice(0,7));if(!r.ok)throw new Error(f);return r.json()}
-Promise.all([j('eco.json').catch(()=>({})),j('cot.json').catch(()=>({})),j('decisions.json').catch(()=>({}))]).then(([e,c,d])=>{ECO=e;COT=c;DEC=d;$('status').textContent='Prêt. Choisis une paire et une date, puis Démarrer.'});
+Promise.all([j('eco.json').catch(()=>({})),j('cot.json').catch(()=>({})),j('decisions.json').catch(()=>({}))]).then(([e,c,d])=>{ECO=e;COT=c;DEC=d;$('status').textContent='Prêt. Choisis une date (et une paire si tu veux trader), puis Démarrer.'});
 // --- graphique ---
 let chart=null,cs=null,m20=null,m50=null;
 function mkChart(){
@@ -147,6 +160,7 @@ function mkChart(){
 }
 const sma=(n)=>{const out=[];let s=0;for(let i=0;i<=cur;i++){s+=BARS[i][4];if(i>=n)s-=BARS[i-n][4];if(i>=n-1)out.push({time:BARS[i][0],value:s/n})}return out};
 function draw(full){
+if(!pair){panels();return}
  const vis=BARS.slice(0,cur+1).map(b=>({time:b[0],open:b[1],high:b[2],low:b[3],close:b[4]}));
  if(full){cs.setData(vis);m20.setData(sma(20));m50.setData(sma(50));chart.timeScale().setVisibleLogicalRange({from:Math.max(0,cur-120),to:cur+6})}
  else{cs.update(vis[vis.length-1]);const a=sma(20),b=sma(50);if(a.length)m20.update(a[a.length-1]);if(b.length)m50.update(b[b.length-1])}
@@ -164,22 +178,22 @@ function dmi(n=14){const H=[],L=[],C=[];for(let i=Math.max(0,cur-300);i<=cur;i++
   pd=100*sP/sT;md=100*sM/sT;const x=100*Math.abs(pd-md)/(pd+md||1);dx.push(x);if(dx.length===n)adx=dx.reduce((a,b)=>a+b)/n;else if(dx.length>n)adx=(adx*(n-1)+x)/n}
  return adx==null?null:{adx,pd,md}}
 function panels(){
- const b=BARS[cur],day=ymd(b[0]),A=pair.slice(0,3),B=pair.slice(3);
+ const b=BARS[cur],day=ymd(b[0]),CS=LS();
  $('now').hidden=false;
- $('now').innerHTML=`<b>${(tf==='h1'?fDH:fD).format(new Date(b[0]*1000))}</b><span>${pair.slice(0,3)}/${pair.slice(3)} · clôture ${b[4].toFixed(5)}</span><span>Bougie ${cur+1} sur ${BARS.length} disponibles</span>`;
- const x=dmi();
- $('dmi').innerHTML=x?`<div class="row"><span>ADX (force de tendance)</span><span>${x.adx.toFixed(1)}</span></div><div class="row"><span>+DI / −DI</span><span>${x.pd.toFixed(1)} / ${x.md.toFixed(1)}</span></div><div class="row"><span>Lecture</span><span class="${x.adx>=25?(x.pd>x.md?'u':'d'):''}">${x.adx>=25?(x.pd>x.md?'Haussière':'Baissière'):'Sans tendance nette'}</span></div><p class="sm">Bleu : moyenne mobile 20. Orange : moyenne mobile 50.</p>`:'<p class="empty">Pas assez de bougies.</p>';
- $('dec').innerHTML=[A,B].map(c=>{const D=DEC[c];if(!D)return `<p class="empty">${pill(c)} historique des décisions indisponible.</p>`;const k=D.ch.filter(d=>d[0]<=day);const l=k.slice(-4).reverse();
+ $('now').innerHTML=`<b>${(tf==='h1'?fDH:fD).format(new Date(b[0]*1000))}</b><span>${pair?pair.slice(0,3)+'/'+pair.slice(3)+' · clôture '+b[4].toFixed(5):'Toutes les devises sélectionnées · sans graphique'}</span><span>${pair?'Bougie':'Jour'} ${cur+1} sur ${BARS.length} disponibles</span>`;
+ const x=pair?dmi():null;
+ $('dmi').innerHTML=x?`<div class="row"><span>ADX (force de tendance)</span><span>${x.adx.toFixed(1)}</span></div><div class="row"><span>+DI / −DI</span><span>${x.pd.toFixed(1)} / ${x.md.toFixed(1)}</span></div><div class="row"><span>Lecture</span><span class="${x.adx>=25?(x.pd>x.md?'u':'d'):''}">${x.adx>=25?(x.pd>x.md?'Haussière':'Baissière'):'Sans tendance nette'}</span></div><p class="sm">Bleu : moyenne mobile 20. Orange : moyenne mobile 50.</p>`:(pair?'<p class="empty">Pas assez de bougies.</p>':'<p class="empty">Choisis une paire pour voir le DMI.</p>');
+ $('dec').innerHTML=(CS.length?'':'<p class="empty">Choisis au moins une devise dans la barre.</p>')+CS.map(c=>{const D=DEC[c];if(!D)return `<p class="empty">${pill(c)} historique des décisions indisponible.</p>`;const k=D.ch.filter(d=>d[0]<=day);const l=k.slice(-4).reverse();
   return `<div style="margin:6px 0 2px">${pill(c)} <span class="sm">${esc(D.bank)} · ${esc(D.rate)}</span></div>${l.length?l.map(d=>`<div class="row"><span>${esc(d[0])}<br><span class="sm">${d[2]>0?'Hausse':'Baisse'} de ${Math.abs(d[2])} pt</span></span><span class="${d[2]>0?'u':'d'}">${d[1]} % ${d[2]>0?'↑':'↓'}</span></div>`).join(''):'<p class="empty">Aucun changement de taux avant cette date.</p>'}`}).join('')+'<p class="sm">Seuls les changements de taux sont listés (les réunions sans changement n\'apparaissent pas). Carrés de couleur sur le graphique = décisions.</p>';
- $('eco').innerHTML=[A,B].map(c=>{const ss=ECO[c]||[];return `<div class="box"><div style="margin-bottom:4px">${pill(c)}</div>${ss.map(s=>{const k=s.vals.filter(v=>v[1]<=day);if(!k.length)return '';const l=k[k.length-1],p=k[k.length-2];const ch=p?l[2]-p[2]:0;
+ $('eco').innerHTML=CS.map(c=>{const ss=ECO[c]||[];return `<div class="box"><div style="margin-bottom:4px">${pill(c)}</div>${ss.map(s=>{const k=s.vals.filter(v=>v[1]<=day);if(!k.length)return '';const l=k[k.length-1],p=k[k.length-2];const ch=p?l[2]-p[2]:0;
   return `<div class="row"><span>${esc(s.label)}<br><span class="sm">${l[0].length===10&&s.lag<=1?'en vigueur depuis le '+esc(l[0]):'période '+esc(l[0].slice(0,7))}${p?` · avant ${p[2]}${s.unit==='k'?' k':' %'}`:''}${day>ymd(Date.parse(l[1])/1000+400*86400)?' · <b>série arrêtée</b>':''}</span></span><span>${l[2]}${s.unit==='k'?' k':' %'} ${ch>0?'↑':ch<0?'↓':''}</span></div>`}).join('')||'<p class="empty">Pas de données pour cette période.</p>'}</div>`}).join('');
- $('cot').innerHTML=[A,B].map(c=>{const r=(COT[c]||[]).filter(v=>v[1]<=day);if(!r.length)return `<p class="empty">${pill(c)} pas de COT à cette date.</p>`;const l=r[r.length-1],p=r[r.length-2];
+ $('cot').innerHTML=CS.map(c=>{const r=(COT[c]||[]).filter(v=>v[1]<=day);if(!r.length)return `<p class="empty">${pill(c)} pas de COT à cette date.</p>`;const l=r[r.length-1],p=r[r.length-2];
   const f=(v,o)=>`${Math.round(v/1000)} k${o!=null?` <span class="sm">(${v-o>=0?'+':''}${Math.round((v-o)/1000)} k)</span>`:''}`;
-  return `<div style="margin:6px 0 2px">${pill(c)} <span class="sm">rapport du ${esc(l[0])}</span></div><div class="row"><span>Institutionnels (net)</span><span>${f(l[2],p&&p[2])}</span></div><div class="row"><span>Fonds spéculatifs (net)</span><span>${f(l[3],p&&p[3])}</span></div><div class="row"><span>Petits porteurs (net)</span><span>${f(l[4],p&&p[4])}</span></div>`}).join('');
+  return `<div style="margin:6px 0 2px">${pill(c)} <span class="sm">rapport du ${esc(l[0])}</span></div><div class="row"><span>Institutionnels (net)</span><span>${f(l[2],p&&p[2])}</span></div><div class="row"><span>Fonds spéculatifs (net)</span><span>${f(l[3],p&&p[3])}</span></div><div class="row"><span>Retail (net)</span><span>${f(l[4],p&&p[4])}</span></div>`}).join('');
  // position
  if(pos){const pl=(b[4]-pos.e)/PIP*pos.side;$('pos').innerHTML=`Position ouverte : <b>${pos.side>0?'achat':'vente'}</b> à ${pos.e.toFixed(5)}, stop ${pos.sl.toFixed(5)}, objectif ${pos.tp.toFixed(5)} · <b class="${pl>=0?'u':'d'}">${pl>=0?'+':''}${pl.toFixed(1)} pips</b> <button id="close" style="min-height:36px;margin-left:6px">Clôturer</button>`;$('close').onclick=()=>closePos(b[4],'manuel')}
  else $('pos').innerHTML='<span class="sm">Aucune position ouverte.</span>';
- $('buy').disabled=$('sell').disabled=!!pos||cur>=BARS.length-1;
+ $('buy').disabled=$('sell').disabled=!pair||!!pos||cur>=BARS.length-1;
  ['s1','s10','s50','auto'].forEach(id=>$(id).disabled=cur>=BARS.length-1);
 }
 function closePos(px,why){const pips=(px-pos.e)/PIP*pos.side;JR.unshift({pair,tf,side:pos.side,d:BARS[pos.i][0],x:BARS[cur][0],e:pos.e,o:px,pips:+pips.toFixed(1),r:+(pips/pos.risk).toFixed(2),why:pos.why,out:why});pos=null;saveJ();journal();panels()}
@@ -197,17 +211,25 @@ async function start(){
  try{localStorage.setItem('fx-bt-set',JSON.stringify({pair,tf,start:sd}))}catch(e){}
  if(pos)closePos(BARS[cur][4],'nouvelle session');
  $('status').textContent='Chargement des prix…';
- try{BARS=await j(`px-${pair}-${tf}.json`)}catch(e){$('status').textContent='Historique de prix pas encore disponible pour cette paire. Le robot le construit, réessaie dans quelques minutes.';return}
+ $('chart').hidden=!pair;if(pair&&!LS().includes(pair.slice(0,3))||pair&&!LS().includes(pair.slice(3))){sel=new Set([pair.slice(0,3),pair.slice(3)]);saveSel()}
+ try{BARS=await j(`px-${pair||'EURUSD'}-${tf}.json`)}catch(e){$('status').textContent='Historique de prix pas encore disponible pour cette paire. Le robot le construit, réessaie dans quelques minutes.';return}
  const t0=new Date(sd+'T00:00:00Z').getTime()/1000;let i=BARS.findIndex(b=>b[0]>=t0);
  if(i<0){$('status').textContent=`Pas de données à cette date. Historique disponible du ${ymd(BARS[0][0])} au ${ymd(BARS[BARS.length-1][0])}.`;return}
- if(i<60){i=Math.min(60,BARS.length-1);$('status').textContent=`Début décalé au ${ymd(BARS[i][0])} pour avoir assez d'historique.`}else $('status').textContent='Session en cours. Avance avec les boutons ou les flèches → du clavier.';
- cur=i;mkChart();draw(true)}
+ if(i<60){i=Math.min(60,BARS.length-1);$('status').textContent=`Début décalé au ${ymd(BARS[i][0])} pour avoir assez d'historique.`}else $('status').textContent=pair?'Session en cours. Avance avec les boutons ou les flèches → du clavier.':'Session sans paire : avance dans le temps et lis les données des devises choisies. Choisis une paire pour voir le graphique et trader.';
+ cur=i;if(pair)mkChart();draw(true)}
 $('go').onclick=start;
 $('rand').onclick=()=>{const a=new Date('2012-01-01').getTime(),b=Date.now()-120*864e5;$('start').value=new Date(a+Math.random()*(b-a)).toISOString().slice(0,10)};
 $('s1').onclick=()=>step(1);$('s10').onclick=()=>step(10);$('s50').onclick=()=>step(50);
 $('auto').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('auto').textContent='Lecture auto'}else{timer=setInterval(()=>step(1),400);$('auto').textContent='Pause'}};
 $('buy').onclick=()=>open(1);$('sell').onclick=()=>open(-1);
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'&&BARS.length){e.preventDefault();step(1)}});
+const chips=$('chips');
+function saveSel(){try{localStorage.setItem('fx-bt-cur',JSON.stringify([...sel]))}catch(e){}paintChips()}
+function paintChips(){CUR.forEach(c=>$('c-'+c).setAttribute('aria-pressed',sel.has(c)))}
+chips.innerHTML=CUR.map(c=>`<button class="chip" id="c-${c}" data-c="${c}" style="--c:var(--${c})">${c}</button>`).join('')+'<span class="sep"></span><span class="hint">Filtre les banques centrales, données éco et COT</span><button class="tg" data-a="1">Toutes</button><button class="tg" data-a="0">Aucune</button>';
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.c){sel.has(b.dataset.c)?sel.delete(b.dataset.c):sel.add(b.dataset.c)}else sel=b.dataset.a==='1'?new Set(CUR):new Set();saveSel();if(BARS.length)panels()});
+paintChips();
+{const bar=document.querySelector('.bar'),hdr=document.querySelector('header');const st=()=>bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=hdr.offsetHeight+1);addEventListener('scroll',st,{passive:true});st()}
 journal();
 }
 </script>
