@@ -191,9 +191,6 @@ function chg(v){return v==null?'<span class="na">–</span>':`<span class="${v>0
 function renderExtra(now,pr,s){
  if(PAGE==='home'){
   $('sess').innerHTML=sessHtml(now);
-  const gs=GRP.filter(g=>sel.has(g)),q=AQ.filter(x=>gs.includes(x.g));
-  const mk=$('mk');mk.hidden=!gs.length;
-  if(gs.length)mk.innerHTML=`<h3>${gs.map(g=>GL[g]).join(' et ')} <small>variation du jour · 5 jours</small></h3>`+(q.length?`<div class="qt">${q.map(x=>`<a class="qc g-${x.g}" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener"><span>${esc(x.n)}</span><b>${x.px!=null?(+x.px).toLocaleString('fr-FR',{maximumFractionDigits:x.px<10?3:x.px<1000?2:0}):'–'}${x.g==='CRY'?' $':''}</b><small>${chg(x.ch1)} · ${chg(x.ch5)}</small></a>`).join('')}</div>`:'<p class="empty">Les cours arrivent au prochain passage du robot (moins de 15 minutes).</p>')+'<p class="legend" style="display:block;margin:10px 0 0">Les news de ces marchés apparaissent dans la colonne News, avec leur étiquette.</p>';
   const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
   if(!maj.length)$('alerts').innerHTML='<p class="calm">Aucune actu majeure ces 12 dernières heures.</p>';
  }
