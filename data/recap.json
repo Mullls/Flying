@@ -1,27 +1,265 @@
-{"at": "2026-12-11T10:40:00Z", "slot": "manuel", "blocks": [
-{"title": "À retenir", "points": [
-{"t": "Le dollar reste près de son plus haut depuis 21 mois après la hausse de taux de la Fed (+0,25 pt à 4–4,25 %) et l'annonce de deux autres hausses en 2027 : la pression baissière reste forte sur EUR/USD (vers 1,07) et AUD/USD (sous 0,65).", "c": ["USD", "EUR", "AUD"]},
-{"t": "Le PIB britannique d'octobre est ressorti à 0 % sur un mois (0,1 % attendu), services en recul : mauvaise nouvelle pour la livre, même si le marché attend toujours une hausse de taux de la BoE le 17 décembre.", "c": ["GBP"]},
-{"t": "Pétrole très agité : chute de 5 % hier sur l'espoir d'une désescalade avec l'Iran (vote du Congrès américain, Eisenkot remplace Netanyahou), mais l'Iran annonce ce matin deux pétroliers touchés par des mines à Ormuz. Le CAD, lié au pétrole, peut réagir vivement dans les deux sens.", "c": ["CAD", "USD"]}
-]},
-{"title": "Géopolitique et monde", "points": [
-{"t": "Israël : Gadi Eisenkot devient Premier ministre et Trump l'a félicité. Le marché y voit une chance de désescalade dans la guerre avec l'Iran, ce qui a fait baisser le pétrole et pourrait soutenir les devises sensibles au risque (AUD, NZD) si cela se confirme.", "c": ["AUD", "NZD", "CAD"]},
-{"t": "Ormuz : la marine des Gardiens de la révolution dit que deux pétroliers ont heurté des mines (TV d'État iranienne, pas encore confirmé ailleurs). Si c'est confirmé, rebond probable du pétrole, soutien pour le CAD et recherche de valeurs refuges (USD, CHF).", "c": ["CAD", "CHF", "USD"]},
-{"t": "La Chambre des représentants américaine a voté une résolution pour mettre fin à la guerre contre l'Iran : signal politique qui pèse sur le prix du pétrole.", "c": ["USD", "CAD"]},
-{"t": "Trump et Xi doivent se parler en Floride, en marge du G20 de Miami (14–15 déc.), juste avant l'échéance de la trêve commerciale. Un échec relancerait le risque de droits de douane, défavorable à l'AUD et au NZD, très liés à la Chine.", "c": ["AUD", "NZD", "USD"]},
-{"t": "Les marchés d'actions chutent dans le monde (peur sur le financement de l'IA et taux plus hauts) ; Trump accuse la Fed de taux « insensés ». Ce climat d'aversion au risque profite au dollar et pèse sur AUD et NZD.", "c": ["USD", "AUD", "NZD"]}
-]},
-{"title": "Banques centrales et macro", "points": [
-{"t": "BNS (10 déc.) : taux inchangé, ton un peu plus ferme, mais le franc a reculé face à un dollar porté par l'écart de taux avec la Fed. Il se reprend légèrement ce matin.", "c": ["CHF"]},
-{"t": "Banque du Canada : hausse à 2,75 % le 9 déc., mais elle laisse entendre une pause. Le CAD reste faible face au USD (USD/CAD en hausse).", "c": ["CAD"]},
-{"t": "BCE (17 déc.) : une dernière hausse de taux est largement attendue. L'inflation française est ressortie un peu sous les prévisions (IPCH 3,1 %), ce qui ne change pas ce scénario mais limite le soutien à l'euro.", "c": ["EUR"]},
-{"t": "BoE : anticipations d'inflation des Britanniques à 3,5 % (contre 3,2 %) et Standard Chartered prévoit une hausse la semaine prochaine. Ce soutien pour la livre est en partie annulé par le PIB faible.", "c": ["GBP"]},
-{"t": "Australie et Nouvelle-Zélande divergent : la RBNZ a monté ses taux (le NZD rebondit au-dessus de 0,5350 après un plus bas de presque 18 ans) tandis que le marché attend des baisses de la RBA. L'AUD baisse face au NZD.", "c": ["AUD", "NZD"]}
-]},
-{"title": "À surveiller dans les 6 prochaines heures", "points": [
-{"t": "14h30 : permis de construire canadiens (faible importance). Le CAD suivra surtout le pétrole et l'actualité d'Ormuz.", "c": ["CAD"]},
-{"t": "15h40 : discours de Barkin et Goolsbee (Fed). Après la hausse de taux, un ton qui confirme d'autres hausses soutiendrait encore le dollar.", "c": ["USD"]},
-{"t": "16h30 : indicateur avancé australien du Conference Board (faible importance).", "c": ["AUD"]},
-{"t": "Plus tard, 20h00 et 20h15 : Waller (importance moyenne) puis Cook (Fed). Vendredi soir, avant le week-end : attention aux mouvements brusques si de nouvelles infos tombent sur l'Iran ou sur la rencontre Trump-Xi.", "c": ["USD"]}
-]}
-]}
+{
+ "at": "2026-12-11T10:52:45Z",
+ "slot": "manuel",
+ "blocks": [
+  {
+   "title": "À retenir",
+   "points": [
+    {
+     "t": "Le dollar file vers sa plus longue série de hausses hebdomadaires depuis l'élection de Trump en 2024, porté par la hausse de taux de la Fed. Il marque une pause ce matin (le franc et le NZD se reprennent), mais la tendance de fond reste favorable au USD.",
+     "c": [
+      "USD",
+      "EUR",
+      "CHF"
+     ],
+     "s": [
+      {
+       "n": "Bloomberg.com",
+       "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejdpMHJnOE5pNW5jTVhZdWIxeHVGbjMxNEdhLVhKXzI0ZDZleVV6LTBzLXpzYlBjY21FZ1lQdHEzV3o3X2xMaENqbGU5WGpSNkwtQnZIY2tQY3FKZnJsS0ZvbndINzRmRkNQTzlZZ0VwSUFTb3ZMSnVTQUpmV1VHdGlmQXMxeTNwUFNBMHBvbEpibjlPaGR0V2dPUEdsWkF5WnkxVHM1VGRQWjlObkJnQUhBTWY?oc=5"
+      },
+      {
+       "n": "TradingPedia",
+       "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSDhpWV9iRjlkS1BJX3RpUEZDUE84Z05mMVhRZFo4blA4OEpGTi15LXFPSWZHcXBXb01FNlpNRkE1ak9qWXplRjI4N2VqZ3RWbktwaWlZQzFtUjRybmlvWUd0VTVyeGg4d25KUW9XcU5sM01zVE1YZkZzVFg5V1NTUWVwXzVEYjU2bTJ0N1dkbVNGVUdPcTFVUlpkVVFCcVU?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "Fuite vers la sécurité : chute des actions sur les craintes autour du financement de l'IA, et les taux des obligations américaines et européennes tombent à leurs plus bas depuis plusieurs semaines. Ce climat favorise le CHF et pèse sur l'AUD et le NZD, plus sensibles au risque.",
+     "c": [
+      "CHF",
+      "AUD",
+      "NZD",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097"
+      },
+      {
+       "n": "WSJ",
+       "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFdFMEtCcXJTVGxWNFhTdVlRSGJpMzRRZGYwVVYzNVdUaFN5dzVQYVY3cWliZW53VTQ1VVFiYW5mQUJOSjFkMXE1NW9fVVJVUkNBQWRfc25SNmlaYkNpOUtXcTBHTndkTHBlREk0VVdFLTQxcWR3eTVoLXNkUHFfY2JJNXQ1R1FwN3Bubw?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "France : le gouvernement a survécu à la première de deux motions de censure ; le second vote reste à venir. Une chute du gouvernement ferait monter les taux français et pèserait sur l'euro, déjà proche de son plus bas de l'année face au dollar.",
+     "c": [
+      "EUR"
+     ],
+     "s": [
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890194/French-government-survives-first-of-two-no-confidence-motions.aspx?xy=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Géopolitique et monde",
+   "points": [
+    {
+     "t": "Ormuz : l'Iran dit que deux pétroliers ont heurté des mines (TV d'État, non confirmé par une autre source pour l'instant). Le pétrole reste très nerveux : une confirmation soutiendrait le CAD et pourrait raviver la demande de valeurs refuges (CHF, USD).",
+     "c": [
+      "CAD",
+      "CHF",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890145/Irans-Revolutionary-Guards-Navy-Two-oil-tankers-hit-naval-mines-in-Strait-of-Hormuz-causing-explosions-and-fires---State-TV.aspx?xy=rss"
+      }
+     ]
+    },
+    {
+     "t": "Nouvelles frappes russes massives sur les infrastructures ukrainiennes (6 morts). Selon l'AIE, les attaques de drones ukrainiennes ont fait chuter la production russe de pétrole de 760 000 barils par jour en novembre. Le risque sur l'énergie européenne reste un poids pour l'euro.",
+     "c": [
+      "EUR"
+     ],
+     "s": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
+      },
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890084/IEA-cuts-global-oil-supply-forecast-in-2027-by-13-million-bpd-to-1069-million-bpd-citing-rising-pace-of-attacks-on-Middle-East-and-Russian-energy-infrastructure.aspx?xy=rss"
+      }
+     ]
+    },
+    {
+     "t": "G20 de Miami (14–15 déc.) : le prince héritier saoudien annule sa venue. Les regards restent sur la rencontre Trump–Xi en Floride, juste avant la fin de la trêve commerciale : un échec relancerait le risque de droits de douane, défavorable à l'AUD et au NZD (liés à la Chine).",
+     "c": [
+      "AUD",
+      "NZD",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "Al-Monitor via Google News",
+       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLXpoZU5DRExDZUZEVTl2NnJxNEZQMWxjM01ZQUU0Q3NVOGVkRmhyN3JvZjZKSk9kM09sa3huYUphSUlQUS1IMmpvTnNqZzlLbmVpbUtfajNpZnJxMUNXalZPUlZoWGxfSy0wUVNfT0JHX3FGQzc4RkY4QkpKeGMtS2VucVVLQjRhakdHUEZjM2c3dXNHZHd6c2FXRU8tNHdEV25UQTZtZ21yMWI2ai04THpn?oc=5"
+      },
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/"
+      }
+     ]
+    },
+    {
+     "t": "Israël : nouveau gouvernement Eisenkot, Netanyahou promet de se battre. Après le vote de la Chambre américaine pour limiter la guerre contre l'Iran, le marché espère une désescalade, ce qui a fait baisser le pétrole hier (négatif pour le CAD).",
+     "c": [
+      "CAD"
+     ],
+     "s": [
+      {
+       "n": "BBC World",
+       "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "Reuters",
+       "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Banques centrales et macro",
+   "points": [
+    {
+     "t": "Fed : Trump qualifie la politique de taux d'« insensée » après la chute des marchés. UBS prévoit désormais deux hausses de 0,25 pt (janvier et mars 2027) au lieu d'une : les attentes de taux restent favorables au dollar, mais la pression politique peut créer de la volatilité.",
+     "c": [
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5"
+      },
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890043/UBS-Global-Wealth-Management-expects-the-US-Fed-to-deliver-two-25-bps-rate-hikes-each-in-January-and-March-2027-vs-the-prior-forecast-of-a-single-rate-hike-in-March.aspx?xy=rss"
+      }
+     ]
+    },
+    {
+     "t": "Banque du Japon : selon des sources, elle voit les conditions réunies pour d'autres hausses après celle de décembre. Un yen plus fort peut accentuer l'aversion au risque et peser sur l'AUD et le NZD par le jeu des paires croisées.",
+     "c": [
+      "AUD",
+      "NZD"
+     ],
+     "s": [
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890183/BoJ-is-said-to-see-conditions-for-more-hikes-after-December-move---Sources.aspx?xy=rss"
+      }
+     ]
+    },
+    {
+     "t": "AIE : 50 millions de barils de stocks d'urgence supplémentaires seront libérés d'ici fin février et l'offre mondiale reste excédentaire en 2027. Cela limite la hausse du pétrole, donc le soutien au CAD.",
+     "c": [
+      "CAD"
+     ],
+     "s": [
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890079/IEA-Member-countries-plan-to-release-a-further-50-million-barrels-of-emergency-oil-stocks-through-end-February-2027-broadly-split-between-US-SPR-crude-and-products-in-Europe.aspx?xy=rss"
+      },
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890084/IEA-cuts-global-oil-supply-forecast-in-2027-by-13-million-bpd-to-1069-million-bpd-citing-rising-pace-of-attacks-on-Middle-East-and-Russian-energy-infrastructure.aspx?xy=rss"
+      }
+     ]
+    },
+    {
+     "t": "Royaume-Uni : PIB d'octobre décevant, mais anticipations d'inflation en hausse à 3,5 %. La livre reste tiraillée avant la décision de la BoE du 17 décembre.",
+     "c": [
+      "GBP"
+     ],
+     "s": [
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890113/Europe-Sentiment-UK-GDP-Disappoints-AI-Worries-Continue---FJElite.aspx?xy=rss"
+      },
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890118/BoE-Savanta-survey-in-November-showed-year-ahead-inflation-expectations-of-35-up-from-32-in-August.aspx?xy=rss"
+      }
+     ]
+    },
+    {
+     "t": "BCE (17 déc.) : une dernière hausse reste le scénario central ; l'inflation française un peu sous les attentes (IPCH 3,1 %) n'y change rien mais limite le soutien à l'euro.",
+     "c": [
+      "EUR"
+     ],
+     "s": [
+      {
+       "n": "MUFG Research",
+       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TU1pCeEd6YnJKeEFLTzk4bV9NQUU1bFJwZ2JRU1RMMGFOTW9FV1J1ektCMlRmLTRnMHVXZXctaGQ5cjEwd0VpRTkzanhXQlJZQkt3TzJWTS1RNE53R1FXUVd3NDJVcXBKN0Y5djZkbzRheXBBc1E?oc=5"
+      },
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9889990/French-HICP-YoY-Final-Actual-31-Forecast-32-Previous-32.aspx?xy=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "À surveiller dans les 6 prochaines heures",
+   "points": [
+    {
+     "t": "Second vote de censure en France, attendu dans la foulée du premier (heure exacte non confirmée). Un rejet rassurerait l'euro ; une adoption ferait chuter le gouvernement et pèserait sur l'EUR.",
+     "c": [
+      "EUR"
+     ],
+     "s": [
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9890194/French-government-survives-first-of-two-no-confidence-motions.aspx?xy=rss"
+      }
+     ]
+    },
+    {
+     "t": "14h30 : permis de construire canadiens (faible importance). Le CAD suivra surtout le pétrole et l'actualité d'Ormuz.",
+     "c": [
+      "CAD"
+     ],
+     "s": [
+      {
+       "n": "ForexFactory",
+       "u": "https://www.forexfactory.com/calendar?day=dec11.2026"
+      }
+     ]
+    },
+    {
+     "t": "15h40 : discours de Barkin et Goolsbee (Fed). Un ton qui confirme d'autres hausses soutiendrait le dollar ; un ton prudent après la chute des marchés le freinerait.",
+     "c": [
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "ForexFactory",
+       "u": "https://www.forexfactory.com/calendar?day=dec11.2026"
+      }
+     ]
+    },
+    {
+     "t": "16h30 : indicateur avancé australien du Conference Board (faible importance). Puis 20h00 et 20h15 : Waller et Cook (Fed). Vendredi soir avant le week-end, attention aux mouvements brusques sur l'Iran ou le G20.",
+     "c": [
+      "AUD",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "ForexFactory",
+       "u": "https://www.forexfactory.com/calendar?day=dec11.2026"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
