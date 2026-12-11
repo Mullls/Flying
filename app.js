@@ -123,9 +123,10 @@ function cells(e){
  const rng=has&&st.lo?`${esc(st.lo)} à ${esc(st.hi)}`:'–';
  const sp=has?`<span title="Sur ${st.n} publications : ${st.up} % au-dessus, ${st.dn} % en dessous">${st.sp} % <small>↑${st.up} ↓${st.dn}</small></span>`:`<span title="Historique en construction (${st.n||0}/4 publications)">à venir</span>`;
  return `<span class="n" data-l="Précédent">${esc(e.p||'–')}</span><span class="n" data-l="Prévision">${esc(e.f||'–')}</span><span class="n f act" data-l="Actuel">${e.a?(()=>{const a=parseFloat(e.a),f=parseFloat(e.f);const ar=isNaN(a)||isNaN(f)||a===f?'':a>f?' ↑':' ↓';return esc(e.a)+ar})():(e.d<new Date()?'<span class="na" title="Chiffre pas encore récupéré">…</span>':'')}</span><span class="n${has?'':' na'}" data-l="Fourchette">${rng}</span><span class="n${has?'':' na'}" data-l="Surprise">${sp}</span>`}
+const updB=m=>{const t=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});return m?` <b class="updb m" title="Rechargé à la main (bouton Actualiser) à ${t}">M</b>`:` <b class="updb" title="Rechargé automatiquement à ${t}">A</b>`};
 const ORD=['EUR','GBP','AUD','NZD','USD','CAD','CHF'];
-async function load(){
- const st=$('status');
+async function load(ev){
+ const st=$('status'),man=ev instanceof Event;
  try{const r=await fetch('data/data.json?'+Date.now(),{cache:'no-store'});const j=await r.json();
   EV=(j.events||[]).map(e=>({...e,d:new Date(e.d)})).filter(e=>!isNaN(e.d));
   NW=(j.news||[]).map(n=>({...n,d:n.d?new Date(n.d):null,c:[...new Set([...(n.c||[]),...CUR.filter(c=>KW[c].test(n.t))])].filter(c=>CUR.includes(c))}));
@@ -138,7 +139,7 @@ async function load(){
   ARC=(ar||[]).map(e=>({...e,d:new Date(e.d),q:(e.f||e.p)?1:0})).filter(e=>!isNaN(e.d));
   AG=((ag&&ag.items)||[]).map(e=>({...e,all:e.d.length===10,d:new Date(e.d.length===10?e.d+'T12:00:00':e.d),end:e.end?new Date(e.end+'T12:00:00'):null}));
   RC=rc;UPD=j.updated?new Date(j.updated):null;SRC=j.sources||[];
-  st.textContent=UPD?'Données du '+fS.format(UPD):'Pas encore de données';
+  st.innerHTML=UPD?'Données du '+esc(fS.format(UPD))+updB(man):'Pas encore de données';
   $('src').innerHTML=SRC.map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
  }catch(e){st.textContent='Impossible de charger les données'}
  render();

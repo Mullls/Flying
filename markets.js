@@ -28,7 +28,7 @@ Object.assign(TV,{'^VIX':'TVC:VIX','^TNX':'TVC:US10Y','^FVX':'TVC:US05Y','^TYX':
  'ASML.AS':'EURONEXT:ASML','SAP.DE':'XETR:SAP','MC.PA':'EURONEXT:MC','NOVO-B.CO':'OMXCOP:NOVO_B','NESN.SW':'SIX:NESN','TTE.PA':'EURONEXT:TTE','SIE.DE':'XETR:SIE','AIR.PA':'EURONEXT:AIR'});
 ['XLK','XLC','XLY','XLF','XLI','XLV','XLP','XLE','XLB','XLU','XLRE'].forEach(x=>TV[x]='AMEX:'+x);
 const tvs=s=>tvu(TV[s]||s);
-let iper=localStorage.getItem('fx-iper')||'d1';const PERL={d1:'1 jour',w1:'1 semaine',m1:'1 mois',y1:'1 an',y5:'5 ans',y10:'10 ans'};
+let MAN=false,MT='';let iper=localStorage.getItem('fx-iper')||'d1';const PERL={d1:'1 jour',w1:'1 semaine',m1:'1 mois',y1:'1 an',y5:'5 ans',y10:'10 ans'};
 function idxCard(x){const v=(x.p&&x.p[iper])||(iper==='y1'||iper==='m1'?(iper==='m1'?(x.cl||[]).slice(-22):x.cl):null);const ch=v&&v.length>1?+((v.at(-1)/v[0]-1)*100).toFixed(2):(iper==='d1'?x.ch1:iper==='w1'?x.ch5:iper==='m1'?x.ch21:iper==='y1'?x.ch252:null);
  return `<a class="ic" title="Ouvrir le graphique TradingView" href="${tvu(TV[x.s]||x.n)}" target="_blank" rel="noopener"><div class="ih"><b>${esc(x.n)} <small class="tvl">TradingView ↗</small></b><span>${nf(x.px,x.px>1000?0:2)}</span></div><div class="ir">${pc(ch)}<small>${esc(PERL[iper])}</small></div>${v&&v.length>1?spark(v,220,56,{c:ch>=0?'#16a34a':'#e0304a'}):'<p class="empty">Historique pas encore disponible pour cette durée.</p>'}<div class="ig"><span>jour ${pc(x.ch1)}</span><span>5 j ${pc(x.ch5)}</span><span>1 mois ${pc(x.ch21)}</span><span>depuis janv. ${pc(x.ytd)}</span></div></a>`}
 $('fper').addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b)return;iper=b.dataset.p;localStorage.setItem('fx-iper',iper);render()});
@@ -117,7 +117,7 @@ function render(){const now=new Date();
   const fd=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'short'});
   $('rdv').innerHTML=L.length?L.map(e=>`<li><span class="tm">${esc(e.all?fd.format(e.d):fT.format(e.d))}</span><span><a href="${safe(e.u)}" target="_blank" rel="noopener">${e.c.length>=4?'<span class="pill p-ALL">tous</span>':e.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' ')} ${esc(e.t)} ↗</a></span></li>`).join(''):`<li class="empty">Rien de majeur ${rv==='w'?'d\'ici la fin de la semaine':'dans les 30 prochains jours'}.</li>`;
   $('rdvleg').textContent=rv==='w'?'Annonces à fort impact jusqu\'à dimanche, plus les grands rendez-vous (banques centrales, sommets, élections).':'30 prochains jours : le détail des chiffres n\'est connu que pour la semaine en cours (ForexFactory) ; au-delà, les réunions des banques centrales et les grands rendez-vous.';}
- $('status').textContent=M&&M.updated?'Données du '+fS.format(new Date(M.updated)):'Chargement…';
+ $('status').innerHTML=M&&M.updated?'Données du '+esc(fS.format(new Date(M.updated)))+(()=>{const t=MT;return MAN?` <b class="updb m" title="Rechargé à la main (bouton Actualiser) à ${t}">M</b>`:` <b class="updb" title="Rechargé automatiquement à ${t}">A</b>`})():'Chargement…';
  $('src').innerHTML=((M&&M.sources)||[]).map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
 }
 const RSL={'pre-eu':'Avant l\'ouverture Europe','pre-us':'Avant l\'ouverture US','close-eu':'Clôture Europe','close-us':'Clôture US'};let RA=null,rsi=null;
@@ -129,7 +129,7 @@ function renderRA(){const L=((RA&&RA.items)||[]).slice().sort((a,b)=>b.at.locale
  $('rsa').innerHTML=(R.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).map(p=>{const u0=(p.s||[]).map(x=>x.u).find(u=>/^https?:\/\//.test(u||''));const v=VB[p.v];return `<li${u0?` class="rlk" data-u="${esc(u0)}"`:''}>${v?`<span class="rkv" title="${v[1]}">${v[0]}</span> `:''}${esc(p.t)}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`}).join('')}</ul>`).join('')}
 $('frs').addEventListener('click',e=>{const b=e.target.closest('button[data-at]');if(!b)return;rsi=b.dataset.at;renderRA()});
 $('rsa').addEventListener('click',e=>{const li=e.target.closest('li[data-u]');if(li&&!e.target.closest('a'))window.open(li.dataset.u,'_blank','noopener')});
-async function load(){let ag;[M,D,ag,RA]=await Promise.all([opt('markets.json'),opt('data.json'),PAGE==='actions'?opt('agenda.json'):null,PAGE==='actions'?opt('recap-actions.json'):null]);AGD=ag&&ag.items;render();if(PAGE==='actions')renderRA()}
+async function load(ev){MAN=ev instanceof Event;MT=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});let ag;[M,D,ag,RA]=await Promise.all([opt('markets.json'),opt('data.json'),PAGE==='actions'?opt('agenda.json'):null,PAGE==='actions'?opt('recap-actions.json'):null]);AGD=ag&&ag.items;render();if(PAGE==='actions')renderRA()}
 $('fsec').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sk=b.dataset.k;render()});
 $('reload').addEventListener('click',load);
 $('fbr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;brange=+b.dataset.r;setRange()});
