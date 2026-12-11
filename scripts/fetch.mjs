@@ -182,6 +182,81 @@ async function main() {
   }
   for (const e of events) if (e.i === 'High' || e.i === 'Medium') { const r = reaction(e.c, e.d); if (r) e.rx = r; }
 
+  // --- COT (CFTC, rapport « Traders in Financial Futures », gratuit, hebdomadaire) ---
+  const COT_CODES = { EUR: '099741', GBP: '096742', CHF: '092741', AUD: '232741', CAD: '090741', NZD: '112741', USD: '098662' };
+  const cot = {};
+  {
+    const codes = Object.values(COT_CODES).map(c => `'${c}'`).join(',');
+    const url = 'https://publicreporting.cftc.gov/resource/gpe5-46if.json?$limit=400&$order=report_date_as_yyyy_mm_dd%20DESC&$where=' + encodeURIComponent(`cftc_contract_market_code in(${codes})`);
+    const t = await get(url, 'COT (CFTC)');
+    try {
+      const rows = JSON.parse(t);
+      const n = v => +v || 0;
+      for (const [c, code] of Object.entries(COT_CODES)) {
+        cot[c] = rows.filter(r => r.cftc_contract_market_code === code).slice(0, 26).map(r => ({
+          d: r.report_date_as_yyyy_mm_dd.slice(0, 10), oi: n(r.open_interest_all),
+          am: [n(r.asset_mgr_positions_long), n(r.asset_mgr_positions_short)],       // gérants d'actifs (institutionnels)
+          lm: [n(r.lev_money_positions_long), n(r.lev_money_positions_short)],       // fonds spéculatifs
+          dl: [n(r.dealer_positions_long_all), n(r.dealer_positions_short_all)],     // banques / dealers
+          nr: [n(r.nonrept_positions_long_all), n(r.nonrept_positions_short_all)],   // petits porteurs
+        }));
+      }
+    } catch (e) { console.warn('COT illisible', e.message); }
+  }
+
+  // --- Sentiment des particuliers (Myfxbook Community Outlook, page publique) ---
+  const sentiment = {};
+  {
+    const t = await get('https://www.myfxbook.com/community/outlook', 'Sentiment (Myfxbook)');
+    if (t) {
+      for (const m of t.matchAll(/<a[^>]*symbol[^>]*>\s*([A-Z]{6})\s*<\/a>[\s\S]{0,1500}?(\d{1,3})\s*%[\s\S]{0,400}?(\d{1,3})\s*%/g)) {
+        const sym = m[1];
+        if (!CUR.includes(sym.slice(0, 3)) || !CUR.includes(sym.slice(3))) continue;
+        if (!sentiment[sym]) sentiment[sym] = { short: +m[2], long: +m[3] };
+      }
+      if (!Object.keys(sentiment).length) { sources.at(-1).ok = false; sources.at(-1).err = 'page illisible'; }
+    }
+  }
+
+  // --- DMI / ADX (14) sur les paires, en journalier et en 4 heures ---
+  const ORD = ['EUR', 'GBP', 'AUD', 'NZD', 'USD', 'CAD', 'CHF'];
+  const pairs = []; for (let i = 0; i < ORD.length; i++) for (let j = i + 1; j < ORD.length; j++) pairs.push(ORD[i] + ORD[j]);
+  function dmi(H, L, C, n = 14) {
+    if (C.length < n * 3) return null;
+    let tr = 0, pd = 0, md = 0, adx = null; const dxs = [];
+    let sTR = 0, sP = 0, sM = 0;
+    for (let i = 1; i < C.length; i++) {
+      const up = H[i] - H[i - 1], dn = L[i - 1] - L[i];
+      const p = up > dn && up > 0 ? up : 0, m = dn > up && dn > 0 ? dn : 0;
+      const t = Math.max(H[i] - L[i], Math.abs(H[i] - C[i - 1]), Math.abs(L[i] - C[i - 1]));
+      if (i <= n) { sTR += t; sP += p; sM += m; if (i < n) continue; }
+      else { sTR = sTR - sTR / n + t; sP = sP - sP / n + p; sM = sM - sM / n + m; }
+      const pdi = 100 * sP / sTR, mdi = 100 * sM / sTR, dx = 100 * Math.abs(pdi - mdi) / (pdi + mdi || 1);
+      dxs.push(dx); pd = pdi; md = mdi;
+      if (dxs.length === n) adx = dxs.reduce((a, b) => a + b) / n; else if (dxs.length > n) adx = (adx * (n - 1) + dx) / n;
+    }
+    return adx == null ? null : { adx: +adx.toFixed(1), pdi: +pd.toFixed(1), mdi: +md.toFixed(1) };
+  }
+  const tech = {};
+  for (const p of pairs) {
+    const out = {};
+    for (const [k, iv, rg, grp] of [['d1', '1d', '1y', 1], ['h4', '60m', '2mo', 4]]) {
+      const t = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${p}=X?interval=${iv}&range=${rg}`, 'DMI ' + p + ' ' + k);
+      try {
+        const r = JSON.parse(t).chart.result[0], q = r.indicators.quote[0];
+        let H = [], L = [], C = [];
+        r.timestamp.forEach((_, i) => { if (q.close[i] != null && q.high[i] != null) { H.push(q.high[i]); L.push(q.low[i]); C.push(q.close[i]); } });
+        if (grp > 1) { const h = [], l = [], c = []; for (let i = 0; i + grp <= C.length; i += grp) { h.push(Math.max(...H.slice(i, i + grp))); l.push(Math.min(...L.slice(i, i + grp))); c.push(C[i + grp - 1]); } H = h; L = l; C = c; }
+        out[k] = dmi(H, L, C); out.px = C.at(-1);
+      } catch { out[k] = null; }
+    }
+    tech[p] = out;
+  }
+  // On ne garde dans la liste des sources qu'une ligne de synthèse pour le DMI.
+  const dmiSrc = sources.filter(s => s.label.startsWith('DMI '));
+  for (const s of dmiSrc) sources.splice(sources.indexOf(s), 1);
+  sources.push({ label: 'DMI (Yahoo Finance)', ok: dmiSrc.some(s => s.ok), err: dmiSrc.every(s => s.ok) ? undefined : `${dmiSrc.filter(s => !s.ok).length} requêtes en échec` });
+
   const cb = {};
   for (const f of CB_FEEDS) {
     const x = await get(f.url, 'Banque centrale ' + f.c);
@@ -197,8 +272,9 @@ async function main() {
     for (const c of CUR) if (!cb[c].length && old.cb?.[c]) cb[c] = old.cb[c];
   }
 
-  const body = { events, news, cb };
-  if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb }) === JSON.stringify(body)) {
+  if (old) { if (!Object.values(cot).some(v => v.length) && old.cot) Object.assign(cot, old.cot); if (!Object.keys(sentiment).length && old.sentiment) Object.assign(sentiment, old.sentiment); }
+  const body = { events, news, cb, cot, sentiment, tech };
+  if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb, cot: old.cot, sentiment: old.sentiment, tech: old.tech }) === JSON.stringify(body)) {
     console.log('Aucun changement.');
     return;
   }
