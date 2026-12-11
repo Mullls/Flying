@@ -57,6 +57,26 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 .filt button{font:600 14px Manrope,sans-serif;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .wide{max-width:1240px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card h3{margin:0 0 8px;font-size:16px;display:flex;justify-content:space-between;gap:8px}
+.card h3 small{font-weight:500;color:var(--mute);font-size:12px}
+.grp{font-size:13px;margin:10px 0 3px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px}
+.grp b{font-weight:700}.grp span{color:var(--mute)}
+.split{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line)}
+.split i{display:block;height:100%}.split .L{background:light-dark(#0a7a3d,#4ade80)}.split .S{background:var(--hi)}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{font-size:12px;color:var(--mute);text-align:left;font-weight:700;padding:6px 8px;border-bottom:2px solid var(--ink)}
+.tbl td{padding:8px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tr-up{color:light-dark(#0a7a3d,#4ade80);font-weight:700}.tr-dn{color:var(--hi);font-weight:700}.tr-no{color:var(--mute)}
+.sc{margin:0 0 6px 94px;font-size:14px}
+.sc summary{cursor:pointer;color:var(--mute);font-weight:600;min-height:32px;padding:4px 0}
+.sc summary b{color:var(--ink)}
+.sc .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:6px 0 10px}
+.sc label{font-size:13px;font-weight:700;display:block;margin-bottom:4px}
+.sc textarea{width:100%;min-height:80px;font:16px/1.4 Manrope,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
+.sc .res{grid-column:1/-1;font-size:13px;color:var(--mute)}
+@media(max-width:720px){.sc{margin-left:0}.sc .row2{grid-template-columns:minmax(0,1fr)}}
 .ev.past{opacity:.55}
 .tm{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
 .cur{font-weight:800;font-size:13px}
@@ -104,11 +124,21 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-    <h2>Calendrier économique</h2>
+    <h2>Calendrier et Scenario Desk</h2>
     <div class="filt" id="fimp" aria-label="Importance"><button data-i="High">● Fort</button><button data-i="Medium">● Moyen</button><button data-i="Low">● Faible</button><button data-i="Holiday">Jours fériés</button></div>
     <div class="filt" id="ftyp" aria-label="Type"><button data-t="all">Tout</button><button data-t="1">Chiffres (quantitatif)</button><button data-t="0">Discours, décisions (qualitatif)</button></div>
-    <p class="legend">Clique sur une ligne pour ouvrir la source. Fourchette et surprise sont estimées sur l'historique de l'indicateur (écarts passés entre prévision et chiffre publié), pas sur le consensus des économistes.</p>
+    <p class="legend">Clique sur une ligne pour ouvrir la source. Sous chaque chiffre à fort impact, « Mon plan » te permet d'écrire ce que tu fais s'il sort fort ou faible (enregistré sur cet appareil). Fourchette et surprise sont estimées sur l'historique de l'indicateur (écarts passés entre prévision et chiffre publié), pas sur le consensus des économistes.</p>
     <div id="cal"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+    <h2>Positionnement (COT)</h2>
+    <p class="legend" id="cotinfo">Rapport CFTC des contrats à terme sur devises, publié chaque vendredi (positions du mardi). Barre verte = part acheteuse, rouge = part vendeuse. « Institutionnels » = gérants d'actifs. Les « petits porteurs » sont la meilleure approximation gratuite des particuliers.</p>
+    <div class="cards" id="cot"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+    <h2>Tendance (DMI)</h2>
+    <p class="legend">ADX au-dessus de 25 = tendance marquée. +DI au-dessus de −DI = pression acheteuse sur la paire, l'inverse = vendeuse. Calcul sur 14 périodes.</p>
+    <div class="scroll"><table class="tbl" id="dmi"></table></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid">
   <div>
@@ -125,7 +155,7 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 
 <section class="band" style="padding-top:0"><div class="wrap">
   <details class="hyp"><summary>D'où viennent les données</summary>
-  <p>Calendrier : flux gratuit de ForexFactory. News : flux RSS gratuits (Google News, Investing.com, FXStreet…). Banques centrales : flux officiels (BCE, Fed, BoE, BNS, RBA, BdC, RBNZ). Prix : bougies 5 minutes de Yahoo Finance. Un robot GitHub récupère tout toutes les 15 minutes environ, et la page se recharge toute seule toutes les 5 minutes.</p>
+  <p>Calendrier : flux gratuit de ForexFactory. News : flux RSS gratuits (Google News, Investing.com, FXStreet…). Banques centrales : flux officiels (BCE, Fed, BoE, BNS, RBA, BdC, RBNZ). Prix et DMI : Yahoo Finance. COT : CFTC (rapport Traders in Financial Futures). Un robot GitHub récupère tout toutes les 15 minutes environ, et la page se recharge toute seule toutes les 5 minutes.</p>
   <p>Une news est rattachée à une devise par mots-clés dans son titre (par exemple « Pound », « BoE » pour GBP), ce qui peut parfois se tromper.</p>
   <ul id="src" style="padding-left:18px"></ul>
   </details>
@@ -153,7 +183,7 @@ const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'lo
 const fS=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const fN=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short'});
 const dk=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
-let EV=[],NW=[],CB={},UPD=null,SRC=[];
+let EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={};const openSc=new Set();
 let sel=new Set(CUR),imp='all',imps=new Set(['High','Medium']),typ='all';
 try{const s=JSON.parse(localStorage.getItem('fx-sel'));if(Array.isArray(s))sel=new Set(s.filter(c=>CUR.includes(c)));const i2=JSON.parse(localStorage.getItem('fx-imps'));if(Array.isArray(i2))imps=new Set(i2);typ=localStorage.getItem('fx-typ')||'all'}catch(e){}
 const save=()=>{try{localStorage.setItem('fx-sel',JSON.stringify([...sel]));localStorage.setItem('fx-imps',JSON.stringify([...imps]));localStorage.setItem('fx-typ',typ)}catch(e){}};
@@ -167,6 +197,19 @@ let nf='all';const BIG=0.15;
 const fp=v=>(v>0?'+':'')+v.toFixed(2).replace('.',',')+' %';
 const rxh=r=>`<span class="rx ${r.v>0?'up':r.v<0?'dn':''}" title="${esc(r.pair)} sur ${r.m} min${r.partial?' (en cours)':''}">${esc(r.c)} ${fp(r.v)}</span>${Math.abs(r.v)>=BIG?' <span class="big">a compté</span>':''}`;
 document.getElementById('nf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;nf=b.dataset.n;render()});
+const pk=e=>'fx-plan:'+e.c+'|'+e.t+'|'+e.d.toISOString();
+const getPlan=e=>{try{return JSON.parse(localStorage.getItem(pk(e)))||{}}catch(x){return{}}};
+function scHtml(e,id){const p=getPlan(e),st=e.st||{},filled=p.up||p.dn;
+ const hi=st.hi||e.f||'la prévision',lo=st.lo||e.f||'la prévision';
+ let res='';if(e.a){const a=parseFloat(e.a),f=parseFloat(e.f);if(!isNaN(a)&&!isNaN(f))res=`<div class="res">Publié ${esc(e.a)} contre ${esc(e.f)} prévu : ${a>f?'<b>fort</b>':a<f?'<b>faible</b>':'conforme'}</div>`}
+ else if(e.rx&&e.d<new Date())res=`<div class="res">Réaction du marché : ${rxh(e.rx)}</div>`;
+ return `<details class="sc" data-id="${id}"${openSc.has(id)?' open':''}><summary><b>Mon plan</b>${filled?' · rempli':''}</summary><div class="row2"><div><label for="u-${id}">Si le chiffre sort fort (au-dessus de ${esc(hi)})</label><textarea id="u-${id}" data-k="up">${esc(p.up||'')}</textarea></div><div><label for="d-${id}">Si le chiffre sort faible (en dessous de ${esc(lo)})</label><textarea id="d-${id}" data-k="dn">${esc(p.dn||'')}</textarea></div>${res}</div></details>`}
+const nf0=v=>Math.round(v/1000).toLocaleString('fr-FR')+' k';
+function cotHtml(c){const r=COT[c];if(!r||!r.length)return '';const a=r[0],b=r[1];
+ const G=[['am','Institutionnels'],['lm','Fonds spéculatifs'],['nr','Petits porteurs']];
+ return `<div class="card"><h3><span>${c}${c==='USD'?' (indice dollar)':''}</span><small>au ${esc(a.d)}</small></h3>${G.map(([k,l])=>{const[L,S]=a[k],t=L+S||1,net=L-S,pn=b?b[k][0]-b[k][1]:null;const ch=pn==null?'':` (${net-pn>=0?'+':''}${nf0(net-pn)} sur 1 sem.)`;
+  return `<div class="grp"><b>${l}</b><span>${Math.round(100*L/t)} % achat · net ${nf0(net)}${ch}</span></div><div class="split"><i class="L" style="width:${100*L/t}%"></i><i class="S" style="width:${100*S/t}%"></i></div>`}).join('')}</div>`}
+const trd=x=>{if(!x)return '<span class="tr-no">–</span>';const up=x.pdi>x.mdi,str=x.adx>=25;return `<span class="${str?(up?'tr-up':'tr-dn'):'tr-no'}">${str?(up?'Haussière':'Baissière'):'Sans tendance'}</span> <small>ADX ${x.adx} · +DI ${x.pdi} / −DI ${x.mdi}</small>`};
 const keepImp=e=>imps.has(e.i)&&(typ==='all'||String(e.q??0)===typ);
 document.getElementById('fimp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;imps.has(b.dataset.i)?imps.delete(b.dataset.i):imps.add(b.dataset.i);save();render()});
 document.getElementById('ftyp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;typ=b.dataset.t;save();render()});
@@ -183,7 +226,7 @@ async function load(){
  try{const r=await fetch('data/data.json?'+Date.now(),{cache:'no-store'});const j=await r.json();
   EV=(j.events||[]).map(e=>({...e,d:new Date(e.d)})).filter(e=>!isNaN(e.d));
   NW=(j.news||[]).map(n=>({...n,d:n.d?new Date(n.d):null,c:[...new Set([...(n.c||[]),...CUR.filter(c=>KW[c].test(n.t))])].filter(c=>CUR.includes(c))}));
-  CB=j.cb||{};UPD=j.updated?new Date(j.updated):null;SRC=j.sources||[];
+  CB=j.cb||{};COT=j.cot||{};TECH=j.tech||{};UPD=j.updated?new Date(j.updated):null;SRC=j.sources||[];
   st.textContent=UPD?'Données du '+fS.format(UPD):'Pas encore de données';
   document.getElementById('src').innerHTML=SRC.map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
  }catch(e){st.textContent='Impossible de charger les données'}
@@ -205,18 +248,25 @@ function render(){
  document.getElementById('pairs').innerHTML=pr.length?`<span style="color:var(--mute)">Graphiques :</span>`+pr.map(p=>`<a href="https://www.tradingview.com/chart/?symbol=FX:${p}" target="_blank" rel="noopener">${p.slice(0,3)}/${p.slice(3)}</a>`).join(''):'';
  const tk=dk(now);let last='',h='';
  ev.forEach(e=>{const k=dk(e.d);if(k!==last){last=k;h+=`<div class="day${k===tk?' today':''}"><span>${esc(fD.format(e.d))}</span>${k===tk?'<span>Aujourd\'hui</span>':''}</div>`}
-  h+=`<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}" title="${LBL[e.i]||''}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}${e.rx?' <span class="ql">réaction '+rxh(e.rx)+'</span>':''}</span>${cells(e)}</a>`});
+  h+=`<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}" title="${LBL[e.i]||''}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}${e.rx?' <span class="ql">réaction '+rxh(e.rx)+'</span>':''}</span>${cells(e)}</a>`;
+  if(e.i==='High'&&e.q)h+=scHtml(e,(e.c+e.t+e.d.getTime()).replace(/[^A-Za-z0-9]/g,''));});
  if(h)h=`<div class="ev hd"><span>Heure</span><span></span><span>Événement</span><span class="n">Précédent</span><span class="n">Prévision</span><span class="n">Fourchette</span><span class="n">Surprise</span></div>`+h;
- document.getElementById('cal').innerHTML=h||'<p class="empty">Aucun événement pour cette sélection.</p>';
+ if(!document.getElementById('cal').contains(document.activeElement))document.getElementById('cal').innerHTML=h||'<p class="empty">Aucun événement pour cette sélection.</p>';
  document.getElementById('cb').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(c=>{const b=BANKS[c];
   const it=EV.filter(e=>e.c===c&&CBRE.test(e.t)&&!/treasury/i.test(e.t)&&e.d>now-864e5).sort((a,b)=>a.d-b.d).slice(0,5);
   const pr=(CB[c]||[]).slice(0,3);
   return `<div class="cb"><h3><span>${c} · ${esc(b.n)}</span><a href="${b.u}" target="_blank" rel="noopener">Site officiel ↗</a></h3><ul>${it.length?it.map(e=>`<li${e.d<now?' style="opacity:.6"':''}><span class="tm">${esc(fS.format(e.d))}</span><span>${esc(FR(e.t))}${e.f?' · prévu '+esc(e.f):''}${e.a?' · <b>publié '+esc(e.a)+'</b>':''}</span></li>`).join(''):'<li class="empty">Aucune décision ni discours prévu.</li>'}${pr.map(p=>`<li><span class="tm">${p.d?esc(fN.format(new Date(p.d))):''}</span><a href="${safeUrl(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a></li>`).join('')}</ul></div>`}).join(''):'<p class="empty">Aucune devise choisie.</p>';
+ document.getElementById('cot').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(cotHtml).join('')||'<p class="empty">Pas encore de données COT.</p>':'<p class="empty">Aucune devise choisie.</p>';
+ const tp=pr.filter(p=>TECH[p]);
+ document.getElementById('dmi').innerHTML=tp.length?`<thead><tr><th>Paire</th><th>Prix</th><th>Journalier</th><th>4 heures</th></tr></thead><tbody>${tp.map(p=>{const t=TECH[p];return `<tr><td><b>${p.slice(0,3)}/${p.slice(3)}</b></td><td>${t.px?(+t.px).toFixed(p.includes('JPY')?3:5):'–'}</td><td>${trd(t.d1)}</td><td>${trd(t.h4)}</td></tr>`}).join('')}</tbody>`:'<tbody><tr><td class="empty">Choisis au moins deux devises pour voir des paires.</td></tr></tbody>';
  document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===nf));
  const nw=NW.filter(n=>n.c.some(c=>sel.has(c))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&Math.abs(r.v)>=BIG))).slice(0,50);
  document.getElementById('news').innerHTML=nw.length?nw.map(n=>`<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta"><span class="tag">${n.c.map(esc).join(' · ')}</span>${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s)}</span></div>${(n.rx||[]).filter(r=>sel.has(r.c)).length?'<div class="meta">'+n.rx.filter(r=>sel.has(r.c)).map(rxh).join(' · ')+'</div>':''}</li>`).join(''):'<li class="empty">Aucune news pour cette sélection.</li>';
 }
 document.getElementById('reload').addEventListener('click',load);
+const cal=document.getElementById('cal');
+cal.addEventListener('input',ev=>{const t=ev.target;if(t.tagName!=='TEXTAREA')return;const d=t.closest('.sc');const e=EV.find(x=>(x.c+x.t+x.d.getTime()).replace(/[^A-Za-z0-9]/g,'')===d.dataset.id);if(!e)return;const p=getPlan(e);p[t.dataset.k]=t.value;p.saved=new Date().toISOString();try{localStorage.setItem(pk(e),JSON.stringify(p))}catch(x){}});
+cal.addEventListener('toggle',ev=>{const d=ev.target;if(!d.classList||!d.classList.contains('sc'))return;d.open?openSc.add(d.dataset.id):openSc.delete(d.dataset.id)},true);
 render();load();
 const tick=setInterval(render,60000),poll=setInterval(load,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
