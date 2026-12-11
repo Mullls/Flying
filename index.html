@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261212b">
+<link rel="stylesheet" href="app.css?v=20261212d">
 </head>
 <body data-page="home">
 <header class="band"><div class="wrap">
@@ -31,7 +31,7 @@
 <main>
 <section class="band"><div class="wrap">
   <a class="slab" id="next" target="_blank" rel="noopener"></a>
-  <div class="wmap box"><div class="wmhd"><h3>🗺️ Carte des actus <small>48 dernières heures</small></h3><span class="legend"><i class="wl g"></i>rien de neuf <i class="wl b1"></i><i class="wl b3"></i>actus non lues (plus c'est foncé, plus il y en a) <i class="wl r"></i>actu majeure non lue <i class="wl ro"></i>actu majeure lue (24 h)</span></div>
+  <div class="wmap box"><div class="wmhd"><h3>🗺️ Carte des actus <small>48 dernières heures</small> <button type="button" class="tg wmall" id="wmall" title="Marque comme lues toutes les actus actuelles, sur tous tes appareils">✓ Tout marquer comme lu</button></h3><span class="legend"><i class="wl g"></i>rien de neuf <i class="wl b1"></i><i class="wl b3"></i>actus non lues (plus c'est foncé, plus il y en a) <i class="wl r"></i>actu majeure non lue <i class="wl ro"></i>actu majeure lue (24 h)</span></div>
    <svg id="wmsvg" class="wmsvg" viewBox="0 0 1000 436" role="img" aria-label="Carte du monde des actus"></svg>
    <div class="wmtop" id="wmtop"></div><div id="wmpan" class="wmpan" hidden></div>
    <p class="legend">Pays repérés par mots-clés dans les titres des News et de Monde et géopolitique (sources cliquables dans la liste). Clique sur un pays ou un nom pour voir ses actus. Fond de carte : Natural Earth.</p></div>
@@ -57,7 +57,7 @@
 </main>
 <dialog id="hist" aria-labelledby="hth"><div class="hh"><h2 id="hth" data-e="🕑">Historique des actus majeures</h2><button class="x" aria-label="Fermer">×</button></div><div class="hb"></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261212b"></script>
-<script src="app.js?v=20261212b"></script>
+<script src="alerts.js?v=20261212d"></script>
+<script src="app.js?v=20261212d"></script>
 </body>
 </html>

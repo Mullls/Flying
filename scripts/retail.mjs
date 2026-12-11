@@ -52,3 +52,6 @@ for (const c of CUR) {
 }
 await writeFile(new URL('../data/retail.json', import.meta.url), JSON.stringify(out));
 console.log('retail', Object.entries(out.c).map(([c, v]) => `${c} ix${v.ix} contra${v.contra}% hi${JSON.stringify(v.hi)} lo${JSON.stringify(v.lo)}`).join('\n'));
+
+// Projections de la Fed pour les fiches banques centrales (page Forex).
+try { await import('./cbinfo.mjs'); } catch (e) { console.warn('cbinfo', e.message); }

@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261212b">
+<link rel="stylesheet" href="app.css?v=20261212d">
 </head>
 <body data-page="forex">
 <header class="band"><div class="wrap">
@@ -60,6 +60,12 @@
     <div class="scroll"><table class="tbl" id="dmi"></table></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
+  <h2 data-e="🏦">Banques centrales</h2>
+  <p class="legend">Décisions et discours à venir, puis les derniers communiqués officiels. « Fiche » explique comment fonctionne chaque banque : qui décide, mandat, réunions, projections (dot plot de la Fed), historique et tendance du taux.</p>
+  <div class="cbgrid" id="cb"></div>
+</div></section>
+<dialog id="cbdlg" class="cbdlg"><div class="cbin"></div></dialog>
+<section class="band" style="padding-top:0"><div class="wrap">
   <details class="hyp"><summary>D'où viennent les données</summary>
   <p>Calendrier : flux gratuit de ForexFactory. News : flux RSS gratuits (Google News, Investing.com, FXStreet…). Banques centrales : flux officiels (BCE, Fed, BoE, BNS, RBA, BdC, RBNZ). Prix et DMI : Yahoo Finance. COT : CFTC (rapport Traders in Financial Futures). Un robot GitHub récupère tout toutes les 15 minutes environ, et la page se recharge toute seule toutes les 5 minutes.</p>
   <p>Une news est rattachée à une devise par mots-clés dans son titre (par exemple « Pound », « BoE » pour GBP), ce qui peut parfois se tromper.</p>
@@ -68,7 +74,7 @@
 </div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261212b"></script>
-<script src="app.js?v=20261212b"></script>
+<script src="alerts.js?v=20261212d"></script>
+<script src="app.js?v=20261212d"></script>
 </body>
 </html>
