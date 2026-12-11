@@ -121,7 +121,7 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 
 <section class="band" style="padding-top:0"><div class="wrap">
   <details class="hyp"><summary>D'où viennent les données</summary>
-  <p>Calendrier : flux gratuit de ForexFactory. News : flux RSS gratuits de FXStreet. Banques centrales : flux officiels (BCE, Fed, BoE, BNS, RBA, BdC, RBNZ). Un robot GitHub les récupère toutes les 15 minutes environ, et la page se recharge toute seule toutes les 5 minutes.</p>
+  <p>Calendrier : flux gratuit de ForexFactory. News : flux RSS gratuits (Google News, Investing.com, FXStreet…). Banques centrales : flux officiels (BCE, Fed, BoE, BNS, RBA, BdC, RBNZ). Un robot GitHub les récupère toutes les 15 minutes environ, et la page se recharge toute seule toutes les 5 minutes.</p>
   <p>Une news est rattachée à une devise par mots-clés dans son titre (par exemple « Pound », « BoE » pour GBP), ce qui peut parfois se tromper.</p>
   <ul id="src" style="padding-left:18px"></ul>
   </details>
@@ -174,7 +174,7 @@ async function load(){
  const st=document.getElementById('status');
  try{const r=await fetch('data/data.json?'+Date.now(),{cache:'no-store'});const j=await r.json();
   EV=(j.events||[]).map(e=>({...e,d:new Date(e.d)})).filter(e=>!isNaN(e.d));
-  NW=(j.news||[]).map(n=>({...n,d:n.d?new Date(n.d):null,c:CUR.filter(c=>KW[c].test(n.t))}));
+  NW=(j.news||[]).map(n=>({...n,d:n.d?new Date(n.d):null,c:[...new Set([...(n.c||[]),...CUR.filter(c=>KW[c].test(n.t))])].filter(c=>CUR.includes(c))}));
   CB=j.cb||{};UPD=j.updated?new Date(j.updated):null;SRC=j.sources||[];
   st.textContent=UPD?'Données du '+fS.format(UPD):'Pas encore de données';
   document.getElementById('src').innerHTML=SRC.map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');

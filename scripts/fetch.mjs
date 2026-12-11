@@ -38,7 +38,18 @@ function stats(ev, hist) {
 const NEWS_FEEDS = [
   { src: 'FXStreet', url: 'https://www.fxstreet.com/rss/news' },
   { src: 'FXStreet Analyses', url: 'https://www.fxstreet.com/rss/analysis' },
+  { src: 'Investing.com', url: 'https://www.investing.com/rss/news_1.rss' },
+  { src: 'FXEmpire', url: 'https://www.fxempire.com/api/v1/en/articles/rss/news' },
+  { src: 'investingLive', url: 'https://investinglive.com/feed/news' },
 ];
+// Google News : une recherche par devise (les titres sont ensuite rattachés à cette devise).
+const GN = {
+  EUR: '"EUR/USD" OR ECB OR "euro"', USD: '"US dollar" OR Fed OR FOMC', GBP: '"GBP/USD" OR "Bank of England" OR sterling',
+  CHF: '"Swiss franc" OR SNB', AUD: '"AUD/USD" OR RBA OR "Australian dollar"', CAD: '"USD/CAD" OR "Bank of Canada" OR "Canadian dollar"',
+  NZD: '"NZD/USD" OR RBNZ OR "New Zealand dollar"',
+};
+for (const [c, qq] of Object.entries(GN))
+  NEWS_FEEDS.push({ src: 'Google News', c, url: 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent(qq + ' when:2d') });
 // Flux officiels des banques centrales. Un flux en panne n'arrête pas le reste.
 const CB_FEEDS = [
   { c: 'EUR', url: 'https://www.ecb.europa.eu/rss/press.html' },
@@ -124,11 +135,15 @@ async function main() {
 
   let news = [];
   for (const f of NEWS_FEEDS) {
-    const x = await get(f.url, f.src);
-    if (x) news.push(...parseFeed(x).map(n => ({ ...n, s: f.src })));
+    const x = await get(f.url, f.src + (f.c ? ' ' + f.c : ''));
+    if (x) news.push(...parseFeed(x).slice(0, f.c ? 15 : 40).map(n => {
+      // Google News met la source à la fin du titre : « Titre - Reuters »
+      const m = f.c && n.t.match(/^(.*) - ([^-]{2,40})$/);
+      return m ? { ...n, t: m[1], s: m[2], c: [f.c] } : { ...n, s: f.src, ...(f.c ? { c: [f.c] } : {}) };
+    }));
   }
   const nseen = new Set();
-  news = news.filter(n => !nseen.has(n.u) && nseen.add(n.u)).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120);
+  news = news.filter(n => { const k = n.t.toLowerCase(); if (nseen.has(k)) { const o = news.find(x => x.t.toLowerCase() === k); if (o && n.c) o.c = [...new Set([...(o.c || []), ...n.c])]; return false; } nseen.add(k); return true; }).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 200);
 
   const cb = {};
   for (const f of CB_FEEDS) {
