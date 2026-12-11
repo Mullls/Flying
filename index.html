@@ -127,7 +127,7 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
     <h2>Calendrier et Scenario Desk</h2>
     <div class="filt" id="fimp" aria-label="Importance"><button data-i="High">● Fort</button><button data-i="Medium">● Moyen</button><button data-i="Low">● Faible</button><button data-i="Holiday">Jours fériés</button></div>
     <div class="filt" id="ftyp" aria-label="Type"><button data-t="all">Tout</button><button data-t="1">Chiffres (quantitatif)</button><button data-t="0">Discours, décisions (qualitatif)</button></div>
-    <p class="legend">Clique sur une ligne pour ouvrir la source. Sous chaque chiffre à fort impact, « Mon plan » te permet d'écrire ce que tu fais s'il sort fort ou faible (enregistré sur cet appareil). Fourchette et surprise sont estimées sur l'historique de l'indicateur (écarts passés entre prévision et chiffre publié), pas sur le consensus des économistes.</p>
+    <p class="legend">Clique sur une ligne pour ouvrir la source. Sous chaque chiffre à fort impact, « Mon plan » te permet d'écrire ce que tu fais s'il sort fort ou faible (enregistré sur cet appareil). Fourchette et surprise sont estimées sur l'historique de l'indicateur (écarts passés entre prévision et chiffre publié), pas sur le consensus des économistes. La vraie fourchette des économistes est sur Econoday (lien dans « Mon plan »).</p>
     <div id="cal"></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
@@ -203,7 +203,7 @@ function scHtml(e,id){const p=getPlan(e),st=e.st||{},filled=p.up||p.dn;
  const hi=st.hi||e.f||'la prévision',lo=st.lo||e.f||'la prévision';
  let res='';if(e.a){const a=parseFloat(e.a),f=parseFloat(e.f);if(!isNaN(a)&&!isNaN(f))res=`<div class="res">Publié ${esc(e.a)} contre ${esc(e.f)} prévu : ${a>f?'<b>fort</b>':a<f?'<b>faible</b>':'conforme'}</div>`}
  else if(e.rx&&e.d<new Date())res=`<div class="res">Réaction du marché : ${rxh(e.rx)}</div>`;
- return `<details class="sc" data-id="${id}"${openSc.has(id)?' open':''}><summary><b>Mon plan</b>${filled?' · rempli':''}</summary><div class="row2"><div><label for="u-${id}">Si le chiffre sort fort (au-dessus de ${esc(hi)})</label><textarea id="u-${id}" data-k="up">${esc(p.up||'')}</textarea></div><div><label for="d-${id}">Si le chiffre sort faible (en dessous de ${esc(lo)})</label><textarea id="d-${id}" data-k="dn">${esc(p.dn||'')}</textarea></div>${res}</div></details>`}
+ return `<details class="sc" data-id="${id}"${openSc.has(id)?' open':''}><summary><b>Mon plan</b>${filled?' · rempli':''}</summary><div class="row2"><div><label for="u-${id}">Si le chiffre sort fort (au-dessus de ${esc(hi)})</label><textarea id="u-${id}" data-k="up">${esc(p.up||'')}</textarea></div><div><label for="d-${id}">Si le chiffre sort faible (en dessous de ${esc(lo)})</label><textarea id="d-${id}" data-k="dn">${esc(p.dn||'')}</textarea></div>${res}<div class="res"><a href="${e.c==='USD'?'https://us.econoday.com/byweek.aspx?cust=us':'https://global.econoday.com/byweek.aspx?cust=global'}" target="_blank" rel="noopener">Consensus et fourchette des économistes sur Econoday ↗</a></div></div></details>`}
 const nf0=v=>Math.round(v/1000).toLocaleString('fr-FR')+' k';
 function cotHtml(c){const r=COT[c];if(!r||!r.length)return '';const a=r[0],b=r[1];
  const G=[['am','Institutionnels'],['lm','Fonds spéculatifs'],['nr','Petits porteurs']];
