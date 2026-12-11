@@ -1,0 +1,16 @@
+name: Notification du récap
+on:
+  push:
+    branches: [main]
+    paths: ['data/recap.json']
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/notify-recap.mjs
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
