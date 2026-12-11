@@ -148,6 +148,7 @@ h2{display:flex;align-items:center;gap:10px}h2::before{content:"";width:12px;hei
 .card,.cb{background:light-dark(#fbfcfe,#151a20)}
 .pairs a{background:light-dark(#f1f5ff,#18202b);border-color:light-dark(#d7e2ff,#26344a)}
 .mc.sel .num{background:#2563eb;color:#fff}
+.filt button.sym{min-width:44px;font-size:18px;font-weight:800;padding:0}
 </style>
 </head>
 <body>
@@ -172,7 +173,7 @@ h2{display:flex;align-items:center;gap:10px}h2::before{content:"";width:12px;hei
     <h2>Calendrier et Scenario Desk</h2>
     <div class="filt" id="fimp" aria-label="Importance"><button data-i="High">● Fort</button><button data-i="Medium">● Moyen</button><button data-i="Low">● Faible</button><button data-i="Holiday">Jours fériés</button></div>
     <div class="filt" id="fview" aria-label="Vue"><button data-v="list">Semaine</button><button data-v="month">Mois</button></div>
-    <div class="filt" id="ftyp" aria-label="Type"><button data-t="all">Tout</button><button data-t="1">Chiffres (quantitatif)</button><button data-t="0">Discours, décisions (qualitatif)</button></div>
+    <div class="filt" id="ftyp" aria-label="Type"><button data-t="all">Tout</button><button data-t="1" class="sym" title="Chiffres (quantitatif)" aria-label="Chiffres (quantitatif)">5</button><button data-t="0" class="sym" title="Discours, décisions (qualitatif)" aria-label="Discours, décisions (qualitatif)">A</button></div>
     <p class="legend">Clique sur une ligne pour ouvrir la source. Sous chaque chiffre à fort impact, « Mon plan » te permet d'écrire ce que tu fais s'il sort fort ou faible (enregistré sur cet appareil). Fourchette et surprise sont estimées sur l'historique de l'indicateur (écarts passés entre prévision et chiffre publié), pas sur le consensus des économistes. La vraie fourchette des économistes est sur Econoday (lien dans « Mon plan »).</p>
     <div id="cal"></div>
     <div id="month" hidden></div>
