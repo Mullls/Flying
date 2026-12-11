@@ -31,7 +31,7 @@ chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.i
  if(b.dataset.c){sel.has(b.dataset.c)?sel.delete(b.dataset.c):sel.add(b.dataset.c)}
  else if(b.id==='all')sel=new Set([...CUR,...GRP.filter(g=>sel.has(g))]);else if(b.id==='none')sel=new Set(GRP.filter(g=>sel.has(g)));
  save();render()});
-let nf='all';const BIG=0.15,BIGC={STK:.2,CRY:.5},RXL={STK:'S&P 500',CRY:'Bitcoin'},big=r=>Math.abs(r.v)>=(BIGC[r.c]||BIG);
+let nf='all';const BIG=0.15,BIGC={STK:.2,CRY:.5,CAC:.2},RXL={STK:'S&P 500',CRY:'Bitcoin',CAC:'CAC 40'},big=r=>Math.abs(r.v)>=(BIGC[r.c]||BIG);
 const fp=v=>(v>0?'+':'')+v.toFixed(2).replace('.',',')+' %';
 const rxh=r=>`<span class="rx ${r.v>0?'up':r.v<0?'dn':''}" title="${esc(r.pair)} sur ${r.m} min${r.partial?' (en cours)':''}">${esc(RXL[r.c]||r.c)} ${fp(r.v)}</span>${big(r)?' <span class="big">a compté</span>':''}`;
 $('nf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;nf=b.dataset.n;render()});
@@ -141,7 +141,7 @@ function render(){
  $('cot').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(cotHtml).join('')||'<p class="empty">Pas encore de données COT.</p>':'<p class="empty">Aucune devise choisie.</p>';
 const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
  $('alerts').innerHTML=maj.map(n=>`<a class="alert" href="${safeUrl(n.u)}" target="_blank" rel="noopener"><b>Actu majeure · ${esc(fS.format(n.d))} · ${esc(n.s||'')}</b><span>${esc(n.t)}</span></a>`).join('');
- $('world').innerHTML=WD.slice(0,30).map(n=>{const rx=(n.rx||[]).filter(r=>sel.has(r.c));return `<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${n.major?'<span class="big">majeure</span> ':''}${esc(n.t)}</a><div class="meta">${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s||'')}</span></div>${rx.length?'<div class="meta">'+rx.map(rxh).join(' · ')+'</div>':''}</li>`}).join('')||'<li class="empty">Pas encore de données.</li>';
+ $('world').innerHTML=WD.slice(0,30).map(n=>{const rx=(n.rx||[]).filter(r=>r.c==='CAC'||sel.has(r.c));return `<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${n.major?'<span class="big">majeure</span> ':''}${esc(n.t)}</a><div class="meta">${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s||'')}</span></div>${rx.length?'<div class="meta">'+rx.map(rxh).join(' · ')+'</div>':''}</li>`}).join('')||'<li class="empty">Pas encore de données.</li>';
  $('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='manuel'?'Récap à la demande':'Récap automatique')} · ${esc(fS.format(new Date(RC.at)))}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>`<li>${esc(p.t)}${p.c&&p.c.length?' '+p.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' '):''}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (toutes les 6 heures : 1 h 42, 7 h 42, 13 h 42, 19 h 42).</p>';
  renderExtra(now,pr,s);
  document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===nf));

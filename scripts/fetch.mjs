@@ -79,7 +79,7 @@ const sources = [];
 // contre le dollar; pour l'USD, l'indice dollar (DXY).
 const PX = { EUR: ['EURUSD=X', 1, 'EUR/USD'], GBP: ['GBPUSD=X', 1, 'GBP/USD'], AUD: ['AUDUSD=X', 1, 'AUD/USD'],
   NZD: ['NZDUSD=X', 1, 'NZD/USD'], CAD: ['USDCAD=X', -1, 'USD/CAD'], CHF: ['USDCHF=X', -1, 'USD/CHF'], USD: ['DX-Y.NYB', 1, 'Indice dollar'],
-  STK: ['ES=F', 1, 'S&P 500 (contrat à terme)'], CRY: ['BTC-USD', 1, 'Bitcoin'] };
+  STK: ['ES=F', 1, 'S&P 500 (contrat à terme)'], CRY: ['BTC-USD', 1, 'Bitcoin'], CAC: ['^FCHI', 1, 'CAC 40'] };
 const bars = {};
 async function loadPrices() {
   for (const [c, [sym]] of Object.entries(PX)) {
@@ -336,7 +336,18 @@ async function main() {
   const NOISE = /\b(nba|nfl|nhl|mlb|fifa|world cup|premier league|champions league|lakers|olympic|tennis|golf|f1|grand prix|oscars?|grammys?|celebrity|royal family|harry|meghan|kardashian|recipe|tomatoes)\b/i;
   world = world.filter(n => !NOISE.test(n.t));
   { const k = new Set(); world = world.filter(n => !k.has(n.t.toLowerCase()) && k.add(n.t.toLowerCase())).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120); }
-  for (const n of world) n.rx = ['USD', 'EUR', 'CHF', 'STK', 'CRY'].map(c => reaction(c, n.d)).filter(Boolean);
+  const WKW = {
+    EUR: /\b(euro|europe\w*|eu|ecb|lagarde|german\w*|berlin|merz|france|french|paris|macron|ital\w*|spain|spanish|ukrain\w*|russia\w*|putin|nato|brussels)\b/i,
+    USD: /\b(u\.?s\.?|united states|america\w*|trump|white house|washington|congress|senate|house|fed|powell|pentagon|shutdown|treasury|tariffs?)\b/i,
+    GBP: /\b(uk|britain|british|england|london|starmer|reeves|boe|scotland)\b/i,
+    CHF: /\b(swiss|switzerland|snb|war|missile|strike|attack\w*|invasion|nuclear|terror\w*|iran\w*|israel\w*|gaza|hezbollah|hormuz|conflict|escalat\w*|ceasefire|coup)\b/i,
+    AUD: /\b(australia\w*|sydney|canberra|china|chinese|beijing|xi|iron ore|rba)\b/i,
+    NZD: /\b(new zealand|wellington|auckland|china|chinese|beijing|xi|dairy|rbnz)\b/i,
+    CAD: /\b(canada|canadian|ottawa|carney|oil|crude|opec\w*|brent|hormuz|pipeline)\b/i,
+    STK: /\b(stocks?|wall street|s&p|nasdaq|dow|equit\w*|shares|tariffs?|ai|tech|earnings|recession|shutdown|markets?)\b/i,
+    CRY: /\b(bitcoin|btc|crypto\w*|ethereum|stablecoins?|blockchain)\b/i,
+  };
+  for (const n of world) n.rx = [...Object.keys(WKW).filter(k => WKW[k].test(n.t)), 'CAC'].map(c => reaction(c, n.d)).filter(Boolean);
 
   // --- Actus majeures + alerte push (ntfy) ---
   const day = Date.now() - 864e5;
