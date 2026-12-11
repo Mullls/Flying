@@ -382,6 +382,19 @@ async function main() {
     await writeFile(new URL('../data/majors.json', import.meta.url), JSON.stringify(hist));
   }
 
+  // Historique des récaps (3 jours) pour colorer les infos déjà vues (récap précédent / veille / nouvelles).
+  {
+    let rh = [];
+    try { rh = JSON.parse(await readFile(new URL('../data/recaps.json', import.meta.url), 'utf8')); } catch {}
+    try {
+      const rc = JSON.parse(await readFile(new URL('../data/recap.json', import.meta.url), 'utf8'));
+      if (rc && rc.at && !rh.some(r => r.at === rc.at)) rh.push({ at: rc.at, slot: rc.slot || '', p: (rc.blocks || []).flatMap(b => (b.points || []).map(x => ({ t: x.t, u: (x.s || []).map(y => y.u).filter(Boolean) }))) });
+    } catch {}
+    const lim = Date.now() - 3 * 864e5;
+    rh = rh.filter(r => new Date(r.at).getTime() > lim).sort((a, b) => a.at.localeCompare(b.at)).slice(-20);
+    await writeFile(new URL('../data/recaps.json', import.meta.url), JSON.stringify(rh));
+  }
+
   const cb = {};
   for (const f of CB_FEEDS) {
     const x = await get(f.url, 'Banque centrale ' + f.c);

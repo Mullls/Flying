@@ -21,7 +21,7 @@ const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'lo
 const fS=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const fN=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short'});
 const dk=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
-let AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
+let RH=[],AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
 let sel=new Set(CUR),imp='all',imps=new Set(['High','Medium']),typ='all';
 try{view=localStorage.getItem('fx-view')||'list';const s=JSON.parse(localStorage.getItem('fx-sel'));if(Array.isArray(s))sel=new Set(s.filter(c=>CUR.includes(c)||GRP.includes(c)));const i2=JSON.parse(localStorage.getItem('fx-imps'));if(Array.isArray(i2))imps=new Set(i2);typ=localStorage.getItem('fx-typ')||'all'}catch(e){}
 const save=()=>{try{localStorage.setItem('fx-sel',JSON.stringify([...sel]));localStorage.setItem('fx-imps',JSON.stringify([...imps]));localStorage.setItem('fx-typ',typ);localStorage.setItem('fx-view',view)}catch(e){}};
@@ -54,6 +54,18 @@ const CATL={bc:'Banque centrale',politique:'Politique',sommet:'Sommet',energie:'
 function agHtml(a){return `<a class="agi" href="${safeUrl(a.u)}" target="_blank" rel="noopener"><span class="tm">${a.all?'':fT.format(a.d)}</span><span><span class="k">${esc(CATL[a.cat]||a.cat)} · ${a.c.length>=7?'toutes devises':a.c.map(esc).join(' ')}</span><br>${esc(a.t)}${a.approx?' <span class="ql">date approximative</span>':''}</span></a>`}
 function evRow(e,now){return `<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur c-${esc(e.c)}">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}</span>${cells(e)}</a>`}
 const HD=`<div class="ev hd"><span>Heure</span><span></span><span>Événement</span><span class="n">Précédent</span><span class="n">Prévision</span><span class="n">Actuel</span><span class="n">Fourchette</span><span class="n">Surprise</span></div>`;
+const RKS=new Set('dans pour avec sans plus moins cette sont alors apres avant entre leur leurs mais elle elles nous vous dont tout tous etre avoir semaine jour hier aujourd devise devises marche marches cela reste pourrait encore aussi comme sous depuis selon notamment toujours'.split(' '));
+const rkw=t=>new Set((t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z0-9%,.]+/g)?.filter(w=>(w.length>=4||/^\d/.test(w))&&!RKS.has(w))||[]);
+const pDay=d=>new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(new Date(d));
+const fHM=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'});
+function rcTag(p){
+ if(!RC||!RC.at)return null;const old=RH.filter(r=>r.at<RC.at);if(!old.length)return null;
+ const k=rkw(p.t),us=new Set((p.s||[]).map(x=>x.u));const today=pDay(RC.at);let yd=null,pv=null;
+ for(const r of old)for(const q of r.p||[]){const kq=rkw(q.t);let n=0;for(const w of k)if(kq.has(w))n++;
+  const m=(q.u||[]).some(u=>us.has(u))||(Math.min(k.size,kq.size)>0&&n/Math.min(k.size,kq.size)>=.4);
+  if(m){if(pDay(r.at)<today)yd=r;else pv=r}}
+ if(yd)return{c:'yd',l:'Déjà la veille'};if(pv)return{c:'pv',l:'Déjà au récap de '+fHM.format(new Date(pv.at)).replace(':','h')};return{c:'nw',l:'Nouveau'};
+}
 function renderMonth(now){
  const box=$('month');
  if(!mref)mref=new Date(now.getFullYear(),now.getMonth(),1);
@@ -101,8 +113,8 @@ async function load(){
   CB=j.cb||{};COT=j.cot||{};TECH=j.tech||{};
   WD=(j.world||[]).map(n=>({...n,d:n.d?new Date(n.d):null}));
   const opt=async f=>{try{const r=await fetch('data/'+f+'?'+Date.now(),{cache:'no-store'});return r.ok?await r.json():null}catch(x){return null}};
-  const [ar,ag,rc,mj,dc]=await Promise.all([opt('archive.json'),opt('agenda.json'),opt('recap.json'),PAGE==='home'?opt('majors.json'):null,PAGE==='forex'?opt('bt/decisions.json'):null]);
-  if(mj)MJ=mj;if(dc)DEC=dc;
+  const [ar,ag,rc,mj,rh,dc]=await Promise.all([opt('archive.json'),opt('agenda.json'),opt('recap.json'),PAGE==='home'?opt('majors.json'):null,PAGE==='home'?opt('recaps.json'):null,PAGE==='forex'?opt('bt/decisions.json'):null]);
+  if(mj)MJ=mj;RH=rh||[];if(dc)DEC=dc;
   ARC=(ar||[]).map(e=>({...e,d:new Date(e.d),q:(e.f||e.p)?1:0})).filter(e=>!isNaN(e.d));
   AG=((ag&&ag.items)||[]).map(e=>({...e,all:e.d.length===10,d:new Date(e.d.length===10?e.d+'T12:00:00':e.d),end:e.end?new Date(e.end+'T12:00:00'):null}));
   RC=rc;UPD=j.updated?new Date(j.updated):null;SRC=j.sources||[];
@@ -142,7 +154,7 @@ function render(){
 const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
  $('alerts').innerHTML=maj.map(n=>`<a class="alert" href="${safeUrl(n.u)}" target="_blank" rel="noopener"><b>Actu majeure · ${esc(fS.format(n.d))} · ${esc(n.s||'')}</b><span>${esc(n.t)}</span></a>`).join('');
  $('world').innerHTML=WD.slice(0,30).map(n=>{const rx=(n.rx||[]).filter(r=>r.c==='CAC'||sel.has(r.c));return `<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${n.major?'<span class="big">majeure</span> ':''}${esc(n.t)}</a><div class="meta">${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s||'')}</span></div>${rx.length?'<div class="meta">'+rx.map(rxh).join(' · ')+'</div>':''}</li>`}).join('')||'<li class="empty">Pas encore de données.</li>';
- $('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='manuel'?'Récap à la demande':'Récap automatique')} · ${esc(fS.format(new Date(RC.at)))}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>`<li>${esc(p.t)}${p.c&&p.c.length?' '+p.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' '):''}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (toutes les 6 heures : 1 h 42, 7 h 42, 13 h 42, 19 h 42).</p>';
+ $('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='manuel'?'Récap à la demande':'Récap automatique')} · ${esc(fS.format(new Date(RC.at)))}${RH.some(r=>r.at<RC.at)?' · <span class="rkl"><i class="rk-nw"></i>nouveau <i class="rk-pv"></i>déjà dans un récap précédent du jour <i class="rk-yd"></i>déjà la veille</span>':''}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>{const g=rcTag(p);return `<li${g?` class="rk rk-${g.c}"`:''}>${g?`<span class="rkb">${esc(g.l)}</span> `:''}${esc(p.t)}${p.c&&p.c.length?' '+p.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' '):''}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`}).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (toutes les 6 heures : 1 h 42, 7 h 42, 13 h 42, 19 h 42).</p>';
  renderExtra(now,pr,s);
  document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===nf));
  const nw=[...NW.filter(n=>(n.c.some(c=>sel.has(c))||(n.rx||[]).some(r=>GRP.includes(r.c)&&sel.has(r.c)&&big(r)))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&big(r)))),...(PAGE==='home'?AN.filter(n=>n.c.some(c=>sel.has(c))&&(nf==='all'||(n.rx||[]).some(r=>big(r)))):[])].sort((a,b)=>(b.d||0)-(a.d||0)).slice(0,60);
