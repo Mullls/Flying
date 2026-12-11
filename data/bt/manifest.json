@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:33:21.776Z",
+ "updated": "2026-12-11T10:39:13.723Z",
  "px": {
   "EURGBP": {
    "d1": 3908,
@@ -116,6 +116,7 @@
   "USD": 32,
   "EUR": 38,
   "GBP": 34,
+  "AUD": 39,
   "CAD": 33,
   "CHF": 12
  },
@@ -128,10 +129,5 @@
   "NZD": 883,
   "USD": 883
  },
- "errors": [
-  {
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCB01AUM156N&cosd=2008-01-01",
-   "err": "HTTP 404"
-  }
- ]
+ "errors": []
 }
