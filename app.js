@@ -21,7 +21,7 @@ const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'lo
 const fS=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const fN=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short'});
 const dk=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
-let WKO=0,MRD=new Set(JSON.parse(localStorage.getItem('fx-mread')||'[]')),RKH=new Set(JSON.parse(localStorage.getItem('fx-rk')||'[]')),RT=null,RH=[],AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
+let WKO=0,DYO=0,MRD=new Set(JSON.parse(localStorage.getItem('fx-mread')||'[]')),RKH=new Set(JSON.parse(localStorage.getItem('fx-rk')||'[]')),RT=null,RH=[],AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
 let sel=new Set(CUR),imp='all',imps=new Set(['High','Medium']),typ='all';
 try{view=localStorage.getItem('fx-view')||'list';const s=JSON.parse(localStorage.getItem('fx-sel'));if(Array.isArray(s))sel=new Set(s.filter(c=>CUR.includes(c)||GRP.includes(c)));const i2=JSON.parse(localStorage.getItem('fx-imps'));if(Array.isArray(i2))imps=new Set(i2);typ=localStorage.getItem('fx-typ')||'all'}catch(e){}
 const save=()=>{try{localStorage.setItem('fx-sel',JSON.stringify([...sel]));localStorage.setItem('fx-imps',JSON.stringify([...imps]));localStorage.setItem('fx-typ',typ);localStorage.setItem('fx-view',view)}catch(e){}};
@@ -148,7 +148,7 @@ function render(){
  [...CUR,...GRP].forEach(c=>$('c-'+c).setAttribute('aria-pressed',sel.has(c)));
  document.querySelectorAll('#fimp button').forEach(b=>b.setAttribute('aria-pressed',imps.has(b.dataset.i)));
  document.querySelectorAll('#fview button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));
- $('cal').hidden=view!=='list';$('month').hidden=view!=='month';if(view==='month')renderMonth(now);
+ $('cal').hidden=view!=='list'&&view!=='day';$('month').hidden=view!=='month';if(view==='month')renderMonth(now);
  document.querySelectorAll('#ftyp button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===typ));
  const ev=EV.filter(e=>sel.has(e.c)&&keepImp(e)).sort((a,b)=>a.d-b.d);
  const nx=ev.find(e=>e.i==='High'&&e.d>now)||ev.find(e=>e.d>now);
@@ -161,17 +161,17 @@ function render(){
  for(let i=0;i<s.length;i++)for(let j=i+1;j<s.length;j++)pr.push(s[i]+s[j]);
  $('pairs').innerHTML=pr.length?`<span style="color:var(--mute)">Graphiques :</span>`+pr.map(p=>`<a href="https://www.tradingview.com/chart/?symbol=FX:${p}" target="_blank" rel="noopener">${p.slice(0,3)}/${p.slice(3)}</a>`).join(''):'';
  const tk=dk(now);let last='',h='';
- const w0=new Date(now.getFullYear(),now.getMonth(),now.getDate()-((now.getDay()+6)%7)+7*WKO),w1=new Date(w0.getFullYear(),w0.getMonth(),w0.getDate()+7);
+ const DAYV=view==='day';const w0=DAYV?new Date(now.getFullYear(),now.getMonth(),now.getDate()+DYO):new Date(now.getFullYear(),now.getMonth(),now.getDate()-((now.getDay()+6)%7)+7*WKO),w1=new Date(w0.getFullYear(),w0.getMonth(),w0.getDate()+(DAYV?1:7));
  const isoW=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()+3-((d.getDay()+6)%7)));const f=new Date(Date.UTC(t.getUTCFullYear(),0,4));return 1+Math.round(((t-f)/864e5-3+((f.getUTCDay()+6)%7))/7)};
  const seenW=new Set(),wev=[];for(const e of [...EV,...ARC]){if(e.d<w0||e.d>=w1||!sel.has(e.c)||!keepImp(e))continue;const k=e.d.getTime()+e.c+e.t;if(seenW.has(k))continue;seenW.add(k);wev.push(e)}wev.sort((a,b)=>a.d-b.d);
  const fW=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short'});
- const wnav=`<div class="wnav"><button type="button" data-w="-1" aria-label="Semaine précédente">‹</button><span><b>Semaine ${isoW(w0)}</b> · ${fW.format(w0)} – ${fW.format(new Date(w1-864e5))}${WKO===0?' · cette semaine':''}</span><button type="button" data-w="1" aria-label="Semaine suivante">›</button>${WKO?'<button type="button" data-w="0" class="wtoday">Cette semaine</button>':''}</div>`;
+ const wnav=DAYV?`<div class="wnav"><button type="button" data-w="-1" aria-label="Jour précédent">‹</button><span><b>${esc(fD.format(w0))}</b>${DYO===0?' · aujourd\'hui':DYO===1?' · demain':DYO===-1?' · hier':''} · semaine ${isoW(w0)}</span><button type="button" data-w="1" aria-label="Jour suivant">›</button>${DYO?'<button type="button" data-w="0" class="wtoday">Aujourd\'hui</button>':''}</div>`:`<div class="wnav"><button type="button" data-w="-1" aria-label="Semaine précédente">‹</button><span><b>Semaine ${isoW(w0)}</b> · ${fW.format(w0)} – ${fW.format(new Date(w1-864e5))}${WKO===0?' · cette semaine':''}</span><button type="button" data-w="1" aria-label="Semaine suivante">›</button>${WKO?'<button type="button" data-w="0" class="wtoday">Cette semaine</button>':''}</div>`;
  const wag=wev.length?[]:AG.filter(a=>a.c.some(c=>sel.has(c))&&a.d>=w0&&a.d<w1).sort((a,b)=>a.d-b.d);
  wev.forEach(e=>{const k=dk(e.d);if(k!==last){last=k;h+=`<div class="day${k===tk?' today':''}"><span>${esc(fD.format(e.d))}</span>${k===tk?'<span>Aujourd\'hui</span>':''}</div>`}
   h+=`<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur c-${esc(e.c)}">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}" title="${LBL[e.i]||''}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}${e.rx?' <span class="ql">réaction '+rxh(e.rx)+'</span>':''}${window.FLA?FLA.btn({...e,n:FR(e.t)},now):''}</span>${cells(e)}</a>`;
   if(e.i==='High'&&e.q)h+=scHtml(e,(e.c+e.t+e.d.getTime()).replace(/[^A-Za-z0-9]/g,''));});
- if(h)h=HD+h;else if(wag.length)h='<p class="legend">Le calendrier détaillé de cette semaine n\'est pas encore publié (ForexFactory le donne le dimanche). Grands rendez-vous connus :</p><div class="dlist">'+wag.map(agHtml).join('')+'</div>';
- if(!$('cal').contains(document.activeElement))$('cal').innerHTML=wnav+(h||`<p class="empty">${WKO>0?'Calendrier détaillé pas encore publié pour cette semaine (ForexFactory le donne le dimanche), et aucun grand rendez-vous connu.':WKO<0?'Aucun événement archivé pour cette semaine et cette sélection (l\'archive a démarré début décembre 2026).':'Aucun événement pour cette sélection.'}</p>`);
+ if(h)h=HD+h;else if(wag.length)h='<p class="legend">Le calendrier détaillé de cette période n\'est pas encore publié (ForexFactory le donne le dimanche). Grands rendez-vous connus :</p><div class="dlist">'+wag.map(agHtml).join('')+'</div>';
+ if(!$('cal').contains(document.activeElement))$('cal').innerHTML=wnav+(h||`<p class="empty">${(DAYV?DYO:WKO)>0?'Calendrier détaillé pas encore publié pour cette période (ForexFactory le donne le dimanche), et aucun grand rendez-vous connu.':(DAYV?DYO:WKO)<0?'Aucun événement archivé pour cette période et cette sélection (l\'archive a démarré début décembre 2026).':'Aucun événement pour cette sélection.'}</p>`);
  $('cb').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(c=>{const b=BANKS[c];
   const it=EV.filter(e=>e.c===c&&CBRE.test(e.t)&&!/treasury/i.test(e.t)&&e.d>now-864e5).sort((a,b)=>a.d-b.d).slice(0,5);
   const pr=(CB[c]||[]).slice(0,3);
@@ -266,6 +266,6 @@ async function mrPull(){const u=mrT();if(!u)return;try{const r=await fetch(u+'/j
 $('alerts').addEventListener('click',e=>{const a=e.target.closest('a[data-mu]');if(!a)return;const k=a.dataset.mu,nw=!MRD.has(k);MRD.add(k);mrSave();a.classList.add('read');
  const u=mrT();if(u&&nw)fetch(u,{method:'POST',body:k,keepalive:true}).catch(()=>{})});
 if(PAGE==='home'){mrPull();setInterval(mrPull,60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)mrPull()})}
-$('cal').addEventListener('click',e=>{const b=e.target.closest('button[data-w]');if(!b)return;e.preventDefault();const v=+b.dataset.w;WKO=v===0?0:WKO+v;b.blur();render();$('cal').querySelector('.wnav').scrollIntoView({block:'nearest'})});
+$('cal').addEventListener('click',e=>{const b=e.target.closest('button[data-w]');if(!b)return;e.preventDefault();const v=+b.dataset.w;if(view==='day')DYO=v===0?0:DYO+v;else WKO=v===0?0:WKO+v;b.blur();render();$('cal').querySelector('.wnav').scrollIntoView({block:'nearest'})});
 }
 
