@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211x">
+<link rel="stylesheet" href="app.css?v=20261211z">
 </head>
 <body data-page="forex">
 <header class="band"><div class="wrap">
@@ -46,8 +46,13 @@
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
     <h2>Positionnement (COT)</h2>
-    <p class="legend" id="cotinfo">Rapport CFTC des contrats à terme sur devises, publié chaque vendredi (positions du mardi). Barre verte = part acheteuse, rouge = part vendeuse. « Institutionnels » = gérants d'actifs. « Retail » = les petits porteurs (catégorie « non déclarables » de la CFTC), la meilleure approximation gratuite des traders particuliers. Clique sur une carte pour ouvrir le rapport officiel.</p>
+    <p class="legend" id="cotinfo">Rapport CFTC des contrats à terme sur devises, publié chaque vendredi (positions du mardi). Barre verte = part acheteuse, rouge = part vendeuse. « Institutionnels » = gérants d'actifs. « Retail » = les petits traders (catégorie « non déclarables » de la CFTC), la meilleure approximation gratuite des traders particuliers. Clique sur une carte pour ouvrir le rapport officiel.</p>
     <div class="cards" id="cot"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+    <h2>Retail : ce que font les petits traders</h2>
+    <p class="legend">Les petits traders du COT (« non déclarables » de la CFTC), suivis semaine après semaine depuis 2010. <b>Indice 3 ans</b> : 0 = jamais aussi vendeurs depuis 3 ans, 100 = jamais aussi acheteurs. Au-dessus de 80 ou sous 20, la position est extrême. Les chiffres « par le passé » mesurent ce qu'a fait la devise contre le dollar dans les 4 semaines qui ont suivi un extrême : proche de 50 %, ce n'est pas un signal fiable. Clique sur une carte pour ouvrir le rapport CFTC. Le sentiment des clients CFD (Myfxbook, IG) n'est pas accessible gratuitement par le robot.</p>
+    <div class="cards rtl" id="retail"></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
     <h2>Paires : variation, taux et tendance (DMI)</h2>
@@ -63,6 +68,6 @@
 </div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="app.js?v=20261211x"></script>
+<script src="app.js?v=20261211z"></script>
 </body>
 </html>

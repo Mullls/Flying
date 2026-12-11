@@ -21,7 +21,7 @@ const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'lo
 const fS=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const fN=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short'});
 const dk=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
-let RH=[],AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
+let RT=null,RH=[],AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
 let sel=new Set(CUR),imp='all',imps=new Set(['High','Medium']),typ='all';
 try{view=localStorage.getItem('fx-view')||'list';const s=JSON.parse(localStorage.getItem('fx-sel'));if(Array.isArray(s))sel=new Set(s.filter(c=>CUR.includes(c)||GRP.includes(c)));const i2=JSON.parse(localStorage.getItem('fx-imps'));if(Array.isArray(i2))imps=new Set(i2);typ=localStorage.getItem('fx-typ')||'all'}catch(e){}
 const save=()=>{try{localStorage.setItem('fx-sel',JSON.stringify([...sel]));localStorage.setItem('fx-imps',JSON.stringify([...imps]));localStorage.setItem('fx-typ',typ);localStorage.setItem('fx-view',view)}catch(e){}};
@@ -48,6 +48,25 @@ function cotHtml(c){const r=COT[c];if(!r||!r.length)return '';const a=r[0],b=r[1
  return `<a class="card lnk" href="https://www.cftc.gov/dea/futures/financial_lf.htm" target="_blank" rel="noopener" title="Rapport CFTC (Traders in Financial Futures)"><h3><span><span class="pill p-${c}">${c}</span>${c==='USD'?' indice dollar':''}</span><small>au ${esc(a.d)} · CFTC ↗</small></h3><div class="dns">${G.map(([k,l])=>{const[L,S]=a[k],t=L+S||1,net=L-S,pn=b?b[k][0]-b[k][1]:null;const ch=pn==null?'':` (${net-pn>=0?'+':''}${nf0(net-pn)} sur 1 sem.)`;
   const pl=L/t,R=15.9155,C=100,dl=pl*C;
   return `<div class="dnut"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="${R}" fill="none" stroke="var(--hi)" stroke-width="6"/><circle cx="21" cy="21" r="${R}" fill="none" stroke="#16a34a" stroke-width="6" stroke-dasharray="${dl.toFixed(2)} ${(C-dl).toFixed(2)}" stroke-dashoffset="25"/><text x="21" y="23.5" text-anchor="middle" font-size="8" font-weight="800" fill="currentColor">${Math.round(100*pl)} %</text></svg><b>${l}</b><small>achat · net ${nf0(net)}${ch}</small></div>`}).join('')}</div></a>`}
+function rtSpark(h){const W=260,H=56,v=h.map(x=>x[1]),lo=Math.min(...v,0),hi=Math.max(...v,0),sy=y=>H-3-(H-6)*(y-lo)/((hi-lo)||1),sx=i=>W*i/((h.length-1)||1),ln=k=>h.map((x,i)=>`${i?'L':'M'}${sx(i).toFixed(1)},${sy(x[k]).toFixed(1)}`).join('');
+ return `<svg class="rsp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="${W}" y1="${sy(0)}" y2="${sy(0)}" stroke="#16a34a" stroke-opacity=".6" stroke-dasharray="3 3"/><path d="${ln(1)}" fill="none" stroke="#f59e0b" stroke-width="2.2"/></svg>`}
+function retailHtml(c){const r=RT&&RT.c&&RT.c[c];if(!r)return '';
+ const zone=r.ix>=80?['ext-b','Extrême acheteur']:r.ix<=20?['ext-s','Extrême vendeur']:r.ix>=60?['b','Plutôt acheteur']:r.ix<=40?['s','Plutôt vendeur']:['n','Neutre'];
+ const sg=v=>(v>=0?'+':'')+(Math.abs(v)<1000?Math.round(v).toLocaleString('fr-FR'):nf0(v)),side=v=>v>=0?'acheteurs':'vendeurs';
+ const opp=Math.sign(r.net)!==Math.sign(r.lm);
+ const stk=r.streak?`${Math.abs(r.streak)} sem. de suite ${r.streak>0?'à renforcer les achats':'à renforcer les ventes'}`:'stable';
+ const ex=r.ix>=80?r.hi:r.ix<=20?r.lo:null;
+ const exl=ex?`<p class="rnote">Par le passé (${ex.n} sem. depuis ${r.since}), après une position aussi ${r.ix>=80?'acheteuse':'vendeuse'}, le ${c} a <b>baissé ${ex.dn} %</b> / <b>monté ${ex.up} %</b> du temps sur 4 semaines (moy. ${ex.avg>=0?'+':''}${String(ex.avg).replace('.',',')} %).</p>`:
+  `<p class="rnote">Par le passé, après un extrême acheteur, le ${c} a baissé ${r.hi?r.hi.dn:'–'} % du temps sur 4 sem. ; après un extrême vendeur, il a monté ${r.lo?r.lo.up:'–'} % du temps.</p>`;
+ return `<a class="card lnk rcard" href="https://www.cftc.gov/dea/futures/financial_lf.htm" target="_blank" rel="noopener" title="Rapport CFTC (Traders in Financial Futures)">
+ <h3><span><span class="pill p-${c}">${c}</span>${c==='USD'?' indice dollar':''}</span><small>au ${esc(r.d)} · CFTC ↗</small></h3>
+ <div class="rtop"><div><b class="rbig">${r.pl!=null?r.pl+' %':''}</b> <small>${r.pl!=null?'acheteurs':''}</small><div class="rsub">net ${sg(r.net)} contrats (${side(r.net)})</div></div><span class="rz rz-${zone[0]}">${zone[1]}</span></div>
+ <div class="rgauge" title="Indice 3 ans : ${r.ix}"><i style="left:${r.ix}%"></i></div><div class="rgl"><span>vendeurs (3 ans)</span><span>indice ${r.ix}${r.ix4!=null?` (${r.ix>=r.ix4?'+':''}${r.ix-r.ix4} sur 4 sem.)`:''}</span><span>acheteurs</span></div>
+ <ul class="rli"><li>Cette semaine : <b>${sg(r.ch1)}</b> · sur 4 sem. : <b>${sg(r.ch4)}</b> (${stk})</li>
+ <li>Face aux fonds spéculatifs : ${opp?'<b>sens opposé</b> (les fonds sont '+side(r.lm)+')':'<b>même sens</b> (fonds aussi '+side(r.lm)+')'}</li>
+ <li>Achètent dans les baisses (ou vendent dans les hausses) <b>${r.contra} %</b> des semaines : ${r.contra<50?'ils suivent plutôt la tendance':'ils jouent plutôt à contre-courant'}</li></ul>
+ ${rtSpark(r.h)}<div class="rleg"><span><i style="background:#f59e0b"></i>Retail net</span><span>vert pointillé = zéro (au-dessus : acheteurs)</span><span>52 semaines</span></div>
+ ${exl}</a>`}
 const trd=x=>{if(!x)return '<span class="tr-no">–</span>';const up=x.pdi>x.mdi,str=x.adx>=25;return `<span class="${str?(up?'tr-up':'tr-dn'):'tr-no'}">${str?(up?'Haussière':'Baissière'):'Sans tendance'}</span> <small>ADX ${x.adx} · +DI ${x.pdi} / −DI ${x.mdi}</small>`};
 $('fview').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;save();render()});
 const CATL={bc:'Banque centrale',politique:'Politique',sommet:'Sommet',energie:'Énergie'};
@@ -113,8 +132,8 @@ async function load(){
   CB=j.cb||{};COT=j.cot||{};TECH=j.tech||{};
   WD=(j.world||[]).map(n=>({...n,d:n.d?new Date(n.d):null}));
   const opt=async f=>{try{const r=await fetch('data/'+f+'?'+Date.now(),{cache:'no-store'});return r.ok?await r.json():null}catch(x){return null}};
-  const [ar,ag,rc,mj,rh,dc]=await Promise.all([opt('archive.json'),opt('agenda.json'),opt('recap.json'),PAGE==='home'?opt('majors.json'):null,PAGE==='home'?opt('recaps.json'):null,PAGE==='forex'?opt('bt/decisions.json'):null]);
-  if(mj)MJ=mj;RH=rh||[];if(dc)DEC=dc;
+  const [ar,ag,rc,mj,rh,dc,rt]=await Promise.all([opt('archive.json'),opt('agenda.json'),opt('recap.json'),PAGE==='home'?opt('majors.json'):null,PAGE==='home'?opt('recaps.json'):null,PAGE==='forex'?opt('bt/decisions.json'):null,PAGE==='forex'?opt('retail.json'):null]);
+  if(mj)MJ=mj;RH=rh||[];RT=rt;if(dc)DEC=dc;
   ARC=(ar||[]).map(e=>({...e,d:new Date(e.d),q:(e.f||e.p)?1:0})).filter(e=>!isNaN(e.d));
   AG=((ag&&ag.items)||[]).map(e=>({...e,all:e.d.length===10,d:new Date(e.d.length===10?e.d+'T12:00:00':e.d),end:e.end?new Date(e.end+'T12:00:00'):null}));
   RC=rc;UPD=j.updated?new Date(j.updated):null;SRC=j.sources||[];
@@ -150,6 +169,7 @@ function render(){
   const it=EV.filter(e=>e.c===c&&CBRE.test(e.t)&&!/treasury/i.test(e.t)&&e.d>now-864e5).sort((a,b)=>a.d-b.d).slice(0,5);
   const pr=(CB[c]||[]).slice(0,3);
   return `<div class="cb"><h3><span><span class="pill p-${c}">${c}</span> ${esc(b.n)}</span><a href="${b.u}" target="_blank" rel="noopener">Site officiel ↗</a></h3><ul>${it.length?it.map(e=>`<li${e.d<now?' style="opacity:.6"':''}><span class="tm">${esc(fS.format(e.d))}</span><span>${esc(FR(e.t))}${e.f?' · prévu '+esc(e.f):''}${e.a?' · <b>publié '+esc(e.a)+'</b>':''}</span></li>`).join(''):'<li class="empty">Aucune décision ni discours prévu.</li>'}${pr.map(p=>`<li><span class="tm">${p.d?esc(fN.format(new Date(p.d))):''}</span><a href="${safeUrl(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a></li>`).join('')}</ul></div>`}).join(''):'<p class="empty">Aucune devise choisie.</p>';
+ $('retail').innerHTML=RT&&RT.c?(CUR.filter(c=>sel.has(c)).map(retailHtml).join('')||'<p class="empty">Aucune devise choisie.</p>'):'<p class="empty">Pas encore de données retail.</p>';
  $('cot').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(cotHtml).join('')||'<p class="empty">Pas encore de données COT.</p>':'<p class="empty">Aucune devise choisie.</p>';
 const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
  $('alerts').innerHTML=maj.map(n=>`<a class="alert" href="${safeUrl(n.u)}" target="_blank" rel="noopener"><b>Actu majeure · ${esc(fS.format(n.d))} · ${esc(n.s||'')}</b><span>${esc(n.t)}</span></a>`).join('');

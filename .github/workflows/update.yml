@@ -24,6 +24,8 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - run: node scripts/markets.mjs
         continue-on-error: true
+      - run: node scripts/retail.mjs
+        continue-on-error: true
       - name: Enregistrer si les données ont changé
         run: |
           git config user.name "github-actions[bot]"
