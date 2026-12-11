@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entraînement Forex</title>
+<title>Flying · Entraînement</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: un simulateur calme, comme un carnet de trading qu'on rejoue.
@@ -56,11 +57,17 @@ td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-v
 .stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 10px;font-size:14px}.stats b{font-size:20px;display:block}
 .note{font-size:13px;color:var(--mute)}
 .empty{color:var(--mute);font-size:14px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:#f4f5f7;text-decoration:none}.brand svg{flex:none;border-radius:12px;box-shadow:0 0 0 1px #2e3640}.brand b{display:block;font-size:clamp(28px,4vw,40px);line-height:1;font-weight:800;letter-spacing:-.01em}.brand small{display:block;font-size:13px;color:var(--y);font-weight:700;margin-top:3px}.brand:focus-visible{outline:3px solid var(--y);outline-offset:4px;border-radius:12px}
 </style>
 </head>
 <body>
 <header><div class="in">
-  <h1>Entraînement <em>Forex</em></h1>
+  <a href="./" class="brand" aria-label="Flying, retour à l'accueil"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">  <rect width="64" height="64" rx="14" fill="#101418"/>
+  <path d="M6 54 C 20 50, 30 42, 40 28" fill="none" stroke="#ffd84a" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 5.5"/>
+  <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
+    <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
+  </g>
+</svg><span><b>Flying</b><small>Entraînement</small></span></a>
   <a href="./" class="back">← Retour</a>
 </div></header>
 <main>
@@ -93,6 +100,7 @@ td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-v
     </div>
     <div class="panel">
       <h2>Tendance (DMI)</h2><div class="box" id="dmi"><p class="empty">Démarre une session.</p></div>
+      <h2>Banques centrales</h2><div class="box" id="dec"><p class="empty">Démarre une session.</p></div>
       <h2>Données éco connues</h2><div id="eco"><p class="empty">Démarre une session.</p></div>
       <h2>Positionnement (COT)</h2><div class="box" id="cot"><p class="empty">Démarre une session.</p></div>
     </div>
@@ -100,7 +108,7 @@ td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-v
   <h2 style="font-size:20px;margin:24px 0 6px">Journal des trades</h2>
   <div class="stats" id="stats"></div>
   <div class="scroll"><table id="jr"></table></div>
-  <p class="note">Les dates de publication des données éco sont estimées (fin de période + délai habituel de chaque pays). Sources : Yahoo Finance (prix), FRED (données éco), CFTC (COT). Le journal reste enregistré sur cet appareil.</p>
+  <p class="note">Les dates de publication des données éco sont estimées (fin de période + délai habituel de chaque pays). Sources : Yahoo Finance (prix), FRED (données éco), CFTC (COT), sites des banques centrales (décisions de taux). Le journal reste enregistré sur cet appareil.</p>
 </main>
 <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
 <script>
@@ -111,7 +119,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
 const pill=c=>`<span class="pill" style="background:var(--${c})">${c}</span>`;
 const PIP=0.0001;
-let ECO={},COT={},BARS=[],cur=0,pair='EURUSD',tf='d1',timer=null,pos=null;
+let DEC={},ECO={},COT={},BARS=[],cur=0,pair='EURUSD',tf='d1',timer=null,pos=null;
 let JR=[];try{JR=JSON.parse(localStorage.getItem('fx-bt-journal'))||[]}catch(e){}
 const saveJ=()=>{try{localStorage.setItem('fx-bt-journal',JSON.stringify(JR))}catch(e){}};
 $('pair').innerHTML=PAIRS.map(p=>`<option value="${p}">${p.slice(0,3)}/${p.slice(3)}</option>`).join('');
@@ -121,7 +129,7 @@ const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'l
 const fDH=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
 const ymd=ts=>new Date(ts*1000).toISOString().slice(0,10);
 async function j(f){const r=await fetch('data/bt/'+f+'?v='+Date.now().toString().slice(0,7));if(!r.ok)throw new Error(f);return r.json()}
-Promise.all([j('eco.json').catch(()=>({})),j('cot.json').catch(()=>({}))]).then(([e,c])=>{ECO=e;COT=c;$('status').textContent='Prêt. Choisis une paire et une date, puis Démarrer.'});
+Promise.all([j('eco.json').catch(()=>({})),j('cot.json').catch(()=>({})),j('decisions.json').catch(()=>({}))]).then(([e,c,d])=>{ECO=e;COT=c;DEC=d;$('status').textContent='Prêt. Choisis une paire et une date, puis Démarrer.'});
 // --- graphique ---
 let chart=null,cs=null,m20=null,m50=null;
 function mkChart(){
@@ -137,7 +145,10 @@ function draw(full){
  const vis=BARS.slice(0,cur+1).map(b=>({time:b[0],open:b[1],high:b[2],low:b[3],close:b[4]}));
  if(full){cs.setData(vis);m20.setData(sma(20));m50.setData(sma(50));chart.timeScale().setVisibleLogicalRange({from:Math.max(0,cur-120),to:cur+6})}
  else{cs.update(vis[vis.length-1]);const a=sma(20),b=sma(50);if(a.length)m20.update(a[a.length-1]);if(b.length)m50.update(b[b.length-1])}
- if(pos){cs.setMarkers([{time:BARS[pos.i][0],position:pos.side>0?'belowBar':'aboveBar',color:pos.side>0?'#16a34a':'#dc2626',shape:pos.side>0?'arrowUp':'arrowDown',text:pos.side>0?'Achat':'Vente'}])}else cs.setMarkers([]);
+ const mk=[];const day=ymd(BARS[cur][0]),lo=ymd(BARS[Math.max(0,cur-400)][0]);
+ for(const c of [pair.slice(0,3),pair.slice(3)])for(const d of ((DEC[c]||{}).ch||[]))if(d[0]>=lo&&d[0]<=day){const bi=BARS.findIndex(b=>ymd(b[0])>=d[0]);if(bi>=0&&bi<=cur)mk.push({time:BARS[bi][0],position:'aboveBar',color:{EUR:'#2f6fe4',USD:'#109a68',GBP:'#8a4fe0',CHF:'#e0304a',AUD:'#e98a00',CAD:'#d0337f',NZD:'#0aa0b4'}[c],shape:'square',text:`${c} ${d[2]>0?'+':''}${d[2]}`})}
+ if(pos)mk.push({time:BARS[pos.i][0],position:pos.side>0?'belowBar':'aboveBar',color:pos.side>0?'#16a34a':'#dc2626',shape:pos.side>0?'arrowUp':'arrowDown',text:pos.side>0?'Achat':'Vente'});
+ mk.sort((a,b)=>a.time-b.time);cs.setMarkers(mk);
  panels();
 }
 // --- DMI au curseur ---
@@ -153,6 +164,8 @@ function panels(){
  $('now').innerHTML=`<b>${(tf==='h1'?fDH:fD).format(new Date(b[0]*1000))}</b><span>${pair.slice(0,3)}/${pair.slice(3)} · clôture ${b[4].toFixed(5)}</span><span>Bougie ${cur+1} sur ${BARS.length} disponibles</span>`;
  const x=dmi();
  $('dmi').innerHTML=x?`<div class="row"><span>ADX (force de tendance)</span><span>${x.adx.toFixed(1)}</span></div><div class="row"><span>+DI / −DI</span><span>${x.pd.toFixed(1)} / ${x.md.toFixed(1)}</span></div><div class="row"><span>Lecture</span><span class="${x.adx>=25?(x.pd>x.md?'u':'d'):''}">${x.adx>=25?(x.pd>x.md?'Haussière':'Baissière'):'Sans tendance nette'}</span></div><p class="sm">Bleu : moyenne mobile 20. Orange : moyenne mobile 50.</p>`:'<p class="empty">Pas assez de bougies.</p>';
+ $('dec').innerHTML=[A,B].map(c=>{const D=DEC[c];if(!D)return `<p class="empty">${pill(c)} historique des décisions indisponible.</p>`;const k=D.ch.filter(d=>d[0]<=day);const l=k.slice(-4).reverse();
+  return `<div style="margin:6px 0 2px">${pill(c)} <span class="sm">${esc(D.bank)} · ${esc(D.rate)}</span></div>${l.length?l.map(d=>`<div class="row"><span>${esc(d[0])}<br><span class="sm">${d[2]>0?'Hausse':'Baisse'} de ${Math.abs(d[2])} pt</span></span><span class="${d[2]>0?'u':'d'}">${d[1]} % ${d[2]>0?'↑':'↓'}</span></div>`).join(''):'<p class="empty">Aucun changement de taux avant cette date.</p>'}`}).join('')+'<p class="sm">Seuls les changements de taux sont listés (les réunions sans changement n\'apparaissent pas). Carrés de couleur sur le graphique = décisions.</p>';
  $('eco').innerHTML=[A,B].map(c=>{const ss=ECO[c]||[];return `<div class="box"><div style="margin-bottom:4px">${pill(c)}</div>${ss.map(s=>{const k=s.vals.filter(v=>v[1]<=day);if(!k.length)return '';const l=k[k.length-1],p=k[k.length-2];const ch=p?l[2]-p[2]:0;
   return `<div class="row"><span>${esc(s.label)}<br><span class="sm">${l[0].length===10&&s.lag<=1?'en vigueur depuis le '+esc(l[0]):'période '+esc(l[0].slice(0,7))}${p?` · avant ${p[2]}${s.unit==='k'?' k':' %'}`:''}${day>ymd(Date.parse(l[1])/1000+400*86400)?' · <b>série arrêtée</b>':''}</span></span><span>${l[2]}${s.unit==='k'?' k':' %'} ${ch>0?'↑':ch<0?'↓':''}</span></div>`}).join('')||'<p class="empty">Pas de données pour cette période.</p>'}</div>`}).join('');
  $('cot').innerHTML=[A,B].map(c=>{const r=(COT[c]||[]).filter(v=>v[1]<=day);if(!r.length)return `<p class="empty">${pill(c)} pas de COT à cette date.</p>`;const l=r[r.length-1],p=r[r.length-2];

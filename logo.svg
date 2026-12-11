@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Flying">
+  <rect width="64" height="64" rx="14" fill="#101418"/>
+  <path d="M6 54 C 20 50, 30 42, 40 28" fill="none" stroke="#ffd84a" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 5.5"/>
+  <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
+    <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
+  </g>
+</svg>

@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Terminal Forex</title>
-<meta name="claude:search" content="Un terminal Forex personnel qui regroupe le calendrier économique, les décisions et discours des banques centrales et les news des sept devises majeures. On clique sur les devises qui nous intéressent et toutes les données se filtrent. Interface claire en Manrope, avec un encart jaune pour le prochain événement à fort impact. Proche d'un terminal de trading ou d'un agrégateur de news macro.">
+<title>Flying</title>
+<meta name="claude:search" content="Flying, un terminal Forex personnel qui regroupe le calendrier économique, les décisions et discours des banques centrales et les news des sept devises majeures. On clique sur les devises qui nous intéressent et toutes les données se filtrent. Interface claire en Manrope, avec un encart jaune pour le prochain événement à fort impact. Proche d'un terminal de trading ou d'un agrégateur de news macro.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Forex">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -150,12 +151,18 @@ h2{display:flex;align-items:center;gap:10px}h2::before{content:"";width:12px;hei
 .pairs a{background:light-dark(#f1f5ff,#18202b);border-color:light-dark(#d7e2ff,#26344a)}
 .mc.sel .num{background:#2563eb;color:#fff}
 .filt button.sym{min-width:44px;font-size:18px;font-weight:800;padding:0}
+.brand{display:inline-flex;align-items:center;gap:12px;color:#f4f5f7;text-decoration:none}.brand svg{flex:none;border-radius:12px;box-shadow:0 0 0 1px #2e3640}.brand b{display:block;font-size:clamp(28px,4vw,40px);line-height:1;font-weight:800;letter-spacing:-.01em}.brand small{display:block;font-size:13px;color:var(--y);font-weight:700;margin-top:3px}.brand:focus-visible{outline:3px solid var(--y);outline-offset:4px;border-radius:12px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.go{color:#fff;font-weight:700;font-size:15px;background:#2563eb;padding:0 16px;border-radius:10px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <h1>Terminal <em>Forex</em></h1>
-  <a href="entrainement.html" style="float:right;color:#f4f5f7;font-weight:700;font-size:15px;margin-top:-30px;background:#2563eb;padding:8px 14px;border-radius:10px;text-decoration:none">Entraînement</a>
+  <div class="top"><a href="./" class="brand" aria-label="Flying, accueil"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">  <rect width="64" height="64" rx="14" fill="#101418"/>
+  <path d="M6 54 C 20 50, 30 42, 40 28" fill="none" stroke="#ffd84a" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 5.5"/>
+  <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
+    <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
+  </g>
+</svg><span><b>Flying</b><small>Terminal Forex</small></span></a><a href="entrainement.html" class="go">Entraînement</a></div>
   <p class="sub">Calendrier, banques centrales et news, filtrés sur tes devises. Heures affichées dans ton fuseau horaire.</p>
   <span class="status" id="status">Chargement des données…</span> <button class="tg" id="reload" style="min-height:32px;margin-left:6px">Actualiser</button>
 </div></header>
