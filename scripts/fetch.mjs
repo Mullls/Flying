@@ -352,6 +352,25 @@ async function main() {
   // --- Actus majeures + alerte push (ntfy) ---
   const day = Date.now() - 864e5;
   const majors = [...news, ...world].filter(n => n.d && new Date(n.d).getTime() > day && (MAJOR.test(n.t) || (n.s === 'Financial Juice' && /^(\*|!|breaking)/i.test(n.t))));
+  // Dédoublonnage : une actu majeure qui reprend, dans l'heure, une actu majeure déjà vue (autre source) n'est pas retenue.
+  let majHist = [];
+  try { majHist = JSON.parse(await readFile(new URL('../data/majors.json', import.meta.url), 'utf8')); } catch {}
+  {
+    const MSW = new Set('that this with from have will were been says said after over into than more about amid what when their they them also could would should just your other some there which while being under news live update updates breaking financialjuice reuters report reports according first last week year years today latest again through still'.split(' '));
+    const MSY = { quake: 'earthquake', ceasefire: 'truce', cyberattack: 'cyber', hack: 'cyber', hacked: 'cyber', hacker: 'cyber' };
+    const nw = w => { w = w.replace(/[’']s$/, '').replace(/^['’]|['’]$/g, ''); if (w.length > 4 && /[^s]s$/.test(w)) w = w.slice(0, -1); return MSY[w] || w; };
+    const kw = t => { const o = new Map(); for (const m of String(t).replace(/^FinancialJuice:\s*/i, '').matchAll(/[A-Za-z][A-Za-z'’-]{3,}/g)) { const w = nw(m[0].toLowerCase()); if (w.length >= 4 && !MSW.has(w)) o.set(w, (o.get(w) || 0) | (/^[A-Z]/.test(m[0]) ? 1 : 0)); } return o; };
+    const same = (a, b) => { const x = kw(a.t), y = kw(b.t); let c = 0, p = 0; for (const [w, f] of x) if (y.has(w)) { c++; if (f | y.get(w)) p++; } const m = Math.min(x.size, y.size); return m > 0 && c >= 2 && (c / m >= 0.5 || p >= 2 || (c >= 3 && c / m >= 0.3)); };
+    const histU = new Set(majHist.map(h => h.u));
+    const kept = majHist.map(h => ({ t: h.t, u: h.u, ts: new Date(h.d).getTime() }));
+    const out = [];
+    for (const n of majors.slice().sort((a, b) => new Date(a.d) - new Date(b.d))) {
+      const ts = new Date(n.d).getTime();
+      if (!histU.has(n.u) && kept.some(k => k.u !== n.u && Math.abs(ts - k.ts) < 36e5 && same(k, n))) { console.log('Majeure en doublon ignorée :', n.s, '|', n.t); continue; }
+      out.push(n); if (!histU.has(n.u)) kept.push({ t: n.t, u: n.u, ts });
+    }
+    majors.length = 0; majors.push(...out);
+  }
   for (const n of majors) n.major = 1;
   let sent = [];
   try { sent = JSON.parse(await readFile(new URL('../data/alerts.json', import.meta.url), 'utf8')); } catch {}
@@ -373,8 +392,7 @@ async function main() {
   await writeFile(new URL('../data/alerts.json', import.meta.url), JSON.stringify(sent));
   // Historique des actus majeures (60 jours, 300 max) pour la fenêtre « Historique » de l'accueil.
   {
-    let hist = [];
-    try { hist = JSON.parse(await readFile(new URL('../data/majors.json', import.meta.url), 'utf8')); } catch {}
+    let hist = majHist;
     const known = new Set(hist.map(h => h.u));
     for (const n of majors) if (!known.has(n.u)) hist.push({ t: n.t, u: n.u, s: n.s || '', d: n.d });
     const lim = Date.now() - 60 * 864e5;
