@@ -174,7 +174,15 @@ async function main() {
         const norm = t => t.toLowerCase().replace(/inflation rate|consumer price index/g, 'cpi').replace(/\bmom\b/g, 'm/m').replace(/\byoy\b/g, 'y/y').replace(/[^a-z0-9/ ]/g, ' ').split(/\s+/).filter(w => w.length > 1);
         const tw = new Set(norm(title));
         const sc = cands.map(e => [e, norm(e.t).filter(w => tw.has(w)).length]).sort((a2, b2) => b2[1] - a2[1]);
-        const ev = cands.length === 1 ? cands[0] : (sc[0] && sc[0][1] > 0 && (!sc[1] || sc[1][1] < sc[0][1]) ? sc[0][0] : null);
+        // Règles strictes pour ne jamais afficher un mauvais chiffre :
+        // même période (m/m, y/y, q/q…), au moins 2 mots en commun, meilleur score unique, valeur plausible.
+        const per = w => w.filter(x => /^(m\/m|y\/y|q\/q|3m\/3m)$/.test(x)).sort().join();
+        const ok = sc.filter(([e, k]) => k >= 2 && per(norm(e.t)) === per([...tw]));
+        let ev = ok[0] && (!ok[1] || ok[1][1] < ok[0][1]) ? ok[0][0] : null;
+        if (ev) { const a = parseFloat(act.replace(/[^0-9.+-]/g, '')), f = parseFloat(ev.f), pv = parseFloat(ev.p);
+          const sameUnit = /%/.test(act) === /%/.test(ev.f || ev.p || '') && (act.match(/[KMBT]$/i) || [''])[0].toUpperCase() === ((ev.f || ev.p || '').match(/[KMBT]$/i) || [''])[0].toUpperCase();
+          const ref = !isNaN(f) ? f : pv, spread = Math.max(Math.abs((isNaN(f) ? pv : f) - (isNaN(pv) ? f : pv)), Math.abs(ref) * 0.5, 0.5);
+          if (!sameUnit || isNaN(a) || isNaN(ref) || Math.abs(a - ref) > 4 * spread) ev = null; }
         if (ev) { ev.a = am[1].replace(/(NZ\$|A\$|C\$|US\$|CHF|[£$€¥])/g, '').replace(/\s+/g, ''); n++; }
       }
       console.log('Chiffres publiés rapprochés :', n, 'sur', items.length, 'éléments');
