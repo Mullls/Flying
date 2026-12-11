@@ -62,6 +62,34 @@ const CB_FEEDS = [
 ];
 
 const sources = [];
+
+// --- Réaction du prix ---------------------------------------------------
+// Bougies 5 min gratuites (Yahoo Finance). Pour chaque devise on suit une paire
+// contre le dollar; pour l'USD, l'indice dollar (DXY).
+const PX = { EUR: ['EURUSD=X', 1, 'EUR/USD'], GBP: ['GBPUSD=X', 1, 'GBP/USD'], AUD: ['AUDUSD=X', 1, 'AUD/USD'],
+  NZD: ['NZDUSD=X', 1, 'NZD/USD'], CAD: ['USDCAD=X', -1, 'USD/CAD'], CHF: ['USDCHF=X', -1, 'USD/CHF'], USD: ['DX-Y.NYB', 1, 'Indice dollar'] };
+const bars = {};
+async function loadPrices() {
+  for (const [c, [sym]] of Object.entries(PX)) {
+    const t = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=5m&range=5d`, 'Prix ' + c);
+    try {
+      const r = JSON.parse(t).chart.result[0], cl = r.indicators.quote[0].close;
+      bars[c] = r.timestamp.map((ts, i) => [ts * 1000, cl[i]]).filter(b => b[1] != null);
+    } catch { bars[c] = []; }
+  }
+}
+// Variation en % sur 30 min après l'heure donnée, exprimée pour la devise (positif = la devise monte).
+function reaction(c, iso, mins = 30) {
+  const b = bars[c]; if (!b?.length || !iso) return null;
+  const t0 = new Date(iso).getTime(), i0 = b.findIndex(x => x[0] >= t0 - 5 * 6e4);
+  if (i0 < 1) return null;
+  const base = b[i0 - 1][1];
+  let i1 = b.findIndex(x => x[0] >= t0 + mins * 6e4);
+  const partial = i1 < 0; if (partial) i1 = b.length - 1;
+  if (i1 <= i0 - 1) return null;
+  const v = (b[i1][1] / base - 1) * 100 * PX[c][1];
+  return { c, pair: PX[c][2], v: Math.round(v * 100) / 100, m: Math.round((b[i1][0] - b[i0 - 1][0]) / 6e4), partial: partial || undefined };
+}
 async function get(url, label) {
   try {
     const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
@@ -144,6 +172,15 @@ async function main() {
   }
   const nseen = new Set();
   news = news.filter(n => { const k = n.t.toLowerCase(); if (nseen.has(k)) { const o = news.find(x => x.t.toLowerCase() === k); if (o && n.c) o.c = [...new Set([...(o.c || []), ...n.c])]; return false; } nseen.add(k); return true; }).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 200);
+
+  await loadPrices();
+  const KW = { EUR: /\b(euro|ecb|eur\/|\/eur|german|germany|lagarde|eurozone)\b/i, USD: /\b(us dollar|usd|fed|federal reserve|fomc|dollar|treasury|powell|nfp|cpi)\b/i, GBP: /\b(pound|sterling|gbp|boe|bailey|uk|britain|british)\b/i, CHF: /\b(swiss|snb|franc|chf)\b/i, AUD: /\b(australian|australia|aud|rba|aussie)\b/i, CAD: /\b(canadian|canada|cad|boc|loonie)\b/i, NZD: /\b(nzd|rbnz|new zealand|kiwi)\b/i };
+  for (const n of news) {
+    const cs = [...new Set([...(n.c || []), ...CUR.filter(c => KW[c].test(n.t))])];
+    const rx = cs.map(c => reaction(c, n.d)).filter(Boolean);
+    if (rx.length) n.rx = rx;
+  }
+  for (const e of events) if (e.i === 'High' || e.i === 'Medium') { const r = reaction(e.c, e.d); if (r) e.rx = r; }
 
   const cb = {};
   for (const f of CB_FEEDS) {
