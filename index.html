@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211d">
+<link rel="stylesheet" href="app.css?v=20261211i">
 </head>
 <body data-page="home">
 <header class="band"><div class="wrap">
@@ -31,11 +31,7 @@
 <main>
 <section class="band"><div class="wrap">
   <div class="slab" id="next"></div>
-  <div class="pairs" id="pairs"></div>
-  <div class="mini">
-    <div class="box"><h3>Séances de marché</h3><div class="sess" id="sess"></div><p class="legend">Le marché est le plus actif quand Londres et New York sont ouverts en même temps.</p></div>
-    <div class="box"><h3>Force des devises aujourd'hui</h3><div id="strd"></div><p class="legend">Variation moyenne de chaque devise contre les 6 autres depuis la clôture d'hier. Détail et 5 jours sur la page <a href="forex.html">Forex</a>.</p></div>
-  </div>
+  <div class="box sesbox"><h3>Séances de marché <small>heure de Paris</small></h3><div id="sess"></div><p class="legend">Vert = séance ouverte en ce moment, gris = fermée. Le marché est le plus actif quand Londres et New York se chevauchent.</p></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid">
   <div><h2>Récap monde et géopolitique</h2><div class="recap" id="recap"></div></div>
@@ -62,6 +58,7 @@
 </div></section>
 </main>
 <dialog id="hist" aria-labelledby="hth"><div class="hh"><h2 id="hth">Historique des actus majeures</h2><button class="x" aria-label="Fermer">×</button></div><div class="hb"></div></dialog>
-<script src="app.js?v=20261211d"></script>
+<script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
+<script src="app.js?v=20261211i"></script>
 </body>
 </html>

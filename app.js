@@ -151,9 +151,16 @@ cal.addEventListener('toggle',ev=>{const d=ev.target;if(!d.classList||!d.classLi
 // ---- Ajouts : séances, force des devises, taux directeurs, historique des actus majeures ----
 const SESS=[['Sydney','Australia/Sydney',7,16],['Tokyo','Asia/Tokyo',9,18],['Londres','Europe/London',8,17],['New York','America/New_York',8,17]];
 const isOpen=(tz,a,b,t)=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:tz,weekday:'short',hour:'numeric',hour12:false}).formatToParts(t);const wd=p.find(x=>x.type==='weekday').value,h=+p.find(x=>x.type==='hour').value%24;return !['Sat','Sun'].includes(wd)&&h>=a&&h<b};
-function sessHtml(now){return SESS.map(([n,tz,a,b])=>{const o=isOpen(tz,a,b,now);let w='';if(!o){for(let m=15;m<=3*24*60;m+=15){if(isOpen(tz,a,b,new Date(+now+m*6e4))){const h=Math.floor(m/60);w=h>=24?'ouvre dans '+Math.floor(h/24)+' j':'ouvre dans '+(h?h+' h ':'')+(m%60?String(m%60).padStart(2,'0')+' min':'');break}}}
- else{for(let m=15;m<=24*60;m+=15){if(!isOpen(tz,a,b,new Date(+now+m*6e4))){const h=Math.floor(m/60);w='ferme dans '+(h?h+' h ':'')+(m%60?String(m%60).padStart(2,'0')+' min':'');break}}}
- return `<span class="ses${o?' on':''}"><i></i><b>${n}</b><small>${o?'ouverte':'fermée'} · ${w}</small></span>`}).join('')}
+const hm=(tz,t)=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'numeric',minute:'numeric',hour12:false}).formatToParts(t);return (+p.find(x=>x.type==='hour').value%24)*60+(+p.find(x=>x.type==='minute').value)};
+function sessHtml(now){
+ const m0=hm('Europe/Paris',now),day0=+now-m0*6e4-now.getSeconds()*1e3-now.getMilliseconds();
+ const ticks=[0,3,6,9,12,15,18,21,24].map(h=>`<span class="${h%6?'odd':''}" style="left:${h/24*100}%">${h} h</span>`).join('');
+ const rows=SESS.map(([n,tz,a,b])=>{const o=isOpen(tz,a,b,now);let segs=[],st=null;
+  for(let k=0;k<=96;k++){const t=new Date(day0+k*15*6e4),h=hm(tz,t)/60,in_=k<96&&h>=a&&h<b;if(in_&&st==null)st=k;if(!in_&&st!=null){segs.push([st,k]);st=null}}
+  let w='';const step=(test)=>{for(let m=15;m<=3*24*60;m+=15)if(test(new Date(+now+m*6e4))){const h=Math.floor(m/60);return h>=24?Math.floor(h/24)+' j '+(h%24)+' h':(h?h+' h ':'')+(m%60?String(m%60).padStart(2,'0')+' min':'')}return ''};
+  w=o?'ferme dans '+step(t=>!isOpen(tz,a,b,t)):'ouvre dans '+step(t=>isOpen(tz,a,b,t));
+  return `<div class="srow${o?' on':''}"><div class="sn"><b>${n}</b><small>${o?'ouverte':'fermée'} · ${w}</small></div><div class="strk">${segs.map(([x,y])=>`<i style="left:${x/96*100}%;width:${(y-x)/96*100}%"></i>`).join('')}</div></div>`}).join('');
+ return `<div class="tl">${rows}<div class="srow ax"><div class="sn"></div><div class="strk tk">${ticks}</div></div><div class="nowl" style="--x:${m0/1440}"><span>${new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).format(now)}</span></div></div>`}
 function strength(k){const acc={};CUR.forEach(c=>acc[c]=[]);for(const[p,t]of Object.entries(TECH)){const v=t&&t[k];if(v==null)continue;const b=p.slice(0,3),q=p.slice(3);if(acc[b])acc[b].push(v);if(acc[q])acc[q].push(-v)}
  return CUR.map(c=>({c,v:acc[c].length?acc[c].reduce((a,b)=>a+b,0)/acc[c].length:null})).filter(x=>x.v!=null).sort((a,b)=>b.v-a.v)}
 function strHtml(k){const L=strength(k);if(!L.length)return '<p class="empty">La force des devises apparaîtra au prochain passage du robot (moins de 15 minutes).</p>';
@@ -179,7 +186,6 @@ function chg(v){return v==null?'<span class="na">–</span>':`<span class="${v>0
 function renderExtra(now,pr,s){
  if(PAGE==='home'){
   $('sess').innerHTML=sessHtml(now);
-  $('strd').innerHTML=strHtml('ch1');
   const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
   if(!maj.length)$('alerts').innerHTML='<p class="calm">Aucune actu majeure ces 12 dernières heures.</p>';
  }

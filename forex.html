@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211d">
+<link rel="stylesheet" href="app.css?v=20261211i">
 </head>
 <body data-page="forex">
 <header class="band"><div class="wrap">
@@ -26,6 +26,7 @@
 <div class="bar"><div class="chips" id="chips" role="group" aria-label="Devises"></div></div>
 <main>
 <section class="band"><div class="wrap">
+    <div class="pairs" id="pairs" style="margin:0 0 18px"></div>
     <h2>Calendrier</h2>
     <div class="filt" id="fimp" aria-label="Importance"><button data-i="High">● Fort</button><button data-i="Medium">● Moyen</button><button data-i="Low">● Faible</button><button data-i="Holiday">Jours fériés</button></div>
     <div class="filt" id="fview" aria-label="Vue"><button data-v="list">Semaine</button><button data-v="month">Mois</button></div>
@@ -61,6 +62,7 @@
   </details>
 </div></section>
 </main>
-<script src="app.js?v=20261211d"></script>
+<script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
+<script src="app.js?v=20261211i"></script>
 </body>
 </html>

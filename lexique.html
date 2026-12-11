@@ -20,10 +20,14 @@ a{color:inherit}
 header{background:#101418;color:#f4f5f7;padding:18px max(4vw,16px)}
 header .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
 header .nav{margin-left:auto}
+@media(max-width:700px){header .brand small{display:none}header .brand b{font-size:22px!important}header .brand svg{width:32px;height:32px}header.band,header{padding-top:10px!important;padding-bottom:10px!important}header .top,header .in{gap:8px!important}}
+@media(max-width:700px){.tools{position:static}}
+header,header.band{position:sticky;top:0;z-index:6}
+@media(max-width:700px){header .nav,header.band .nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%;margin-left:0}header .nav .go{flex:none;min-height:38px;padding:0 12px;font-size:14px}.brand b{font-size:26px!important}.brand svg{width:36px;height:36px}}
 .go{color:#fff;font-weight:700;font-size:15px;background:rgba(255,255,255,.06);border:1.5px solid #fff;padding:0 16px;border-radius:10px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.go[aria-current]{background:var(--y);border-color:var(--y);color:#101418}.go:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 .nav{display:flex;flex-wrap:wrap;gap:8px}
 .brand{display:inline-flex;align-items:center;gap:12px;color:#f4f5f7;text-decoration:none}.brand svg{flex:none;border-radius:12px;box-shadow:0 0 0 1px #2e3640}.brand b{display:block;font-size:clamp(28px,4vw,40px);line-height:1;font-weight:800;letter-spacing:-.01em}.brand small{display:block;font-size:13px;color:var(--y);font-weight:700;margin-top:3px}.brand:focus-visible{outline:3px solid var(--y);outline-offset:4px;border-radius:12px}
-.tools{background:#101418;color:#f4f5f7;padding:0 max(4vw,16px) 14px;position:sticky;top:0;z-index:5;border-bottom:1px solid #262c33}
+.tools{background:#101418;color:#f4f5f7;padding:0 max(4vw,16px) 14px;position:sticky;top:var(--hh,0px);z-index:5;border-bottom:1px solid #262c33}
 .tools .in{max-width:1240px;margin:0 auto;padding-top:10px}
 .search{display:flex;gap:10px;align-items:center}
 .search input{flex:1;font:16px Manrope,sans-serif;min-height:48px;border-radius:12px;border:1.5px solid #3a434d;background:#1a2027;color:#f4f5f7;padding:0 14px}
@@ -204,5 +208,6 @@ document.addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key=='ArrowRigh
 window.addEventListener('hashchange',route);
 draw();route();
 </script>
+<script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
 </body>
 </html>
