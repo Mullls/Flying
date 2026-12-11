@@ -153,7 +153,7 @@ h2{display:flex;align-items:center;gap:10px}h2::before{content:"";width:12px;hei
 .filt button.sym{min-width:44px;font-size:18px;font-weight:800;padding:0}
 .brand{display:inline-flex;align-items:center;gap:12px;color:#f4f5f7;text-decoration:none}.brand svg{flex:none;border-radius:12px;box-shadow:0 0 0 1px #2e3640}.brand b{display:block;font-size:clamp(28px,4vw,40px);line-height:1;font-weight:800;letter-spacing:-.01em}.brand small{display:block;font-size:13px;color:var(--y);font-weight:700;margin-top:3px}.brand:focus-visible{outline:3px solid var(--y);outline-offset:4px;border-radius:12px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.go{color:#fff;font-weight:700;font-size:15px;background:rgba(255,255,255,.06);border:1.5px solid #fff;padding:0 16px;border-radius:10px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.nav{display:flex;flex-wrap:wrap;gap:8px}
+.nav{display:flex;flex-wrap:wrap;gap:8px}.go[aria-current]{background:var(--y);border-color:var(--y);color:#101418}.go:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 .side{position:relative;min-height:460px}.side .sin{position:absolute;inset:0;display:flex;flex-direction:column}
 .sl{flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior:contain;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-right:6px}
 @media(max-width:900px){.side{min-height:0}.side .sin{position:static}.sl{max-height:70vh;flex:none}}
@@ -168,7 +168,7 @@ h2{display:flex;align-items:center;gap:10px}h2::before{content:"";width:12px;hei
   <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
     <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
   </g>
-</svg><span><b>Flying</b><small>Terminal Forex</small></span></a><nav class="nav"><a href="entrainement.html" class="go">Entraînement</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Crypto</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a></nav></div>
+</svg><span><b>Flying</b><small>Terminal Forex</small></span></a><nav class="nav" aria-label="Sections"><a href="./" class="go" aria-current="page">Forex</a><a href="entrainement.html" class="go">Entraînement</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Crypto</a><a href="lexique.html" class="go">Lexique</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a></nav></div>
   <span class="status" id="status">Chargement des données…</span> <button class="tg" id="reload" style="min-height:32px;margin-left:6px">Actualiser</button>
 </div></header>
 
