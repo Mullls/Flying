@@ -1,0 +1,8 @@
+name: probe
+on: { push: { branches: [probe] } }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node probe/p.mjs "https://www.cmegroup.com/education/events/economic-releases-calendar.html" "https://www.cmegroup.com/education/events/econoday/2026/01/feed650327.html" "https://us.econoday.com/byweek.aspx?cust=us" "https://global.econoday.com/byweek.aspx?cust=global" "https://www.econoday.com/" "https://www.cmegroup.com/education/events/econoday/666985"
