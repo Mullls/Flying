@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zo">
+<link rel="stylesheet" href="app.css?v=20261211zq">
 </head>
 <body data-page="parametres">
 <header class="band"><div class="wrap">
@@ -24,7 +24,7 @@
 </div></header>
 <main>
 <section class="band"><div class="wrap">
-  <h2 id="alertes">Alertes</h2>
+  <h2 id="alertes" data-e="⏰">Alertes</h2>
   <p class="legend">Touche le réveil ⏰ à côté d'un événement à venir du calendrier (page Forex, vue liste ou mois) pour l'ajouter ici. Une notification arrive sur ton téléphone avant l'événement, via l'appli gratuite ntfy (la même que pour les actus majeures). La liste est gardée dans ce navigateur : celle du Mac et celle de l'iPhone sont séparées, mais les notifications arrivent toujours sur le téléphone. Ce sujet sert aussi à synchroniser les actus majeures déjà lues entre tes appareils (via un sujet ntfy séparé, sans notification).</p>
   <div class="box almset">
     <label>Sujet ntfy <input id="tp" type="text" autocomplete="off" spellcheck="false" placeholder="ton sujet ntfy"></label>
@@ -39,7 +39,7 @@
   <p class="legend">ntfy ne programme pas plus de 3 jours à l'avance : une alerte plus lointaine reste « en attente » et part dès qu'une page de Flying est ouverte (Mac ou iPhone) dans les 3 jours qui précèdent. Si un événement change d'heure sur ForexFactory, remets l'alerte.</p>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2 id="journal">Journal : synchro Mac / iPhone</h2>
+  <h2 id="journal" data-e="🔄">Journal : synchro Mac / iPhone</h2>
   <p class="legend">Le journal est toujours enregistré sur l'appareil. Pour le retrouver sur le Mac et l'iPhone (et le sauvegarder), il s'enregistre aussi dans un dépôt GitHub <b>privé</b>, que toi seul vois. À faire une seule fois :</p>
   <ol class="legend" style="padding-left:20px">
    <li>Crée le dépôt privé : sur GitHub, « New repository », nom <b>Flying-journal</b>, coche <b>Private</b>, puis « Create repository ». <a href="https://github.com/new?name=Flying-journal&amp;visibility=private" target="_blank" rel="noopener">Ouvrir la création ↗</a></li>
@@ -56,7 +56,7 @@
 </div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zo"></script>
+<script src="alerts.js?v=20261211zq"></script>
 <script>
 (()=>{const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('tp').value=FLA.topic();$('mn').value=String(FLA.mins());$('wa').value=FLA.wdef();

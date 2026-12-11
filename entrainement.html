@@ -80,6 +80,7 @@ header,header.band{position:sticky;top:0;z-index:6}
 .srow{display:grid;grid-template-columns:46px minmax(0,1fr) 64px 64px;gap:8px;align-items:center;font-size:14px;padding:4px 0}.srow .bw{height:8px;border-radius:4px;background:var(--line);position:relative}.srow .bw i{position:absolute;top:0;bottom:0;border-radius:4px}
 .srow b{text-align:right;font-variant-numeric:tabular-nums}.srow.h{font-size:12px;color:var(--mute)}
 .news2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0 20px;align-items:start}.news2 .box{max-height:560px;overflow:auto}
+h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;font-size:.95em;line-height:1}
 </style>
 </head>
 <body>
@@ -110,7 +111,7 @@ header,header.band{position:sticky;top:0;z-index:6}
         <button id="auto" disabled>Lecture auto</button>
       </div>
       <div class="box" style="margin-top:14px">
-        <div class="panel"><h2>Passer un trade</h2></div>
+        <div class="panel"><h2 data-e="🎯">Passer un trade</h2></div>
         <div class="trade">
           <div><label for="sl">Stop (pips)</label><input id="sl" type="number" min="1" value="30" inputmode="numeric"></div>
           <div><label for="tp">Objectif (pips)</label><input id="tp" type="number" min="1" value="60" inputmode="numeric"></div>
@@ -121,19 +122,19 @@ header,header.band{position:sticky;top:0;z-index:6}
       </div>
     </div>
     <div class="panel">
-      <div><h2>Tendance (DMI)</h2><div class="box" id="dmi"><p class="empty">Démarre une session.</p></div>
-      <h2>Positionnement (COT)</h2><div class="box" id="cot"><p class="empty">Démarre une session.</p></div></div>
-      <div><h2>Banques centrales</h2><div class="box" id="dec"><p class="empty">Démarre une session.</p></div></div>
-      <div><h2>Données éco connues</h2><div id="eco"><p class="empty">Démarre une session.</p></div></div>
-      <div><h2>Force des devises</h2><div class="box" id="str"><p class="empty">Démarre une session.</p></div>
-      <h2>Taux directeurs à cette date</h2><div class="box" id="rates"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2 data-e="📈">Tendance (DMI)</h2><div class="box" id="dmi"><p class="empty">Démarre une session.</p></div>
+      <h2 data-e="🧭">Positionnement (COT)</h2><div class="box" id="cot"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2 data-e="🏦">Banques centrales</h2><div class="box" id="dec"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2 data-e="📊">Données éco connues</h2><div id="eco"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2 data-e="💪">Force des devises</h2><div class="box" id="str"><p class="empty">Démarre une session.</p></div>
+      <h2 data-e="💶">Taux directeurs à cette date</h2><div class="box" id="rates"><p class="empty">Démarre une session.</p></div></div>
     </div>
     <div class="panel news2">
-      <div><h2>News Forex (7 derniers jours)</h2><div class="box" id="nws"><p class="empty">Démarre une session.</p></div></div>
-      <div><h2>Monde et géopolitique</h2><div class="box" id="wld"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2 data-e="📰">News Forex (7 derniers jours)</h2><div class="box" id="nws"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2 data-e="🌍">Monde et géopolitique</h2><div class="box" id="wld"><p class="empty">Démarre une session.</p></div></div>
     </div>
   </div>
-  <h2 style="font-size:20px;margin:24px 0 6px">Journal des trades</h2>
+  <h2 style="font-size:20px;margin:24px 0 6px" data-e="📒">Journal des trades</h2>
   <div class="stats" id="stats"></div>
   <div class="scroll"><table id="jr"></table></div>
   <p class="note">Les dates de publication des données éco sont estimées (fin de période + délai habituel de chaque pays). Sources : Yahoo Finance (prix), FRED (données éco), CFTC (COT), sites des banques centrales (décisions de taux). Le journal reste enregistré sur cet appareil.</p>

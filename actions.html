@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zo">
+<link rel="stylesheet" href="app.css?v=20261211zq">
 </head>
 <body data-page="actions">
 <header class="band"><div class="wrap">
@@ -26,7 +26,7 @@
 <div class="bar"><div class="chips" id="achips" role="group" aria-label="Marchés"></div></div>
 <main>
 <section class="band"><div class="wrap">
-  <div class="mhd"><h2>Marchés actions États-Unis et Europe</h2><div class="mstat"><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button></div></div>
+  <div class="mhd"><h2 data-e="🏛️">Marchés actions États-Unis et Europe</h2><div class="mstat"><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button></div></div>
   <div class="sess hrs" id="hours"></div>
   <div class="grid2e">
     <div id="colus"><h3 class="rg">États-Unis</h3><div class="icards" id="us"></div></div>
@@ -34,22 +34,22 @@
   </div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2>Baromètre</h2><p class="legend">VIX = nervosité du marché américain (au-dessus de 25 : stress). Taux longs en hausse = pression sur les actions de croissance. Pour les taux, la variation est en points.</p>
+  <h2 data-e="🌡️">Baromètre</h2><p class="legend">VIX = nervosité du marché américain (au-dessus de 25 : stress). Taux longs en hausse = pression sur les actions de croissance. Pour les taux, la variation est en points.</p>
   <div class="qt" id="risk"></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid2">
-  <div id="secw"><h2>Secteurs américains</h2><div class="filt" id="fsec"><button data-k="ch1">Aujourd'hui</button><button data-k="ch5">5 jours</button><button data-k="ch21">1 mois</button></div><p class="legend">Fonds indiciels sectoriels du S&amp;P 500 (SPDR). En haut, les secteurs qui montent le plus.</p><div id="sec"></div></div>
-  <div><h2>Rendez-vous</h2><div class="filt" id="frdv"><button data-v="w">Semaine</button><button data-v="m">Mois</button></div><p class="legend" id="rdvleg"></p><ul class="rdv" id="rdv"></ul></div>
+  <div id="secw"><h2 data-e="🏭">Secteurs américains</h2><div class="filt" id="fsec"><button data-k="ch1">Aujourd'hui</button><button data-k="ch5">5 jours</button><button data-k="ch21">1 mois</button></div><p class="legend">Fonds indiciels sectoriels du S&amp;P 500 (SPDR). En haut, les secteurs qui montent le plus.</p><div id="sec"></div></div>
+  <div><h2 data-e="📅">Rendez-vous</h2><div class="filt" id="frdv"><button data-v="w">Semaine</button><button data-v="m">Mois</button></div><p class="legend" id="rdvleg"></p><ul class="rdv" id="rdv"></ul></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid2e">
-  <div id="stusw"><h2>Grandes valeurs américaines</h2><div class="scroll" id="stus"></div></div>
-  <div id="steuw"><h2>Grandes valeurs européennes</h2><div class="scroll" id="steu"></div></div>
+  <div id="stusw"><h2 data-e="🇺🇸">Grandes valeurs américaines</h2><div class="scroll" id="stus"></div></div>
+  <div id="steuw"><h2 data-e="🇪🇺">Grandes valeurs européennes</h2><div class="scroll" id="steu"></div></div>
 </div></section>
-<section class="band" style="padding-top:0"><div class="wrap"><h2>News des marchés actions</h2><ul class="news cols" id="news"></ul></div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><h2 data-e="📰">News des marchés actions</h2><ul class="news cols" id="news"></ul></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><details class="hyp"><summary>D'où viennent les données</summary><p>Cours, indices, secteurs et valeurs : Yahoo Finance (cours du marché, parfois avec 15 minutes de retard). Mis à jour par le robot toutes les 15 minutes environ.</p><ul id="src" style="padding-left:18px"></ul></details></div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zo"></script>
-<script src="markets.js?v=20261211zo"></script>
+<script src="alerts.js?v=20261211zq"></script>
+<script src="markets.js?v=20261211zq"></script>
 </body>
 </html>

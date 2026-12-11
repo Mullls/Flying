@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zo">
+<link rel="stylesheet" href="app.css?v=20261211zq">
 <style>
 .jtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
 .mnav{display:flex;align-items:center;gap:8px}.mnav button,.jb{font:inherit;font-weight:800;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:inherit;cursor:pointer}
@@ -50,6 +50,7 @@ dialog.jd{width:min(760px,96vw);max-height:92dvh;border:1px solid var(--line);bo
 .nt{white-space:pre-wrap;background:var(--soft);border-radius:8px;padding:10px 12px;font-size:14px}.vimgs figure{margin:10px 0}.vimgs img{width:100%;border-radius:10px;border:1px solid var(--line)}.vimgs figcaption{font-size:13px;color:var(--mute)}.ph{padding:30px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:10px}
 .sync{font-size:13px;color:var(--mute)}.sync.bad{color:#e5484d}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:18px}.tools label.jb{display:inline-flex;align-items:center}
 @media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}.kps{grid-template-columns:repeat(2,minmax(0,1fr))}.tr{grid-template-columns:minmax(0,1fr) auto}.tr .td{grid-column:1/-1}.tr .ts,.tr .tpl,.tr .tim{display:none}.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.mnav h1{min-width:0}}
+h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;font-size:.95em;line-height:1}
 </style>
 </head>
 <body data-page="journal">
@@ -72,7 +73,7 @@ dialog.jd{width:min(760px,96vw);max-height:92dvh;border:1px solid var(--line);bo
  <div class="tools"><span class="sync" id="sync"></span><button type="button" class="jb" id="exp">Exporter (sauvegarde)</button><label class="jb">Importer<input type="file" id="imp" accept="application/json" hidden></label><a class="jb" href="parametres.html#journal" style="text-decoration:none;display:inline-flex;align-items:center">Synchro Mac / iPhone</a></div>
 </div></section></main>
 <dialog class="jd" id="dlg"><form id="form" method="dialog">
- <h2 id="ftitle">Nouveau trade</h2>
+ <h2 id="ftitle" data-e="✍️">Nouveau trade</h2>
  <div class="fg">
   <label class="w2">Date et heure d'entrée<input type="datetime-local" id="f-d" required></label>
   <label class="w2">Date et heure de sortie<input type="datetime-local" id="f-x"></label>
@@ -93,7 +94,7 @@ dialog.jd{width:min(760px,96vw);max-height:92dvh;border:1px solid var(--line);bo
 </form></dialog>
 <dialog class="jd" id="view"><div class="vb"><div id="vbody"></div><div class="fbt"><button type="button" class="jb" id="vedit">Modifier</button><button type="button" class="jb" id="vclose">Fermer</button></div></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zo"></script>
-<script src="journal.js?v=20261211zo"></script>
+<script src="alerts.js?v=20261211zq"></script>
+<script src="journal.js?v=20261211zq"></script>
 </body>
 </html>

@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zo">
+<link rel="stylesheet" href="app.css?v=20261211zq">
 </head>
 <body data-page="home">
 <header class="band"><div class="wrap">
@@ -24,26 +24,30 @@
 </svg><span><b>Flying</b><small>Accueil</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="journal.html" class="go">Journal</a><a href="lexique.html" class="go">Lexique</a><a href="entrainement.html" class="go">Entraînement</a><a href="parametres.html" class="go">Paramètres</a></nav></div>
 </div></header>
 <section class="band majb"><div class="wrap">
-  <div class="majh"><h2>Actus majeures</h2><button class="tg" id="histbtn">Historique →</button></div>
+  <div class="majh"><h2 data-e="🚨">Actus majeures</h2><button class="tg" id="histbtn">Historique →</button></div>
   <div id="alerts"></div>
 </div></section>
 <div class="bar"><div class="chips" id="chips" role="group" aria-label="Devises"></div></div>
 <main>
 <section class="band"><div class="wrap">
   <a class="slab" id="next" target="_blank" rel="noopener"></a>
+  <div class="wmap box"><div class="wmhd"><h3>🗺️ Carte des actus <small>48 dernières heures</small></h3><span class="legend"><i class="wl g"></i>rien de neuf <i class="wl b1"></i><i class="wl b3"></i>actus non lues (plus c'est foncé, plus il y en a) <i class="wl r"></i>actu majeure non lue <i class="wl ro"></i>actu majeure lue (24 h)</span></div>
+   <svg id="wmsvg" class="wmsvg" viewBox="0 0 1000 436" role="img" aria-label="Carte du monde des actus"></svg>
+   <div class="wmtop" id="wmtop"></div><div id="wmpan" class="wmpan" hidden></div>
+   <p class="legend">Pays repérés par mots-clés dans les titres des News et de Monde et géopolitique (sources cliquables dans la liste). Clique sur un pays ou un nom pour voir ses actus. Fond de carte : Natural Earth.</p></div>
   <div class="box sesbox"><h3>Séances de marché <small>heure de Paris</small></h3><div id="sess"></div><p class="legend">Vert = séance ouverte en ce moment, gris = fermée. Le marché est le plus actif quand Londres et New York se chevauchent.</p></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid">
-  <div><h2>Récap monde et géopolitique</h2><div class="recap" id="recap"></div></div>
-  <div class="side"><div class="sin"><h2>Monde et géopolitique</h2><p class="legend">Sous chaque actu : la réaction sur 30 minutes des seuls actifs concernés (par exemple le CAD pour le pétrole, le CHF pour un conflit, l'AUD pour la Chine), parmi ta sélection, plus le CAC 40 (pendant ses heures d'ouverture). S&amp;P 500 et Bitcoin avec les boutons Actions et Crypto.</p><ul class="news sl" id="world"></ul></div></div>
+  <div><h2 data-e="📝">Récap monde et géopolitique</h2><div class="recap" id="recap"></div></div>
+  <div class="side"><div class="sin"><h2 data-e="🌍">Monde et géopolitique</h2><p class="legend">Sous chaque actu : la réaction sur 30 minutes des seuls actifs concernés (par exemple le CAD pour le pétrole, le CHF pour un conflit, l'AUD pour la Chine), parmi ta sélection, plus le CAC 40 (pendant ses heures d'ouverture). S&amp;P 500 et Bitcoin avec les boutons Actions et Crypto.</p><ul class="news sl" id="world"></ul></div></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid">
   <div>
-    <h2>Banques centrales</h2>
+    <h2 data-e="🏦">Banques centrales</h2>
     <div id="cb"></div>
   </div>
   <div class="side nwside"><div class="sin">
-    <h2>News</h2>
+    <h2 data-e="📰">News</h2>
     <div class="nf" id="nf"><button data-n="all">Toutes</button><button data-n="big">Celles qui ont fait bouger le prix</button></div>
     <p class="legend">Sous chaque titre : la variation de la devise dans les 30 minutes qui suivent (paire contre le dollar, indice dollar pour l'USD). Surligné en jaune si le mouvement dépasse 0,15 % (0,2 % pour le S&amp;P 500, 0,5 % pour le Bitcoin). Avec Actions ou Crypto actifs, tu vois aussi leurs news et les news macro qui les ont fait bouger.</p>
     <ul class="news sl" id="news"></ul>
@@ -57,9 +61,9 @@
   </details>
 </div></section>
 </main>
-<dialog id="hist" aria-labelledby="hth"><div class="hh"><h2 id="hth">Historique des actus majeures</h2><button class="x" aria-label="Fermer">×</button></div><div class="hb"></div></dialog>
+<dialog id="hist" aria-labelledby="hth"><div class="hh"><h2 id="hth" data-e="🕑">Historique des actus majeures</h2><button class="x" aria-label="Fermer">×</button></div><div class="hb"></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zo"></script>
-<script src="app.js?v=20261211zo"></script>
+<script src="alerts.js?v=20261211zq"></script>
+<script src="app.js?v=20261211zq"></script>
 </body>
 </html>

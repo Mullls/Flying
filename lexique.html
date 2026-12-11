@@ -76,6 +76,7 @@ html:has(dialog[open]){overflow:hidden}.db{overscroll-behavior:contain}
 mark{background:var(--y);color:#101418;border-radius:3px;padding:0 1px}
 .empty{color:var(--mute);font-size:17px;margin-top:30px}
 @media (max-width:640px){.cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.cats button{flex:none}.az{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.az a,.az span{flex:none}.lt{scroll-margin-top:200px}.grid{grid-template-columns:1fr}.az a,.az span{width:26px}}
+h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;font-size:.95em;line-height:1}
 </style>
 </head>
 <body>
@@ -182,7 +183,7 @@ function draw(){
   const groups={};L.forEach(x=>{const l=norm(x.t)[0].toUpperCase();(groups[l]=groups[l]||[]).push(x)});
   $('#count').textContent=L.length+' mot'+(L.length>1?'s':'');
   $('#az').innerHTML='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l=>groups[l]?`<a href="#l-${l}">${l}</a>`:`<span aria-hidden="true">${l}</span>`).join('');
-  $('#list').innerHTML=L.length?Object.keys(groups).sort().map(l=>`<section class="lt" id="l-${l}"><h2>${l}</h2><div class="grid">`+groups[l].map(x=>`<a class="card" href="#m-${slug(x.t)}" style="--c:${COL[x.c]};--c2:${COL[x.c]}"><h3>${hl(x.t,q)}</h3><div class="fr">${hl(x.f,q)}</div><p>${hl(x.d,q)}</p><div class="more"><span class="tag">${CATS[x.c]}</span><span class="go2">${x.g?'Schéma · ':''}Fiche →</span></div></a>`).join('')+'</div></section>').join(''):'<p class="empty">Aucun mot ne correspond. Essaie un autre terme ou retire un filtre.</p>';
+  $('#list').innerHTML=L.length?Object.keys(groups).sort().map(l=>`<section class="lt" id="l-${l}"><h2 data-e="📖">${l}</h2><div class="grid">`+groups[l].map(x=>`<a class="card" href="#m-${slug(x.t)}" style="--c:${COL[x.c]};--c2:${COL[x.c]}"><h3>${hl(x.t,q)}</h3><div class="fr">${hl(x.f,q)}</div><p>${hl(x.d,q)}</p><div class="more"><span class="tag">${CATS[x.c]}</span><span class="go2">${x.g?'Schéma · ':''}Fiche →</span></div></a>`).join('')+'</div></section>').join(''):'<p class="empty">Aucun mot ne correspond. Essaie un autre terme ou retire un filtre.</p>';
 }
 $('#q').addEventListener('input',draw);
 let CUR=T;

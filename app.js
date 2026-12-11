@@ -229,7 +229,7 @@ const now0=()=>new Date();
 function chg(v){return v==null?'<span class="na">–</span>':`<span class="${v>0?'u':v<0?'d':''}">${fp(v)}</span>`}
 function renderExtra(now,pr,s){
  if(PAGE==='home'){
-  $('sess').innerHTML=sessHtml(now);
+  $('sess').innerHTML=sessHtml(now);try{renderMap()}catch(e){}
   const maj=(()=>{const a=[...NW,...WD].filter(n=>n.major&&n.d),k=new Set(a.map(n=>n.u));MJ.forEach(n=>{if(!k.has(n.u)){k.add(n.u);a.push({...n,d:new Date(n.d)})}});return a.sort((x,y)=>y.d-x.d).slice(0,2)})();
   if(!maj.length)$('alerts').innerHTML='<p class="calm">Aucune actu majeure pour l\'instant.</p>';
  }
@@ -259,7 +259,7 @@ $('recap').addEventListener('click',e=>{const b=e.target.closest('button[data-rk
  $('recap').querySelectorAll('button[data-rk]').forEach(x=>x.classList.toggle('off',RKH.has(x.dataset.rk)))});
 const mrT=()=>{const t=(localStorage.getItem('fx-ntfy')||'').trim();return t?'https://ntfy.sh/'+encodeURIComponent(t+'-lu'):null};
 const mrSave=()=>localStorage.setItem('fx-mread',JSON.stringify([...MRD].slice(-2000)));
-const mrPaint=()=>{document.querySelectorAll('#alerts a[data-mu]').forEach(a=>a.classList.toggle('read',MRD.has(a.dataset.mu)));document.querySelectorAll('#world li[data-mu],#news li[data-mu]').forEach(l=>l.classList.toggle('unr',!MRD.has(l.dataset.mu)))};
+const mrPaint=()=>{try{renderMap()}catch(e){}document.querySelectorAll('#alerts a[data-mu]').forEach(a=>a.classList.toggle('read',MRD.has(a.dataset.mu)));document.querySelectorAll('#world li[data-mu],#news li[data-mu]').forEach(l=>l.classList.toggle('unr',!MRD.has(l.dataset.mu)))};
 async function mrPull(){const u=mrT();if(!u)return;try{const r=await fetch(u+'/json?poll=1&since=24h',{cache:'no-store'});if(!r.ok)return;const t=await r.text();let ch=false;
  for(const l of t.split('\n')){if(!l.trim())continue;try{const m=JSON.parse(l);if(m.event==='message'&&m.message&&!MRD.has(m.message)){MRD.add(m.message);ch=true}}catch(x){}}
  if(ch){mrSave();mrPaint()}}catch(x){}}
@@ -268,7 +268,7 @@ const mrClick=e=>{const a=e.target.closest('[data-mu]');if(!a||!e.target.closest
 ['alerts','world','news'].forEach(id=>{$(id).addEventListener('click',mrClick);$(id).addEventListener('auxclick',mrClick)});
 const mrMark=el=>{const k=el.dataset.mu;if(MRD.has(k))return;MRD.add(k);mrSave();const u=mrT();if(u)fetch(u,{method:'POST',body:k,keepalive:true}).catch(()=>{});
  el.classList.add('swiped');setTimeout(()=>{el.classList.remove('swiped');el.style.transform='';mrPaint()},220)};
-['alerts','world','news'].forEach(id=>{const box=$(id);let st=null;
+function mrSwipe(box){let st=null;
  box.addEventListener('touchstart',e=>{const el=e.target.closest('[data-mu]');if(!el||e.touches.length>1)return;st={el,x:e.touches[0].clientX,y:e.touches[0].clientY,h:null}},{passive:true});
  box.addEventListener('touchmove',e=>{if(!st)return;const dx=e.touches[0].clientX-st.x,dy=e.touches[0].clientY-st.y;if(st.h===null&&(Math.abs(dx)>8||Math.abs(dy)>8))st.h=Math.abs(dx)>Math.abs(dy)*1.3;
   if(st.h){e.preventDefault();st.dx=Math.min(0,dx);st.el.style.transition='none';st.el.style.transform=`translateX(${st.dx}px)`;st.el.style.opacity=String(1+st.dx/400)}},{passive:false});
@@ -276,8 +276,100 @@ const mrMark=el=>{const k=el.dataset.mu;if(MRD.has(k))return;MRD.add(k);mrSave()
  // Mac : glisser à deux doigts vers la gauche sur le trackpad
  let acc=0,tw=null,tel=null;box.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;const el=e.target.closest('[data-mu]');if(!el)return;e.preventDefault();if(el!==tel){acc=0;tel=el}acc+=e.deltaX;
   el.style.transition='none';el.style.transform=`translateX(${-Math.min(Math.max(acc,0),120)}px)`;clearTimeout(tw);tw=setTimeout(()=>{el.style.transition='';if(acc>90)mrMark(el);else el.style.transform='';acc=0;tel=null},120)},{passive:false});
-});
+}
+['alerts','world','news'].forEach(id=>mrSwipe($(id)));
 if(PAGE==='home'){mrPull();setInterval(mrPull,60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)mrPull()})}
 $('cal').addEventListener('click',e=>{const b=e.target.closest('button[data-w]');if(!b)return;e.preventDefault();const v=+b.dataset.w;if(view==='day')DYO=v===0?0:DYO+v;else WKO=v===0?0:WKO+v;b.blur();render();$('cal').querySelector('.wnav').scrollIntoView({block:'nearest'})});
+// ---------- Carte du monde des actus (accueil) ----------
+const WM_KW=(()=>{const K={
+ 'United States of America':String.raw`\b(US|U\.S\.|USA|United States|Americans?|Washington|White House|Trump|Fed|Federal Reserve|FOMC|Powell|Wall Street|Pentagon|Congress|Senate|Treasury|Dow|Nasdaq|S&P)\b|\bÉtats-Unis\b|\bam[ée]ricain`,
+ 'United Kingdom':String.raw`\b(UK|U\.K\.|Britain|British|England|English|London|Scotland|Wales|BoE|Bank of England|Starmer|Reeves|sterling|pound|gilts?)\b|Royaume-Uni|britannique`,
+ 'China':String.raw`\b(China|Chinese|Beijing|Xi Jinping|PBOC|PBoC|yuan|renminbi|Shanghai|Shenzhen)\b|\bChine\b|chinois`,
+ 'Russia':String.raw`\b(Russia|Russian|Moscow|Kremlin|Putin|rouble|ruble)\b|\bRussie\b|\brusse`,
+ 'Ukraine':String.raw`\b(Ukraine|Ukrainian|Kyiv|Kiev|Zelensky|Zelenskyy|Odesa|Kharkiv|Donbas)\b|ukrainien`,
+ 'Israel':String.raw`\b(Israel|Israeli|Jerusalem|Tel Aviv|Netanyahu|Eisenkot|IDF|Knesset)\b|\bIsraël\b|israélien`,
+ 'Palestine':String.raw`\b(Gaza|Palestinian|Palestine|West Bank|Hamas|Ramallah)\b|Cisjordanie|palestinien`,
+ 'Iran':String.raw`\b(Iran|Iranian|Tehran|Khamenei|Hormuz)\b|iranien|Ormuz`,
+ 'Japan':String.raw`\b(Japan|Japanese|Tokyo|BoJ|Bank of Japan|yen|Nikkei)\b|\bJapon\b|japonais`,
+ 'Germany':String.raw`\b(Germany|German|Berlin|Bundesbank|Merz|DAX|Bund)\b|Allemagne|allemand`,
+ 'France':String.raw`\b(France|French|Paris|Macron|Élysée|CAC 40|CAC)\b|français|Assemblée nationale`,
+ 'Switzerland':String.raw`\b(Switzerland|Swiss|SNB|Zurich|Bern|Geneva)\b|\bSuisse\b|BNS`,
+ 'Australia':String.raw`\b(Australia|Australian|Aussie|RBA|Canberra|Sydney|Melbourne)\b|Australie`,
+ 'New Zealand':String.raw`\b(New Zealand|RBNZ|Kiwi|Wellington|Auckland)\b|Nouvelle-Zélande`,
+ 'Canada':String.raw`\b(Canada|Canadian|Ottawa|Toronto|BoC|Bank of Canada|Carney|loonie)\b|canadien`,
+ 'Saudi Arabia':String.raw`\b(Saudi|Riyadh|Jeddah|Aramco)\b|saoudien`,
+ 'Yemen':String.raw`\b(Yemen|Yemeni|Houthis?|Sanaa)\b`,
+ 'India':String.raw`\b(India|Indian|New Delhi|Delhi|Modi|Mumbai|RBI|rupee)\b|\bInde\b|indien`,
+ 'Taiwan':String.raw`\b(Taiwan|Taiwanese|Taipei|TSMC)\b`,
+ 'South Korea':String.raw`\b(South Korea|Korean|Seoul|Kospi)\b|Corée du Sud`,
+ 'North Korea':String.raw`\b(North Korea|Pyongyang|Kim Jong)\b|Corée du Nord`,
+ 'Turkey':String.raw`\b(Turkey|Turkish|Türkiye|Ankara|Istanbul|Erdogan|Erdoğan|lira)\b|Turquie|turc`,
+ 'Italy':String.raw`\b(Italy|Italian|Rome|Meloni|Milan)\b|Italie|italien`,
+ 'Spain':String.raw`\b(Spain|Spanish|Madrid|Sánchez)\b|Espagne|espagnol`,
+ 'Mexico':String.raw`\b(Mexico|Mexican|peso|Banxico|Sheinbaum)\b|Mexique|mexicain`,
+ 'Brazil':String.raw`\b(Brazil|Brazilian|Brasilia|Lula|real)\b|Brésil|brésilien`,
+ 'Venezuela':String.raw`\b(Venezuela|Venezuelan|Caracas|Maduro)\b`,
+ 'Syria':String.raw`\b(Syria|Syrian|Damascus)\b|Syrie`,
+ 'Lebanon':String.raw`\b(Lebanon|Lebanese|Beirut|Hezbollah)\b|Liban`,
+ 'Iraq':String.raw`\b(Iraq|Iraqi|Baghdad)\b|Irak`,
+ 'Egypt':String.raw`\b(Egypt|Egyptian|Cairo|Suez)\b|Égypte`,
+ 'Qatar':String.raw`\b(Qatar|Qatari|Doha)\b`,'United Arab Emirates':String.raw`\b(UAE|Emirates|Emirati|Dubai|Abu Dhabi)\b|Émirats`,
+ 'Netherlands':String.raw`\b(Netherlands|Dutch|Amsterdam|The Hague)\b|Pays-Bas`,'Belgium':String.raw`\b(Belgium|Belgian|Brussels)\b|Belgique|Bruxelles`,
+ 'Poland':String.raw`\b(Poland|Polish|Warsaw)\b|Pologne`,'Sweden':String.raw`\b(Sweden|Swedish|Stockholm|Riksbank)\b|Suède`,'Norway':String.raw`\b(Norway|Norwegian|Oslo|Norges)\b|Norvège`,
+ 'Greenland':String.raw`\b(Greenland)\b|Groenland`,'Denmark':String.raw`\b(Denmark|Danish|Copenhagen)\b|Danemark`,
+ 'Georgia':String.raw`\b(Tbilisi|Georgian Dream)\b`,'Jordan':String.raw`\b(Jordanian|Amman)\b|\bJordanie\b`,'Chad':String.raw`\b(N'Djamena|Chadian)\b|\bTchad\b`,
+ 'South Africa':String.raw`\b(South Africa|South African|Johannesburg|Pretoria|rand)\b|Afrique du Sud`,'Nigeria':String.raw`\b(Nigeria|Nigerian|Lagos|Abuja)\b`,
+ 'Argentina':String.raw`\b(Argentina|Argentine|Buenos Aires|Milei)\b|Argentine`,'Indonesia':String.raw`\b(Indonesia|Indonesian|Jakarta)\b|Indonésie`,
+ 'Pakistan':String.raw`\b(Pakistan|Pakistani|Islamabad)\b`,'Afghanistan':String.raw`\b(Afghanistan|Afghan|Kabul|Taliban)\b`,
+ 'Hong Kong':String.raw`\b(Hong Kong|Hang Seng)\b`,'Singapore':String.raw`\b(Singapore|Singaporean)\b|Singapour`,'Philippines':String.raw`\b(Philippines|Philippine|Filipino|Manila)\b`,
+ 'Vietnam':String.raw`\b(Vietnam|Vietnamese|Hanoi)\b`,'Thailand':String.raw`\b(Thailand|Thai|Bangkok)\b|Thaïlande`,'Cuba':String.raw`\b(Cuba|Cuban|Havana)\b`,
+ 'Ireland':String.raw`\b(Ireland|Irish|Dublin)\b|Irlande`,'Greece':String.raw`\b(Greece|Greek|Athens)\b|Grèce`,'Hungary':String.raw`\b(Hungary|Hungarian|Budapest|Orbán|Orban)\b|Hongrie`,
+ 'Serbia':String.raw`\b(Serbia|Serbian|Belgrade)\b|Serbie`,'Belarus':String.raw`\b(Belarus|Belarusian|Minsk|Lukashenko)\b|Biélorussie`,'Libya':String.raw`\b(Libya|Libyan|Tripoli)\b|Libye`,
+ 'Sudan':String.raw`\b(Sudan|Sudanese|Khartoum)\b|Soudan`,'Ethiopia':String.raw`\b(Ethiopia|Ethiopian|Addis Ababa)\b|Éthiopie`,'Kenya':String.raw`\b(Kenya|Kenyan|Nairobi)\b`,
+ 'Dem. Rep. Congo':String.raw`\b(DR Congo|DRC|Congolese|Kinshasa|Goma)\b|RDC`,'Somalia':String.raw`\b(Somalia|Somali|Mogadishu)\b|Somalie`,
+ 'Colombia':String.raw`\b(Colombia|Colombian|Bogota|Bogotá)\b|Colombie`,'Chile':String.raw`\b(Chile|Chilean|Santiago)\b|Chili`,'Peru':String.raw`\b(Peru|Peruvian|Lima)\b|Pérou`,
+ 'Kazakhstan':String.raw`\b(Kazakhstan|Astana)\b`,'Azerbaijan':String.raw`\b(Azerbaijan|Baku)\b`,'Armenia':String.raw`\b(Armenia|Armenian|Yerevan)\b`,'Cyprus':String.raw`\b(Cyprus|Cypriot|Nicosia)\b|Chypre`,
+ 'Kuwait':String.raw`\b(Kuwait)\b`,'Oman':String.raw`\b(Oman|Muscat)\b`,'Bahrain':String.raw`\b(Bahrain)\b`,'Myanmar':String.raw`\b(Myanmar|Burma|Burmese)\b`,'Malaysia':String.raw`\b(Malaysia|Malaysian|Kuala Lumpur)\b|Malaisie`,
+ 'Austria':String.raw`\b(Austria|Austrian|Vienna)\b|Autriche`,'Portugal':String.raw`\b(Portugal|Portuguese|Lisbon)\b`,'Finland':String.raw`\b(Finland|Finnish|Helsinki)\b|Finlande`,
+ 'Czechia':String.raw`\b(Czech|Prague)\b|tchèque`,'Romania':String.raw`\b(Romania|Romanian|Bucharest)\b|Roumanie`,'Moldova':String.raw`\b(Moldova|Chisinau)\b`,
+ 'Morocco':String.raw`\b(Morocco|Moroccan|Rabat)\b|Maroc`,'Algeria':String.raw`\b(Algeria|Algerian|Algiers)\b|Algérie`,'Tunisia':String.raw`\b(Tunisia|Tunisian|Tunis)\b|Tunisie`,
+ 'Haiti':String.raw`\b(Haiti|Haitian)\b|Haïti`,'Panama':String.raw`\b(Panama)\b`,'Ecuador':String.raw`\b(Ecuador)\b|Équateur`,'Bolivia':String.raw`\b(Bolivia)\b|Bolivie`,'Iceland':String.raw`\b(Iceland|Icelandic|Reykjavik)\b|Islande`,
+ 'Bangladesh':String.raw`\b(Bangladesh|Dhaka)\b`,'Sri Lanka':String.raw`\b(Sri Lanka|Colombo)\b`,'Nepal':String.raw`\b(Nepal|Kathmandu)\b`,'Mongolia':String.raw`\b(Mongolia)\b|Mongolie`,
+ 'Lithuania':String.raw`\b(Lithuania|Vilnius)\b`,'Latvia':String.raw`\b(Latvia|Riga)\b`,'Estonia':String.raw`\b(Estonia|Tallinn)\b`,'Slovakia':String.raw`\b(Slovakia|Bratislava)\b`,'Bulgaria':String.raw`\b(Bulgaria|Sofia)\b`,
+ 'Croatia':String.raw`\b(Croatia|Zagreb)\b`,'Slovenia':String.raw`\b(Slovenia|Ljubljana)\b`,'Kosovo':String.raw`\b(Kosovo|Pristina)\b`,'Bosnia and Herz.':String.raw`\b(Bosnia|Sarajevo)\b`,'Albania':String.raw`\b(Albania|Tirana)\b`,
+ 'Mali':String.raw`\b(Mali|Bamako)\b`,'Niger':String.raw`\b(Niger|Niamey)\b`,'Burkina Faso':String.raw`\b(Burkina Faso|Ouagadougou)\b`,'Senegal':String.raw`\b(Senegal|Dakar)\b|Sénégal`,'Ghana':String.raw`\b(Ghana|Accra)\b`,
+ 'Angola':String.raw`\b(Angola|Luanda)\b`,'Mozambique':String.raw`\b(Mozambique)\b`,'Zimbabwe':String.raw`\b(Zimbabwe|Harare)\b`,'Zambia':String.raw`\b(Zambia|Lusaka)\b`,'Uganda':String.raw`\b(Uganda|Kampala)\b`,'Rwanda':String.raw`\b(Rwanda|Kigali)\b`,
+ 'Tanzania':String.raw`\b(Tanzania|Dar es Salaam)\b`,'Madagascar':String.raw`\b(Madagascar)\b`,'Cambodia':String.raw`\b(Cambodia|Phnom Penh)\b|Cambodge`,'Laos':String.raw`\b(Laos)\b`,'Uzbekistan':String.raw`\b(Uzbekistan|Tashkent)\b`,
+ 'Luxembourg':String.raw`\b(Luxembourg)\b`,'Malta':String.raw`\b(Malta|Maltese)\b|Malte`,'Monaco':String.raw`\b(Monaco)\b`,'Puerto Rico':String.raw`\b(Puerto Rico)\b`,'Jamaica':String.raw`\b(Jamaica)\b`,'Dominican Rep.':String.raw`\b(Dominican Republic)\b`,
+ 'Guatemala':String.raw`\b(Guatemala)\b`,'Honduras':String.raw`\b(Honduras)\b`,'El Salvador':String.raw`\b(El Salvador|Bukele)\b`,'Nicaragua':String.raw`\b(Nicaragua)\b`,'Costa Rica':String.raw`\b(Costa Rica)\b`,'Uruguay':String.raw`\b(Uruguay)\b`,'Paraguay':String.raw`\b(Paraguay)\b`,
+ 'Eritrea':String.raw`\b(Eritrea)\b`,'Djibouti':String.raw`\b(Djibouti)\b`,'S. Sudan':String.raw`\b(South Sudan)\b|Soudan du Sud`,'Cameroon':String.raw`\b(Cameroon)\b|Cameroun`,"Côte d'Ivoire":String.raw`\b(Ivory Coast|Abidjan)\b|Côte d'Ivoire`,
+ 'Papua New Guinea':String.raw`\b(Papua New Guinea)\b`,'Fiji':String.raw`\b(Fiji)\b`,'Kyrgyzstan':String.raw`\b(Kyrgyzstan|Bishkek)\b`,'Tajikistan':String.raw`\b(Tajikistan)\b`,'Turkmenistan':String.raw`\b(Turkmenistan)\b`};
+ const o={};for(const[k,v]of Object.entries(K)){const ci=!/\\b\(US\|/.test(v);o[k]=new RegExp(v,ci?'i':'')}
+ // « US » en majuscules seulement ; le reste sans tenir compte de la casse.
+ o['United States of America']=new RegExp(K['United States of America'].replace(/\b\(US\|U\\\.S\\\.\|USA\|/,'('),'i');o.__US=/\b(US|U\.S\.|USA)\b/;
+ return o})();
+const FRN={'United States of America':'États-Unis','United Kingdom':'Royaume-Uni','China':'Chine','Russia':'Russie','Ukraine':'Ukraine','Israel':'Israël','Palestine':'Palestine','Iran':'Iran','Japan':'Japon','Germany':'Allemagne','France':'France','Switzerland':'Suisse','Australia':'Australie','New Zealand':'Nouvelle-Zélande','Canada':'Canada','Saudi Arabia':'Arabie saoudite','Yemen':'Yémen','India':'Inde','Taiwan':'Taïwan','South Korea':'Corée du Sud','North Korea':'Corée du Nord','Turkey':'Turquie','Italy':'Italie','Spain':'Espagne','Mexico':'Mexique','Brazil':'Brésil','Syria':'Syrie','Lebanon':'Liban','Iraq':'Irak','Egypt':'Égypte','United Arab Emirates':'Émirats arabes unis','Netherlands':'Pays-Bas','Belgium':'Belgique','Poland':'Pologne','Sweden':'Suède','Norway':'Norvège','Greenland':'Groenland','Denmark':'Danemark','South Africa':'Afrique du Sud','Argentina':'Argentine','Indonesia':'Indonésie','Hong Kong':'Hong Kong','Singapore':'Singapour','Thailand':'Thaïlande','Ireland':'Irlande','Greece':'Grèce','Hungary':'Hongrie','Libya':'Libye','Sudan':'Soudan','Ethiopia':'Éthiopie','Dem. Rep. Congo':'RD Congo','Colombia':'Colombie','Chile':'Chili','Peru':'Pérou','Morocco':'Maroc','Algeria':'Algérie','Austria':'Autriche','Finland':'Finlande','Czechia':'Tchéquie','Romania':'Roumanie','Cyprus':'Chypre','Belarus':'Biélorussie','Serbia':'Serbie','Malaysia':'Malaisie','Jordan':'Jordanie','Georgia':'Géorgie','Chad':'Tchad','Somalia':'Somalie','Iceland':'Islande','Haiti':'Haïti'};
+const frn=n=>FRN[n]||n;
+let WMAP=null,WSEL=null;
+function wmCountries(t){const out=[];for(const [k,re] of Object.entries(WM_KW)){if(k==='__US')continue;if(re.test(t))out.push(k)}if(!out.includes('United States of America')&&WM_KW.__US.test(t))out.push('United States of America');return out}
+function wmItems(){const now=Date.now(),seen=new Set(),a=[];const add=(n,maj)=>{if(!n||!n.u||seen.has(n.u))return;const d=n.d?new Date(n.d):null;if(!d||now-d>48*36e5)return;seen.add(n.u);const cs=wmCountries(n.t);if(cs.length)a.push({...n,d,maj:maj||!!n.major,cs})};
+ [...NW,...WD].forEach(n=>add(n,n.major));(MJ||[]).forEach(n=>add(n,true));return a.sort((x,y)=>y.d-x.d)}
+function renderMap(){if(PAGE!=='home'||!WMAP)return;const it=wmItems(),now=Date.now(),st={};
+ for(const n of it){const unread=!MRD.has(n.u),fresh=now-n.d<24*36e5;for(const c of n.cs){const s=st[c]||(st[c]={u:0,all:0,mu:0,mr:0});s.all++;if(unread&&fresh)s.u++;if(n.maj&&fresh){if(unread)s.mu++;else s.mr++}}}
+ const blue=u=>u>=8?'#1e40af':u>=5?'#2563eb':u>=3?'#3b82f6':u>=2?'#60a5fa':'#93c5fd';
+ $('wmsvg').innerHTML=WMAP.c.map(c=>{const s=st[c.n];const fill=s&&s.mu?'#ef4444':s&&s.u?blue(s.u):'';const red=s&&(s.mu||s.mr);
+  return `<path d="${c.d}" data-n="${esc(c.n)}" class="wc${fill?' on':''}${red?' mj':''}${WSEL===c.n?' sel':''}"${fill?` style="fill:${fill}"`:''}><title>${esc(frn(c.n))}${s?` : ${s.u} actu${s.u>1?'s':''} non lue${s.u>1?'s':''}${s.mu?' · actu majeure non lue':s.mr?' · actu majeure (lue)':''}`:''}</title></path>`}).join('');
+ const top=Object.entries(st).sort((a,b)=>(b[1].mu-a[1].mu)||(b[1].u-a[1].u)||(b[1].all-a[1].all)).slice(0,14);
+ $('wmtop').innerHTML=top.length?top.map(([c,s])=>`<button type="button" data-n="${esc(c)}" class="wchip${WSEL===c?' on':''}${s.mu?' mj':''}">${esc(frn(c))} <b>${s.u||''}</b></button>`).join(''):'<span class="legend">Aucun pays cité dans les actus des dernières 48 h.</span>';
+ if(WSEL){const L=it.filter(n=>n.cs.includes(WSEL));$('wmpan').hidden=false;
+  $('wmpan').innerHTML=`<div class="wmh"><h3>${esc(frn(WSEL))} <small>${L.length} actu${L.length>1?'s':''} sur 48 h</small></h3><button type="button" class="tg" id="wmx">Fermer</button></div><ul class="news" id="mapl">${L.map(n=>`<li data-mu="${esc(n.u)}"${MRD.has(n.u)?'':' class="unr"'}><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${n.maj?'<span class="big">majeure</span> ':''}${esc(n.t)}</a><div class="meta"><span>${esc(fS.format(n.d))}</span><span>${esc(n.s||'')}</span></div>${(n.rx||[]).length?'<div class="meta">'+n.rx.filter(r=>r.c==='CAC'||sel.has(r.c)).map(rxh).join(' · ')+'</div>':''}</li>`).join('')||'<li class="empty">Rien sur 48 h.</li>'}</ul>`;
+  wmBind()}else{$('wmpan').hidden=true;$('wmpan').innerHTML=''}}
+let wmBound=false;function wmBind(){const box=$('mapl');if(!box||box._b)return;box._b=1;box.addEventListener('click',mrClick);box.addEventListener('auxclick',mrClick);mrSwipe(box)}
+if(PAGE==='home'){fetch('data/worldmap.json').then(r=>r.json()).then(m=>{WMAP=m;$('wmsvg').setAttribute('viewBox',`0 ${m.y0} ${m.w} ${m.h-m.y0}`);renderMap()}).catch(()=>{});
+ const pick=n=>{WSEL=WSEL===n?null:n;renderMap();if(WSEL)$('wmpan').scrollIntoView({behavior:'smooth',block:'nearest'})};
+ $('wmsvg').addEventListener('click',e=>{const p=e.target.closest('path[data-n]');if(p)pick(p.dataset.n)});
+ $('wmtop').addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(b)pick(b.dataset.n)});
+ $('wmpan').addEventListener('click',e=>{if(e.target.id==='wmx'){WSEL=null;renderMap()}});}
+
 }
 
