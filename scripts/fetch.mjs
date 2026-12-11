@@ -380,7 +380,6 @@ async function main() {
   const ASSET_FEEDS = [
     { g: 'STK', src: 'CNBC', url: 'https://www.cnbc.com/id/100003114/device/rss/rss.html' },
     { g: 'STK', src: 'MarketWatch', url: 'https://feeds.content.dowjones.io/public/rss/mw_topstories' },
-    { g: 'STK', src: 'Yahoo Finance', url: 'https://finance.yahoo.com/news/rssindex' },
     { g: 'STK', src: 'Google News', url: 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + encodeURIComponent('(stock market OR Wall Street OR S&P 500 OR Nasdaq OR CAC 40 OR DAX OR earnings) when:2d') },
     { g: 'CRY', src: 'CoinDesk', url: 'https://www.coindesk.com/arc/outboundfeeds/rss/' },
     { g: 'CRY', src: 'Cointelegraph', url: 'https://cointelegraph.com/rss' },
