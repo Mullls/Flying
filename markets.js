@@ -117,7 +117,16 @@ function render(){const now=new Date();
  $('status').textContent=M&&M.updated?'Données du '+fS.format(new Date(M.updated)):'Chargement…';
  $('src').innerHTML=((M&&M.sources)||[]).map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
 }
-async function load(){let ag;[M,D,ag]=await Promise.all([opt('markets.json'),opt('data.json'),PAGE==='actions'?opt('agenda.json'):null]);AGD=ag&&ag.items;render()}
+const RSL={'pre-eu':'Avant l\'ouverture Europe','pre-us':'Avant l\'ouverture US','close-eu':'Clôture Europe','close-us':'Clôture US'};let RA=null,rsi=null;
+const VB={ok:['✅','prévision confirmée'],ko:['❌','prévision démentie'],mixte:['➖','en partie']};
+function renderRA(){const L=((RA&&RA.items)||[]).slice().sort((a,b)=>b.at.localeCompare(a.at)).slice(0,8);if(!L.length){$('rsa').innerHTML='<p class="empty">Le premier récap arrivera avant la prochaine ouverture (Europe 9 h, États-Unis 15 h 30).</p>';$('frs').innerHTML='';return}
+ if(rsi==null||!L.some(x=>x.at===rsi))rsi=L[0].at;const R=L.find(x=>x.at===rsi);
+ $('frs').innerHTML=L.map(x=>`<button data-at="${esc(x.at)}" aria-pressed="${x.at===rsi}">${esc((RSL[x.slot]||'Récap')+' · '+fS.format(new Date(x.at)))}</button>`).join('');
+ $('rsleg').textContent=/^close/.test(R.slot)?'Ce qui s\'est passé pendant la séance, puis les prévisions du récap d\'avant-séance confrontées aux résultats (✅ confirmée, ❌ démentie, ➖ en partie).':'Ce qui s\'est passé depuis la séance précédente, ce qui pourrait se passer et ce qu\'il faut regarder. Pas de conseil d\'achat ou de vente.';
+ $('rsa').innerHTML=(R.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).map(p=>{const u0=(p.s||[]).map(x=>x.u).find(u=>/^https?:\/\//.test(u||''));const v=VB[p.v];return `<li${u0?` class="rlk" data-u="${esc(u0)}"`:''}>${v?`<span class="rkv" title="${v[1]}">${v[0]}</span> `:''}${esc(p.t)}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`}).join('')}</ul>`).join('')}
+$('frs').addEventListener('click',e=>{const b=e.target.closest('button[data-at]');if(!b)return;rsi=b.dataset.at;renderRA()});
+$('rsa').addEventListener('click',e=>{const li=e.target.closest('li[data-u]');if(li&&!e.target.closest('a'))window.open(li.dataset.u,'_blank','noopener')});
+async function load(){let ag;[M,D,ag,RA]=await Promise.all([opt('markets.json'),opt('data.json'),PAGE==='actions'?opt('agenda.json'):null,PAGE==='actions'?opt('recap-actions.json'):null]);AGD=ag&&ag.items;render();if(PAGE==='actions')renderRA()}
 $('fsec').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sk=b.dataset.k;render()});
 $('reload').addEventListener('click',load);
 $('fbr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;brange=+b.dataset.r;setRange()});

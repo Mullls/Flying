@@ -308,7 +308,7 @@ a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hove
 .rkf i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--rkc);margin:0 5px;vertical-align:-1px}
 .rkf.off{opacity:.4;text-decoration:line-through}
 #recap[data-hide~="nw"] li.rk-nw,#recap[data-hide~="pv"] li.rk-pv,#recap[data-hide~="yd"] li.rk-yd{display:none}
-#recap li.rlk{cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,.08)}#recap .src a{display:inline-block;padding:4px 0}
+#recap li.rlk,#rsa li.rlk{cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,.08)}#recap .src a{display:inline-block;padding:4px 0}
 .alm{font:inherit;font-size:13px;line-height:1;border:1px solid transparent;background:transparent;border-radius:6px;padding:2px 4px;margin-left:6px;cursor:pointer;opacity:.35;filter:grayscale(1);vertical-align:1px}
 .alm:hover{opacity:.8}.alm.on{opacity:1;filter:none;background:#fde047;border-color:#eab308}
 #almtoast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,30px);opacity:0;pointer-events:none;background:#111827;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;z-index:99;transition:.25s;max-width:90vw}
@@ -336,3 +336,5 @@ a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hove
 .wmpan{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.wmh{display:flex;justify-content:space-between;align-items:center}.wmh h3{margin:0}.wmh small{color:var(--mute);font-weight:500}#mapl{max-height:420px;overflow:auto}
 #mapl li{transition:transform .2s,opacity .2s}#mapl li.unr{border:1.5px solid light-dark(#94a3b8,#64748b);border-radius:12px;padding:8px 10px;margin:4px 0;background:light-dark(#f8fafc,#1a2028)}#mapl li.swiped{transform:translateX(-110%)!important;opacity:0}
 h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!important;width:auto!important;height:auto!important;background:none!important;border-radius:0!important;font-size:.95em;line-height:1}
+
+#rsa .src a{display:inline-block;padding:4px 0}#frs{flex-wrap:wrap}
