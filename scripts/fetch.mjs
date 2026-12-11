@@ -157,12 +157,20 @@ async function main() {
       const items = [...x.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => m[1]);
       if (items[0]) console.log('Exemple Myfxbook :', items[0].replace(/\s+/g, ' ').slice(0, 700));
       let n = 0;
+      const CTRY = [['United States', 'USD'], ['Euro Area', 'EUR'], ['European Union', 'EUR'], ['Germany', 'EUR'], ['France', 'EUR'], ['Italy', 'EUR'], ['Spain', 'EUR'],
+        ['United Kingdom', 'GBP'], ['Switzerland', 'CHF'], ['Australia', 'AUD'], ['Canada', 'CAD'], ['New Zealand', 'NZD']];
+      const ent = t => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&');
       for (const it of items) {
-        const title = tag(it, 'title'), desc = tag(it, 'description'), d = new Date(tag(it, 'pubDate'));
-        const am = desc.match(/actual[^0-9+-]*([+-]?\d[\d.,]*\s*(%|K|M|B|T)?)/i);
-        const cm = (title + ' ' + desc).match(/\b(EUR|USD|GBP|CHF|AUD|CAD|NZD)\b/);
-        if (!am || !cm || isNaN(d)) continue;
-        const cands = events.filter(e => e.c === cm[1] && Math.abs(new Date(e.d) - d) < 6e4 * 2 && !e.a && e.q);
+        let title = tag(it, 'title'); const d = new Date(tag(it, 'pubDate'));
+        const raw = ent((it.match(/<description>([\s\S]*?)<\/description>/) || [])[1] || '');
+        const tds = [...raw.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1].replace(/<[^>]+>/g, '').trim());
+        const act = tds[4] || '';
+        const ct = CTRY.find(([n]) => title.startsWith(n));
+        if (!act || !ct || isNaN(d)) continue;
+        if (!n) console.log('Exemple avec chiffre :', title, d.toISOString(), JSON.stringify(tds));
+        title = title.slice(ct[0].length).trim();
+        const am = [null, act], cm = [null, ct[1]];
+        const cands = events.filter(e => e.c === cm[1] && Math.abs(new Date(e.d) - d) < 6e4 * 2 && !e.a && (e.f || e.p));
         const norm = t => t.toLowerCase().replace(/inflation rate|consumer price index/g, 'cpi').replace(/\bmom\b/g, 'm/m').replace(/\byoy\b/g, 'y/y').replace(/[^a-z0-9/ ]/g, ' ').split(/\s+/).filter(w => w.length > 1);
         const tw = new Set(norm(title));
         const sc = cands.map(e => [e, norm(e.t).filter(w => tw.has(w)).length]).sort((a2, b2) => b2[1] - a2[1]);
