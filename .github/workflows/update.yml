@@ -47,7 +47,7 @@ jobs:
             # Archive des news de l'entraînement : toutes les 2 h environ.
             if [ $((i % 24)) -eq 1 ]; then gh workflow run news-archive.yml --ref main || true; fi
             # Historique d'entraînement (taux, prix, COT) : une fois par jour (les cron GitHub ne se déclenchent pas sur ce dépôt).
-            if [ "$i" -eq 2 ]; then last=$(git log -1 --format=%ct -- data/bt/decisions.json 2>/dev/null || echo 0); if [ $(( $(date +%s) - ${last:-0} )) -gt 86400 ]; then gh workflow run backtest-data.yml --ref main || true; fi; fi
+            if [ "$i" -eq 2 ]; then last=$(date -d "$(gh api "repos/${{ github.repository }}/actions/workflows/backtest-data.yml/runs?per_page=1" --jq ".workflow_runs[0].created_at" 2>/dev/null || echo 1970-01-01)" +%s 2>/dev/null || echo 0); if [ $(( $(date +%s) - ${last:-0} )) -gt 86400 ]; then gh workflow run backtest-data.yml --ref main || true; fi; fi
             [ "$i" -eq 69 ] && break
             el=$(( $(date +%s) - t0 )); [ $el -lt 300 ] && sleep $((300 - el))
           done
