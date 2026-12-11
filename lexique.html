@@ -63,6 +63,7 @@ figure svg{display:block;width:100%;height:auto;color:var(--ink);font-family:Man
 .dn button{font:700 14px Manrope,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dn button:disabled{opacity:.35;cursor:default}
 dialog[open]{display:flex;flex-direction:column}
+html:has(dialog[open]){overflow:hidden}.db{overscroll-behavior:contain}
 @media (max-width:640px){dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}}
 .card h3{margin:0;font-size:19px;font-weight:800;line-height:1.25}
 .fr{font-size:14px;font-weight:700;color:var(--c2);margin-top:2px}
@@ -80,7 +81,7 @@ mark{background:var(--y);color:#101418;border-radius:3px;padding:0 1px}
   <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
     <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
   </g>
-</svg><span><b>Flying</b><small>Lexique</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="entrainement.html" class="go">Entraînement</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Crypto</a><a href="lexique.html" class="go" aria-current="page">Lexique</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a></nav>
+</svg><span><b>Flying</b><small>Lexique</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="lexique.html" class="go" aria-current="page">Lexique</a><a href="entrainement.html" class="go">Entraînement</a></nav>
 </div></header>
 <div class="tools"><div class="in">
   <div class="search"><input id="q" type="search" placeholder="Chercher un mot (anglais ou français)…" aria-label="Chercher dans le lexique" autocomplete="off"><span class="count" id="count"></span></div>
