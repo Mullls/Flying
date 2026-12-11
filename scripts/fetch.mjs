@@ -44,7 +44,7 @@ const NEWS_FEEDS = [
 ];
 // Google News : une recherche par devise (les titres sont ensuite rattachés à cette devise).
 const GN = {
-  EUR: '"EUR/USD" OR ECB OR "euro"', USD: '"US dollar" OR Fed OR FOMC', GBP: '"GBP/USD" OR "Bank of England" OR sterling',
+  EUR: '"EUR/USD" OR ECB OR Lagarde OR "eurozone" OR "euro zone"', USD: '"US dollar" OR Fed OR FOMC', GBP: '"GBP/USD" OR "Bank of England" OR sterling',
   CHF: '"Swiss franc" OR SNB', AUD: '"AUD/USD" OR RBA OR "Australian dollar"', CAD: '"USD/CAD" OR "Bank of Canada" OR "Canadian dollar"',
   NZD: '"NZD/USD" OR RBNZ OR "New Zealand dollar"',
 };
@@ -82,13 +82,13 @@ async function loadPrices() {
 function reaction(c, iso, mins = 30) {
   const b = bars[c]; if (!b?.length || !iso) return null;
   const t0 = new Date(iso).getTime(), i0 = b.findIndex(x => x[0] >= t0 - 5 * 6e4);
-  if (i0 < 1) return null;
-  const base = b[i0 - 1][1];
+  if (i0 < 0) return null;
+  const base = b[i0][1];
   let i1 = b.findIndex(x => x[0] >= t0 + mins * 6e4);
   const partial = i1 < 0; if (partial) i1 = b.length - 1;
-  if (i1 <= i0 - 1) return null;
+  if (i1 <= i0) return null;
   const v = (b[i1][1] / base - 1) * 100 * PX[c][1];
-  return { c, pair: PX[c][2], v: Math.round(v * 100) / 100, m: Math.round((b[i1][0] - b[i0 - 1][0]) / 6e4), partial: partial || undefined };
+  return { c, pair: PX[c][2], v: Math.round(v * 100) / 100, m: Math.round((b[i1][0] - b[i0][0]) / 6e4), partial: partial || undefined };
 }
 async function get(url, label) {
   try {
