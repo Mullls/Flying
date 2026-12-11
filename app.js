@@ -251,6 +251,14 @@ $('recap').addEventListener('click',e=>{const b=e.target.closest('button[data-rk
  RKH.has(k)?RKH.delete(k):RKH.add(k);if(RKH.size===3)RKH.clear();
  localStorage.setItem('fx-rk',JSON.stringify([...RKH]));$('recap').dataset.hide=[...RKH].join(' ');
  $('recap').querySelectorAll('button[data-rk]').forEach(x=>x.classList.toggle('off',RKH.has(x.dataset.rk)))});
-$('alerts').addEventListener('click',e=>{const a=e.target.closest('a[data-mu]');if(!a)return;MRD.add(a.dataset.mu);localStorage.setItem('fx-mread',JSON.stringify([...MRD].slice(-300)));a.classList.add('read')});
+const mrT=()=>{const t=(localStorage.getItem('fx-ntfy')||'').trim();return t?'https://ntfy.sh/'+encodeURIComponent(t+'-lu'):null};
+const mrSave=()=>localStorage.setItem('fx-mread',JSON.stringify([...MRD].slice(-300)));
+const mrPaint=()=>document.querySelectorAll('#alerts a[data-mu]').forEach(a=>a.classList.toggle('read',MRD.has(a.dataset.mu)));
+async function mrPull(){const u=mrT();if(!u)return;try{const r=await fetch(u+'/json?poll=1&since=24h',{cache:'no-store'});if(!r.ok)return;const t=await r.text();let ch=false;
+ for(const l of t.split('\n')){if(!l.trim())continue;try{const m=JSON.parse(l);if(m.event==='message'&&m.message&&!MRD.has(m.message)){MRD.add(m.message);ch=true}}catch(x){}}
+ if(ch){mrSave();mrPaint()}}catch(x){}}
+$('alerts').addEventListener('click',e=>{const a=e.target.closest('a[data-mu]');if(!a)return;const k=a.dataset.mu,nw=!MRD.has(k);MRD.add(k);mrSave();a.classList.add('read');
+ const u=mrT();if(u&&nw)fetch(u,{method:'POST',body:k,keepalive:true}).catch(()=>{})});
+if(PAGE==='home'){mrPull();setInterval(mrPull,60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)mrPull()})}
 }
 

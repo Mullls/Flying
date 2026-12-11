@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211ze">
+<link rel="stylesheet" href="app.css?v=20261211zf">
 </head>
 <body data-page="alertes">
 <header class="band"><div class="wrap">
@@ -25,7 +25,7 @@
 <main>
 <section class="band"><div class="wrap">
   <h2>Alertes du calendrier</h2>
-  <p class="legend">Touche le réveil ⏰ à côté d'un événement du calendrier (page Forex) pour l'ajouter ici. Une notification arrive sur ton téléphone avant l'événement, via l'appli gratuite ntfy (la même que pour les actus majeures). La liste est gardée dans ce navigateur : celle du Mac et celle de l'iPhone sont séparées, mais les notifications arrivent toujours sur le téléphone.</p>
+  <p class="legend">Touche le réveil ⏰ à côté d'un événement du calendrier (page Forex) pour l'ajouter ici. Une notification arrive sur ton téléphone avant l'événement, via l'appli gratuite ntfy (la même que pour les actus majeures). La liste est gardée dans ce navigateur : celle du Mac et celle de l'iPhone sont séparées, mais les notifications arrivent toujours sur le téléphone. Ce sujet sert aussi à synchroniser les actus majeures déjà lues entre tes appareils (via un sujet ntfy séparé, sans notification).</p>
   <div class="box almset">
     <label>Sujet ntfy <input id="tp" type="text" autocomplete="off" spellcheck="false" placeholder="ton sujet ntfy"></label>
     <label>Prévenir <select id="mn"><option>5</option><option>10</option><option selected>15</option><option>30</option><option>60</option></select> min avant</label>
@@ -39,7 +39,7 @@
 </div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211ze"></script>
+<script src="alerts.js?v=20261211zf"></script>
 <script>
 (()=>{const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('tp').value=FLA.topic();$('mn').value=String(FLA.mins());
