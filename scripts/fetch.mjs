@@ -293,6 +293,10 @@ async function main() {
   let sent = [];
   try { sent = JSON.parse(await readFile(new URL('../data/alerts.json', import.meta.url), 'utf8')); } catch {}
   const topic = process.env.NTFY_TOPIC;
+  console.log('Alertes push :', topic ? 'activées' : 'non configurées (secret NTFY_TOPIC absent)');
+  if (topic && !sent.includes('ntfy-test')) {
+    try { const r = await fetch('https://ntfy.sh/' + topic, { method: 'POST', body: 'Les alertes du Terminal Forex sont activées. Tu recevras ici les actus majeures.', headers: { Title: 'Terminal Forex', Tags: 'white_check_mark' } }); console.log('Notification de test :', r.status); sent.push('ntfy-test'); } catch (e) { console.warn('ntfy test', e.message); }
+  }
   const fresh = majors.filter(n => !sent.includes(n.u) && new Date(n.d).getTime() > Date.now() - 3 * 36e5);
   if (topic && sent.length) for (const n of fresh.slice(0, 5)) {
     try {
@@ -301,6 +305,7 @@ async function main() {
   }
   // Au tout premier passage on ne fait que mémoriser, pour ne pas envoyer d'un coup les actus déjà sorties.
   sent = [...new Set([...fresh.map(n => n.u), ...majors.map(n => n.u), ...sent])].slice(0, 500);
+  if (topic && !sent.includes('ntfy-test')) sent.push('ntfy-test');
   if (!sent.length) sent = ['init'];
   await writeFile(new URL('../data/alerts.json', import.meta.url), JSON.stringify(sent));
 
