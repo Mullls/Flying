@@ -36,8 +36,8 @@ button.buy{background:var(--up);border-color:var(--up);color:#fff}button.sell{ba
 button:disabled{opacity:.45;cursor:default}
 .now{background:var(--y);color:#101418;border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;margin-bottom:12px}
 .now b{font-size:clamp(20px,3vw,28px);font-weight:800}.now span{font-size:14px}
-.lay{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px}
-@media(max-width:960px){.lay{grid-template-columns:minmax(0,1fr)}}
+.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.lay>.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 20px;align-items:start}
 #chart{height:min(60vh,520px);min-height:320px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .play{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .panel h2{font-size:17px;margin:0 0 8px;display:flex;align-items:center;gap:8px}.panel h2::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--y)}
@@ -98,10 +98,10 @@ td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-v
       </div>
     </div>
     <div class="panel">
-      <h2>Tendance (DMI)</h2><div class="box" id="dmi"><p class="empty">Démarre une session.</p></div>
-      <h2>Banques centrales</h2><div class="box" id="dec"><p class="empty">Démarre une session.</p></div>
-      <h2>Données éco connues</h2><div id="eco"><p class="empty">Démarre une session.</p></div>
-      <h2>Positionnement (COT)</h2><div class="box" id="cot"><p class="empty">Démarre une session.</p></div>
+      <div><h2>Tendance (DMI)</h2><div class="box" id="dmi"><p class="empty">Démarre une session.</p></div>
+      <h2>Positionnement (COT)</h2><div class="box" id="cot"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2>Banques centrales</h2><div class="box" id="dec"><p class="empty">Démarre une session.</p></div></div>
+      <div><h2>Données éco connues</h2><div id="eco"><p class="empty">Démarre une session.</p></div></div>
     </div>
   </div>
   <h2 style="font-size:20px;margin:24px 0 6px">Journal des trades</h2>
