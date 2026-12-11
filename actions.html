@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zt">
+<link rel="stylesheet" href="app.css?v=20261211zu">
 </head>
 <body data-page="actions">
 <header class="band"><div class="wrap">
@@ -28,6 +28,7 @@
 <section class="band"><div class="wrap">
   <div class="mhd"><h2 data-e="🏛️">Marchés actions États-Unis et Europe</h2><div class="mstat"><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button></div></div>
   <div class="sess hrs" id="hours"></div>
+  <div class="filt" id="fper"><button data-p="d1">1 j</button><button data-p="w1">1 sem</button><button data-p="m1">1 mois</button><button data-p="y1">1 an</button><button data-p="y5">5 ans</button><button data-p="y10">10 ans</button></div>
   <div class="grid2e">
     <div id="colus"><h3 class="rg">États-Unis</h3><div class="icards" id="us"></div></div>
     <div id="coleu"><h3 class="rg">Europe</h3><div class="icards" id="eu"></div></div>
@@ -52,7 +53,7 @@
 <section class="band" style="padding-top:0"><div class="wrap"><details class="hyp"><summary>D'où viennent les données</summary><p>Cours, indices, secteurs et valeurs : Yahoo Finance (cours du marché, parfois avec 15 minutes de retard). Mis à jour par le robot toutes les 15 minutes environ.</p><ul id="src" style="padding-left:18px"></ul></details></div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zt"></script>
-<script src="markets.js?v=20261211zt"></script>
+<script src="alerts.js?v=20261211zu"></script>
+<script src="markets.js?v=20261211zu"></script>
 </body>
 </html>

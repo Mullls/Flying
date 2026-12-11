@@ -35,7 +35,24 @@ async function main() {
   const IDX = [['^GSPC', 'S&P 500', 'US'], ['^IXIC', 'Nasdaq', 'US'], ['^DJI', 'Dow Jones', 'US'], ['^RUT', 'Russell 2000', 'US'],
     ['^STOXX50E', 'Euro Stoxx 50', 'EU'], ['^STOXX', 'Stoxx 600', 'EU'], ['^FCHI', 'CAC 40', 'EU'], ['^GDAXI', 'DAX', 'EU'], ['^FTSE', 'FTSE 100', 'EU'], ['^SSMI', 'SMI', 'EU'], ['FTSEMIB.MI', 'FTSE MIB', 'EU'], ['^IBEX', 'IBEX 35', 'EU']];
   const indices = [];
-  for (const [s, n, r] of IDX) { const q = await quote(s, n, { r }, true); if (q) indices.push(q); }
+  for (const [s, n, r] of IDX) {
+    const q = await quote(s, n, { r }, true); if (!q) continue;
+    // Séries par période pour le choix 1 j / 1 sem / 1 mois / 1 an / 5 ans / 10 ans (la couleur du graphique suit la variation sur la période).
+    const prev = old?.indices?.find(x => x.s === s)?.p;
+    const p = {};
+    const r2 = v => +(+v).toFixed(2);
+    const d1 = await chart(s, '1d', '5m');
+    if (d1 && d1.pts.length) { const pc0 = d1.meta.chartPreviousClose ?? d1.meta.previousClose; p.d1 = [...(pc0 ? [r2(pc0)] : []), ...d1.pts.map(x => r2(x[1]))]; }
+    const w1 = await chart(s, '5d', '30m');
+    if (w1 && w1.pts.length) p.w1 = w1.pts.map(x => r2(x[1]));
+    const y1 = await chart(s, '1y', '1d');
+    if (y1 && y1.pts.length) { p.y1 = y1.pts.map(x => r2(x[1])); p.m1 = p.y1.slice(-22); }
+    // Hebdo 10 ans : rafraîchi toutes les 6 h seulement.
+    if (prev?.y10 && prev.t10 > Date.now() - 6 * 36e5) { p.y10 = prev.y10; p.y5 = prev.y5; p.t10 = prev.t10; }
+    else { const w = await chart(s, '10y', '1wk'); if (w && w.pts.length) { const W = w.pts.map(x => r2(x[1])); p.y5 = W.slice(-261); p.y10 = W.filter((_, i) => i % 2 === (W.length - 1) % 2); p.t10 = Date.now(); } else if (prev?.y10) { p.y10 = prev.y10; p.y5 = prev.y5; p.t10 = prev.t10; } }
+    for (const k of ['d1', 'w1', 'm1', 'y1']) if (!p[k] && prev?.[k]) p[k] = prev[k];
+    q.p = p; indices.push(q);
+  }
   const risk = [];
   for (const [s, n, k] of [['^VIX', 'VIX (peur US)', 'vol'], ['^TNX', 'Taux US 10 ans', 'rate'], ['^FVX', 'Taux US 5 ans', 'rate'], ['^TYX', 'Taux US 30 ans', 'rate'], ['DX-Y.NYB', 'Indice dollar', 'fx'], ['EURUSD=X', 'EUR/USD', 'fx'], ['GC=F', 'Or', 'cmd'], ['BZ=F', 'Pétrole Brent', 'cmd'], ['CL=F', 'Pétrole WTI', 'cmd']]) { const q = await quote(s, n, { k }); if (q) risk.push(q); }
   const sectors = [];

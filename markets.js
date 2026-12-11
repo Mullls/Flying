@@ -28,7 +28,10 @@ Object.assign(TV,{'^VIX':'TVC:VIX','^TNX':'TVC:US10Y','^FVX':'TVC:US05Y','^TYX':
  'ASML.AS':'EURONEXT:ASML','SAP.DE':'XETR:SAP','MC.PA':'EURONEXT:MC','NOVO-B.CO':'OMXCOP:NOVO_B','NESN.SW':'SIX:NESN','TTE.PA':'EURONEXT:TTE','SIE.DE':'XETR:SIE','AIR.PA':'EURONEXT:AIR'});
 ['XLK','XLC','XLY','XLF','XLI','XLV','XLP','XLE','XLB','XLU','XLRE'].forEach(x=>TV[x]='AMEX:'+x);
 const tvs=s=>tvu(TV[s]||s);
-function idxCard(x){return `<a class="ic" title="Ouvrir le graphique TradingView" href="${tvu(TV[x.s]||x.n)}" target="_blank" rel="noopener"><div class="ih"><b>${esc(x.n)} <small class="tvl">TradingView ↗</small></b><span>${nf(x.px,x.px>1000?0:2)}</span></div><div class="ir">${pc(x.ch1)}<small>jour</small></div>${spark(x.cl)}<div class="ig"><span>5 j ${pc(x.ch5)}</span><span>1 mois ${pc(x.ch21)}</span><span>depuis janv. ${pc(x.ytd)}</span></div></a>`}
+let iper=localStorage.getItem('fx-iper')||'d1';const PERL={d1:'1 jour',w1:'1 semaine',m1:'1 mois',y1:'1 an',y5:'5 ans',y10:'10 ans'};
+function idxCard(x){const v=(x.p&&x.p[iper])||(iper==='y1'||iper==='m1'?(iper==='m1'?(x.cl||[]).slice(-22):x.cl):null);const ch=v&&v.length>1?+((v.at(-1)/v[0]-1)*100).toFixed(2):(iper==='d1'?x.ch1:iper==='w1'?x.ch5:iper==='m1'?x.ch21:iper==='y1'?x.ch252:null);
+ return `<a class="ic" title="Ouvrir le graphique TradingView" href="${tvu(TV[x.s]||x.n)}" target="_blank" rel="noopener"><div class="ih"><b>${esc(x.n)} <small class="tvl">TradingView ↗</small></b><span>${nf(x.px,x.px>1000?0:2)}</span></div><div class="ir">${pc(ch)}<small>${esc(PERL[iper])}</small></div>${v&&v.length>1?spark(v,220,56,{c:ch>=0?'#16a34a':'#e0304a'}):'<p class="empty">Historique pas encore disponible pour cette durée.</p>'}<div class="ig"><span>jour ${pc(x.ch1)}</span><span>5 j ${pc(x.ch5)}</span><span>1 mois ${pc(x.ch21)}</span><span>depuis janv. ${pc(x.ytd)}</span></div></a>`}
+$('fper').addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b)return;iper=b.dataset.p;localStorage.setItem('fx-iper',iper);render()});
 function tbl(L){return `<table class="tbl"><thead><tr><th>Valeur</th><th>Cours</th><th>Jour</th><th>5 j</th><th>1 mois</th></tr></thead><tbody>${L.map(x=>`<tr><td><a href="${tvs(x.s)}" target="_blank" rel="noopener"><b>${esc(x.n)}</b></a></td><td>${nf(x.px)} <small>${esc(x.cur||'')}</small></td><td>${pc(x.ch1)}</td><td>${pc(x.ch5)}</td><td>${pc(x.ch21)}</td></tr>`).join('')}</tbody></table>`}
 function newsHtml(L){return L.length?L.map(n=>`<li><a href="${safe(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta">${n.d?`<span>${esc(fS.format(new Date(n.d)))}</span>`:''}<span>${esc(n.s||'')}</span></div></li>`).join(''):'<li class="empty">Pas encore de news.</li>'}
 
@@ -47,7 +50,7 @@ function renderActions(now){
  AK.forEach(([k])=>$('a-'+k).setAttribute('aria-pressed',asel.has(k)));
  $('colus').hidden=!usOn();$('coleu').hidden=!euOn();$('secw').hidden=!usOn();$('stusw').hidden=!usOn();$('steuw').hidden=!euOn();
  if(!M){return}
- const I=M.indices||[];
+ const I=M.indices||[];document.querySelectorAll('#fper button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===iper));
  $('us').innerHTML=I.filter(x=>x.r==='US'&&showIdx(x)).map(idxCard).join('');
  $('eu').innerHTML=I.filter(x=>x.r==='EU'&&showIdx(x)).map(idxCard).join('');
  $('risk').innerHTML=(M.risk||[]).map(x=>`<a class="qc k-${x.k}" href="${tvs(x.s)}" target="_blank" rel="noopener"><span>${esc(x.n)}</span><b>${x.k==='rate'?nf(x.px,2)+' %':nf(x.px,x.px<10?4:2)}</b><small>${x.k==='rate'?`<span class="${x.ch1>0?'d':'u'}">${x.ch1>0?'+':''}${nf(x.px-x.px/(1+(x.ch1||0)/100),2)} pt</span>`:pc(x.ch1)} jour · ${pc(x.ch5)} 5 j</small></a>`).join('');
