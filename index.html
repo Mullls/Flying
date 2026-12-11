@@ -48,7 +48,7 @@ h2{font-size:20px;margin:0 0 12px;font-weight:800}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
 .day{font-weight:800;font-size:14px;padding:14px 0 6px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between}
 .day.today{color:var(--hi);border-color:var(--hi)}
-.ev{display:grid;grid-template-columns:48px 40px minmax(0,1fr) 64px 64px 104px 92px;gap:10px;align-items:baseline;padding:9px 6px;border-bottom:1px solid var(--line);font-size:15px;text-decoration:none;color:inherit;border-radius:6px}
+.ev{display:grid;grid-template-columns:48px 40px minmax(0,1fr) 64px 64px 68px 104px 92px;gap:10px;align-items:baseline;padding:9px 6px;border-bottom:1px solid var(--line);font-size:15px;text-decoration:none;color:inherit;border-radius:6px}
 a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 .ev.hd{font-size:12px;color:var(--mute);font-weight:700;border-bottom:0;padding-bottom:0}
 .ev .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}
@@ -119,7 +119,7 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 .legend{font-size:13px;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap;margin-bottom:4px}
 .hyp{background:var(--soft);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--mute)}
 .hyp summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:28px}
-@media(max-width:720px){.ev{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 10px}.ev>.ttl{grid-column:1/-1}.ev .n{text-align:left;font-size:13px}.ev .n::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute);font-weight:500}.ev .n.na:empty{display:none}.ev.hd{display:none}}
+@media(max-width:720px){.ev{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px 10px}.ev>.ttl{grid-column:1/-1}.ev .n{text-align:left;font-size:13px}.ev .n::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute);font-weight:500}.ev .n.na:empty{display:none}.ev.hd{display:none}}
 @media(max-width:600px){.pairs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.pairs a,.pairs span{flex:none}.slab{grid-template-columns:minmax(0,1fr)}.slab .c{text-align:left}.sep{display:none}}
 @media(prefers-reduced-motion:no-preference){.ev,.news li,.cb{animation:in .25s ease}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 :root{--EUR:#2f6fe4;--USD:#109a68;--GBP:#8a4fe0;--CHF:#e0304a;--AUD:#e98a00;--CAD:#d0337f;--NZD:#0aa0b4}
@@ -158,6 +158,7 @@ h2{display:flex;align-items:center;gap:10px}h2::before{content:"";width:12px;hei
 .sl{flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior:contain;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-right:6px}
 @media(max-width:900px){.side{min-height:0}.side .sin{position:static}.sl{max-height:70vh;flex:none}}
 .src{font-size:13px;color:var(--mute)}.src a{color:light-dark(#1d4ed8,#93c5fd);font-weight:600;text-decoration:none}.src a:hover{text-decoration:underline}
+.ev .n.act{color:light-dark(#1d4ed8,#93c5fd)}
 </style>
 </head>
 <body>
@@ -278,7 +279,7 @@ document.getElementById('fview').addEventListener('click',e=>{const b=e.target.c
 const CATL={bc:'Banque centrale',politique:'Politique',sommet:'Sommet',energie:'Énergie'};
 function agHtml(a){return `<a class="agi" href="${safeUrl(a.u)}" target="_blank" rel="noopener"><span class="tm">${a.all?'':fT.format(a.d)}</span><span><span class="k">${esc(CATL[a.cat]||a.cat)} · ${a.c.length>=7?'toutes devises':a.c.map(esc).join(' ')}</span><br>${esc(a.t)}${a.approx?' <span class="ql">date approximative</span>':''}</span></a>`}
 function evRow(e,now){return `<a class="ev${e.d<now?' past':''}" href="${safeUrl(e.u||'https://www.forexfactory.com/calendar')}" target="_blank" rel="noopener"><span class="tm">${fT.format(e.d)}</span><span class="cur c-${esc(e.c)}">${esc(e.c)}</span><span class="ttl"><i class="imp ${esc(e.i)}"></i>${esc(FR(e.t))}${e.q?'':'<span class="ql">qualitatif</span>'}</span>${cells(e)}</a>`}
-const HD=`<div class="ev hd"><span>Heure</span><span></span><span>Événement</span><span class="n">Précédent</span><span class="n">Prévision</span><span class="n">Fourchette</span><span class="n">Surprise</span></div>`;
+const HD=`<div class="ev hd"><span>Heure</span><span></span><span>Événement</span><span class="n">Précédent</span><span class="n">Prévision</span><span class="n">Actuel</span><span class="n">Fourchette</span><span class="n">Surprise</span></div>`;
 function renderMonth(now){
  const box=document.getElementById('month');
  if(!mref)mref=new Date(now.getFullYear(),now.getMonth(),1);
@@ -311,11 +312,11 @@ document.getElementById('fimp').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('ftyp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;typ=b.dataset.t;save();render()});
 const LBL={High:'Fort impact',Medium:'Impact moyen',Low:'Faible impact',Holiday:'Jour férié'};
 function cells(e){
- if(!e.q)return `<span class="n na" data-l="Précédent"></span><span class="n na" data-l="Prévision"></span><span class="n na" data-l="Fourchette"></span><span class="n na" data-l="Surprise"></span>`;
+ if(!e.q)return `<span class="n na" data-l="Précédent"></span><span class="n na" data-l="Prévision"></span><span class="n na" data-l="Actuel"></span><span class="n na" data-l="Fourchette"></span><span class="n na" data-l="Surprise"></span>`;
  const st=e.st||{},has=st.sp!=null;
  const rng=has&&st.lo?`${esc(st.lo)} à ${esc(st.hi)}`:'–';
  const sp=has?`<span title="Sur ${st.n} publications : ${st.up} % au-dessus, ${st.dn} % en dessous">${st.sp} % <small>↑${st.up} ↓${st.dn}</small></span>`:`<span title="Historique en construction (${st.n||0}/4 publications)">à venir</span>`;
- return `<span class="n" data-l="Précédent">${esc(e.p||'–')}</span><span class="n f" data-l="Prévision">${e.a?'<span title="Publié">'+esc(e.a)+'</span>':esc(e.f||'–')}</span><span class="n${has?'':' na'}" data-l="Fourchette">${rng}</span><span class="n${has?'':' na'}" data-l="Surprise">${sp}</span>`}
+ return `<span class="n" data-l="Précédent">${esc(e.p||'–')}</span><span class="n" data-l="Prévision">${esc(e.f||'–')}</span><span class="n f act" data-l="Actuel">${e.a?(()=>{const a=parseFloat(e.a),f=parseFloat(e.f);const ar=isNaN(a)||isNaN(f)||a===f?'':a>f?' ↑':' ↓';return esc(e.a)+ar})():(e.d<new Date()?'<span class="na" title="Chiffre pas encore récupéré">…</span>':'')}</span><span class="n${has?'':' na'}" data-l="Fourchette">${rng}</span><span class="n${has?'':' na'}" data-l="Surprise">${sp}</span>`}
 const ORD=['EUR','GBP','AUD','NZD','USD','CAD','CHF'];
 async function load(){
  const st=document.getElementById('status');
