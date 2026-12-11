@@ -78,7 +78,8 @@ const sources = [];
 // Bougies 5 min gratuites (Yahoo Finance). Pour chaque devise on suit une paire
 // contre le dollar; pour l'USD, l'indice dollar (DXY).
 const PX = { EUR: ['EURUSD=X', 1, 'EUR/USD'], GBP: ['GBPUSD=X', 1, 'GBP/USD'], AUD: ['AUDUSD=X', 1, 'AUD/USD'],
-  NZD: ['NZDUSD=X', 1, 'NZD/USD'], CAD: ['USDCAD=X', -1, 'USD/CAD'], CHF: ['USDCHF=X', -1, 'USD/CHF'], USD: ['DX-Y.NYB', 1, 'Indice dollar'] };
+  NZD: ['NZDUSD=X', 1, 'NZD/USD'], CAD: ['USDCAD=X', -1, 'USD/CAD'], CHF: ['USDCHF=X', -1, 'USD/CHF'], USD: ['DX-Y.NYB', 1, 'Indice dollar'],
+  STK: ['ES=F', 1, 'S&P 500 (contrat à terme)'], CRY: ['BTC-USD', 1, 'Bitcoin'] };
 const bars = {};
 async function loadPrices() {
   for (const [c, [sym]] of Object.entries(PX)) {
@@ -245,7 +246,7 @@ async function main() {
   const KW = { EUR: /\b(euro|ecb|eur\/|\/eur|german|germany|lagarde|eurozone)\b/i, USD: /\b(us dollar|usd|fed|federal reserve|fomc|dollar|treasury|powell|nfp|cpi)\b/i, GBP: /\b(pound|sterling|gbp|boe|bailey|uk|britain|british)\b/i, CHF: /\b(swiss|snb|franc|chf)\b/i, AUD: /\b(australian|australia|aud|rba|aussie)\b/i, CAD: /\b(canadian|canada|cad|boc|loonie)\b/i, NZD: /\b(nzd|rbnz|new zealand|kiwi)\b/i };
   for (const n of news) {
     const cs = [...new Set([...(n.c || []), ...CUR.filter(c => KW[c].test(n.t))])];
-    const rx = cs.map(c => reaction(c, n.d)).filter(Boolean);
+    const rx = [...cs, 'STK', 'CRY'].map(c => reaction(c, n.d)).filter(Boolean);
     if (rx.length) n.rx = rx;
   }
   for (const e of events) if (e.i === 'High' || e.i === 'Medium') { const r = reaction(e.c, e.d); if (r) e.rx = r; }
@@ -335,7 +336,7 @@ async function main() {
   const NOISE = /\b(nba|nfl|nhl|mlb|fifa|world cup|premier league|champions league|lakers|olympic|tennis|golf|f1|grand prix|oscars?|grammys?|celebrity|royal family|harry|meghan|kardashian|recipe|tomatoes)\b/i;
   world = world.filter(n => !NOISE.test(n.t));
   { const k = new Set(); world = world.filter(n => !k.has(n.t.toLowerCase()) && k.add(n.t.toLowerCase())).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 120); }
-  for (const n of world) n.rx = ['USD', 'EUR', 'CHF'].map(c => reaction(c, n.d)).filter(Boolean);
+  for (const n of world) n.rx = ['USD', 'EUR', 'CHF', 'STK', 'CRY'].map(c => reaction(c, n.d)).filter(Boolean);
 
   // --- Actus majeures + alerte push (ntfy) ---
   const day = Date.now() - 864e5;
@@ -403,6 +404,7 @@ async function main() {
     } catch {}
   }
   { const qs = sources.filter(x => x.label.startsWith('Cours ')); for (const x of qs) sources.splice(sources.indexOf(x), 1); sources.push({ label: 'Cours actions et crypto (Yahoo Finance)', ok: quotes.length > 0, err: quotes.length ? undefined : 'aucun cours' }); }
+  for (const n of anews) { const r = reaction(n.c[0], n.d); if (r) n.rx = [r]; }
   const assets = { news: anews, quotes };
 
   // Si une source échoue, on garde ses anciennes données plutôt que d'afficher du vide.
