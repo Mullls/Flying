@@ -362,3 +362,4 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 .pos .pr{display:grid;grid-template-columns:120px 1fr 56px;align-items:center;gap:8px;font-size:13px;padding:3px 0}.pos .pr small{grid-column:2/4;color:var(--mute);margin-top:-2px}
 .pbar{position:relative;height:10px;background:light-dark(#eef1f4,#1f262e);border-radius:5px}.pbar i{position:absolute;top:0;bottom:0;border-radius:5px}.pbar i.pos{background:#16a34a}.pbar i.neg{background:#dc2626}
 .pos .psp{margin-top:8px}.pos .psp small{color:var(--mute);font-size:12px}.pos .psp .spk{width:100%;height:54px;display:block;color:var(--ink)}
+.wbk{background:var(--y);color:#101418;border-radius:6px;padding:2px 8px;font-size:14px}

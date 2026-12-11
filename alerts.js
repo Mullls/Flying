@@ -50,4 +50,8 @@ addEventListener('scroll',()=>{if(pop&&Math.abs(scrollY-pop._y)>80)closePop()},{
 function toast(h){let t=document.getElementById('almtoast');if(!t){t=document.createElement('div');t.id='almtoast';document.body.appendChild(t)}t.innerHTML=h;t.className='show';clearTimeout(t._t);t._t=setTimeout(()=>t.className='',4000)}
 window.FLA={fireAt,wdef,btn,sync,toggle,list:()=>(A=ld(),A),save:x=>{A=x;sv()},topic,mins,send,cancel,sid,fr};
 sync();setInterval(sync,10*60e3);
+// Dernière visite (pour le récap « Welcome Back ») : envoyée au plus toutes les 20 minutes, avec le fuseau horaire de l'appareil.
+const vu=()=>{if(document.hidden)return;const t=topic();if(!t)return;const now=Date.now(),l=+(localStorage.getItem('fx-vu')||0);if(now-l<20*60e3)return;localStorage.setItem('fx-vu',now);
+ fetch('https://ntfy.sh/'+encodeURIComponent(t+'-vu'),{method:'POST',body:JSON.stringify({t:now,tz:Intl.DateTimeFormat().resolvedOptions().timeZone}),keepalive:true}).catch(()=>{})};
+vu();setInterval(vu,5*60e3);document.addEventListener('visibilitychange',vu);
 })();

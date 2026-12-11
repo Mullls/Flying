@@ -526,6 +526,23 @@ async function main() {
     for (const n of all) nt.add(n.u);
     await writeFile(NOTI, JSON.stringify([...nt].slice(-3000)));
   }
+  // Dernière visite d'Alex sur le site (le site l'envoie sur le sujet ntfy <sujet>-vu) → data/lastseen.json, lu par le récap du matin (« Welcome Back »).
+  if (topic) {
+    const LS = new URL('../data/lastseen.json', import.meta.url);
+    let ls = {}; try { ls = JSON.parse(await readFile(LS, 'utf8')); } catch {}
+    try {
+      const r = await fetch(`https://ntfy.sh/${topic}-vu/json?poll=1&since=12h`);
+      const msgs = r.ok ? (await r.text()).split('\n').filter(Boolean).map(l => { try { const m = JSON.parse(l); return m.event === 'message' ? JSON.parse(m.message) : null; } catch { return null; } }).filter(m => m && m.t) : [];
+      const last = msgs.sort((a, b) => a.t - b.t).at(-1);
+      if (last && (!ls.at || last.t > new Date(ls.at).getTime())) {
+        const nl = { at: new Date(last.t).toISOString(), tz: last.tz || ls.tz || 'Europe/Paris' };
+        // « prev » = visite d'avant, gardée quand l'écart dépasse 24 h (début de l'absence).
+        if (ls.at && last.t - new Date(ls.at).getTime() > 864e5) nl.prev = ls.at; else if (ls.prev) nl.prev = ls.prev;
+        await writeFile(LS, JSON.stringify(nl));
+        console.log('Dernière visite :', nl.at, nl.tz);
+      }
+    } catch (e) { console.warn('lastseen', e.message); }
+  }
   const body = { events, news, world, cb, cot, sentiment, tech, assets };
   if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb, world: old.world, cot: old.cot, sentiment: old.sentiment, tech: old.tech, assets: old.assets }) === JSON.stringify(body)) {
     console.log('Aucun changement.');
