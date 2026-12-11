@@ -28,7 +28,7 @@ function toggle(k,e){A=ld();if(A[k]){cancel(A[k]);delete A[k];sv();document.disp
  const d=new Date(e.d).getTime();A[k]={k,sid:sid(k),c:e.c,t:e.t,n:e.n||(typeof FR==='function'?FR(e.t):e.t),i:e.i,d,u:e.u||'',p:e.p||'',f:e.f||'',m:mins(),st:'wait',add:Date.now()};sv();sync();return true}
 document.addEventListener('click',ev=>{const b=ev.target.closest('button.alm');if(!b)return;ev.preventDefault();ev.stopPropagation();const k=b.dataset.alm,e=EV[k];if(!e&&!A[k])return;
  const on=toggle(k,e||A[k]);b.classList.toggle('on',on);b.title=on?'Alerte active : clique pour l\'enlever':'Me prévenir '+mins()+' min avant';
- toast(on?(topic()?`Alerte ajoutée : notification ${mins()} min avant.`:'Alerte ajoutée. Pour recevoir la notification, indique ton sujet ntfy dans <a href="alertes.html">Alertes</a>.'):'Alerte enlevée.')},true);
+ toast(on?(topic()?`Alerte ajoutée : notification ${mins()} min avant.`:'Alerte ajoutée. Pour recevoir la notification, indique ton sujet ntfy dans <a href="parametres.html#alertes">Paramètres › Alertes</a>.'):'Alerte enlevée.')},true);
 function toast(h){let t=document.getElementById('almtoast');if(!t){t=document.createElement('div');t.id='almtoast';document.body.appendChild(t)}t.innerHTML=h;t.className='show';clearTimeout(t._t);t._t=setTimeout(()=>t.className='',4000)}
 window.FLA={btn,sync,toggle,list:()=>(A=ld(),A),save:x=>{A=x;sv()},topic,mins,send,cancel,sid,fr};
 sync();setInterval(sync,10*60e3);

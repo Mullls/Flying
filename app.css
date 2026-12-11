@@ -320,3 +320,5 @@ a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hove
 .ali small{display:block;color:var(--mute);font-size:13px}.ali a{font-size:13px;font-weight:600;color:light-dark(#1d4ed8,#93c5fd);text-decoration:none}.ali.past{opacity:.5}
 @media(max-width:600px){.ali{grid-template-columns:auto minmax(0,1fr)}.ali a,.ali button{grid-column:2}}
 .alert{border:2px solid var(--hi)}.alert.read{background:light-dark(#fff,#151a20);color:inherit}.alert.read b{color:var(--hi)}
+.ali{grid-template-columns:auto minmax(0,1fr) auto auto auto}.ali select{font:inherit;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;padding:2px 4px}.ali .sm{font-size:13px;white-space:nowrap}
+@media(max-width:600px){.ali{grid-template-columns:auto minmax(0,1fr)}.ali>label,.ali>a,.ali>button{grid-column:2}}
