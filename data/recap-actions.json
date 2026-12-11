@@ -1,0 +1,140 @@
+{
+ "items": [
+  {
+   "at": "2026-12-11T21:26:42Z",
+   "slot": "close-us",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Wall Street finit partagée : Nasdaq +1,09 % à 23 588, S&P 500 +0,28 % à 7 066, mais Dow Jones −0,31 % à 48 994 et Russell 2000 −0,26 %.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Sur la semaine, le bilan reste lourd : S&P 500 −3,2 %, Dow −3,5 %, Nasdaq −2,5 %, après la vente massive menée par Nvidia (environ 1 900 milliards de dollars effacés).",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole s'effondre (Brent −8 % vers 83 $, WTI −6 % vers 77 $) : l'arrivée de Gadi Eisenkot au pouvoir en Israël fait espérer une désescalade avec l'Iran.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Plus forte hausse des grandes valeurs : Meta +5,9 % (≈ +10 % sur la semaine) ; la tech rebondit (secteur +1,2 %, Nvidia +1,6 %).",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes baisses : l'énergie (secteur −4,8 %, plombé par le pétrole) et les services publics (−2,5 %) ; Alphabet −1,2 %, Apple −0,8 %.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+        }
+       ]
+      },
+      {
+       "t": "Le VIX recule de 10,7 % à 23,4 mais reste élevé ; des acheteurs ont pris des options « Armageddon » qui parient sur un bond de la volatilité.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Pas de récap d'avant-ouverture US (pre-us) aujourd'hui : rien à comparer pour cette séance. Le premier contrôle se fera sur la prochaine séance.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Pour mémoire, le ton de la Fed reste dur : Goolsbee juge l'inflation « en train d'empirer » et Waller plaide pour d'autres hausses, après la hausse de 0,25 point de cette semaine.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+        },
+        {
+         "n": "Decrypt",
+         "u": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Une baisse du pétrole aide la tech et les indices larges, mais pénalise l'énergie (TotalEnergies −4,6 % en Europe) : un même événement fait monter et baisser des secteurs différents.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
+        }
+       ]
+      },
+      {
+       "t": "Un rebond d'un jour ne suffit pas à effacer une mauvaise semaine : le VIX au-dessus de 20 montre que la nervosité reste forte avant la BCE et la Banque d'Angleterre jeudi 17 décembre.",
+       "s": [
+        {
+         "n": "BCE",
+         "u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        },
+        {
+         "n": "Banque d'Angleterre",
+         "u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+        }
+       ]
+      },
+      {
+       "t": "Risque à surveiller ce week-end : un blocus naval américain contre l'Iran pourrait relancer l'escalade et le pétrole, à l'inverse du mouvement du jour.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
