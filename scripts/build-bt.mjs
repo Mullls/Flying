@@ -88,5 +88,29 @@ for (const [c, code] of Object.entries(COT)) {
 }
 await writeFile(new URL('cot.json', OUT), JSON.stringify(cot));
 
-await writeFile(new URL('manifest.json', OUT), JSON.stringify({ updated: new Date().toISOString(), px, eco: ecoOk, cot: Object.fromEntries(Object.entries(cot).map(([k, v]) => [k, v.length])), errors: log }, null, 1));
+// --- Décisions de taux des banques centrales (qualitatif) : dates des changements de taux directeur ---
+const dec = {};
+function changes(rows) { // rows: [[yyyy-mm-dd, valeur]] triées
+  const out = []; for (let i = 1; i < rows.length; i++) { const d = +(rows[i][1] - rows[i - 1][1]).toFixed(3); if (Math.abs(d) >= 0.05) out.push([rows[i][0], +rows[i][1].toFixed(3), d]); } return out; }
+const MON = { Jan: '01', Feb: '02', Mar: '03', Apr: '04', May: '05', Jun: '06', Jul: '07', Aug: '08', Sep: '09', Oct: '10', Nov: '11', Dec: '12' };
+async function fredDaily(id) { const t = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=2008-01-01`); return t ? t.trim().split('\n').slice(1).map(l => l.split(',')).filter(x => x[1] && x[1] !== '.').map(x => [x[0], +x[1]]) : []; }
+try { dec.USD = { bank: 'Fed', rate: 'Taux des fed funds (borne haute)', ch: changes(await fredDaily('DFEDTARU')) }; } catch {}
+try { dec.EUR = { bank: 'BCE', rate: 'Taux de dépôt', ch: changes(await fredDaily('ECBDFR')) }; } catch {}
+try { const t = await get('https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2008&Dateto=now&SeriesCodes=IUDBEDR&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N');
+  const rows = t.trim().split('\n').slice(1).map(l => l.split(',')).map(([d, v]) => { const m = d.trim().match(/(\d{2}) (\w{3}) (\d{4})/); return m ? [`${m[3]}-${MON[m[2]]}-${m[1]}`, +v] : null; }).filter(x => x && !isNaN(x[1])).sort((a, b) => a[0].localeCompare(b[0]));
+  dec.GBP = { bank: 'Banque d\'Angleterre', rate: 'Bank Rate', ch: changes(rows) }; } catch { log.push({ url: 'BoE IUDBEDR', err: 'format' }); }
+try { const t = await get('https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv');
+  const L = t.split('\n').map(l => l.split(',')); const hi = L.findIndex(r => r[0] === 'Series ID'); const col = L[hi].indexOf('FIRMMCRTD');
+  const rows = L.slice(hi + 1).filter(r => r[col] && /\d{2}-\w{3}-\d{4}/.test(r[0])).map(r => { const [d, m, y] = r[0].split('-'); return [`${y}-${MON[m]}-${d}`, +r[col]]; }).filter(x => !isNaN(x[1]) && x[0] >= '2008');
+  dec.AUD = { bank: 'RBA', rate: 'Taux cible (cash rate)', ch: changes(rows) }; } catch { log.push({ url: 'RBA f1.1', err: 'format' }); }
+try { const t = await get('https://www.bankofcanada.ca/valet/observations/V39079/json?start_date=2008-01-01');
+  const rows = JSON.parse(t).observations.map(o => [o.d, +o.V39079.v]).filter(x => !isNaN(x[1]));
+  dec.CAD = { bank: 'Banque du Canada', rate: 'Taux directeur', ch: changes(rows) }; } catch { log.push({ url: 'BoC Valet', err: 'format' }); }
+try { const t = await get('https://data.snb.ch/api/cube/snboffzisa/data/csv/en');
+  const rows = t.split('\n').map(l => l.replace(/"/g, '').split(';')).filter(r => r.length >= 3 && r[1] === 'LZ' && r[2] !== '').map(r => [r[0].length === 7 ? r[0] + '-01' : r[0], +r[2]]).filter(x => !isNaN(x[1]) && x[0] >= '2008');
+  if (rows.length) dec.CHF = { bank: 'BNS', rate: 'Taux directeur', ch: changes(rows) }; else log.push({ url: 'SNB', err: 'vide' }); } catch { log.push({ url: 'SNB', err: 'format' }); }
+await writeFile(new URL('decisions.json', OUT), JSON.stringify(dec));
+console.log('Décisions', JSON.stringify(Object.fromEntries(Object.entries(dec).map(([k, v]) => [k, v.ch.length]))));
+
+await writeFile(new URL('manifest.json', OUT), JSON.stringify({ updated: new Date().toISOString(), px, eco: ecoOk, decisions: Object.fromEntries(Object.entries(dec).map(([k, v]) => [k, v.ch.length])), cot: Object.fromEntries(Object.entries(cot).map(([k, v]) => [k, v.length])), errors: log }, null, 1));
 console.log('Prix', JSON.stringify(px)); console.log('Éco OK', ecoOk.length, '/', S.length); console.log('Erreurs', JSON.stringify(log));
