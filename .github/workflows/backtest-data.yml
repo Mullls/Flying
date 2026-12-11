@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: data
+  group: bt
   cancel-in-progress: false
 jobs:
   build:
