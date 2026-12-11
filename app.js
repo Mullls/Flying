@@ -26,15 +26,17 @@ let sel=new Set(CUR),imp='all',imps=new Set(['High','Medium']),typ='all';
 try{view=localStorage.getItem('fx-view')||'list';const s=JSON.parse(localStorage.getItem('fx-sel'));if(Array.isArray(s))sel=new Set(s.filter(c=>CUR.includes(c)||GRP.includes(c)));const i2=JSON.parse(localStorage.getItem('fx-imps'));if(Array.isArray(i2))imps=new Set(i2);typ=localStorage.getItem('fx-typ')||'all'}catch(e){}
 const save=()=>{try{localStorage.setItem('fx-sel',JSON.stringify([...sel]));localStorage.setItem('fx-imps',JSON.stringify([...imps]));localStorage.setItem('fx-typ',typ);localStorage.setItem('fx-view',view)}catch(e){}};
 const chips=$('chips');
-chips.innerHTML=CUR.map(c=>`<button class="chip" id="c-${c}" data-c="${c}">${c}</button>`).join('')+(PAGE==='home'?'<span class="vsep" aria-hidden="true"></span>'+GRP.map(g=>`<button class="chip g" id="c-${g}" data-c="${g}">${GL[g]}</button>`).join(''):'')+`<span class="sep"></span><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button><button class="tg" id="all">Toutes</button><button class="tg" id="none">Aucune</button>`;
+chips.innerHTML=CUR.map(c=>`<button class="chip" id="c-${c}" data-c="${c}">${c}</button>`).join('')+(PAGE==='home'?'<span class="vsep" aria-hidden="true"></span>'+GRP.map(g=>`<button class="chip g" id="c-${g}" data-c="${g}">${GL[g]}</button>`).join(''):'')+`<span class="sep"></span><span class="status" id="status">Chargement…</span><button class="tg" id="all">Toutes</button><button class="tg" id="none">Aucune</button>`;
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.id==='reload')return;
  if(b.dataset.c){sel.has(b.dataset.c)?sel.delete(b.dataset.c):sel.add(b.dataset.c)}
  else if(b.id==='all')sel=new Set([...CUR,...GRP.filter(g=>sel.has(g))]);else if(b.id==='none')sel=new Set(GRP.filter(g=>sel.has(g)));
  save();render()});
-let nf='all';const BIG=0.15,BIGC={STK:.2,CRY:.5,CAC:.2},RXL={STK:'S&P 500',CRY:'Bitcoin',CAC:'CAC 40'},big=r=>Math.abs(r.v)>=(BIGC[r.c]||BIG);
+let nf='all',NK=localStorage.getItem('fx-nk')||'all';const NXO=new Set();const NKL={cat:['🌪️','Catastrophe naturelle'],cb:['🏦','Banque centrale'],geo:['⚔️','Géopolitique, conflit'],eco:['📊','Économie'],pol:['🏛️','Politique'],mkt:['📈','Marchés'],oth:['📰','Autre']};const BIG=0.15,BIGC={STK:.2,CRY:.5,CAC:.2},RXL={STK:'S&P 500',CRY:'Bitcoin',CAC:'CAC 40'},big=r=>Math.abs(r.v)>=(BIGC[r.c]||BIG);
 const fp=v=>(v>0?'+':'')+v.toFixed(2).replace('.',',')+' %';
 const rxh=r=>`<span class="rx ${r.v>0?'up':r.v<0?'dn':''}" title="${esc(r.pair)} sur ${r.m} min${r.partial?' (en cours)':''}">${esc(RXL[r.c]||r.c)} ${fp(r.v)}</span>${big(r)?' <span class="big">a compté</span>':''}`;
 $('nf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;nf=b.dataset.n;render()});
+$('nk').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;NK=b.dataset.k;localStorage.setItem('fx-nk',NK);render()});
+$('news').addEventListener('click',e=>{const a=e.target.closest('a.nt[data-x]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();const li=a.closest('li'),u=li.dataset.mu,x=li.querySelector('.nx');const op=x.hidden;x.hidden=!op;op?NXO.add(u):NXO.delete(u);a.querySelector('.more').textContent=op?'▴':'▾'});
 const pk=e=>'fx-plan:'+e.c+'|'+e.t+'|'+e.d.toISOString();
 const getPlan=e=>{try{return JSON.parse(localStorage.getItem(pk(e)))||{}}catch(x){return{}}};
 function scHtml(e,id){const p=getPlan(e),st=e.st||{},filled=p.up||p.dn;
@@ -139,7 +141,7 @@ async function load(ev){
   ARC=(ar||[]).map(e=>({...e,d:new Date(e.d),q:(e.f||e.p)?1:0})).filter(e=>!isNaN(e.d));
   AG=((ag&&ag.items)||[]).map(e=>({...e,all:e.d.length===10,d:new Date(e.d.length===10?e.d+'T12:00:00':e.d),end:e.end?new Date(e.end+'T12:00:00'):null}));
   RC=rc;UPD=j.updated?new Date(j.updated):null;SRC=j.sources||[];
-  st.innerHTML=UPD?'Données du '+esc(fS.format(UPD))+updB(man):'Pas encore de données';
+  st.textContent=UPD?'Données du '+fS.format(UPD):'Pas encore de données';
   $('src').innerHTML=SRC.map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
  }catch(e){st.textContent='Impossible de charger les données'}
  render();
@@ -185,10 +187,18 @@ const maj=(()=>{const a=[...NW,...WD].filter(n=>n.major&&n.d),k=new Set(a.map(n=
  $('recap').dataset.hide=[...RKH].join(' ');$('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='manuel'?'Récap à la demande':'Récap du matin')} · ${esc(fS.format(new Date(RC.at)))}${RH.some(r=>r.at<RC.at)?' · <span class="rkl">filtrer : <button type="button" data-rk="nw" class="rkf rk-nw'+(RKH.has("nw")?" off":"")+'"><i></i>nouveau</button><button type="button" data-rk="pv" class="rkf rk-pv'+(RKH.has("pv")?" off":"")+'"><i></i>déjà au récap précédent</button><button type="button" data-rk="yd" class="rkf rk-yd'+(RKH.has("yd")?" off":"")+'"><i></i>déjà dans un récap plus ancien</button></span>':''}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>{const g=rcTag(p);const u0=(p.s||[]).map(x=>x.u).find(u=>/^https?:\/\//.test(u||''));return `<li${g?` class="rk rk-${g.c}${u0?' rlk':''}"`:(u0?' class="rlk"':'')}${u0?` data-u="${esc(u0)}"`:''}>${g?`<span class="rkb">${esc(g.l)}</span> `:''}${esc(p.t)}${p.c&&p.c.length?' '+p.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' '):''}${(p.s||[]).length?'<br><span class="src">'+p.s.filter(x=>/^https?:\/\//.test(x.u||'')).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n||'source')} ↗</a>`).join(' · ')+'</span>':''}</li>`}).join('')}</ul>`).join('')}`:'<p class="empty">Le récap arrive chaque matin vers 8 h.</p>';
  renderExtra(now,pr,s);
  document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===nf));
- const nw=[...NW.filter(n=>(n.c.some(c=>sel.has(c))||(n.rx||[]).some(r=>GRP.includes(r.c)&&sel.has(r.c)&&big(r)))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&big(r)))),...(PAGE==='home'?AN.filter(n=>n.c.some(c=>sel.has(c))&&(nf==='all'||(n.rx||[]).some(r=>big(r)))):[])].sort((a,b)=>(b.d||0)-(a.d||0)).slice(0,60);
- $('news').innerHTML=nw.length?nw.map(n=>`<li data-mu="${esc(n.u)}"${MRD.has(n.u)?'':' class="unr"'}><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta"><span class="tag">${n.c.map(c=>`<span class="pill p-${esc(c)}">${esc(GL[c]||c)}</span>`).join(' ')}</span>${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s)}</span></div>${(n.rx||[]).filter(r=>sel.has(r.c)).length?'<div class="meta">'+n.rx.filter(r=>sel.has(r.c)).map(rxh).join(' · ')+'</div>':''}</li>`).join(''):'<li class="empty">Aucune news pour cette sélection.</li>';
+ if(PAGE==='home'){const ok=n=>nf==='all'||(n.rx||[]).some(r=>(sel.has(r.c)||r.c==='CAC')&&big(r));
+  const cbI=CUR.filter(c=>sel.has(c)).flatMap(c=>(CB[c]||[]).map(n=>({...n,d:n.d?new Date(n.d):null,c:[c],k:'cb',s:n.s||BANKS[c].n,o:'cb'})));
+  let L=[...NW.filter(n=>(n.c.some(c=>sel.has(c))||(n.rx||[]).some(r=>GRP.includes(r.c)&&sel.has(r.c)&&big(r)))).map(n=>({...n,o:'fx'})),...AN.filter(n=>n.c.some(c=>sel.has(c))).map(n=>({...n,o:'fx',k:n.k||'mkt'})),...WD.map(n=>({...n,o:'w'})),...cbI].filter(n=>n.d&&ok(n));
+  {const k=new Set();L=L.filter(n=>!k.has(n.u)&&k.add(n.u))}
+  const cnt={};L.forEach(n=>{const g=n.k||'oth';cnt[g]=(cnt[g]||0)+1;cnt[n.o]=(cnt[n.o]||0)+1});
+  document.querySelectorAll('#nk button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.k===NK);const c=b.dataset.k==='all'?L.length:(cnt[b.dataset.k]||0);b.querySelector('small').textContent=c});
+  L=L.filter(n=>NK==='all'||n.k===NK||n.o===NK||(NK==='cb'&&n.o==='cb')).sort((a,b)=>b.d-a.d).slice(0,80);
+  $('news').innerHTML=L.length?L.map(n=>{const k=n.k||'oth',x=n.x&&n.x.trim(),op=x&&NXO.has(n.u);const rx=(n.rx||[]).filter(r=>sel.has(r.c)||r.c==='CAC');
+   return `<li data-mu="${esc(n.u)}" class="nk-${k}${MRD.has(n.u)?'':' unr'}"><span class="ke" title="${esc(NKL[k][1])}">${NKL[k][0]}</span><div class="nb"><a class="nt${x?' hx':''}" href="${safeUrl(n.u)}" target="_blank" rel="noopener"${x?' data-x="1"':''}>${esc(n.t)}${x?` <span class="more">${op?'▴':'▾'}</span>`:''}</a>${x?`<div class="nx"${op?'':' hidden'}>${esc(x)}<br><span class="src"><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.s||'source')} ↗</a></span></div>`:''}<div class="meta">${n.o==='w'?'<span class="ql">Monde</span>':''}${(n.c||[]).filter(c=>CUR.includes(c)||GRP.includes(c)).map(c=>`<span class="pill p-${esc(c)}">${esc(GL[c]||c)}</span>`).join(' ')}<span>${esc(fS.format(n.d))}</span><span>${esc(n.s||'')}</span></div>${rx.length?'<div class="meta">'+rx.map(rxh).join(' · ')+'</div>':''}</div></li>`}).join(''):'<li class="empty">Aucune info pour ce filtre.</li>';
+ }else{const nw=[...NW.filter(n=>(n.c.some(c=>sel.has(c))||(n.rx||[]).some(r=>GRP.includes(r.c)&&sel.has(r.c)&&big(r)))&&(nf==='all'||(n.rx||[]).some(r=>sel.has(r.c)&&big(r))))].sort((a,b)=>(b.d||0)-(a.d||0)).slice(0,60);
+ $('news').innerHTML=nw.length?nw.map(n=>`<li data-mu="${esc(n.u)}"${MRD.has(n.u)?'':' class="unr"'}><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta"><span class="tag">${n.c.map(c=>`<span class="pill p-${esc(c)}">${esc(GL[c]||c)}</span>`).join(' ')}</span>${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s)}</span></div></li>`).join(''):'<li class="empty">Aucune news pour cette sélection.</li>';}
 }
-$('reload').addEventListener('click',load);
 const cal=$('cal');
 cal.addEventListener('input',ev=>{const t=ev.target;if(t.tagName!=='TEXTAREA')return;const d=t.closest('.sc');const e=EV.find(x=>(x.c+x.t+x.d.getTime()).replace(/[^A-Za-z0-9]/g,'')===d.dataset.id);if(!e)return;const p=getPlan(e);p[t.dataset.k]=t.value;p.saved=new Date().toISOString();try{localStorage.setItem(pk(e),JSON.stringify(p))}catch(x){}});
 cal.addEventListener('toggle',ev=>{const d=ev.target;if(!d.classList||!d.classList.contains('sc'))return;d.open?openSc.add(d.dataset.id):openSc.delete(d.dataset.id)},true);

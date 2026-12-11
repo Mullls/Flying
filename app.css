@@ -339,3 +339,10 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 
 #rsa .src a{display:inline-block;padding:4px 0}#frs{flex-wrap:wrap}
 .updb{display:inline-block;min-width:18px;text-align:center;font-size:11px;line-height:18px;border-radius:4px;background:#64748b;color:#fff;margin-left:4px}.updb.m{background:var(--y);color:#101418}
+.nlist li{display:flex;gap:10px;align-items:flex-start}.nlist .nb{flex:1;min-width:0}
+.nlist .ke{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:16px;margin-top:2px;background:var(--kc,#e5e7eb)}
+.nk-cat{--kc:light-dark(#fde68a,#5b4a12)}.nk-cb{--kc:light-dark(#bfdbfe,#1e3a5f)}.nk-geo{--kc:light-dark(#fecaca,#5f1e1e)}.nk-eco{--kc:light-dark(#bbf7d0,#14492b)}.nk-pol{--kc:light-dark(#e9d5ff,#3f2a5f)}.nk-mkt{--kc:light-dark(#a5f3fc,#164e57)}.nk-oth{--kc:light-dark(#e5e7eb,#374151)}
+.nlist a.nt{font-weight:600;text-decoration:none;color:inherit}.nlist a.nt.hx{cursor:pointer}.nlist .more{color:var(--mute);font-size:12px}
+.nlist .nx{margin:6px 0 4px;font-size:14px;line-height:1.45;color:light-dark(#334155,#cbd5e1);background:light-dark(#f1f5f9,#141a22);border-radius:8px;padding:8px 10px}
+.nlist .nx .src a{display:inline-block;padding:4px 0}
+.nkf button small{font-weight:500;opacity:.65;margin-left:2px}

@@ -128,7 +128,12 @@ function parseFeed(xml) {
     if (!link) { const m = it.match(/<link[^>]*href="([^"]+)"/i); link = m ? m[1] : ''; }
     const d = tag(it, 'pubDate') || tag(it, 'dc:date') || tag(it, 'published') || tag(it, 'updated');
     const dt = new Date(d);
-    return { t: tag(it, 'title'), u: link, d: isNaN(dt) ? null : dt.toISOString() };
+    // Résumé court tiré du flux (description / summary), quand il apporte plus que le titre.
+    const t = tag(it, 'title');
+    let x = (tag(it, 'description') || tag(it, 'summary') || tag(it, 'content:encoded') || tag(it, 'content')).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+    if (x && (x.length < 40 || x.toLowerCase().startsWith(t.toLowerCase().slice(0, 60)) || /news\.google\./.test(link))) x = '';
+    if (x.length > 420) x = x.slice(0, 400).replace(/\s+\S*$/, '') + '…';
+    return { t, u: link, d: isNaN(dt) ? null : dt.toISOString(), ...(x ? { x } : {}) };
   }).filter(x => x.t && /^https?:\/\//.test(x.u));
 }
 
@@ -461,6 +466,66 @@ async function main() {
   }
 
   if (old) { if (!Object.values(cot).some(v => v.length) && old.cot) Object.assign(cot, old.cot); if (!Object.keys(sentiment).length && old.sentiment) Object.assign(sentiment, old.sentiment); }
+  // --- Résumés manquants (balise og:description de l'article), catégories et notification de chaque nouvelle info ---
+  {
+    const SUMS = new URL('../data/sums.json', import.meta.url);
+    let sums = {}; try { sums = JSON.parse(await readFile(SUMS, 'utf8')); } catch {}
+    const cbAll = Object.values(cb).flat();
+    const all = [...news, ...world, ...cbAll];
+    for (const n of all) if (!n.x && sums[n.u]) n.x = sums[n.u];
+    const need = all.filter(n => !n.x && !(n.u in sums) && !/news\.google\.|financialjuice/.test(n.u) && n.d && new Date(n.d) > Date.now() - 2 * 864e5).slice(0, 25);
+    await Promise.all(need.map(async n => {
+      try {
+        const ac = new AbortController(); const tm = setTimeout(() => ac.abort(), 6000);
+        const r = await fetch(n.u, { signal: ac.signal, headers: { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15', Accept: 'text/html' } });
+        clearTimeout(tm);
+        const h = r.ok ? (await r.text()).slice(0, 300000) : '';
+        const m = h.match(/<meta[^>]+(?:property|name)=["'](?:og:description|description|twitter:description)["'][^>]*content=["']([^"']{40,})["']/i) || h.match(/<meta[^>]+content=["']([^"']{40,})["'][^>]*(?:property|name)=["'](?:og:description|description)["']/i);
+        let x = m ? decode(m[1]).replace(/\s+/g, ' ').trim() : '';
+        if (x.toLowerCase().startsWith(n.t.toLowerCase().slice(0, 60))) x = '';
+        if (x.length > 420) x = x.slice(0, 400).replace(/\s+\S*$/, '') + '…';
+        sums[n.u] = x; if (x) n.x = x;
+      } catch { sums[n.u] = ''; }
+    }));
+    const keep = new Set(all.map(n => n.u));
+    sums = Object.fromEntries(Object.entries(sums).filter(([u]) => keep.has(u)));
+    await writeFile(SUMS, JSON.stringify(sums));
+    console.log('Résumés :', all.filter(n => n.x).length, 'sur', all.length, '(', need.length, 'pages lues )');
+    // Catégorie de chaque info (emoji côté site).
+    const K = {
+      cat: /\b(earthquakes?|quakes?|tsunami|hurricanes?|typhoons?|cyclones?|floods?|flooding|wildfires?|bushfires?|volcan\w*|eruptions?|tornado\w*|landslides?|droughts?|heatwaves?|blizzards?|avalanche|(tropical|winter|snow|severe|deadly) storms?|storm (kills|hits|batters|leaves))\b/i,
+      cb: /\b(central banks?|fed|fomc|ecb|boe|snb|rba|rbnz|boc|boj|pboc|bank of (england|canada|japan)|reserve bank|swiss national bank|rate (cuts?|hikes?|decision)|interest rates?|powell|lagarde|bailey|bullock|macklem|schlegel|monetary policy|policy rate|dot plot|minutes)\b/i,
+      geo: /\b(wars?|missiles?|airstrikes?|strikes? on|attacks?|troops|military|army|navy|drones?|ceasefire|truce|sanctions?|nato|invasion|invades?|conflict|hostages?|nuclear|terror\w*|bomb\w*|gaza|ukrain\w*|russia\w*|kremlin|putin|zelensky\w*|iran\w*|israel\w*|taiwan|north korea\w*|hezbollah|houthis?|hamas|diplomat\w*|peace (talks|deal|plan)|geopolitic\w*|pentagon|defen[cs]e)\b/i,
+      eco: /\b(gdp|inflation|cpi|ppi|pce|jobs|payrolls|nfp|unemployment|jobless|retail sales|pmi|trade (deficit|surplus|balance|war|deal)|tariffs?|econom\w*|recession|growth|budget|deficit|debt|imf|world bank|wages|consumer (confidence|spending|prices)|manufacturing|housing|exports?|imports?|opec\+?|output)\b/i,
+      pol: /\b(elections?|vot(e|es|ing)|parliament\w*|congress\w*|senate|senators?|president\w*|prime minister|ministers?|government|shutdown|impeach\w*|supreme court|court|lawmakers|bill|party|campaign|protests?|coalition|referendum|cabinet|white house|trump|starmer|macron|merz)\b/i,
+      mkt: /\b(stocks?|shares|s&p|nasdaq|dow|equit\w*|bonds?|yields?|treasur\w*|dollar|euro|pound|sterling|yen|franc|loonie|aussie|kiwi|[A-Z]{3}\/[A-Z]{3}|forex|fx|currenc\w*|gold|silver|crude|brent|wti|oil|bitcoin|crypto\w*|futures|index|rally|sell-?off|earnings|price forecast|technical|cftc|positions|vix|ipo)\b/i,
+    };
+    const cat = (n, fx) => { const t = n.t + ' ' + (n.x || '').slice(0, 160); for (const k of fx ? ['cat', 'cb', 'geo', 'eco', 'mkt', 'pol'] : ['cat', 'cb', 'geo', 'eco', 'pol', 'mkt']) if (K[k].test(k === 'cb' || k === 'mkt' ? t : t.toLowerCase().replace(/[a-z]{3}\/[a-z]{3}/g, ''))) return k; return 'oth'; };
+    for (const n of news) n.k = cat(n, true);
+    for (const n of world) n.k = cat(n, false);
+    for (const n of cbAll) n.k = 'cb';
+    // Notification ntfy pour chaque nouvelle info (News, Monde, banques centrales). Les actus majeures ont déjà la leur.
+    const NOTI = new URL('../data/notified.json', import.meta.url);
+    let nt = null; try { nt = JSON.parse(await readFile(NOTI, 'utf8')); } catch {}
+    const first = !nt; nt = new Set(nt || []);
+    const fresh = all.filter(n => !nt.has(n.u) && !n.major && n.d && new Date(n.d) > Date.now() - 3 * 36e5).sort((a, b) => (a.d || '').localeCompare(b.d || ''));
+    const TAG = { cat: 'tornado', cb: 'bank', geo: 'crossed_swords', eco: 'bar_chart', pol: 'classical_building', mkt: 'chart_with_upwards_trend', oth: 'newspaper' };
+    const EMO = { cat: '🌪️', cb: '🏦', geo: '⚔️', eco: '📊', pol: '🏛️', mkt: '📈', oth: '📰' };
+    const LBL = { cat: 'Catastrophe', cb: 'Banque centrale', geo: 'Geopolitique', eco: 'Economie', pol: 'Politique', mkt: 'Marches', oth: 'Info' };
+    const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\x20-\x7e]/g, '');
+    if (topic && !first && fresh.length) {
+      const site = 'https://mullls.github.io/Flying/';
+      try {
+        if (fresh.length <= 3) for (const n of fresh) {
+          await fetch('https://ntfy.sh/' + topic, { method: 'POST', body: n.t + (n.x ? '\n' + n.x.slice(0, 220) : ''), headers: { Title: ascii(LBL[n.k] + ' - ' + (n.s || '')), Click: n.u, Priority: '3', Tags: TAG[n.k] } });
+        }
+        else await fetch('https://ntfy.sh/' + topic, { method: 'POST', body: fresh.slice(-12).reverse().map(n => EMO[n.k] + ' ' + n.t).join('\n') + (fresh.length > 12 ? `\n… et ${fresh.length - 12} autres` : ''), headers: { Title: ascii(fresh.length + ' nouvelles infos'), Click: site, Priority: '3', Tags: 'newspaper' } });
+        console.log('Notifications infos :', fresh.length);
+      } catch (e) { console.warn('ntfy infos', e.message); }
+    }
+    for (const n of all) nt.add(n.u);
+    await writeFile(NOTI, JSON.stringify([...nt].slice(-3000)));
+  }
   const body = { events, news, world, cb, cot, sentiment, tech, assets };
   if (old && JSON.stringify({ events: old.events, news: old.news, cb: old.cb, world: old.world, cot: old.cot, sentiment: old.sentiment, tech: old.tech, assets: old.assets }) === JSON.stringify(body)) {
     console.log('Aucun changement.');

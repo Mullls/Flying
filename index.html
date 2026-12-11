@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zv">
+<link rel="stylesheet" href="app.css?v=20261212a">
 </head>
 <body data-page="home">
 <header class="band"><div class="wrap">
@@ -37,21 +37,15 @@
    <p class="legend">Pays repérés par mots-clés dans les titres des News et de Monde et géopolitique (sources cliquables dans la liste). Clique sur un pays ou un nom pour voir ses actus. Fond de carte : Natural Earth.</p></div>
   <div class="box sesbox"><h3>Séances de marché <small>heure de Paris</small></h3><div id="sess"></div><p class="legend">Vert = séance ouverte en ce moment, gris = fermée. Le marché est le plus actif quand Londres et New York se chevauchent.</p></div>
 </div></section>
-<section class="band" style="padding-top:0"><div class="wrap grid">
-  <div><h2 data-e="📝">Récap du jour</h2><div class="recap" id="recap"></div></div>
-  <div class="side"><div class="sin"><h2 data-e="🌍">Monde et géopolitique</h2><p class="legend">Sous chaque actu : la réaction sur 30 minutes des seuls actifs concernés (par exemple le CAD pour le pétrole, le CHF pour un conflit, l'AUD pour la Chine), parmi ta sélection, plus le CAC 40 (pendant ses heures d'ouverture). S&amp;P 500 et Bitcoin avec les boutons Actions et Crypto.</p><ul class="news sl" id="world"></ul></div></div>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 data-e="📝">Récap du jour</h2><div class="recap" id="recap"></div>
 </div></section>
-<section class="band" style="padding-top:0"><div class="wrap grid">
-  <div>
-    <h2 data-e="🏦">Banques centrales</h2>
-    <div id="cb"></div>
-  </div>
-  <div class="side nwside"><div class="sin">
-    <h2 data-e="📰">News</h2>
-    <div class="nf" id="nf"><button data-n="all">Toutes</button><button data-n="big">Celles qui ont fait bouger le prix</button></div>
-    <p class="legend">Sous chaque titre : la variation de la devise dans les 30 minutes qui suivent (paire contre le dollar, indice dollar pour l'USD). Surligné en jaune si le mouvement dépasse 0,15 % (0,2 % pour le S&amp;P 500, 0,5 % pour le Bitcoin). Avec Actions ou Crypto actifs, tu vois aussi leurs news et les news macro qui les ont fait bouger.</p>
-    <ul class="news sl" id="news"></ul>
-  </div></div>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 data-e="📰">News</h2>
+  <div class="filt nkf" id="nk"><button data-k="all">Toutes <small></small></button><button data-k="w">🌍 Monde <small></small></button><button data-k="fx">💱 Forex <small></small></button><button data-k="geo">⚔️ Géopolitique <small></small></button><button data-k="cat">🌪️ Catastrophes <small></small></button><button data-k="pol">🏛️ Politique <small></small></button><button data-k="eco">📊 Économie <small></small></button><button data-k="cb">🏦 Banques centrales <small></small></button><button data-k="mkt">📈 Marchés <small></small></button><button data-k="oth">📰 Autres <small></small></button></div>
+  <div class="nf" id="nf"><button data-n="all">Toutes</button><button data-n="big">Celles qui ont fait bouger le prix</button></div>
+  <p class="legend">Clique sur un titre suivi de ▾ pour lire son résumé, la source est juste en dessous. Sans ▾, le clic ouvre directement l'article. Glisse une info vers la gauche pour la marquer comme lue. Sous chaque info : la réaction sur 30 minutes des devises concernées de ta sélection (et du CAC 40 pour Monde), en jaune au-delà de 0,15 %.</p>
+  <ul class="news cols nlist" id="news"></ul>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
   <details class="hyp"><summary>D'où viennent les données</summary>
@@ -63,7 +57,7 @@
 </main>
 <dialog id="hist" aria-labelledby="hth"><div class="hh"><h2 id="hth" data-e="🕑">Historique des actus majeures</h2><button class="x" aria-label="Fermer">×</button></div><div class="hb"></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zv"></script>
-<script src="app.js?v=20261211zv"></script>
+<script src="alerts.js?v=20261212a"></script>
+<script src="app.js?v=20261212a"></script>
 </body>
 </html>
