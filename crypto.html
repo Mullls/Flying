@@ -3,79 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flying · Crypto</title>
+<title>Flying · Cryptos</title>
+<meta name="claude:search" content="Flying, un terminal Forex personnel qui regroupe le calendrier économique, les décisions et discours des banques centrales et les news des sept devises majeures. On clique sur les devises qui nous intéressent et toutes les données se filtrent. Interface claire en Manrope, avec un encart jaune pour le prochain événement à fort impact. Proche d'un terminal de trading ou d'un agrégateur de news macro.">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Forex">
+<link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-/* VOICE: un simulateur calme, comme un carnet de trading qu'on rejoue.
-   IDEA: le magnétoscope du marché : on choisit une date, on avance bougie par bougie, le futur reste caché.
-   PICTURE: le graphique en chandeliers, grand, avec la barre de lecture dessous.
-   COLOUR and TYPE: même charte que le terminal (en-tête sombre, jaune, une couleur par devise), Manrope.
-   LAYOUT: réglages, graphique + panneau de données à droite, journal des trades en bas. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef0f2);--mute:light-dark(#5b6570,#9aa3ad);--line:light-dark(#e3e6ea,#262c33);--soft:light-dark(#f4f5f7,#181d23);--y:#ffd84a;--up:light-dark(#0a7a3d,#4ade80);--dn:light-dark(#c8102e,#ff6b6b);--blue:#2563eb;
---EUR:#2f6fe4;--USD:#109a68;--GBP:#8a4fe0;--CHF:#e0304a;--AUD:#e98a00;--CAD:#d0337f;--NZD:#0aa0b4}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-header{background:#101418;color:#f4f5f7;padding:18px max(4vw,16px)}
-header .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
-h1{margin:0;font-size:clamp(26px,3.5vw,36px);font-weight:800;line-height:1.05}h1 em{font-style:normal;color:var(--y)}
-header p{margin:0;color:#aab3bd;font-size:14px;flex:1 1 300px}
-header .back{margin-left:auto;color:#fff;background:#2563eb;font-weight:700;font-size:15px;padding:10px 16px;border-radius:10px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-main{max-width:1240px;margin:0 auto;padding:18px max(4vw,16px) 40px}
-.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
-label{font-size:12px;font-weight:700;color:var(--mute);display:block;margin-bottom:3px}
-select,input{font:16px Manrope,sans-serif;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px}
-button{font:700 15px Manrope,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
-button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
-button.buy{background:var(--up);border-color:var(--up);color:#fff}button.sell{background:var(--dn);border-color:var(--dn);color:#fff}
-button:disabled{opacity:.45;cursor:default}
-.now{background:var(--y);color:#101418;border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;margin-bottom:12px}
-.now b{font-size:clamp(20px,3vw,28px);font-weight:800}.now span{font-size:14px}
-.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
-.lay>.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 20px;align-items:start}
-#chart{height:min(60vh,520px);min-height:320px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.play{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.panel h2{font-size:17px;margin:0 0 8px;display:flex;align-items:center;gap:8px}.panel h2::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--y)}
-.box{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px;background:light-dark(#fbfcfe,#151a20)}
-.pill{display:inline-block;color:#fff;font-weight:800;font-size:12px;border-radius:6px;padding:1px 7px}
-.row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;border-bottom:1px solid var(--line)}
-.row:last-child{border-bottom:0}.row span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
-.sm{font-size:12px;color:var(--mute);font-weight:500}
-.u{color:var(--up)}.d{color:var(--dn)}
-.trade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.trade input{width:100%}
-.pos{font-size:14px;margin-top:8px}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{font-size:12px;color:var(--mute);text-align:left;padding:6px 8px;border-bottom:2px solid var(--ink)}
-td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
-.scroll{overflow-x:auto}
-.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 10px;font-size:14px}.stats b{font-size:20px;display:block}
-.note{font-size:13px;color:var(--mute)}
-.empty{color:var(--mute);font-size:14px}
-.brand{display:inline-flex;align-items:center;gap:12px;color:#f4f5f7;text-decoration:none}.brand svg{flex:none;border-radius:12px;box-shadow:0 0 0 1px #2e3640}.brand b{display:block;font-size:clamp(28px,4vw,40px);line-height:1;font-weight:800;letter-spacing:-.01em}.brand small{display:block;font-size:13px;color:var(--y);font-weight:700;margin-top:3px}.brand:focus-visible{outline:3px solid var(--y);outline-offset:4px;border-radius:12px}
-.go{color:#fff;font-weight:700;font-size:15px;background:rgba(255,255,255,.06);border:1.5px solid #fff;padding:0 16px;border-radius:10px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.go[aria-current]{background:var(--y);border-color:var(--y);color:#101418}.go:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-.nav{display:flex;flex-wrap:wrap;gap:8px}
-header .nav{margin-left:auto}
-header,header.band{position:sticky;top:0;z-index:6}
-@media(max-width:700px){header .nav,header.band .nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%;margin-left:0}header .nav .go{flex:none;min-height:38px;padding:0 12px;font-size:14px}.brand b{font-size:26px!important}.brand svg{width:36px;height:36px}}
-@media(max-width:700px){header .brand small{display:none}header .brand b{font-size:22px!important}header .brand svg{width:32px;height:32px}header.band,header{padding-top:10px!important;padding-bottom:10px!important}header .top,header .in{gap:8px!important}}
-</style>
+<link rel="stylesheet" href="app.css?v=20261211n">
 </head>
-<body>
-<header><div class="in">
-  <a href="./" class="brand" aria-label="Flying, retour à l'accueil"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">  <rect width="64" height="64" rx="14" fill="#101418"/>
+<body data-page="crypto">
+<header class="band"><div class="wrap">
+  <div class="top"><a href="./" class="brand" aria-label="Flying, accueil"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">  <rect width="64" height="64" rx="14" fill="#101418"/>
   <path d="M6 54 C 20 50, 30 42, 40 28" fill="none" stroke="#ffd84a" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 5.5"/>
   <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
     <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
   </g>
-</svg><span><b>Flying</b><small>Crypto</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go" aria-current="page">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="lexique.html" class="go">Lexique</a><a href="entrainement.html" class="go">Entraînement</a></nav>
+</svg><span><b>Flying</b><small>Cryptos</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go" aria-current="page">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="lexique.html" class="go">Lexique</a><a href="entrainement.html" class="go">Entraînement</a></nav></div>
 </div></header>
-<main><h2 style="font-size:24px;margin:10px 0">Crypto</h2><p style="max-width:640px;font-size:17px">Le suivi crypto pour ton investissement long terme arrive ici. Dis-moi ce que tu veux y voir (cours, portefeuille, actus, indicateurs on-chain…) et je le construis.</p><p><a href="./" style="font-weight:700">Retour au terminal Forex</a></p></main>
+<main>
+<section class="band"><div class="wrap">
+  <div class="mhd"><h2>Bitcoin</h2><div class="mstat"><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button></div></div>
+  <div class="slab btop" id="btop"></div>
+  <div class="bchart box" id="bchart"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="bgrid"><div class="box fngb"><span class="k">Indice peur et avidité</span><div id="fng"></div></div><div class="btiles" id="btiles"></div></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><h2>News Bitcoin</h2><ul class="news cols" id="news"></ul></div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><details class="hyp"><summary>D'où viennent les données</summary><p>Cours : Yahoo Finance. Indice peur et avidité : alternative.me. Blocs, frais et puissance de minage : mempool.space. Dominance : CoinGecko. Mis à jour par le robot toutes les 15 minutes environ.</p><ul id="src" style="padding-left:18px"></ul></details></div></section>
+</main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
+<script src="markets.js?v=20261211n"></script>
 </body>
 </html>

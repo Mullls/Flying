@@ -121,6 +121,7 @@ function render(){
  const ev=EV.filter(e=>sel.has(e.c)&&keepImp(e)).sort((a,b)=>a.d-b.d);
  const nx=ev.find(e=>e.i==='High'&&e.d>now)||ev.find(e=>e.d>now);
  const slab=$('next');
+ if(nx)slab.href=nx.u||'https://www.forexfactory.com/calendar';else slab.removeAttribute('href');
  if(nx){const ms=nx.d-now,h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);
   slab.innerHTML=`<div><div class="k">Prochain événement${nx.i==='High'?' à fort impact':''}</div><div class="t"><span class="pill p-${esc(nx.c)}" style="font-size:.6em;vertical-align:middle">${esc(nx.c)}</span> ${esc(FR(nx.t))}</div><div class="m">${esc(fD.format(nx.d))} à ${fT.format(nx.d)}${nx.f?' · prévision '+esc(nx.f):''}</div></div><div class="c">dans ${h>=24?Math.floor(h/24)+' j '+h%24+' h':h+' h '+String(m).padStart(2,'0')}</div>`}
  else slab.innerHTML=`<div><div class="k">Prochain événement</div><div class="t">${sel.size?'Rien de prévu dans les données chargées':'Choisis au moins une devise'}</div></div>`;

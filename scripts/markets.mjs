@@ -21,7 +21,7 @@ async function chart(sym, range = '1y', interval = '1d') {
   } catch { return null; }
 }
 async function quote(sym, n, extra = {}, long = false) {
-  const c = await chart(sym, long ? '1y' : '1mo');
+  const c = await chart(sym, long ? '1y' : '3mo');
   if (!c || !c.pts.length) return null;
   const C = c.pts.map(p => p[1]), px = c.meta.regularMarketPrice ?? C.at(-1);
   const y0 = new Date(new Date().getFullYear(), 0, 1).getTime();
