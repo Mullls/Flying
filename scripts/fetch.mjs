@@ -145,6 +145,33 @@ async function main() {
       }
     } catch { sources.at(-1).ok = false; sources.at(-1).err = 'JSON invalide'; }
   }
+  // Chiffre publié (« actual ») : le flux ForexFactory ne le donne pas. On essaie le flux RSS public
+  // du calendrier Myfxbook et on rapproche par devise + heure.
+  {
+    // On récupère les chiffres déjà trouvés lors des passages précédents (archive).
+    try { const prev = JSON.parse(await readFile(new URL('../data/archive.json', import.meta.url), 'utf8'));
+      const m = new Map(prev.filter(e => e.a).map(e => [e.d + '|' + e.c + '|' + e.t, e.a]));
+      for (const e of events) if (!e.a && m.has(e.d + '|' + e.c + '|' + e.t)) e.a = m.get(e.d + '|' + e.c + '|' + e.t); } catch {}
+    const x = await get('https://www.myfxbook.com/rss/forex-economic-calendar-events', 'Chiffres publiés (Myfxbook)');
+    if (x) {
+      const items = [...x.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => m[1]);
+      if (items[0]) console.log('Exemple Myfxbook :', items[0].replace(/\s+/g, ' ').slice(0, 700));
+      let n = 0;
+      for (const it of items) {
+        const title = tag(it, 'title'), desc = tag(it, 'description'), d = new Date(tag(it, 'pubDate'));
+        const am = desc.match(/actual[^0-9+-]*([+-]?\d[\d.,]*\s*(%|K|M|B|T)?)/i);
+        const cm = (title + ' ' + desc).match(/\b(EUR|USD|GBP|CHF|AUD|CAD|NZD)\b/);
+        if (!am || !cm || isNaN(d)) continue;
+        const cands = events.filter(e => e.c === cm[1] && Math.abs(new Date(e.d) - d) < 6e4 * 2 && !e.a && e.q);
+        const norm = t => t.toLowerCase().replace(/inflation rate|consumer price index/g, 'cpi').replace(/\bmom\b/g, 'm/m').replace(/\byoy\b/g, 'y/y').replace(/[^a-z0-9/ ]/g, ' ').split(/\s+/).filter(w => w.length > 1);
+        const tw = new Set(norm(title));
+        const sc = cands.map(e => [e, norm(e.t).filter(w => tw.has(w)).length]).sort((a2, b2) => b2[1] - a2[1]);
+        const ev = cands.length === 1 ? cands[0] : (sc[0] && sc[0][1] > 0 && (!sc[1] || sc[1][1] < sc[0][1]) ? sc[0][0] : null);
+        if (ev) { ev.a = am[1].replace(/\s+/g, ''); n++; }
+      }
+      console.log('Chiffres publiés rapprochés :', n, 'sur', items.length, 'éléments');
+    }
+  }
   // Historique : on garde chaque publication pour les stats. Le flux gratuit ne donne pas
   // le chiffre publié; on le déduit du « précédent » de la publication suivante du même
   // indicateur (peut différer un peu si le chiffre a été révisé).
@@ -168,7 +195,7 @@ async function main() {
   let arch = [];
   try { arch = JSON.parse(await readFile(ARCH, 'utf8')); } catch {}
   { const key = e => e.d + '|' + e.c + '|' + e.t, m = new Map(arch.map(e => [key(e), e]));
-    for (const e of events) m.set(key(e), { d: e.d, c: e.c, i: e.i, t: e.t, f: e.f, p: e.p });
+    for (const e of events) m.set(key(e), { d: e.d, c: e.c, i: e.i, t: e.t, f: e.f, p: e.p, ...(e.a ? { a: e.a } : {}) });
     const lim = new Date(Date.now() - 400 * 864e5).toISOString();
     arch = [...m.values()].filter(e => new Date(e.d).toISOString() > lim).sort((x, y) => new Date(x.d) - new Date(y.d));
     await writeFile(ARCH, JSON.stringify(arch)); }
