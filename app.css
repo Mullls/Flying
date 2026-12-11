@@ -278,3 +278,6 @@ a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hove
 .mini3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.mini3 a{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg)}.mini3 a:hover{border-color:var(--mute)}
 .mini3 .k{display:block;font-size:12px;font-weight:700;color:var(--mute)}.mini3 b{display:block;font-size:18px}.mini3 small{display:block;font-size:11px;color:var(--mute)}
 @media(max-width:600px){.mini3{grid-template-columns:minmax(0,1fr)}}
+.chip.ak[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff}
+[hidden]{display:none!important}
+.grid2e:has(>[hidden]),.grid2:has(>[hidden]){grid-template-columns:minmax(0,1fr)}

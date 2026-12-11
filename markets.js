@@ -26,17 +26,30 @@ const tvu=s=>'https://www.tradingview.com/chart/?symbol='+encodeURIComponent(s);
 function idxCard(x){return `<a class="ic" title="Ouvrir le graphique TradingView" href="${tvu(TV[x.s]||x.n)}" target="_blank" rel="noopener"><div class="ih"><b>${esc(x.n)} <small class="tvl">TradingView ↗</small></b><span>${nf(x.px,x.px>1000?0:2)}</span></div><div class="ir">${pc(x.ch1)}<small>jour</small></div>${spark(x.cl)}<div class="ig"><span>5 j ${pc(x.ch5)}</span><span>1 mois ${pc(x.ch21)}</span><span>depuis janv. ${pc(x.ytd)}</span></div></a>`}
 function tbl(L){return `<table class="tbl"><thead><tr><th>Valeur</th><th>Cours</th><th>Jour</th><th>5 j</th><th>1 mois</th></tr></thead><tbody>${L.map(x=>`<tr><td><a href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener"><b>${esc(x.n)}</b></a></td><td>${nf(x.px)} <small>${esc(x.cur||'')}</small></td><td>${pc(x.ch1)}</td><td>${pc(x.ch5)}</td><td>${pc(x.ch21)}</td></tr>`).join('')}</tbody></table>`}
 function newsHtml(L){return L.length?L.map(n=>`<li><a href="${safe(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><div class="meta">${n.d?`<span>${esc(fS.format(new Date(n.d)))}</span>`:''}<span>${esc(n.s||'')}</span></div></li>`).join(''):'<li class="empty">Pas encore de news.</li>'}
+
+const AK=[['CAC','CAC 40','#2f6fe4'],['EU','Europe','#8a4fe0'],['US','USA','#109a68'],['SPX','S&P 500','#0aa0b4'],['NDQ','Nasdaq','#e98a00'],['DOW','Dow','#d0337f']];
+let asel=new Set(AK.map(x=>x[0]));try{const v=JSON.parse(localStorage.getItem('fx-act'));if(Array.isArray(v))asel=new Set(v)}catch(e){}
+const ac=document.getElementById('achips');
+if(ac){ac.innerHTML=AK.map(([k,n,c])=>`<button class="chip ak" id="a-${k}" data-k="${k}" style="--ac:${c}">${n}</button>`).join('')+'<span class="sep"></span><button class="tg" data-all="1">Tout</button><button class="tg" data-all="0">Aucun</button>';
+ ac.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k){asel.has(b.dataset.k)?asel.delete(b.dataset.k):asel.add(b.dataset.k)}else asel=b.dataset.all==='1'?new Set(AK.map(x=>x[0])):new Set();try{localStorage.setItem('fx-act',JSON.stringify([...asel]))}catch(x){}render()})}
+const IDXK={'^GSPC':'SPX','^IXIC':'NDQ','^DJI':'DOW','^FCHI':'CAC'};
+const showIdx=x=>(x.r==='US'&&asel.has('US'))||(x.r==='EU'&&asel.has('EU'))||asel.has(IDXK[x.s]);
+const usOn=()=>['US','SPX','NDQ','DOW'].some(k=>asel.has(k)),euOn=()=>asel.has('EU')||asel.has('CAC');
+const NKW={CAC:/\b(CAC|France|French|Paris|Euronext|LVMH|TotalEnergies|Airbus)\b/i,EU:/\b(Europe|European|euro ?zone|Stoxx|DAX|FTSE|CAC|Germany|German|France|French|UK|Britain|London|Frankfurt|ECB|ASML|SAP|LVMH|Novo|Nestl)\w*/i,US:/\b(Wall Street|U\.S\.|US|America|Fed|S&P|Nasdaq|Dow|NYSE|Treasur)/,SPX:/S&P|SP ?500/i,NDQ:/Nasdaq|tech stocks|Nvidia|Apple|Microsoft|Meta|Alphabet|Amazon|Tesla/i,DOW:/\bDow\b/};
+const newsOk=n=>[...asel].some(k=>NKW[k]&&NKW[k].test(n.t));
 function renderActions(now){
  $('hours').innerHTML=hours(now);
+ AK.forEach(([k])=>$('a-'+k).setAttribute('aria-pressed',asel.has(k)));
+ $('colus').hidden=!usOn();$('coleu').hidden=!euOn();$('secw').hidden=!usOn();$('stusw').hidden=!usOn();$('steuw').hidden=!euOn();
  if(!M){return}
  const I=M.indices||[];
- $('us').innerHTML=I.filter(x=>x.r==='US').map(idxCard).join('');
- $('eu').innerHTML=I.filter(x=>x.r==='EU').map(idxCard).join('');
+ $('us').innerHTML=I.filter(x=>x.r==='US'&&showIdx(x)).map(idxCard).join('');
+ $('eu').innerHTML=I.filter(x=>x.r==='EU'&&showIdx(x)).map(idxCard).join('');
  $('risk').innerHTML=(M.risk||[]).map(x=>`<a class="qc k-${x.k}" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener"><span>${esc(x.n)}</span><b>${x.k==='rate'?nf(x.px,2)+' %':nf(x.px,x.px<10?4:2)}</b><small>${x.k==='rate'?`<span class="${x.ch1>0?'d':'u'}">${x.ch1>0?'+':''}${nf(x.px-x.px/(1+(x.ch1||0)/100),2)} pt</span>`:pc(x.ch1)} jour · ${pc(x.ch5)} 5 j</small></a>`).join('');
  document.querySelectorAll('#fsec button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===sk));
  const S=(M.sectors||[]).filter(x=>x[sk]!=null).sort((a,b)=>b[sk]-a[sk]),mx=Math.max(.1,...S.map(x=>Math.abs(x[sk])));
  $('sec').innerHTML=`<div class="str">${S.map(x=>`<a class="sr wide lnk" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener"><span class="sl2">${esc(x.n)} <small>${esc(x.s)}</small></span><span class="track"><span class="mid"></span><i class="${x[sk]>=0?'pos':'neg'}" style="width:${50*Math.abs(x[sk])/mx}%"></i></span><b class="${x[sk]>=0?'u':'d'}">${x[sk]>0?'+':''}${nf(x[sk])} %</b></a>`).join('')}</div>`;
- $('stus').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='US'));$('steu').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='EU'));
+ $('stus').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='US'));$('steu').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='EU'&&(asel.has('EU')||/\.PA$/.test(x.s))));
 }
 function renderBtc(now){
  if(!M||!M.btc||!M.btc.px){$('btop').innerHTML='<p class="empty">Les données Bitcoin arrivent au prochain passage du robot (moins de 15 minutes).</p>';return}
@@ -73,8 +86,8 @@ function renderBtc(now){
 function render(){const now=new Date();
  if(PAGE==='actions')renderActions(now);else renderBtc(now);
  const g=PAGE==='actions'?'STK':'CRY';
- $('news').innerHTML=newsHtml(((D&&D.assets&&D.assets.news)||[]).filter(n=>n.c&&n.c[0]===g).slice(0,40));
- if(PAGE==='actions'&&D){const ev=(D.events||[]).filter(e=>['USD','EUR','GBP','CHF'].includes(e.c)&&e.i==='High'&&new Date(e.d)>now-36e5).sort((a,b)=>new Date(a.d)-new Date(b.d)).slice(0,10);
+ $('news').innerHTML=newsHtml(((D&&D.assets&&D.assets.news)||[]).filter(n=>n.c&&n.c[0]===g&&(PAGE!=='actions'||newsOk(n))).slice(0,40));
+ if(PAGE==='actions'&&D){const cs=[...(usOn()?['USD']:[]),...(euOn()?['EUR','GBP','CHF']:[])];const ev=(D.events||[]).filter(e=>cs.includes(e.c)&&e.i==='High'&&new Date(e.d)>now-36e5).sort((a,b)=>new Date(a.d)-new Date(b.d)).slice(0,10);
   $('rdv').innerHTML=ev.length?ev.map(e=>`<li><span class="tm">${esc(fT.format(new Date(e.d)))}</span><span><a href="${safe(e.u)}" target="_blank" rel="noopener"><span class="pill p-${esc(e.c)}">${esc(e.c)}</span> ${esc(e.t)}${e.f?' · prévu '+esc(e.f):''} ↗</a></span></li>`).join(''):'<li class="empty">Plus d\'annonce majeure cette semaine.</li>'}
  $('status').textContent=M&&M.updated?'Données du '+fS.format(new Date(M.updated)):'Chargement…';
  $('src').innerHTML=((M&&M.sources)||[]).map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
@@ -82,6 +95,7 @@ function render(){const now=new Date();
 async function load(){[M,D]=await Promise.all([opt('markets.json'),opt('data.json')]);render()}
 $('fsec').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sk=b.dataset.k;render()});
 $('reload').addEventListener('click',load);
+{const bar=document.querySelector('.bar'),hdr=document.querySelector('header');if(bar&&hdr){const st=()=>bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=hdr.offsetHeight+1);addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st()}}
 render();load();setInterval(render,60000);setInterval(load,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }
