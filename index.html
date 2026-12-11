@@ -77,7 +77,7 @@ a.ev:hover{background:var(--soft)}a.ev:focus-visible{outline:3px solid var(--y)}
 .sc textarea{width:100%;min-height:80px;font:16px/1.4 Manrope,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
 .sc .res{grid-column:1/-1;font-size:13px;color:var(--mute)}
 .alert{display:block;background:var(--hi);color:#fff;border-radius:12px;padding:12px 16px;margin-bottom:14px;text-decoration:none}
-.alert b{display:block;font-size:13px}.alert span{font-weight:700}
+.alert b{display:block;font-size:12px}.alert span{font-weight:700;font-size:15px}
 .mhead{display:flex;align-items:center;gap:8px;margin:6px 0 10px}.mhead h3{margin:0;font-size:20px;flex:1;text-transform:capitalize}
 .mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line)}
 .mgrid .dn{font-size:12px;color:var(--mute);text-align:center;padding:6px 0;font-weight:700}
@@ -349,7 +349,7 @@ function render(){
  document.getElementById('cot').innerHTML=s.length?CUR.filter(c=>sel.has(c)).map(cotHtml).join('')||'<p class="empty">Pas encore de données COT.</p>':'<p class="empty">Aucune devise choisie.</p>';
  const tp=pr.filter(p=>TECH[p]);
  document.getElementById('dmi').innerHTML=tp.length?`<thead><tr><th>Paire</th><th>Prix</th><th>Journalier</th><th>4 heures</th></tr></thead><tbody>${tp.map(p=>{const t=TECH[p];return `<tr><td><b>${p.slice(0,3)}/${p.slice(3)}</b></td><td>${t.px?(+t.px).toFixed(p.includes('JPY')?3:5):'–'}</td><td>${trd(t.d1)}</td><td>${trd(t.h4)}</td></tr>`}).join('')}</tbody>`:'<tbody><tr><td class="empty">Choisis au moins deux devises pour voir des paires.</td></tr></tbody>';
-const day=now-864e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,3);
+const day=now-432e5,maj=[...NW,...WD].filter(n=>n.major&&n.d&&n.d>day).sort((a,b)=>b.d-a.d).slice(0,2);
  document.getElementById('alerts').innerHTML=maj.map(n=>`<a class="alert" href="${safeUrl(n.u)}" target="_blank" rel="noopener"><b>Actu majeure · ${esc(fS.format(n.d))} · ${esc(n.s||'')}</b><span>${esc(n.t)}</span></a>`).join('');
  document.getElementById('world').innerHTML=WD.slice(0,30).map(n=>{const rx=(n.rx||[]).filter(r=>sel.has(r.c));return `<li><a href="${safeUrl(n.u)}" target="_blank" rel="noopener">${n.major?'<span class="big">majeure</span> ':''}${esc(n.t)}</a><div class="meta">${n.d?`<span>${esc(fS.format(n.d))}</span>`:''}<span>${esc(n.s||'')}</span></div>${rx.length?'<div class="meta">'+rx.map(rxh).join(' · ')+'</div>':''}</li>`}).join('')||'<li class="empty">Pas encore de données.</li>';
  document.getElementById('recap').innerHTML=RC&&RC.at?`<p class="legend">${esc(RC.slot==='soir'?'Récap du soir':'Récap du matin')} · ${esc(fS.format(new Date(RC.at)))}</p>${(RC.blocks||[]).map(b=>`<p><b>${esc(b.title)}</b></p><ul>${(b.points||[]).filter(p=>!p.c||!p.c.length||p.c.some(c=>sel.has(c))).map(p=>`<li>${esc(p.t)}${p.c&&p.c.length?' <span class="tag">'+p.c.map(esc).join(' · ')+'</span>':''}</li>`).join('')}</ul>`).join('')}`:'<p class="empty">Le premier récap arrivera au prochain créneau (matin ou soir).</p>';
