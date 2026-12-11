@@ -76,13 +76,25 @@ function drawBtc(b){
  bm.forEach(({n,s})=>{const out=[];let t=0;O.forEach((x,i)=>{t+=x[4];if(i>=n)t-=O[i-n][4];if(i>=n-1)out.push({time:x[0],value:t/n})});s.setData(out)});
  if(bfirst){setRange();bfirst=false}
 }
+let vr=+(localStorage.getItem('fx-vr')||365);
+function drawVol(b){const O=(b.ohlc||[]).filter(x=>x[5]>0);if(O.length<40){$('vchart').innerHTML='<p class="empty">Volumes au prochain passage du robot.</p>';return}
+ document.querySelectorAll('#fvr button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.r===vr));
+ const ma=O.map((_,i)=>i<29?null:O.slice(i-29,i+1).reduce((a,x)=>a+x[5],0)/30);const n=Math.min(vr,O.length),V=O.slice(-n),M=ma.slice(-n);
+ const W=900,H=220,P={l:44,r:8,t:10,b:22},mx=Math.max(...V.map(x=>x[5]))*1.05,X=i=>P.l+(W-P.l-P.r)*(i+.5)/n,bw=Math.max(1,(W-P.l-P.r)/n*.75),Y=v=>P.t+(H-P.t-P.b)*(1-v/mx);
+ const gs=[];const st=mx/1000>80?20:mx/1000>40?10:5;for(let v=0;v<=mx/1000;v+=st)gs.push(v);
+ const ms=[];let lm=-1;V.forEach((x,i)=>{const d=new Date(x[0]*1000),m=d.getMonth();if(m!==lm&&d.getDate()<8){lm=m;if(n<=120||m%(n>400?3:2)===0)ms.push([i,d.toLocaleDateString('fr-FR',{month:'short',year:n>400?'2-digit':undefined})])}});
+ const path=M.map((v,i)=>v==null?'':(M[i-1]==null?'M':'L')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+ $('vchart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" class="vsvg" role="img" aria-label="Volumes quotidiens du Bitcoin">${gs.map(v=>`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v*1000)}" y2="${Y(v*1000)}" stroke="currentColor" opacity=".1"/><text x="${P.l-6}" y="${Y(v*1000)+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".6">${v}</text>`).join('')}${ms.map(([i,l])=>`<text x="${X(i)}" y="${H-5}" font-size="11" fill="currentColor" opacity=".6" text-anchor="middle">${l}</text>`).join('')}${V.map((x,i)=>`<rect x="${(X(i)-bw/2).toFixed(1)}" y="${Y(x[5]).toFixed(1)}" width="${bw.toFixed(1)}" height="${(H-P.b-Y(x[5])).toFixed(1)}" fill="${x[4]>=x[1]?'#16a34a':'#dc2626'}" opacity=".55"><title>${new Date(x[0]*1000).toLocaleDateString('fr-FR')} : ${nf(x[5]/1000,1)} Md$</title></rect>`).join('')}<path d="${path}" fill="none" stroke="#2563eb" stroke-width="2"/></svg>`;
+ const avg=a=>a.reduce((s,x)=>s+x,0)/Math.max(1,a.length),v1=O.at(-1)[5],a30=avg(O.slice(-30).map(x=>x[5])),p30=avg(O.slice(-60,-30).map(x=>x[5])),a365=avg(O.slice(-365).map(x=>x[5])),tr=p30?(a30/p30-1)*100:null;
+ $('vstats').innerHTML=`<div><span>Aujourd'hui (journée en cours)</span><b>${nf(v1/1000,1)} Md$</b></div><div><span>Moyenne 30 j</span><b>${nf(a30/1000,1)} Md$</b></div><div><span>Tendance (30 j vs 30 j d'avant)</span><b class="${tr>=0?'u':'d'}">${tr==null?'–':(tr>0?'+':'')+nf(tr,0)+' %'}</b></div><div><span>Moyenne 1 an</span><b>${nf(a365/1000,1)} Md$</b></div>`}
+$('fvr').addEventListener('click',e=>{const x=e.target.closest('button[data-r]');if(!x)return;vr=+x.dataset.r;localStorage.setItem('fx-vr',vr);if(M&&M.btc)drawVol(M.btc)});
 function setRange(){if(!bch)return;const n=(M.btc.ohlc||[]).length;bch.timeScale().setVisibleLogicalRange({from:Math.max(0,n-brange),to:n+4});document.querySelectorAll('#fbr button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===brange))}
 function renderBtc(now){
  if(!M||!M.btc||!M.btc.px){$('btop').innerHTML='<p class="empty">Les données Bitcoin arrivent au prochain passage du robot (moins de 15 minutes).</p>';return}
  const b=M.btc;
  $('btop').href=tvu('BITSTAMP:BTCUSD');$('btop').innerHTML=`<div class="bt1"><span class="k">Bitcoin (BTC) · graphique TradingView ↗</span><b>${nf(b.px,0)} $</b>${b.eur?`<span class="eur">${nf(b.eur,0)} €</span>`:''}</div><div class="bt2"><span>24 h ${pc(b.ch1)}</span><span>7 j ${pc(b.ch7)}</span><span>30 j ${pc(b.ch30)}</span><span>1 an ${pc(b.ch365)}</span></div>`;
  const ma=b.cl.map((_,i)=>i<199?null:Math.round(b.cl.slice(i-199,i+1).reduce((a,c)=>a+c,0)/200));
- drawBtc(b);
+ drawBtc(b);drawVol(b);
  const dATH=b.ath?((b.px/b.ath-1)*100):null;
  const tiles=[
   ['Plus haut historique',b.ath?nf(b.ath,0)+' $':'–',b.ath?`le ${esc(fD.format(new Date(b.athD)))} · ${pc(dATH)} depuis`:''],

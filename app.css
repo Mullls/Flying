@@ -369,3 +369,6 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 .cbnote{margin:12px 0;padding:10px 12px;border-radius:10px;background:light-dark(#f5f3ff,#1f1a33);border:1px solid light-dark(#ddd6fe,#3b2f63)}.cbnote label{font-weight:700;display:block;margin-bottom:6px}
 .cbnote textarea,.cbedit textarea{width:100%;box-sizing:border-box;font:15px/1.45 Manrope,sans-serif;border-radius:8px;border:1px solid var(--line);padding:8px;background:var(--bg);color:light-dark(#6d28d9,#c4b5fd);resize:vertical}
 .cbeb{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+.vbox{margin-top:14px;padding:14px 16px}.vh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}.vh h3{margin:0}.vh h3 small{font-weight:500;color:var(--mute);font-size:13px}
+.vsvg{width:100%;height:auto;display:block;color:var(--ink)}.vstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}.vstats div{display:flex;flex-direction:column}.vstats span{font-size:12px;color:var(--mute)}.vstats b{font-size:18px}
+@media(max-width:600px){.vstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
