@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flying · Journal</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Flying">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=20261211zn">
+<style>
+.jtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.mnav{display:flex;align-items:center;gap:8px}.mnav button,.jb{font:inherit;font-weight:800;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:inherit;cursor:pointer}
+.mnav h1{font-size:clamp(22px,3vw,32px);margin:0 6px;min-width:210px;text-align:center}.jb.pri{background:var(--y);color:#101418;border-color:#e6c235}
+.hero{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:flex-end;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:light-dark(#fbfcfe,#151a20);margin-bottom:14px}
+.hero .k,.kp .k{font-size:12px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}.hero .bigv{font-size:clamp(34px,5vw,52px);font-weight:900;line-height:1.05}.hero .s,.kp .s,p.s{font-size:13px;color:var(--mute)}
+.hero .set{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.hero label{font-size:11px;font-weight:700;color:var(--mute);display:flex;flex-direction:column;gap:2px}
+.hero input,.hero select{font:inherit;width:110px;min-height:36px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;padding:0 8px}.hero select{width:70px}
+.u{color:light-dark(#15803d,#4ade80)}.d{color:light-dark(#dc2626,#f87171)}
+.kps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}.kp{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:light-dark(#fbfcfe,#151a20)}.kp .v{font-size:26px;font-weight:900;margin:4px 0}
+.tip{cursor:help;font-weight:500}
+.g2{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px;margin-bottom:14px;align-items:start}
+.card2{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:light-dark(#fbfcfe,#151a20)}.card2 h3{margin:0 0 10px;font-size:16px}
+.ch{width:100%;height:auto;display:block}.gl{stroke:var(--line);stroke-width:1}.gl.z{stroke:light-dark(#94a3b8,#64748b)}.ax{font-size:11px;fill:var(--mute);font-family:Manrope}.ax.b{font-weight:800;fill:currentColor}.ar{fill:#3b82f6;fill-opacity:.1}.ddl{stroke:#e5484d;stroke-dasharray:4 3;stroke-width:1.5}
+.bar{cursor:pointer}.bar:hover rect{opacity:.8}
+.rw{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.dns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;text-align:center}.dn{width:120px;height:120px}.dt{font-size:7px;font-weight:900;fill:currentColor;font-family:Manrope}.ds{font-size:3.6px;fill:var(--mute);font-family:Manrope}.dns small{display:block;font-size:12px;color:var(--mute)}
+.lg{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px}.lg.g{background:#22a06b}.lg.r{background:#e5484d}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.mini div{border-top:1px solid var(--line);padding-top:10px}.mini span{display:block;font-size:12px;color:var(--mute)}.mini b{font-size:22px}.mini small{display:block;font-size:12px;color:var(--mute)}
+.cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.ch2{text-align:center;font-size:12px;color:var(--mute);font-weight:700}
+.cd{font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:inherit;min-height:54px;padding:4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.cd b{font-size:14px}.cd small{font-size:10px;color:var(--mute);white-space:nowrap}.cd.out{opacity:.25;cursor:default}.cd.p{background:light-dark(#dcfce7,#12321f);border-color:light-dark(#86efac,#166534)}.cd.p b,.cd.p small{color:light-dark(#15803d,#4ade80)}
+.cd.n{background:light-dark(#fee2e2,#3a1517);border-color:light-dark(#fca5a5,#7f1d1d)}.cd.n b,.cd.n small{color:light-dark(#dc2626,#f87171)}.cd.on{outline:3px solid var(--y)}
+.tr{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.2fr) 80px 50px 120px;gap:10px;align-items:center;width:100%;text-align:left;font:inherit;border:1px solid var(--line);border-left:5px solid #94a3b8;border-radius:12px;background:light-dark(#fff,#151a20);color:inherit;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.tr.w{border-left-color:#22a06b}.tr.l{border-left-color:#e5484d}.tr em{font-style:normal;font-weight:800;font-size:13px;margin-left:6px}.td,.ts,.tpl,.tim{font-size:13px;color:var(--mute)}.tp{font-weight:800}.tr2{text-align:right;font-weight:900}.tr2 small{display:block;font-size:12px;font-weight:600}
+.lnk{font:inherit;font-size:13px;border:0;background:none;color:light-dark(#1d4ed8,#93c5fd);cursor:pointer;text-decoration:underline}
+dialog.jd{width:min(760px,96vw);max-height:92dvh;border:1px solid var(--line);border-radius:16px;padding:0;background:var(--bg);color:var(--ink)}dialog.jd::backdrop{background:rgba(0,0,0,.5)}
+.jd form,.jd .vb{padding:18px 20px}.jd h2{margin:0 0 12px;font-size:20px}
+.fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.fg label,.fw label{font-size:12px;font-weight:700;color:var(--mute);display:flex;flex-direction:column;gap:3px}
+.fg input,.fg select,.fw textarea,.fw input{font:inherit;font-size:15px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;padding:6px 8px}.fw textarea{min-height:90px;resize:vertical}
+.fg .w2{grid-column:span 2}.fw{display:grid;gap:10px;margin-top:10px}.calc{font-size:13px;margin:10px 0;padding:8px 10px;border-radius:8px;background:light-dark(#fef9c3,#3f3a12)}
+#drop{border:2px dashed var(--line);border-radius:12px;padding:12px;text-align:center;font-size:14px;color:var(--mute)}#drop.ov{border-color:var(--y);background:light-dark(#fffbeb,#2a2510)}
+#fimgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:8px}.th{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden}.th img{width:100%;height:100px;object-fit:cover;display:block}.th input{width:100%;border:0;border-top:1px solid var(--line);font:inherit;font-size:12px;padding:4px 6px;background:transparent;color:inherit}.th button{position:absolute;top:4px;right:4px;border:0;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;cursor:pointer}
+.fbt{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--bg);padding:10px 0 4px;border-top:1px solid var(--line)}.fbt .dl{margin-right:auto;color:#e5484d}
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0}.vg div{border:1px solid var(--line);border-radius:8px;padding:6px 8px}.vg span{display:block;font-size:11px;color:var(--mute)}.vg b{font-size:14px}
+.nt{white-space:pre-wrap;background:var(--soft);border-radius:8px;padding:10px 12px;font-size:14px}.vimgs figure{margin:10px 0}.vimgs img{width:100%;border-radius:10px;border:1px solid var(--line)}.vimgs figcaption{font-size:13px;color:var(--mute)}.ph{padding:30px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:10px}
+.sync{font-size:13px;color:var(--mute)}.sync.bad{color:#e5484d}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:18px}.tools label.jb{display:inline-flex;align-items:center}
+@media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}.kps{grid-template-columns:repeat(2,minmax(0,1fr))}.tr{grid-template-columns:minmax(0,1fr) auto}.tr .td{grid-column:1/-1}.tr .ts,.tr .tpl,.tr .tim{display:none}.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.mnav h1{min-width:0}}
+</style>
+</head>
+<body data-page="journal">
+<header class="band"><div class="wrap">
+  <div class="top"><a href="./" class="brand" aria-label="Flying, accueil"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">  <rect width="64" height="64" rx="14" fill="#101418"/>
+  <path d="M6 54 C 20 50, 30 42, 40 28" fill="none" stroke="#ffd84a" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 5.5"/>
+  <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
+    <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
+  </g>
+</svg><span><b>Flying</b><small>Journal</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="journal.html" class="go" aria-current="page">Journal</a><a href="lexique.html" class="go">Lexique</a><a href="entrainement.html" class="go">Entraînement</a><a href="parametres.html" class="go">Paramètres</a></nav></div>
+</div></header>
+<main><section class="band"><div class="wrap">
+ <div class="jtop"><div class="mnav"><button type="button" id="prev" aria-label="Mois précédent">‹</button><h1 id="mlab">…</h1><button type="button" id="next" aria-label="Mois suivant">›</button></div><button type="button" class="jb pri" id="add">+ Nouveau trade</button></div>
+ <div class="hero"><div id="net"></div><div class="set"><label>Capital<input id="cap" type="number" min="0" step="100" inputmode="decimal"></label><label>Risque par trade (1 R) en %<input id="risk" type="number" min="0.1" step="0.1" inputmode="decimal"></label><label>Devise<select id="dev"><option>$</option><option>€</option></select></label></div></div>
+ <div class="kps" id="kpis"></div>
+ <div class="g2"><div class="card2"><h3>Évolution du résultat cumulé</h3><div id="curve"></div></div><div class="card2"><h3>Répartition des résultats</h3><div id="rep"></div></div></div>
+ <div class="g2"><div class="card2"><h3>Gains et pertes par trade <small class="s">(clique sur une barre pour ouvrir le trade)</small></h3><div id="bars"></div><div class="mini" id="mini"></div></div><div class="card2"><h3>Calendrier des résultats</h3><div id="cal"></div></div></div>
+ <h3 id="lhd" style="margin:6px 0 10px">Trades du mois</h3>
+ <div id="list"></div>
+ <div class="tools"><span class="sync" id="sync"></span><button type="button" class="jb" id="exp">Exporter (sauvegarde)</button><label class="jb">Importer<input type="file" id="imp" accept="application/json" hidden></label><a class="jb" href="parametres.html#journal" style="text-decoration:none;display:inline-flex;align-items:center">Synchro Mac / iPhone</a></div>
+</div></section></main>
+<dialog class="jd" id="dlg"><form id="form" method="dialog">
+ <h2 id="ftitle">Nouveau trade</h2>
+ <div class="fg">
+  <label class="w2">Date et heure d'entrée<input type="datetime-local" id="f-d" required></label>
+  <label class="w2">Date et heure de sortie<input type="datetime-local" id="f-x"></label>
+  <label>Paire / actif<input id="f-pair" list="pairs" placeholder="EURUSD" autocapitalize="characters"></label><datalist id="pairs"></datalist>
+  <label>Sens<select id="f-side"><option value="1">Achat</option><option value="-1">Vente</option></select></label>
+  <label>Unité de temps<input id="f-tf" placeholder="H1, H4, D1…"></label>
+  <label>Plan respecté ?<select id="f-plan"><option value="">–</option><option value="oui">Oui</option><option value="non">Non</option></select></label>
+  <label>Prix d'entrée<input id="f-e" inputmode="decimal"></label><label>Stop<input id="f-sl" inputmode="decimal"></label><label>Objectif<input id="f-tp" inputmode="decimal"></label><label>Prix de sortie<input id="f-o" inputmode="decimal"></label>
+  <label>Résultat (R)<input id="f-r" inputmode="decimal" placeholder="ex. 1,5 ou -1"></label>
+  <label class="w2">Setup / stratégie<input id="f-setup" placeholder="ex. cassure, retour sur support, news CPI"></label>
+  <label>État d'esprit<input id="f-emo" placeholder="calme, FOMO…"></label>
+ </div>
+ <p class="calc" id="fcalc"></p>
+ <div class="fw"><label>Pourquoi ce trade ? (données, news, analyse)<textarea id="f-why" placeholder="Ce que j'ai vu : calendrier, force des devises, COT, DMI, niveau technique…"></textarea></label>
+ <label>Ce que j'en retiens<textarea id="f-lesson" style="min-height:60px"></textarea></label>
+ <div><div id="drop">Glisse ou colle (⌘V) tes captures d'écran ici, ou <label class="lnk" style="display:inline">choisis des fichiers<input type="file" id="ffile" accept="image/*" multiple hidden></label></div><div id="fimgs"></div></div></div>
+ <div class="fbt"><button type="button" class="jb dl" id="fdel" hidden>Supprimer</button><button type="button" class="jb" id="fcancel">Annuler</button><button type="submit" class="jb pri">Enregistrer</button></div>
+</form></dialog>
+<dialog class="jd" id="view"><div class="vb"><div id="vbody"></div><div class="fbt"><button type="button" class="jb" id="vedit">Modifier</button><button type="button" class="jb" id="vclose">Fermer</button></div></div></dialog>
+<script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
+<script src="alerts.js?v=20261211zn"></script>
+<script src="journal.js?v=20261211zn"></script>
+</body>
+</html>

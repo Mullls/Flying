@@ -1,0 +1,176 @@
+// Journal de trading Flying : trades, notes et captures. Stockage local (IndexedDB) + synchro facultative
+// vers un dépôt GitHub privé (journal/trades.json + journal/img/<id>.jpg) avec un jeton gardé sur l'appareil.
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+const CUR=['EUR','USD','GBP','CHF','AUD','CAD','NZD'];
+const PAIRS=[];{const O=['EUR','GBP','AUD','NZD','USD','CAD','CHF'];for(let i=0;i<O.length;i++)for(let j=i+1;j<O.length;j++)PAIRS.push(O[i]+O[j])}
+const OTHER=['XAUUSD','US500','NAS100','US30','GER40','FRA40','BTCUSD','ETHUSD','USDJPY','EURJPY','GBPJPY'];
+// ---------- réglages ----------
+const LS=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}};
+const cfg={get cap(){return +LS('fx-jr-cap','10000')},get risk(){return +LS('fx-jr-risk','1')},get dev(){return LS('fx-jr-dev','$')},
+ get repo(){return LS('fx-jr-repo','')},get tok(){return LS('fx-jr-tok','')}};
+const oneR=()=>cfg.cap*cfg.risk/100;
+const money=v=>(v<0?'-':v>0?'+':'')+Math.abs(Math.round(v)).toLocaleString('fr-FR')+' '+cfg.dev;
+const fR=(v,s=true)=>(s&&v>0?'+':'')+(Math.round(v*100)/100).toLocaleString('fr-FR')+' R';
+// ---------- IndexedDB ----------
+let DB;
+const idb=()=>DB||(DB=new Promise((ok,ko)=>{const r=indexedDB.open('flying-journal',1);r.onupgradeneeded=()=>{r.result.createObjectStore('trades',{keyPath:'id'});r.result.createObjectStore('imgs')};r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}));
+const tx=async(st,mode,fn)=>{const d=await idb();return new Promise((ok,ko)=>{const t=d.transaction(st,mode),s=t.objectStore(st);const r=fn(s);t.oncomplete=()=>ok(r&&r.result);t.onerror=()=>ko(t.error)})};
+const allTrades=()=>tx('trades','readonly',s=>s.getAll());
+const putTrade=t=>tx('trades','readwrite',s=>s.put(t));
+const getImg=k=>tx('imgs','readonly',s=>s.get(k));
+const putImg=(k,b)=>tx('imgs','readwrite',s=>s.put(b,k));
+let T=[];
+const live=()=>T.filter(t=>!t.del);
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+// ---------- synchro GitHub ----------
+const gh=async(path,opt={})=>{const r=await fetch('https://api.github.com/repos/'+cfg.repo+'/contents/'+path,{...opt,headers:{Authorization:'Bearer '+cfg.tok,Accept:opt.raw?'application/vnd.github.raw':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})},cache:'no-store'});return r};
+const b64=s=>btoa(unescape(encodeURIComponent(s)));
+const ub64=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,''))));
+const blob64=b=>new Promise(ok=>{const f=new FileReader();f.onload=()=>ok(f.result.split(',')[1]);f.readAsDataURL(b)});
+let syncing=false,again=false;
+const syncOn=()=>!!(cfg.repo&&cfg.tok);
+function sstat(t,bad){const e=$('sync');if(e){e.textContent=t;e.className='sync'+(bad?' bad':'')}}
+async function sync(){if(!syncOn()){sstat('Sur cet appareil uniquement (synchro non configurée)');return}
+ if(syncing){again=true;return}syncing=true;sstat('Synchronisation…');
+ try{for(let k=0;k<4;k++){
+  let sha=null,remote=[];const r=await gh('journal/trades.json');
+  if(r.status===200){const j=await r.json();sha=j.sha;remote=JSON.parse(ub64(j.content||'')||'[]')}
+  else if(r.status!==404)throw new Error(r.status===401?'jeton refusé':r.status===403?'accès refusé (droits du jeton ?)':'GitHub '+r.status);
+  const m=new Map(T.map(t=>[t.id,t]));let ch=false;
+  for(const t of remote){const l=m.get(t.id);if(!l||(t.u||0)>(l.u||0)){m.set(t.id,t);await putTrade(t);ch=true}}
+  T=[...m.values()];if(ch)render();
+  // images locales à envoyer
+  for(const t of live())for(const im of t.imgs||[])if(!im.up){const b=await getImg(im.id);if(!b)continue;
+   const p=await gh('journal/img/'+im.id+'.jpg',{method:'PUT',body:JSON.stringify({message:'capture '+im.id,content:await blob64(b)})});
+   if(p.ok||p.status===422){im.up=1;await putTrade(t)}}
+  const out=JSON.stringify(T.map(t=>t),null,0);
+  const same=JSON.stringify(remote)===out;if(same)break;
+  const p=await gh('journal/trades.json',{method:'PUT',body:JSON.stringify({message:'journal '+new Date().toISOString().slice(0,16),content:b64(out),...(sha?{sha}:{})})});
+  if(p.ok)break;if(p.status!==409&&p.status!==422)throw new Error('écriture GitHub '+p.status)}
+  sstat('Synchronisé avec GitHub · '+new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}))}
+ catch(e){sstat('Synchro impossible : '+(e.message||e)+'. Les trades restent enregistrés sur cet appareil.',1)}
+ syncing=false;if(again){again=false;sync()}}
+async function imgURL(im){let b=await getImg(im.id);
+ if(!b&&syncOn()){try{const r=await gh('journal/img/'+im.id+'.jpg',{raw:1});if(r.ok){b=await r.blob();await putImg(im.id,b)}}catch(e){}}
+ return b?URL.createObjectURL(b):null}
+// ---------- calculs ----------
+const ymd=d=>{const x=new Date(d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
+const resR=t=>{if(t.r!==''&&t.r!=null&&!isNaN(+t.r))return +t.r;if(t.o&&t.e&&t.sl){const risk=Math.abs(t.e-t.sl);if(risk>0)return Math.round((t.o-t.e)*t.side/risk*100)/100}return null};
+const closed=t=>resR(t)!=null;
+let mref=new Date();mref=new Date(mref.getFullYear(),mref.getMonth(),1);let selDay=null;
+const fM=new Intl.DateTimeFormat('fr-FR',{month:'long',year:'numeric'});
+const fDT=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+function stats(list){const c=list.filter(closed).sort((a,b)=>new Date(a.d)-new Date(b.d));const r=c.map(resR);
+ const w=r.filter(x=>x>0),l=r.filter(x=>x<0),z=r.filter(x=>x===0),G=w.reduce((a,b)=>a+b,0),L=-l.reduce((a,b)=>a+b,0),net=G-L;
+ let cum=0,pk=0,dd=0,ddi=null,pki=0;const curve=[0];r.forEach((x,i)=>{cum+=x;curve.push(cum);if(cum>pk){pk=cum;pki=i+1}if(pk-cum>dd){dd=pk-cum;ddi=[pki,i+1]}});
+ const byDay={};c.forEach((t,i)=>{const k=ymd(t.d);byDay[k]=(byDay[k]||0)+r[i]});const dv=Object.values(byDay);
+ const ev=c.filter(t=>t.plan==='oui'||t.plan==='non');
+ return {c,r,n:c.length,w:w.length,l:l.length,z:z.length,G,L,net,pf:L?G/L:(G?Infinity:0),avg:c.length?net/c.length:0,best:r.length?Math.max(...r):0,worst:r.length?Math.min(...r):0,
+  dd,ddi,curve,byDay,days:dv.length,worstDay:dv.length?Math.min(...dv):0,plan:ev.length?ev.filter(t=>t.plan==='oui').length/ev.length:null,planN:ev.length,
+  avgW:w.length?G/w.length:0,avgL:l.length?-L/l.length:0}}
+// ---------- graphiques SVG ----------
+const GW='#22a06b',GL='#e5484d';
+function lineChart(S){const W=640,H=260,P={l:40,r:16,t:16,b:24},v=S.curve,mn=Math.min(0,...v),mx=Math.max(0,...v),sp=(mx-mn)||1,lo=mn-sp*.1,hi=mx+sp*.1;
+ const x=i=>P.l+(W-P.l-P.r)*i/Math.max(1,v.length-1),y=val=>P.t+(H-P.t-P.b)*(1-(val-lo)/(hi-lo));
+ const step=sp>6?2:sp>2.5?1:.5;let g='';for(let t=Math.ceil(lo/step)*step;t<=hi;t+=step){g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(t)}" y2="${y(t)}" class="gl${Math.abs(t)<1e-9?' z':''}"/><text x="${P.l-6}" y="${y(t)+4}" class="ax" text-anchor="end">${(Math.round(t*10)/10).toLocaleString('fr-FR')}R</text>`}
+ const pts=v.map((p,i)=>`${x(i).toFixed(1)},${y(p).toFixed(1)}`).join(' ');
+ const area=`M${x(0)},${y(0)} L${pts.replace(/ /g,' L')} L${x(v.length-1)},${y(0)} Z`;
+ let dd='';if(S.ddi&&S.dd>0){const [a,b]=S.ddi;dd=`<line x1="${x(a)}" x2="${x(b)}" y1="${y(v[a])}" y2="${y(v[a])}" class="ddl"/><line x1="${x(b)}" x2="${x(b)}" y1="${y(v[a])}" y2="${y(v[b])}" class="ddl"/><text x="${x(b)-4}" y="${y(v[a])-6}" class="ax" text-anchor="end">DD max -${(Math.round(S.dd*100)/100).toLocaleString('fr-FR')} R</text>`}
+ const last=v[v.length-1];
+ return `<svg viewBox="0 0 ${W} ${H}" class="ch">${g}<path d="${area}" class="ar"/><polyline points="${pts}" fill="none" stroke="#3b82f6" stroke-width="2.2"/>${v.map((p,i)=>i?`<circle cx="${x(i)}" cy="${y(p)}" r="3" fill="#3b82f6"><title>Trade ${i} : ${fR(S.r[i-1])} · cumul ${fR(p)}</title></circle>`:'').join('')}${dd}<text x="${x(v.length-1)}" y="${y(last)-8}" class="ax b" text-anchor="end">${fR(last)}</text></svg>`}
+function barChart(S){const W=640,H=230,P={l:34,r:8,t:18,b:26},r=S.r,mx=Math.max(1,...r.map(Math.abs))*1.15,n=r.length||1;const y=v=>P.t+(H-P.t-P.b)*(1-(v+mx)/(2*mx)),bw=Math.min(46,(W-P.l-P.r)/n*.6);
+ let g='';for(const t of [-mx,-mx/2,0,mx/2,mx]){g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(t)}" y2="${y(t)}" class="gl${t===0?' z':''}"/><text x="${P.l-5}" y="${y(t)+4}" class="ax" text-anchor="end">${(Math.round(t*10)/10).toLocaleString('fr-FR')}</text>`}
+ return `<svg viewBox="0 0 ${W} ${H}" class="ch">${g}${r.map((v,i)=>{const cx=P.l+(W-P.l-P.r)*(i+.5)/n,y0=y(0),y1=y(v);return `<g class="bar" data-i="${i}"><rect x="${cx-bw/2}" y="${Math.min(y0,y1)}" width="${bw}" height="${Math.max(2,Math.abs(y1-y0))}" rx="3" fill="${v>0?GW:v<0?GL:'#94a3b8'}"><title>#${i+1} · ${ymd(S.c[i].d)} · ${esc(S.c[i].pair||'')} · ${fR(v)}</title></rect><text x="${cx}" y="${v>=0?y1-5:y1+13}" class="ax b" text-anchor="middle">${fR(v)}</text><text x="${cx}" y="${H-6}" class="ax" text-anchor="middle">#${i+1}</text></g>`}).join('')}</svg>`}
+function donut(a,b,la,lb){const t=a+b||1,C=100,R=15.9155,da=a/t*C;return `<svg viewBox="0 0 42 42" class="dn"><circle cx="21" cy="21" r="${R}" fill="none" stroke="${GL}" stroke-width="6"/><circle cx="21" cy="21" r="${R}" fill="none" stroke="${GW}" stroke-width="6" stroke-dasharray="${da.toFixed(2)} ${(C-da).toFixed(2)}" stroke-dashoffset="25"/><text x="21" y="20" text-anchor="middle" class="dt">${Math.round(100*a/t)} %</text><text x="21" y="26.5" text-anchor="middle" class="ds">${la}</text></svg>`}
+// ---------- rendu ----------
+const tile=(k,v,s,cls,tip)=>`<div class="kp"><div class="k">${k}${tip?` <span class="tip" title="${esc(tip)}">ⓘ</span>`:''}</div><div class="v ${cls||''}">${v}</div><div class="s">${s}</div></div>`;
+const cl=v=>v>0?'u':v<0?'d':'';
+function render(){
+ const m0=mref,m1=new Date(m0.getFullYear(),m0.getMonth()+1,1);
+ const mt=live().filter(t=>{const d=new Date(t.d);return d>=m0&&d<m1});const S=stats(mt);const open=mt.filter(t=>!closed(t));
+ $('mlab').textContent=fM.format(m0).replace(/^./,c=>c.toUpperCase());
+ $('net').innerHTML=`<div class="k">Résultat net</div><div class="bigv ${cl(S.net)}">${fR(S.net)}</div><div class="s">${money(S.net*oneR())} · 1 R = ${Math.round(oneR()).toLocaleString('fr-FR')} ${esc(cfg.dev)} (${cfg.risk} % de ${cfg.cap.toLocaleString('fr-FR')} ${esc(cfg.dev)})</div>`;
+ $('kpis').innerHTML=tile('Trades clôturés',S.n,`${S.n} résultats connus${open.length?' · '+open.length+' en cours':''}`,'','Trades du mois avec un résultat (R ou prix de sortie).')
+  +tile('Taux de réussite',S.n?(Math.round(1000*S.w/S.n)/10).toLocaleString('fr-FR')+' %':'–',`${S.w} gagnants · ${S.l} perdants`,'','Part des trades gagnants.')
+  +tile('Profit factor',S.n?(S.pf===Infinity?'∞':(Math.round(S.pf*100)/100).toLocaleString('fr-FR')):'–','gains bruts / pertes brutes',S.pf>=1?'u':S.n?'d':'','Au-dessus de 1 : la stratégie gagne plus qu\'elle ne perd.')
+  +tile('Moyenne par trade',S.n?fR(S.avg):'–','zéros inclus',cl(S.avg),'Espérance : ce que rapporte un trade en moyenne.')
+  +tile('Meilleur / pire',S.n?`${fR(S.best)} / ${fR(S.worst)}`:'–','résultats individuels','')
+  +tile('Drawdown maximal',S.n?(S.dd?'-'+fR(S.dd,false):'0 R'):'–',`recul du sommet au creux · ${money(-S.dd*oneR())}`,S.dd?'d':'','Plus forte baisse du cumul depuis un sommet.');
+ $('curve').innerHTML=S.n?lineChart(S):'<p class="empty">Aucun trade clôturé ce mois-ci.</p>';
+ $('bars').innerHTML=S.n?barChart(S):'<p class="empty">Aucun trade clôturé ce mois-ci.</p>';
+ $('rep').innerHTML=`<div class="rw"><span>Gain moyen</span><b class="u">${S.w?fR(S.avgW):'–'}</b></div><div class="rw"><span>Perte moyenne</span><b class="d">${S.l?fR(S.avgL):'–'}</b></div><div class="rw"><span>Gain / perte moyens</span><b>${S.w&&S.l?(Math.round(S.avgW/-S.avgL*100)/100).toLocaleString('fr-FR')+'×':'–'}</b></div><div class="rw"><span>Résultats à zéro</span><b>${S.z}</b></div>
+  <div class="dns">${S.n?`<div>${donut(S.w,S.l,'réussite')}<small>Taux de réussite<br><i class="lg g"></i>${S.w} gagnants · <i class="lg r"></i>${S.l} perdants</small></div><div>${donut(S.G,S.L,'des montants')}<small>Gains / pertes<br><i class="lg g"></i>${fR(S.G,false)} · <i class="lg r"></i>${fR(S.L,false)}</small></div>`:''}</div>`;
+ $('mini').innerHTML=`<div><span>Jours avec résultats</span><b>${S.days}</b></div><div><span>Plus faible journée</span><b class="${cl(S.worstDay)}">${S.days?fR(S.worstDay):'–'}</b></div><div><span>Respect du plan</span><b>${S.plan==null?'–':Math.round(S.plan*1000)/10+' %'}</b><small>${S.planN} évalué${S.planN>1?'s':''}</small></div>`;
+ // calendrier
+ const st=new Date(m0);st.setDate(1-((m0.getDay()+6)%7));let c='<div class="cg">'+['L','M','M','J','V','S','D'].map(x=>`<div class="ch2">${x}</div>`).join('');let pos=0,neg=0;
+ for(let d=new Date(st);d<m1||((d.getDay()+6)%7)!==0;d.setDate(d.getDate()+1)){const k=ymd(d),inm=d.getMonth()===m0.getMonth(),v=S.byDay[k];if(inm&&v>0)pos++;if(inm&&v<0)neg++;
+  const nt=mt.filter(t=>ymd(t.d)===k).length;
+  c+=`<button type="button" class="cd${inm?'':' out'}${v>0?' p':v<0?' n':''}${selDay===k?' on':''}" data-k="${k}" ${inm?'':'disabled'}><b>${d.getDate()}</b><small>${v!=null?fR(v):nt?nt+' en cours':'·'}</small></button>`}
+ $('cal').innerHTML=c+`</div><p class="s"><span class="u">${pos} jour${pos>1?'s':''} positif${pos>1?'s':''}</span> · <span class="d">${neg} négatif${neg>1?'s':''}</span> · clique sur un jour pour revoir ses trades.</p>`;
+ // liste
+ const lst=mt.filter(t=>!selDay||ymd(t.d)===selDay).sort((a,b)=>new Date(b.d)-new Date(a.d));
+ $('lhd').innerHTML=selDay?`Trades du ${new Date(selDay+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} <button type="button" class="lnk" id="alld">voir tout le mois</button>`:'Trades du mois';
+ $('list').innerHTML=lst.length?lst.map(t=>{const r=resR(t);return `<button type="button" class="tr${r>0?' w':r<0?' l':''}" data-id="${t.id}"><span class="td">${fDT.format(new Date(t.d))}</span><span class="tp">${esc(t.pair||'—')} <em class="${t.side>0?'u':'d'}">${t.side>0?'Achat':'Vente'}</em></span><span class="ts">${esc(t.setup||'')}</span><span class="tpl">${t.plan==='oui'?'plan ✓':t.plan==='non'?'hors plan':''}</span><span class="tim">${(t.imgs||[]).length?'📷 '+t.imgs.length:''}</span><span class="tr2 ${cl(r)}">${r==null?'en cours':fR(r)}<small>${r==null?'':money(r*oneR())}</small></span></button>`}).join(''):'<p class="empty">Aucun trade'+(selDay?' ce jour-là':' ce mois-ci')+'. Clique sur « + Nouveau trade ».</p>';
+}
+// ---------- formulaire ----------
+let edit=null,pend=[];
+const F=id=>$('f-'+id);
+function toLocal(d){const x=new Date(d);x.setMinutes(x.getMinutes()-x.getTimezoneOffset());return x.toISOString().slice(0,16)}
+function openForm(t){edit=t||null;pend=[];const n=t||{d:new Date().toISOString(),side:1,plan:''};
+ $('ftitle').textContent=t?'Modifier le trade':'Nouveau trade';
+ F('d').value=toLocal(n.d);F('x').value=n.x?toLocal(n.x):'';F('pair').value=n.pair||'';F('side').value=String(n.side||1);
+ for(const k of ['e','sl','tp','o','r','setup','tf','why','lesson','emo'])F(k).value=n[k]??'';F('plan').value=n.plan||'';
+ $('fimgs').innerHTML='';(n.imgs||[]).forEach(im=>addThumb(im,true));$('fdel').hidden=!t;calc();$('dlg').showModal()}
+function calc(){const e=+F('e').value,sl=+F('sl').value,o=+F('o').value,tp=+F('tp').value,s=+F('side').value;let h='';
+ if(e&&sl){const risk=Math.abs(e-sl);if(tp)h+=`Objectif = ${(Math.round(Math.abs(tp-e)/risk*100)/100).toLocaleString('fr-FR')} R · `;if(o&&!F('r').value)h+=`Résultat calculé : <b>${fR((o-e)*s/risk)}</b> · `}
+ const rv=F('r').value!==''?+F('r').value:(e&&sl&&o?(o-e)*s/Math.abs(e-sl):null);if(rv!=null)h+=`soit ${money(rv*oneR())}`;
+ $('fcalc').innerHTML=h||'Indique le résultat en R, ou les prix d\'entrée, de stop et de sortie pour le calculer.'}
+async function shrink(file){const bmp=await createImageBitmap(file);const k=Math.min(1,1800/Math.max(bmp.width,bmp.height));const c=document.createElement('canvas');c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);return new Promise(ok=>c.toBlob(ok,'image/jpeg',.85))}
+async function addFiles(files){for(const f of files){if(!/^image\//.test(f.type))continue;const b=await shrink(f);const im={id:uid(),cap:''};await putImg(im.id,b);pend.push(im);addThumb(im,false)}}
+async function addThumb(im,old){const u=await imgURL(im);const d=document.createElement('div');d.className='th';d.dataset.id=im.id;d.innerHTML=`${u?`<img src="${u}" alt="">`:'<span>capture</span>'}<input placeholder="légende (facultatif)" value="${esc(im.cap||'')}"><button type="button" title="Retirer">✕</button>`;$('fimgs').appendChild(d)}
+async function saveForm(){const g=k=>F(k).value.trim(),num=k=>g(k)===''?'':+g(k).replace(',','.');
+ const imgs=[...$('fimgs').querySelectorAll('.th')].map(d=>{const id=d.dataset.id,old=[...(edit?.imgs||[]),...pend].find(x=>x.id===id)||{id};return {...old,cap:d.querySelector('input').value.trim()}});
+ const t={...(edit||{id:uid()}),d:new Date(F('d').value||Date.now()).toISOString(),x:g('x')?new Date(g('x')).toISOString():'',pair:g('pair').toUpperCase().replace(/[^A-Z0-9]/g,''),side:+g('side'),
+  e:num('e'),sl:num('sl'),tp:num('tp'),o:num('o'),r:num('r'),setup:g('setup'),tf:g('tf'),plan:g('plan'),why:F('why').value,lesson:F('lesson').value,emo:g('emo'),imgs,u:Date.now()};
+ if(t.r===''&&resR(t)!=null)t.r=resR(t);
+ await putTrade(t);const i=T.findIndex(x=>x.id===t.id);if(i>=0)T[i]=t;else T.push(t);
+ const d=new Date(t.d);mref=new Date(d.getFullYear(),d.getMonth(),1);$('dlg').close();render();sync()}
+// ---------- fiche ----------
+async function show(t){const r=resR(t);$('vbody').innerHTML=`<h3>${esc(t.pair||'—')} · <span class="${t.side>0?'u':'d'}">${t.side>0?'Achat':'Vente'}</span> · <span class="${cl(r)}">${r==null?'en cours':fR(r)+' ('+money(r*oneR())+')'}</span></h3>
+ <div class="vg"><div><span>Entrée</span><b>${fDT.format(new Date(t.d))}</b></div>${t.x?`<div><span>Sortie</span><b>${fDT.format(new Date(t.x))}</b></div>`:''}${t.e!==''?`<div><span>Prix d'entrée</span><b>${t.e}</b></div>`:''}${t.sl!==''?`<div><span>Stop</span><b>${t.sl}</b></div>`:''}${t.tp!==''?`<div><span>Objectif</span><b>${t.tp}</b></div>`:''}${t.o!==''?`<div><span>Prix de sortie</span><b>${t.o}</b></div>`:''}${t.tf?`<div><span>Unité de temps</span><b>${esc(t.tf)}</b></div>`:''}${t.setup?`<div><span>Setup</span><b>${esc(t.setup)}</b></div>`:''}<div><span>Plan</span><b>${t.plan==='oui'?'respecté':t.plan==='non'?'non respecté':'–'}</b></div>${t.emo?`<div><span>État d'esprit</span><b>${esc(t.emo)}</b></div>`:''}</div>
+ ${t.why?`<h4>Pourquoi ce trade</h4><p class="nt">${esc(t.why)}</p>`:''}${t.lesson?`<h4>Ce que j'en retiens</h4><p class="nt">${esc(t.lesson)}</p>`:''}${t.pair?`<p><a href="https://www.tradingview.com/chart/?symbol=${encodeURIComponent(t.pair)}" target="_blank" rel="noopener">Graphique ${esc(t.pair)} sur TradingView ↗</a></p>`:''}
+ <div class="vimgs" id="vimgs">${(t.imgs||[]).map(im=>`<figure data-id="${im.id}"><div class="ph">chargement…</div>${im.cap?`<figcaption>${esc(im.cap)}</figcaption>`:''}</figure>`).join('')}</div>`;
+ $('vedit').onclick=()=>{$('view').close();openForm(t)};$('view').showModal();
+ for(const im of t.imgs||[]){const u=await imgURL(im);const f=$('vimgs').querySelector(`[data-id="${im.id}"] .ph`);if(f)f.outerHTML=u?`<a href="${u}" target="_blank" rel="noopener"><img src="${u}" alt="${esc(im.cap||'capture')}"></a>`:'<div class="ph">capture indisponible sur cet appareil</div>'}}
+// ---------- événements ----------
+$('prev').onclick=()=>{mref=new Date(mref.getFullYear(),mref.getMonth()-1,1);selDay=null;render()};
+$('next').onclick=()=>{mref=new Date(mref.getFullYear(),mref.getMonth()+1,1);selDay=null;render()};
+$('add').onclick=()=>openForm();
+$('cal').addEventListener('click',e=>{const b=e.target.closest('.cd');if(!b||b.disabled)return;selDay=selDay===b.dataset.k?null:b.dataset.k;render();$('lhd').scrollIntoView({behavior:'smooth',block:'start'})});
+$('lhd').addEventListener('click',e=>{if(e.target.id==='alld'){selDay=null;render()}});
+$('list').addEventListener('click',e=>{const b=e.target.closest('.tr');if(b)show(T.find(t=>t.id===b.dataset.id))});
+$('bars').addEventListener('click',e=>{const g=e.target.closest('.bar');if(!g)return;const m0=mref,m1=new Date(m0.getFullYear(),m0.getMonth()+1,1);const S=stats(live().filter(t=>{const d=new Date(t.d);return d>=m0&&d<m1}));show(S.c[+g.dataset.i])});
+$('form').addEventListener('input',calc);$('form').addEventListener('submit',e=>{e.preventDefault();saveForm()});
+$('fcancel').onclick=()=>$('dlg').close();$('vclose').onclick=()=>$('view').close();
+$('fdel').onclick=async()=>{if(!edit)return;if(!confirmDel){confirmDel=1;$('fdel').textContent='Confirmer la suppression';setTimeout(()=>{confirmDel=0;$('fdel').textContent='Supprimer'},3000);return}
+ const t={...edit,del:1,u:Date.now()};await putTrade(t);T[T.findIndex(x=>x.id===t.id)]=t;$('dlg').close();render();sync()};let confirmDel=0;
+$('ffile').addEventListener('change',e=>{addFiles([...e.target.files]);e.target.value=''});
+$('fimgs').addEventListener('click',e=>{const b=e.target.closest('.th button');if(b)b.parentElement.remove()});
+const dz=$('drop');['dragover','dragenter'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('ov')}));['dragleave','drop'].forEach(ev=>dz.addEventListener(ev,()=>dz.classList.remove('ov')));
+dz.addEventListener('drop',e=>{e.preventDefault();addFiles([...e.dataTransfer.files])});
+document.addEventListener('paste',e=>{if(!$('dlg').open)return;const f=[...(e.clipboardData?.files||[])];if(f.length){e.preventDefault();addFiles(f)}});
+// réglages
+$('cap').value=cfg.cap;$('risk').value=cfg.risk;$('dev').value=cfg.dev;
+['cap','risk','dev'].forEach(k=>$(k).addEventListener('change',()=>{localStorage.setItem('fx-jr-'+k,$(k).value);render()}));
+// export / import
+$('exp').onclick=async()=>{const imgs={};for(const t of live())for(const im of t.imgs||[]){const b=await getImg(im.id);if(b)imgs[im.id]=await blob64(b)}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({v:1,trades:T,imgs})],{type:'application/json'}));a.download='journal-flying-'+ymd(Date.now())+'.json';a.click()};
+$('imp').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());for(const [k,v] of Object.entries(j.imgs||{})){const bin=atob(v),u8=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u8[i]=bin.charCodeAt(i);await putImg(k,new Blob([u8],{type:'image/jpeg'}))}
+ const m=new Map(T.map(t=>[t.id,t]));for(const t of j.trades||[]){const l=m.get(t.id);if(!l||(t.u||0)>(l.u||0)){m.set(t.id,t);await putTrade(t)}}T=[...m.values()];render();sync()}catch(x){sstat('Fichier d\'import illisible.',1)}e.target.value=''});
+// paires proposées
+$('pairs').innerHTML=[...PAIRS,...OTHER].map(p=>`<option value="${p}">`).join('');
+(async()=>{T=await allTrades();render();sync();setInterval(()=>{if(!document.hidden&&!$('dlg').open)sync()},120000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()})})();
+window.JR={sync,cfg};
+}

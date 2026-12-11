@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211zm">
+<link rel="stylesheet" href="app.css?v=20261211zn">
 </head>
 <body data-page="parametres">
 <header class="band"><div class="wrap">
@@ -20,7 +20,7 @@
   <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
     <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
   </g>
-</svg><span><b>Flying</b><small>Paramètres</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="lexique.html" class="go">Lexique</a><a href="entrainement.html" class="go">Entraînement</a><a href="parametres.html" class="go" aria-current="page">Paramètres</a></nav></div>
+</svg><span><b>Flying</b><small>Paramètres</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go">Forex</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Cryptos</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a><a href="journal.html" class="go">Journal</a><a href="lexique.html" class="go">Lexique</a><a href="entrainement.html" class="go">Entraînement</a><a href="parametres.html" class="go" aria-current="page">Paramètres</a></nav></div>
 </div></header>
 <main>
 <section class="band"><div class="wrap">
@@ -38,9 +38,25 @@
   <div id="alist"></div>
   <p class="legend">ntfy ne programme pas plus de 3 jours à l'avance : une alerte plus lointaine reste « en attente » et part dès qu'une page de Flying est ouverte (Mac ou iPhone) dans les 3 jours qui précèdent. Si un événement change d'heure sur ForexFactory, remets l'alerte.</p>
 </div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="journal">Journal : synchro Mac / iPhone</h2>
+  <p class="legend">Le journal est toujours enregistré sur l'appareil. Pour le retrouver sur le Mac et l'iPhone (et le sauvegarder), il s'enregistre aussi dans un dépôt GitHub <b>privé</b>, que toi seul vois. À faire une seule fois :</p>
+  <ol class="legend" style="padding-left:20px">
+   <li>Crée le dépôt privé : sur GitHub, « New repository », nom <b>Flying-journal</b>, coche <b>Private</b>, puis « Create repository ». <a href="https://github.com/new?name=Flying-journal&amp;visibility=private" target="_blank" rel="noopener">Ouvrir la création ↗</a></li>
+   <li>Crée un jeton : « Fine-grained token », nom « Flying journal », expiration au choix (1 an), « Only select repositories » → Flying-journal, puis dans « Repository permissions », <b>Contents : Read and write</b>. Génère-le et copie-le. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Ouvrir la création du jeton ↗</a></li>
+   <li>Colle-le ci-dessous, sur le Mac puis sur l'iPhone, et touche « Enregistrer et tester ».</li>
+  </ol>
+  <div class="box almset">
+    <label>Dépôt <input id="jrepo" type="text" autocomplete="off" spellcheck="false" placeholder="Mullls/Flying-journal"></label>
+    <label>Jeton <input id="jtok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
+    <button type="button" id="jsave" class="tg">Enregistrer et tester</button>
+    <span id="jmsg" class="legend"></span>
+  </div>
+  <p class="legend">Le jeton reste dans ce navigateur, il n'est jamais envoyé ailleurs qu'à GitHub. Il ne donne accès qu'au dépôt Flying-journal.</p>
+</div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261211zm"></script>
+<script src="alerts.js?v=20261211zn"></script>
 <script>
 (()=>{const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('tp').value=FLA.topic();$('mn').value=String(FLA.mins());$('wa').value=FLA.wdef();
@@ -54,6 +70,13 @@ $('save').onclick=()=>{const old=FLA.topic(),t=$('tp').value.trim();localStorage
 $('test').onclick=async()=>{const t=$('tp').value.trim();if(!t){$('msg').textContent='Indique d\'abord ton sujet ntfy.';return}
  try{const r=await fetch('https://ntfy.sh/'+encodeURIComponent(t)+'?'+new URLSearchParams({title:'Flying : test d\'alerte',tags:'alarm_clock'}),{method:'POST',body:'Si tu lis ceci, les alertes du calendrier fonctionnent.'});$('msg').textContent=r.ok?'Test envoyé : regarde ton téléphone.':'Échec ('+r.status+').'}catch(x){$('msg').textContent='Échec de l\'envoi.'}};
 document.addEventListener('fla',draw);draw();})();
+</script>
+<script>
+(()=>{const $=id=>document.getElementById(id);$('jrepo').value=localStorage.getItem('fx-jr-repo')||'Mullls/Flying-journal';$('jtok').value=localStorage.getItem('fx-jr-tok')||'';
+$('jsave').onclick=async()=>{const repo=$('jrepo').value.trim().replace(/^https:\/\/github.com\//,'').replace(/\/$/,''),tok=$('jtok').value.trim();localStorage.setItem('fx-jr-repo',repo);localStorage.setItem('fx-jr-tok',tok);
+ if(!repo||!tok){$('jmsg').textContent='Synchro désactivée (journal sur cet appareil uniquement).';return}$('jmsg').textContent='Test…';
+ try{const r=await fetch('https://api.github.com/repos/'+repo,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'}});const j=await r.json().catch(()=>({}));
+  $('jmsg').textContent=r.ok?(j.private?'Connexion OK : dépôt privé trouvé. Le journal se synchronise.':'Attention : ce dépôt est PUBLIC, rends-le privé dans ses réglages GitHub.'):r.status===401?'Jeton refusé (copié en entier ?).':r.status===404?'Dépôt introuvable avec ce jeton (nom exact ? jeton limité à ce dépôt ?).':'Erreur GitHub '+r.status}catch(x){$('jmsg').textContent='GitHub injoignable.'}};})();
 </script>
 </body>
 </html>
