@@ -30,10 +30,10 @@ function renderActions(now){
  const I=M.indices||[];
  $('us').innerHTML=I.filter(x=>x.r==='US').map(idxCard).join('');
  $('eu').innerHTML=I.filter(x=>x.r==='EU').map(idxCard).join('');
- $('risk').innerHTML=(M.risk||[]).map(x=>`<div class="qc k-${x.k}"><span>${esc(x.n)}</span><b>${x.k==='rate'?nf(x.px,2)+' %':nf(x.px,x.px<10?4:2)}</b><small>${x.k==='rate'?`<span class="${x.ch1>0?'d':'u'}">${x.ch1>0?'+':''}${nf(x.px-x.px/(1+(x.ch1||0)/100),2)} pt</span>`:pc(x.ch1)} jour · ${pc(x.ch5)} 5 j</small></div>`).join('');
+ $('risk').innerHTML=(M.risk||[]).map(x=>`<a class="qc k-${x.k}" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener"><span>${esc(x.n)}</span><b>${x.k==='rate'?nf(x.px,2)+' %':nf(x.px,x.px<10?4:2)}</b><small>${x.k==='rate'?`<span class="${x.ch1>0?'d':'u'}">${x.ch1>0?'+':''}${nf(x.px-x.px/(1+(x.ch1||0)/100),2)} pt</span>`:pc(x.ch1)} jour · ${pc(x.ch5)} 5 j</small></a>`).join('');
  document.querySelectorAll('#fsec button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===sk));
  const S=(M.sectors||[]).filter(x=>x[sk]!=null).sort((a,b)=>b[sk]-a[sk]),mx=Math.max(.1,...S.map(x=>Math.abs(x[sk])));
- $('sec').innerHTML=`<div class="str">${S.map(x=>`<div class="sr wide"><span class="sl2">${esc(x.n)}</span><span class="track"><span class="mid"></span><i class="${x[sk]>=0?'pos':'neg'}" style="width:${50*Math.abs(x[sk])/mx}%"></i></span><b class="${x[sk]>=0?'u':'d'}">${x[sk]>0?'+':''}${nf(x[sk])} %</b></div>`).join('')}</div>`;
+ $('sec').innerHTML=`<div class="str">${S.map(x=>`<a class="sr wide lnk" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener"><span class="sl2">${esc(x.n)} <small>${esc(x.s)}</small></span><span class="track"><span class="mid"></span><i class="${x[sk]>=0?'pos':'neg'}" style="width:${50*Math.abs(x[sk])/mx}%"></i></span><b class="${x[sk]>=0?'u':'d'}">${x[sk]>0?'+':''}${nf(x[sk])} %</b></a>`).join('')}</div>`;
  $('stus').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='US'));$('steu').innerHTML=tbl((M.stocks||[]).filter(x=>x.r==='EU'));
 }
 function renderBtc(now){
@@ -41,7 +41,7 @@ function renderBtc(now){
  const b=M.btc;
  $('btop').innerHTML=`<div class="bt1"><span class="k">Bitcoin (BTC)</span><b>${nf(b.px,0)} $</b>${b.eur?`<span class="eur">${nf(b.eur,0)} €</span>`:''}</div><div class="bt2"><span>24 h ${pc(b.ch1)}</span><span>7 j ${pc(b.ch7)}</span><span>30 j ${pc(b.ch30)}</span><span>1 an ${pc(b.ch365)}</span></div>`;
  const ma=b.cl.map((_,i)=>i<199?null:Math.round(b.cl.slice(i-199,i+1).reduce((a,c)=>a+c,0)/200));
- $('bchart').innerHTML=spark(b.cl,800,260,{c:'#e98a00',sw:2.2,series:[{v:ma,c:'#2f6fe4',dash:'6 4'}]})+`<div class="lg"><span><i style="background:#e98a00"></i>Cours sur 1 an</span><span><i style="background:#2f6fe4"></i>Moyenne 200 jours${b.ma200?' : '+nf(b.ma200,0)+' $':''}</span><span>${fD.format(new Date(b.t0))} → aujourd'hui</span></div>`;
+ $('bchart').innerHTML=`<a class="lnk" href="https://www.tradingview.com/chart/?symbol=BITSTAMP:BTCUSD" target="_blank" rel="noopener" title="Ouvrir le graphique sur TradingView">`+spark(b.cl,800,260,{c:'#e98a00',sw:2.2,series:[{v:ma,c:'#2f6fe4',dash:'6 4'}]})+`<div class="lg"><span><i style="background:#e98a00"></i>Cours sur 1 an</span><span><i style="background:#2f6fe4"></i>Moyenne 200 jours${b.ma200?' : '+nf(b.ma200,0)+' $':''}</span><span>${fD.format(new Date(b.t0))} → aujourd'hui · Yahoo Finance · TradingView ↗</span></div></a>`;
  const dATH=b.ath?((b.px/b.ath-1)*100):null;
  const tiles=[
   ['Plus haut historique',b.ath?nf(b.ath,0)+' $':'–',b.ath?`le ${esc(fD.format(new Date(b.athD)))} · ${pc(dATH)} depuis`:''],
@@ -52,11 +52,12 @@ function renderBtc(now){
   ['Frais du réseau',b.fees?b.fees.fast+' sat/vB':'–',b.fees?`rapide · ${b.fees.hour} en 1 h · ${b.fees.eco} économique`:''],
   ['Puissance de minage',b.hash?b.hash+' EH/s':'–','hashrate : plus il monte, plus le réseau est sécurisé'],
   ['Hauteur de bloc',b.height?b.height.toLocaleString('fr-FR'):'–','nombre de blocs minés depuis 2009']];
- $('btiles').innerHTML=tiles.map(([k,v,s])=>`<div class="box bt"><span class="k">${k}</span><b>${v}</b><small>${s}</small></div>`).join('');
+ const TL=['https://finance.yahoo.com/quote/BTC-USD/history/','https://www.tradingview.com/chart/?symbol=BITSTAMP:BTCUSD','https://finance.yahoo.com/quote/BTC-USD/','https://www.coingecko.com/en/global-charts','https://mempool.space/','https://mempool.space/','https://mempool.space/mining','https://mempool.space/'];
+ $('btiles').innerHTML=tiles.map(([k,v,s],i)=>`<a class="box bt lnk" href="${TL[i]}" target="_blank" rel="noopener"><span class="k">${k} ↗</span><b>${v}</b><small>${s}</small></a>`).join('');
  if(b.fng){const v=b.fng.v,col=v<25?'#e0304a':v<45?'#e98a00':v<55?'#9aa3ad':v<75?'#65a30d':'#16a34a';
   const FR={'Extreme Fear':'Peur extrême','Fear':'Peur','Neutral':'Neutre','Greed':'Avidité','Extreme Greed':'Avidité extrême'};
   const a=Math.PI*(1-v/100),x=60+48*Math.cos(a),y=60-48*Math.sin(a);
-  $('fng').innerHTML=`<svg viewBox="0 0 120 70" class="gauge" aria-hidden="true"><defs><linearGradient id="gg"><stop offset="0" stop-color="#e0304a"/><stop offset=".5" stop-color="#e9c300"/><stop offset="1" stop-color="#16a34a"/></linearGradient></defs><path d="M12 60 A48 48 0 0 1 108 60" fill="none" stroke="url(#gg)" stroke-width="10" stroke-linecap="round"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="var(--bg)" stroke="currentColor" stroke-width="3"/></svg><div class="fv" style="color:${col}"><b>${v}</b><span>${esc(FR[b.fng.l]||b.fng.l)}</span></div><div class="fh">${b.fng.h.map(x=>`<i style="height:${Math.max(4,x)}%;background:${x<25?'#e0304a':x<45?'#e98a00':x<55?'#9aa3ad':x<75?'#65a30d':'#16a34a'}" title="${x}"></i>`).join('')}</div><p class="legend" style="display:block;margin:6px 0 0">30 derniers jours. 0 = peur extrême (souvent proche des points bas), 100 = avidité extrême (souvent proche des sommets).</p>`}
+  $('fng').innerHTML=`<svg viewBox="0 0 120 70" class="gauge" aria-hidden="true"><defs><linearGradient id="gg"><stop offset="0" stop-color="#e0304a"/><stop offset=".5" stop-color="#e9c300"/><stop offset="1" stop-color="#16a34a"/></linearGradient></defs><path d="M12 60 A48 48 0 0 1 108 60" fill="none" stroke="url(#gg)" stroke-width="10" stroke-linecap="round"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="var(--bg)" stroke="currentColor" stroke-width="3"/></svg><div class="fv" style="color:${col}"><b>${v}</b><span>${esc(FR[b.fng.l]||b.fng.l)}</span></div><div class="fh">${b.fng.h.map(x=>`<i style="height:${Math.max(4,x)}%;background:${x<25?'#e0304a':x<45?'#e98a00':x<55?'#9aa3ad':x<75?'#65a30d':'#16a34a'}" title="${x}"></i>`).join('')}</div><p class="legend" style="display:block;margin:6px 0 0"><a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Source : alternative.me ↗</a> · 30 derniers jours. 0 = peur extrême (souvent proche des points bas), 100 = avidité extrême (souvent proche des sommets).</p>`}
  else $('fng').innerHTML='<p class="empty">Indice indisponible pour le moment.</p>';
 }
 function render(){const now=new Date();
@@ -64,7 +65,7 @@ function render(){const now=new Date();
  const g=PAGE==='actions'?'STK':'CRY';
  $('news').innerHTML=newsHtml(((D&&D.assets&&D.assets.news)||[]).filter(n=>n.c&&n.c[0]===g).slice(0,40));
  if(PAGE==='actions'&&D){const ev=(D.events||[]).filter(e=>['USD','EUR','GBP','CHF'].includes(e.c)&&e.i==='High'&&new Date(e.d)>now-36e5).sort((a,b)=>new Date(a.d)-new Date(b.d)).slice(0,10);
-  $('rdv').innerHTML=ev.length?ev.map(e=>`<li><span class="tm">${esc(fT.format(new Date(e.d)))}</span><span><span class="pill p-${esc(e.c)}">${esc(e.c)}</span> ${esc(e.t)}${e.f?' · prévu '+esc(e.f):''}</span></li>`).join(''):'<li class="empty">Plus d\'annonce majeure cette semaine.</li>'}
+  $('rdv').innerHTML=ev.length?ev.map(e=>`<li><span class="tm">${esc(fT.format(new Date(e.d)))}</span><span><a href="${safe(e.u)}" target="_blank" rel="noopener"><span class="pill p-${esc(e.c)}">${esc(e.c)}</span> ${esc(e.t)}${e.f?' · prévu '+esc(e.f):''} ↗</a></span></li>`).join(''):'<li class="empty">Plus d\'annonce majeure cette semaine.</li>'}
  $('status').textContent=M&&M.updated?'Données du '+fS.format(new Date(M.updated)):'Chargement…';
  $('src').innerHTML=((M&&M.sources)||[]).map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
 }

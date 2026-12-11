@@ -267,3 +267,8 @@ a.slab:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 a.slab[href] .t::after{content:" ↗";font-size:.6em;vertical-align:middle;opacity:.7}
 .rdv li.empty{display:block}
 @media(max-width:600px){.bt1 b{display:block;margin:0 0 4px}.btop{grid-template-columns:minmax(0,1fr)}}
+a.lnk{display:block;text-decoration:none;color:inherit}a.card.lnk:hover{border-color:var(--mute)}
+a.sr.lnk{display:grid;border-radius:6px}a.sr.lnk:hover{background:var(--soft)}
+.tbl td a{text-decoration:none}.tbl td a:hover{text-decoration:underline}
+a.qc{color:inherit}.sl2 small{font-weight:500;color:var(--mute);font-size:11px}
+a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hover{text-decoration:underline}

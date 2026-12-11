@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211n">
+<link rel="stylesheet" href="app.css?v=20261211o">
 </head>
 <body data-page="forex">
 <header class="band"><div class="wrap">
@@ -38,15 +38,15 @@
 <section class="band" style="padding-top:0"><div class="wrap grid2">
   <div><h2>Force des devises</h2>
     <div class="filt" id="fstr"><button data-k="ch1">Aujourd'hui</button><button data-k="ch5">5 jours</button></div>
-    <p class="legend">Variation moyenne de chaque devise contre les 6 autres. En haut la plus forte, en bas la plus faible : acheter la forte contre la faible suit le mouvement.</p>
+    <p class="legend">Variation moyenne de chaque devise contre les 6 autres. En haut la plus forte, en bas la plus faible : acheter la forte contre la faible suit le mouvement. Calcul sur les cours Yahoo Finance ; clique sur une devise pour voir son indice sur TradingView.</p>
     <div id="str"></div></div>
   <div><h2>Taux directeurs</h2>
-    <p class="legend">Taux actuel de chaque banque centrale. La devise au taux le plus élevé rapporte le swap quand on l'achète contre une devise à taux plus bas.</p>
+    <p class="legend">Taux actuel de chaque banque centrale. La devise au taux le plus élevé rapporte le swap quand on l'achète contre une devise à taux plus bas. Clique sur une banque pour ouvrir son site. Source : FRED, BoE, RBA, Banque du Canada, BNS et calendrier ForexFactory.</p>
     <div class="scroll" id="rates"></div></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
     <h2>Positionnement (COT)</h2>
-    <p class="legend" id="cotinfo">Rapport CFTC des contrats à terme sur devises, publié chaque vendredi (positions du mardi). Barre verte = part acheteuse, rouge = part vendeuse. « Institutionnels » = gérants d'actifs. Les « petits porteurs » sont la meilleure approximation gratuite des particuliers.</p>
+    <p class="legend" id="cotinfo">Rapport CFTC des contrats à terme sur devises, publié chaque vendredi (positions du mardi). Barre verte = part acheteuse, rouge = part vendeuse. « Institutionnels » = gérants d'actifs. « Retail » = les petits porteurs (catégorie « non déclarables » de la CFTC), la meilleure approximation gratuite des traders particuliers. Clique sur une carte pour ouvrir le rapport officiel.</p>
     <div class="cards" id="cot"></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
@@ -63,6 +63,6 @@
 </div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="app.js?v=20261211n"></script>
+<script src="app.js?v=20261211o"></script>
 </body>
 </html>
