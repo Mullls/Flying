@@ -16,7 +16,7 @@ async function chart(sym, range = '1y', interval = '1d') {
   const j = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=${interval}&range=${range}`, sym);
   try {
     const r = j.chart.result[0], q = r.indicators.quote[0];
-    const pts = r.timestamp.map((t, i) => [t * 1000, q.close[i], q.high?.[i], q.open?.[i], q.low?.[i]]).filter(p => p[1] != null);
+    const pts = r.timestamp.map((t, i) => [t * 1000, q.close[i], q.high?.[i], q.open?.[i], q.low?.[i], q.volume?.[i]]).filter(p => p[1] != null);
     return { meta: r.meta, pts };
   } catch { return null; }
 }
@@ -33,7 +33,8 @@ async function quote(sym, n, extra = {}, long = false) {
 async function main() {
   let old = null; try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
   const IDX = [['^GSPC', 'S&P 500', 'US'], ['^IXIC', 'Nasdaq', 'US'], ['^DJI', 'Dow Jones', 'US'], ['^RUT', 'Russell 2000', 'US'],
-    ['^STOXX50E', 'Euro Stoxx 50', 'EU'], ['^STOXX', 'Stoxx 600', 'EU'], ['^FCHI', 'CAC 40', 'EU'], ['^GDAXI', 'DAX', 'EU'], ['^FTSE', 'FTSE 100', 'EU'], ['^SSMI', 'SMI', 'EU'], ['FTSEMIB.MI', 'FTSE MIB', 'EU'], ['^IBEX', 'IBEX 35', 'EU']];
+    ['^STOXX50E', 'Euro Stoxx 50', 'EU'], ['^STOXX', 'Stoxx 600', 'EU'], ['^FCHI', 'CAC 40', 'EU'], ['^GDAXI', 'DAX', 'EU'], ['^FTSE', 'FTSE 100', 'EU'], ['^SSMI', 'SMI', 'EU'], ['FTSEMIB.MI', 'FTSE MIB', 'EU'], ['^IBEX', 'IBEX 35', 'EU'],
+    ['^N225', 'Nikkei 225', 'AS'], ['^HSI', 'Hang Seng', 'AS'], ['000001.SS', 'Shanghai Composite', 'AS'], ['^AXJO', 'ASX 200', 'AS'], ['^KS11', 'Kospi', 'AS'], ['^NSEI', 'Nifty 50', 'AS']];
   const indices = [];
   for (const [s, n, r] of IDX) {
     const q = await quote(s, n, { r }, true); if (!q) continue;
@@ -56,10 +57,39 @@ async function main() {
   const risk = [];
   for (const [s, n, k] of [['^VIX', 'VIX (peur US)', 'vol'], ['^TNX', 'Taux US 10 ans', 'rate'], ['^FVX', 'Taux US 5 ans', 'rate'], ['^TYX', 'Taux US 30 ans', 'rate'], ['DX-Y.NYB', 'Indice dollar', 'fx'], ['EURUSD=X', 'EUR/USD', 'fx'], ['GC=F', 'Or', 'cmd'], ['BZ=F', 'Pétrole Brent', 'cmd'], ['CL=F', 'Pétrole WTI', 'cmd']]) { const q = await quote(s, n, { k }); if (q) risk.push(q); }
   const sectors = [];
-  for (const [s, n] of [['XLK', 'Technologie'], ['XLC', 'Communication'], ['XLY', 'Conso. discrétionnaire'], ['XLF', 'Finance'], ['XLI', 'Industrie'], ['XLV', 'Santé'], ['XLP', 'Conso. de base'], ['XLE', 'Énergie'], ['XLB', 'Matériaux'], ['XLU', 'Services publics'], ['XLRE', 'Immobilier']]) { const q = await quote(s, n); if (q) sectors.push(q); }
+  for (const [s, n] of [['XLK', 'Technologie'], ['XLC', 'Communication'], ['XLY', 'Conso. discrétionnaire'], ['XLF', 'Finance'], ['XLI', 'Industrie'], ['XLV', 'Santé'], ['XLP', 'Conso. de base'], ['XLE', 'Énergie'], ['XLB', 'Matériaux'], ['XLU', 'Services publics'], ['XLRE', 'Immobilier']]) { const q = await quote(s, n, { r: 'US' }); if (q) sectors.push(q); }
+  // Europe : ETF iShares STOXX Europe 600 par secteur (Xetra). Asie : ETF NEXT FUNDS TOPIX-17 (Tokyo). Le nom Yahoo (nm) sert à vérifier le secteur.
+  for (const [s, n, r] of [['EXV1.DE', 'Banques', 'EU'], ['EXV3.DE', 'Technologie', 'EU'], ['EXH1.DE', 'Pétrole et gaz', 'EU'], ['EXV4.DE', 'Santé', 'EU'], ['EXH3.DE', 'Alimentation et boissons', 'EU'], ['EXV6.DE', 'Matières premières', 'EU'], ['EXH4.DE', 'Industrie', 'EU'], ['EXV5.DE', 'Automobile', 'EU'], ['EXH9.DE', 'Services publics', 'EU'], ['EXI5.DE', 'Immobilier', 'EU'], ['EXH7.DE', 'Biens de consommation', 'EU'], ['EXH5.DE', 'Assurance', 'EU'], ['EXV2.DE', 'Télécoms', 'EU'],
+    ['1617.T', 'Alimentation', 'AS'], ['1618.T', 'Énergie', 'AS'], ['1619.T', 'Construction', 'AS'], ['1620.T', 'Matériaux et chimie', 'AS'], ['1621.T', 'Pharmacie', 'AS'], ['1622.T', 'Automobile', 'AS'], ['1623.T', 'Acier et métaux', 'AS'], ['1624.T', 'Machines', 'AS'], ['1625.T', 'Électronique', 'AS'], ['1626.T', 'Informatique et services', 'AS'], ['1627.T', 'Électricité et gaz', 'AS'], ['1628.T', 'Transport', 'AS'], ['1629.T', 'Négoce', 'AS'], ['1630.T', 'Distribution', 'AS'], ['1631.T', 'Banques', 'AS'], ['1632.T', 'Finance (hors banques)', 'AS'], ['1633.T', 'Immobilier', 'AS']]) {
+    const c = await chart(s, '3mo'); if (!c || !c.pts.length) continue;
+    const C = c.pts.map(p => p[1]), px = c.meta.regularMarketPrice ?? C.at(-1);
+    sectors.push({ s, n, r, nm: c.meta.longName || c.meta.shortName || '', px: +px.toFixed(2), ch1: pc(px, C.at(-2)), ch5: pc(px, C.at(-6)), ch21: pc(px, C.at(-22)) });
+  }
+  console.log('Secteurs EU/Asie :', sectors.filter(x => x.r !== 'US').map(x => x.s + '=' + x.nm).join(' | '));
   const stocks = [];
   for (const [s, n, r] of [['AAPL', 'Apple', 'US'], ['MSFT', 'Microsoft', 'US'], ['NVDA', 'Nvidia', 'US'], ['AMZN', 'Amazon', 'US'], ['GOOGL', 'Alphabet', 'US'], ['META', 'Meta', 'US'], ['TSLA', 'Tesla', 'US'], ['JPM', 'JPMorgan', 'US'],
     ['ASML.AS', 'ASML', 'EU'], ['SAP.DE', 'SAP', 'EU'], ['MC.PA', 'LVMH', 'EU'], ['NOVO-B.CO', 'Novo Nordisk', 'EU'], ['NESN.SW', 'Nestlé', 'EU'], ['TTE.PA', 'TotalEnergies', 'EU'], ['SIE.DE', 'Siemens', 'EU'], ['AIR.PA', 'Airbus', 'EU']]) { const q = await quote(s, n, { r }); if (q) stocks.push(q); }
+
+  // --- Positionnement (CFTC, Traders in Financial Futures) : indices actions et cryptos, rafraîchi toutes les 6 h ---
+  let pos = old?.pos && old.pos.at && Date.now() - new Date(old.pos.at) < 6 * 36e5 ? old.pos : null;
+  if (!pos) {
+    const since = new Date(Date.now() - 200 * 864e5).toISOString().slice(0, 10);
+    const w = `report_date_as_yyyy_mm_dd > '${since}' AND (market_and_exchange_names like '%S&P 500%' OR market_and_exchange_names like '%NASDAQ%' OR market_and_exchange_names like '%DJIA%' OR market_and_exchange_names like '%RUSSELL%' OR market_and_exchange_names like '%BITCOIN%' OR market_and_exchange_names like '%ETHER%')`;
+    const rows = await get('https://publicreporting.cftc.gov/resource/gpe5-46if.json?$limit=5000&$order=report_date_as_yyyy_mm_dd%20DESC&$where=' + encodeURIComponent(w), 'Positionnement actions et cryptos (CFTC)');
+    if (Array.isArray(rows) && rows.length) {
+      const n = v => +v || 0;
+      const T = { SPX: [/S&P 500/i, 'S&P 500 (E-mini)'], NDQ: [/NASDAQ/i, 'Nasdaq-100 (E-mini)'], DOW: [/DJIA/i, 'Dow Jones (E-mini)'], RUT: [/RUSSELL/i, 'Russell 2000 (E-mini)'], BTC: [/^BITCOIN/i, 'Bitcoin (CME)'], ETH: [/^ETHER/i, 'Ether (CME)'] };
+      const last = rows[0].report_date_as_yyyy_mm_dd;
+      pos = { at: new Date().toISOString(), c: {} };
+      for (const [k, [rx, lbl]] of Object.entries(T)) {
+        const cand = rows.filter(r => r.report_date_as_yyyy_mm_dd === last && rx.test(r.market_and_exchange_names) && !/MICRO|ANNUAL|DIVIDEND|VALUE|GROWTH|CONSOL|TOTAL RETURN|ESG|SECTOR|BTIC|INDEX\s+SWAP|VOLATILITY/i.test(r.market_and_exchange_names)).sort((a, b) => n(b.open_interest_all) - n(a.open_interest_all));
+        if (!cand[0]) continue;
+        const code = cand[0].cftc_contract_market_code;
+        pos.c[k] = { n: lbl, m: cand[0].market_and_exchange_names, w: rows.filter(r => r.cftc_contract_market_code === code).slice(0, 26).map(r => ({ d: r.report_date_as_yyyy_mm_dd.slice(0, 10), oi: n(r.open_interest_all), am: [n(r.asset_mgr_positions_long), n(r.asset_mgr_positions_short)], lm: [n(r.lev_money_positions_long), n(r.lev_money_positions_short)], dl: [n(r.dealer_positions_long_all), n(r.dealer_positions_short_all)], nr: [n(r.nonrept_positions_long_all), n(r.nonrept_positions_short_all)] })) };
+      }
+      console.log('Positionnement :', Object.entries(pos.c).map(([k, v]) => k + '=' + v.m).join(' | '));
+    } else pos = old?.pos || null;
+  }
 
   // --- Bitcoin ---
   const btc = {};
@@ -71,7 +101,7 @@ async function main() {
     btc.hi52 = Math.round(Math.max(...d.pts.map(p => p[2] ?? p[1]))); btc.lo52 = Math.round(Math.min(...C));
   }
   const d2 = await chart('BTC-USD', '2y', '1d');
-  if (d2 && d2.pts.length) btc.ohlc = d2.pts.filter(p => p[2] != null && p[3] != null && p[4] != null).map(p => [Math.floor(p[0] / 1000), Math.round(p[3]), Math.round(p[2]), Math.round(p[4]), Math.round(p[1])]);
+  if (d2 && d2.pts.length) btc.ohlc = d2.pts.filter(p => p[2] != null && p[3] != null && p[4] != null).map(p => [Math.floor(p[0] / 1000), Math.round(p[3]), Math.round(p[2]), Math.round(p[4]), Math.round(p[1]), Math.round((p[5] || 0) / 1e6)]);
   const w = await chart('BTC-USD', 'max', '1wk');
   if (w && w.pts.length) { let m = w.pts[0]; for (const p of w.pts) if ((p[2] ?? p[1]) > (m[2] ?? m[1])) m = p; btc.ath = Math.round(m[2] ?? m[1]); btc.athD = new Date(m[0]).toISOString().slice(0, 10); }
   const e = await chart('BTC-EUR', '5d', '1d'); if (e) btc.eur = Math.round(e.meta.regularMarketPrice ?? e.pts.at(-1)[1]);
@@ -106,7 +136,7 @@ async function main() {
   t3.h = h3;
   if (old?.btc) for (const k of ['fng', 'fees', 'hash', 'dom', 'height', 'halving', 'ath', 'athD', 'ohlc']) if (btc[k] == null && old.btc[k] != null) btc[k] = old.btc[k];
 
-  const body = { indices: indices.length ? indices : old?.indices || [], risk: risk.length ? risk : old?.risk || [], sectors: sectors.length ? sectors : old?.sectors || [], stocks: stocks.length ? stocks : old?.stocks || [], btc: btc.px ? btc : old?.btc || {}, eth: eth.px ? eth : old?.eth || {}, t3: t3.v ? t3 : old?.t3 || {} };
+  const body = { pos, indices: indices.length ? indices : old?.indices || [], risk: risk.length ? risk : old?.risk || [], sectors: sectors.length ? sectors : old?.sectors || [], stocks: stocks.length ? stocks : old?.stocks || [], btc: btc.px ? btc : old?.btc || {}, eth: eth.px ? eth : old?.eth || {}, t3: t3.v ? t3 : old?.t3 || {} };
   const ok = s => src.filter(x => s(x.label)); const summary = [
     { label: 'Indices, secteurs, valeurs (Yahoo Finance)', ok: indices.length > 0, err: indices.length ? undefined : 'aucun cours' },
     ...src.filter(x => / \(/.test(x.label))];

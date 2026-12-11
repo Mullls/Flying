@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261212d">
+<link rel="stylesheet" href="app.css?v=20261212e">
 </head>
 <body data-page="crypto">
 <header class="band"><div class="wrap">
@@ -25,7 +25,7 @@
 </div></header>
 <main>
 <section class="band"><div class="wrap">
-  <div class="mhd"><h2 data-e="₿">Bitcoin</h2><div class="mstat"><span class="status" id="status">Chargement…</span><button class="tg" id="reload">Actualiser</button></div></div>
+  <div class="mhd"><h2 data-e="₿">Bitcoin</h2><div class="mstat"><span class="status" id="status">Chargement…</span></div></div>
   <a class="slab btop" id="btop" target="_blank" rel="noopener"></a>
   <div class="bchart box"><div class="bch-h"><div class="filt" id="fbr"><button data-r="90">3 mois</button><button data-r="365">1 an</button><button data-r="730">2 ans</button></div><div class="lg"><span><i style="background:#2563eb"></i>MM 20</span><span><i style="background:#e98a00"></i>MM 50</span><span><i style="background:#8a4fe0"></i>MM 200</span><a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener">TradingView ↗</a></div></div><div id="btcchart"></div><p class="legend" style="display:block;margin:6px 0 0">Bougies journalières (Yahoo Finance). Molette ou pincement pour zoomer, glisser pour se déplacer.</p></div>
 </div></section>
@@ -36,12 +36,17 @@
   <div><h2 data-e="💠">Ethereum</h2><div class="box" id="eth"></div></div>
   <div><h2 data-e="🪙">TOTAL3 (altcoins)</h2><div class="box" id="t3"></div></div>
 </div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 data-e="🧭">Positionnement (COT)</h2>
+  <p class="legend">Positions sur les contrats à terme Bitcoin et Ether du CME, publiées chaque vendredi par la CFTC (données du mardi). Net = acheteurs moins vendeurs, en % des positions de chaque groupe. Gérants d'actifs = investisseurs de long terme (dont les fonds) ; fonds spéculatifs = hedge funds ; Retail = petits comptes non déclarés. Clique sur une carte pour le rapport officiel.</p>
+  <div class="poscards" id="pos"></div>
+</div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><h2 data-e="📰">News crypto</h2><ul class="news cols" id="news"></ul></div></section>
-<section class="band" style="padding-top:0"><div class="wrap"><details class="hyp"><summary>D'où viennent les données</summary><p>Cours : Yahoo Finance. Indice peur et avidité : alternative.me. Blocs, frais et puissance de minage : mempool.space. Dominance et TOTAL3 : CoinGecko. Graphiques : TradingView. Mis à jour par le robot toutes les 15 minutes environ.</p><ul id="src" style="padding-left:18px"></ul></details></div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><details class="hyp"><summary>D'où viennent les données</summary><p>Cours : Yahoo Finance. Indice peur et avidité : alternative.me. Halving : mempool.space. Volumes : Yahoo Finance. Positionnement : CFTC. Dominance et TOTAL3 : CoinGecko. Graphiques : TradingView. Mis à jour par le robot toutes les 15 minutes environ.</p><ul id="src" style="padding-left:18px"></ul></details></div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
 <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
-<script src="alerts.js?v=20261212d"></script>
-<script src="markets.js?v=20261212d"></script>
+<script src="alerts.js?v=20261212e"></script>
+<script src="markets.js?v=20261212e"></script>
 </body>
 </html>
