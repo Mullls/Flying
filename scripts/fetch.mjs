@@ -52,7 +52,7 @@ const WORLD_FEEDS = [
   { src: 'Al Jazeera', url: 'https://www.aljazeera.com/xml/rss/all.xml' },
 ];
 // Mots qui signalent une actu majeure susceptible de faire bouger tout le marché.
-const MAJOR = /(^breaking\b|^urgent\b|\binvasion\b|\binvades\b|declares? war|missile (strike|attack)s?|nuclear (strike|attack|test)|\b[6-9](\.\d)?[- ]magnitude|magnitude [6-9]|\btsunami\b|\bcoup\b|assassinat\w*|terror\w* attack|emergency (rate )?cut|(fx|currency|yen) intervention|\bintervenes\b|sovereign default|bank run|tariffs? (on|hike)|sanctions? on|\bceasefire\b|martial law|\bimpeach\w*|(president|prime minister|chancellor|governor|chair) resigns|snap election|government shutdown|cyberattack)/i;
+const MAJOR = /(^breaking\b|^urgent\b|\binvasion\b|\binvades\b|declares? war|missile (strike|attack)s?|nuclear (strike|attack|test)|(?<![\d.])[6-9](\.\d)?[- ]magnitude|magnitude [6-9]|\btsunami\b|\bcoup\b|assassinat\w*|terror\w* attack|emergency (rate )?cut|(fx|currency|yen) intervention|\bintervenes\b|sovereign default|bank run|tariffs? (on|hike)|sanctions? on|\bceasefire\b|martial law|\bimpeach\w*|(president|prime minister|chancellor|governor|chair) resigns|snap election|government shutdown|cyberattack)/i;
 // Google News : une recherche par devise (les titres sont ensuite rattachés à cette devise).
 const GN = {
   EUR: '"EUR/USD" OR ECB OR Lagarde OR "eurozone" OR "euro zone"', USD: '"US dollar" OR Fed OR FOMC', GBP: '"GBP/USD" OR "Bank of England" OR sterling',
@@ -316,6 +316,7 @@ async function main() {
         r.timestamp.forEach((_, i) => { if (q.close[i] != null && q.high[i] != null) { H.push(q.high[i]); L.push(q.low[i]); C.push(q.close[i]); } });
         if (grp > 1) { const h = [], l = [], c = []; for (let i = 0; i + grp <= C.length; i += grp) { h.push(Math.max(...H.slice(i, i + grp))); l.push(Math.min(...L.slice(i, i + grp))); c.push(C[i + grp - 1]); } H = h; L = l; C = c; }
         out[k] = dmi(H, L, C); out.px = C.at(-1);
+        if (k === 'd1' && C.length > 6) { out.ch1 = +((C.at(-1) / C.at(-2) - 1) * 100).toFixed(3); out.ch5 = +((C.at(-1) / C.at(-6) - 1) * 100).toFixed(3); }
       } catch { out[k] = null; }
     }
     tech[p] = out;
@@ -358,6 +359,16 @@ async function main() {
   if (topic && !sent.includes('ntfy-test')) sent.push('ntfy-test');
   if (!sent.length) sent = ['init'];
   await writeFile(new URL('../data/alerts.json', import.meta.url), JSON.stringify(sent));
+  // Historique des actus majeures (60 jours, 300 max) pour la fenêtre « Historique » de l'accueil.
+  {
+    let hist = [];
+    try { hist = JSON.parse(await readFile(new URL('../data/majors.json', import.meta.url), 'utf8')); } catch {}
+    const known = new Set(hist.map(h => h.u));
+    for (const n of majors) if (!known.has(n.u)) hist.push({ t: n.t, u: n.u, s: n.s || '', d: n.d });
+    const lim = Date.now() - 60 * 864e5;
+    hist = hist.filter(h => new Date(h.d).getTime() > lim).sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 300);
+    await writeFile(new URL('../data/majors.json', import.meta.url), JSON.stringify(hist));
+  }
 
   const cb = {};
   for (const f of CB_FEEDS) {

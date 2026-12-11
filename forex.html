@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flying · Forex</title>
+<meta name="claude:search" content="Flying, un terminal Forex personnel qui regroupe le calendrier économique, les décisions et discours des banques centrales et les news des sept devises majeures. On clique sur les devises qui nous intéressent et toutes les données se filtrent. Interface claire en Manrope, avec un encart jaune pour le prochain événement à fort impact. Proche d'un terminal de trading ou d'un agrégateur de news macro.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Forex">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=20261211c">
+</head>
+<body data-page="forex">
+<header class="band"><div class="wrap">
+  <div class="top"><a href="./" class="brand" aria-label="Flying, accueil"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">  <rect width="64" height="64" rx="14" fill="#101418"/>
+  <path d="M6 54 C 20 50, 30 42, 40 28" fill="none" stroke="#ffd84a" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 5.5"/>
+  <g transform="translate(41 25) rotate(40) scale(.62) translate(-32 -32)">
+    <path fill="#ffd84a" d="M32 3 C 34.6 6, 35.4 12, 35.4 20 L 60 35 L 60 40.5 L 35.4 33.5 L 35 49 L 44 56 L 44 60 L 32 56.5 L 20 60 L 20 56 L 29 49 L 28.6 33.5 L 4 40.5 L 4 35 L 28.6 20 C 28.6 12, 29.4 6, 32 3 Z"/>
+  </g>
+</svg><span><b>Flying</b><small>Forex</small></span></a><nav class="nav" aria-label="Sections"><a href="forex.html" class="go" aria-current="page">Forex</a><a href="entrainement.html" class="go">Entraînement</a><a href="actions.html" class="go">Actions</a><a href="crypto.html" class="go">Crypto</a><a href="lexique.html" class="go">Lexique</a><a href="https://www.tradingview.com/chart/" class="go" target="_blank" rel="noopener">Graphique ↗</a></nav></div>
+</div></header>
+<div class="bar"><div class="chips" id="chips" role="group" aria-label="Devises"></div></div>
+<main>
+<section class="band"><div class="wrap">
+    <h2>Calendrier</h2>
+    <div class="filt" id="fimp" aria-label="Importance"><button data-i="High">● Fort</button><button data-i="Medium">● Moyen</button><button data-i="Low">● Faible</button><button data-i="Holiday">Jours fériés</button></div>
+    <div class="filt" id="fview" aria-label="Vue"><button data-v="list">Semaine</button><button data-v="month">Mois</button></div>
+    <div class="filt" id="ftyp" aria-label="Type"><button data-t="all">Tout</button><button data-t="1" class="sym" title="Chiffres (quantitatif)" aria-label="Chiffres (quantitatif)">5</button><button data-t="0" class="sym" title="Discours, décisions (qualitatif)" aria-label="Discours, décisions (qualitatif)">A</button></div>
+    <p class="legend">Clique sur une ligne pour ouvrir la source. Sous chaque chiffre à fort impact, « Mon plan » te permet d'écrire ce que tu fais s'il sort fort ou faible (enregistré sur cet appareil). Fourchette et surprise sont estimées sur l'historique de l'indicateur (écarts passés entre prévision et chiffre publié), pas sur le consensus des économistes. La vraie fourchette des économistes est sur Econoday (lien dans « Mon plan »).</p>
+    <div id="cal"></div>
+    <div id="month" hidden></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div><h2>Force des devises</h2>
+    <div class="filt" id="fstr"><button data-k="ch1">Aujourd'hui</button><button data-k="ch5">5 jours</button></div>
+    <p class="legend">Variation moyenne de chaque devise contre les 6 autres. En haut la plus forte, en bas la plus faible : acheter la forte contre la faible suit le mouvement.</p>
+    <div id="str"></div></div>
+  <div><h2>Taux directeurs</h2>
+    <p class="legend">Taux actuel de chaque banque centrale. La devise au taux le plus élevé rapporte le swap quand on l'achète contre une devise à taux plus bas.</p>
+    <div class="scroll" id="rates"></div></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+    <h2>Positionnement (COT)</h2>
+    <p class="legend" id="cotinfo">Rapport CFTC des contrats à terme sur devises, publié chaque vendredi (positions du mardi). Barre verte = part acheteuse, rouge = part vendeuse. « Institutionnels » = gérants d'actifs. Les « petits porteurs » sont la meilleure approximation gratuite des particuliers.</p>
+    <div class="cards" id="cot"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+    <h2>Paires : variation, taux et tendance (DMI)</h2>
+    <p class="legend">ADX au-dessus de 25 = tendance marquée. +DI au-dessus de −DI = pression acheteuse sur la paire, l'inverse = vendeuse. Calcul sur 14 périodes. Écart de taux = taux de la 1re devise moins celui de la 2e (positif : l’achat de la paire rapporte en général le swap).</p>
+    <div class="scroll"><table class="tbl" id="dmi"></table></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <details class="hyp"><summary>D'où viennent les données</summary>
+  <p>Calendrier : flux gratuit de ForexFactory. News : flux RSS gratuits (Google News, Investing.com, FXStreet…). Banques centrales : flux officiels (BCE, Fed, BoE, BNS, RBA, BdC, RBNZ). Prix et DMI : Yahoo Finance. COT : CFTC (rapport Traders in Financial Futures). Un robot GitHub récupère tout toutes les 15 minutes environ, et la page se recharge toute seule toutes les 5 minutes.</p>
+  <p>Une news est rattachée à une devise par mots-clés dans son titre (par exemple « Pound », « BoE » pour GBP), ce qui peut parfois se tromper.</p>
+  <ul id="src" style="padding-left:18px"></ul>
+  </details>
+</div></section>
+</main>
+<script src="app.js?v=20261211c"></script>
+</body>
+</html>
