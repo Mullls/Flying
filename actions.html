@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261211s">
+<link rel="stylesheet" href="app.css?v=20261211t">
 </head>
 <body data-page="actions">
 <header class="band"><div class="wrap">
@@ -39,7 +39,7 @@
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid2">
   <div id="secw"><h2>Secteurs américains</h2><div class="filt" id="fsec"><button data-k="ch1">Aujourd'hui</button><button data-k="ch5">5 jours</button><button data-k="ch21">1 mois</button></div><p class="legend">Fonds indiciels sectoriels du S&amp;P 500 (SPDR). En haut, les secteurs qui montent le plus.</p><div id="sec"></div></div>
-  <div><h2>Rendez-vous de la semaine</h2><p class="legend">Annonces à fort impact (dollar, euro, livre, franc) qui font souvent bouger les indices.</p><ul class="rdv" id="rdv"></ul></div>
+  <div><h2>Rendez-vous</h2><div class="filt" id="frdv"><button data-v="w">Semaine</button><button data-v="m">Mois</button></div><p class="legend" id="rdvleg"></p><ul class="rdv" id="rdv"></ul></div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid2e">
   <div id="stusw"><h2>Grandes valeurs américaines</h2><div class="scroll" id="stus"></div></div>
@@ -49,6 +49,6 @@
 <section class="band" style="padding-top:0"><div class="wrap"><details class="hyp"><summary>D'où viennent les données</summary><p>Cours, indices, secteurs et valeurs : Yahoo Finance (cours du marché, parfois avec 15 minutes de retard). Mis à jour par le robot toutes les 15 minutes environ.</p><ul id="src" style="padding-left:18px"></ul></details></div></section>
 </main>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="markets.js?v=20261211s"></script>
+<script src="markets.js?v=20261211t"></script>
 </body>
 </html>

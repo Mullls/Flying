@@ -20,7 +20,7 @@ const isO=(tz,a,b,t)=>{const z=hmz(tz,t);return !['Sat','Sun'].includes(z.wd)&&z
 function hours(now){return OPEN.map(([n,tz,a,b])=>{const o=isO(tz,a,b,now);let w='';for(let m=5;m<=4*1440;m+=5){if(isO(tz,a,b,new Date(+now+m*6e4))!==o){const h=Math.floor(m/60);w=(o?'ferme':'ouvre')+' dans '+(h>=24?Math.floor(h/24)+' j '+h%24+' h':(h?h+' h ':'')+String(m%60).padStart(2,'0')+' min');break}}
  return `<span class="ses${o?' on':''}"><i></i><b>${n}</b><small>${o?'ouverte':'fermée'} · ${w}</small></span>`}).join('')}
 const opt=async f=>{try{const r=await fetch('data/'+f+'?'+Date.now(),{cache:'no-store'});return r.ok?await r.json():null}catch(e){return null}};
-let M=null,D=null,sk='ch1';
+let M=null,D=null,AGD=null,sk='ch1',rv='w';
 const TV={'^GSPC':'SP:SPX','^IXIC':'NASDAQ:IXIC','^DJI':'DJ:DJI','^RUT':'TVC:RUT','^STOXX50E':'TVC:SX5E','^STOXX':'TVC:SXXP','^FCHI':'EURONEXT:PX1','^GDAXI':'XETR:DAX','^FTSE':'TVC:UKX','^SSMI':'SIX:SMI','FTSEMIB.MI':'FTSEMIB','^IBEX':'BME:IBC'};
 const tvu=s=>'https://www.tradingview.com/chart/?symbol='+encodeURIComponent(s);
 function idxCard(x){return `<a class="ic" title="Ouvrir le graphique TradingView" href="${tvu(TV[x.s]||x.n)}" target="_blank" rel="noopener"><div class="ih"><b>${esc(x.n)} <small class="tvl">TradingView ↗</small></b><span>${nf(x.px,x.px>1000?0:2)}</span></div><div class="ir">${pc(x.ch1)}<small>jour</small></div>${spark(x.cl)}<div class="ig"><span>5 j ${pc(x.ch5)}</span><span>1 mois ${pc(x.ch21)}</span><span>depuis janv. ${pc(x.ytd)}</span></div></a>`}
@@ -87,14 +87,22 @@ function render(){const now=new Date();
  if(PAGE==='actions')renderActions(now);else renderBtc(now);
  const g=PAGE==='actions'?'STK':'CRY';
  $('news').innerHTML=newsHtml(((D&&D.assets&&D.assets.news)||[]).filter(n=>n.c&&n.c[0]===g&&(PAGE!=='actions'||newsOk(n))).slice(0,40));
- if(PAGE==='actions'&&D){const cs=[...(usOn()?['USD']:[]),...(euOn()?['EUR','GBP','CHF']:[])];const ev=(D.events||[]).filter(e=>cs.includes(e.c)&&e.i==='High'&&new Date(e.d)>now-36e5).sort((a,b)=>new Date(a.d)-new Date(b.d)).slice(0,10);
-  $('rdv').innerHTML=ev.length?ev.map(e=>`<li><span class="tm">${esc(fT.format(new Date(e.d)))}</span><span><a href="${safe(e.u)}" target="_blank" rel="noopener"><span class="pill p-${esc(e.c)}">${esc(e.c)}</span> ${esc(e.t)}${e.f?' · prévu '+esc(e.f):''} ↗</a></span></li>`).join(''):'<li class="empty">Plus d\'annonce majeure cette semaine.</li>'}
+ if(PAGE==='actions'&&D){const cs=[...(usOn()?['USD']:[]),...(euOn()?['EUR','GBP','CHF']:[])];
+  document.querySelectorAll('#frdv button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===rv));
+  const lim=rv==='w'?(()=>{const e=new Date(now);e.setDate(e.getDate()+((7-e.getDay())%7));e.setHours(23,59,59);return e})():new Date(+now+31*864e5);
+  const ev=(D.events||[]).filter(e=>cs.includes(e.c)&&e.i==='High'&&new Date(e.d)>now-36e5&&new Date(e.d)<=lim).map(e=>({d:new Date(e.d),c:[e.c],t:e.t+(e.f?' · prévu '+e.f:''),u:e.u}));
+  const ag=(AGD||[]).map(a=>({d:new Date(a.d.length===10?a.d+'T12:00:00':a.d),all:a.d.length===10,c:a.c,t:a.t,u:a.u})).filter(a=>a.d>now-864e5&&a.d<=lim&&a.c.some(c=>cs.includes(c)));
+  const L=[...ev,...ag].sort((a,b)=>a.d-b.d);
+  const fd=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'short'});
+  $('rdv').innerHTML=L.length?L.map(e=>`<li><span class="tm">${esc(e.all?fd.format(e.d):fT.format(e.d))}</span><span><a href="${safe(e.u)}" target="_blank" rel="noopener">${e.c.length>=4?'<span class="pill p-ALL">tous</span>':e.c.map(c=>`<span class="pill p-${esc(c)}">${esc(c)}</span>`).join(' ')} ${esc(e.t)} ↗</a></span></li>`).join(''):`<li class="empty">Rien de majeur ${rv==='w'?'d\'ici la fin de la semaine':'dans les 30 prochains jours'}.</li>`;
+  $('rdvleg').textContent=rv==='w'?'Annonces à fort impact jusqu\'à dimanche, plus les grands rendez-vous (banques centrales, sommets, élections).':'30 prochains jours : le détail des chiffres n\'est connu que pour la semaine en cours (ForexFactory) ; au-delà, les réunions des banques centrales et les grands rendez-vous.';}
  $('status').textContent=M&&M.updated?'Données du '+fS.format(new Date(M.updated)):'Chargement…';
  $('src').innerHTML=((M&&M.sources)||[]).map(s=>`<li>${esc(s.label)} : ${s.ok?'OK':'en panne ('+esc(s.err)+')'}</li>`).join('');
 }
-async function load(){[M,D]=await Promise.all([opt('markets.json'),opt('data.json')]);render()}
+async function load(){let ag;[M,D,ag]=await Promise.all([opt('markets.json'),opt('data.json'),PAGE==='actions'?opt('agenda.json'):null]);AGD=ag&&ag.items;render()}
 $('fsec').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sk=b.dataset.k;render()});
 $('reload').addEventListener('click',load);
+$('frdv').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rv=b.dataset.v;render()});
 {const bar=document.querySelector('.bar'),hdr=document.querySelector('header');if(bar&&hdr){const st=()=>bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=hdr.offsetHeight+1);addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st()}}
 render();load();setInterval(render,60000);setInterval(load,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});

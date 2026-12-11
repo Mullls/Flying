@@ -281,3 +281,4 @@ a.box.lnk:hover{border-color:var(--mute)}.rdv a{text-decoration:none}.rdv a:hove
 .chip.ak[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff}
 [hidden]{display:none!important}
 .grid2e:has(>[hidden]),.grid2:has(>[hidden]){grid-template-columns:minmax(0,1fr)}
+.p-ALL{background:#5b6570}
