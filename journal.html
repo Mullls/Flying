@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261212x">
+<link rel="stylesheet" href="app.css?v=20261212y">
 <style>
 .jtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
 .mnav{display:flex;align-items:center;gap:8px}.mnav button,.jb{font:inherit;font-weight:800;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:inherit;cursor:pointer}
@@ -85,7 +85,9 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
   <label>Unité de temps<input id="f-tf" placeholder="H1, H4, D1…"></label>
   <label>Plan respecté ?<select id="f-plan"><option value="">–</option><option value="oui">Oui</option><option value="non">Non</option></select></label>
   <label>Prix d'entrée<input id="f-e" inputmode="decimal"></label><label>Stop<input id="f-sl" inputmode="decimal"></label><label>Objectif<input id="f-tp" inputmode="decimal"></label><label>Prix de sortie<input id="f-o" inputmode="decimal"></label>
+  <label>Rmax (risque du trade)<input id="f-rm" type="number" min="0.05" max="5" step="0.05" inputmode="decimal" list="rmlist" value="1"><datalist id="rmlist"><option value="0.25"><option value="0.5"><option value="0.75"><option value="1"><option value="1.5"><option value="2"></datalist></label>
   <label>Résultat (R)<input id="f-r" inputmode="decimal" placeholder="ex. 1,5 ou -1"></label>
+  <label class="ebox" title="Cocher E"><input type="checkbox" id="f-ex"><span class="etag">E</span> Trade E</label>
   <label class="w2">Setup / stratégie<input id="f-setup" placeholder="ex. cassure, retour sur support, news CPI"></label>
   <label>État d'esprit<input id="f-emo" placeholder="calme, FOMO…"></label>
  </div>
@@ -97,7 +99,7 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 </form></dialog>
 <dialog class="jd" id="view"><div class="vb"><div id="vbody"></div><div class="fbt"><button type="button" class="jb" id="vedit">Modifier</button><button type="button" class="jb" id="vclose">Fermer</button></div></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261212x"></script>
-<script src="journal.js?v=20261212x"></script>
+<script src="alerts.js?v=20261212y"></script>
+<script src="journal.js?v=20261212y"></script>
 </body>
 </html>

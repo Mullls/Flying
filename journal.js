@@ -130,7 +130,9 @@ async function imgURL(im){let b=await getImg(im.id);
  return b?URL.createObjectURL(b):null}
 // ---------- calculs ----------
 const ymd=d=>{const x=new Date(d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
-const resR=t=>{if(t.r!==''&&t.r!=null&&!isNaN(+t.r))return +t.r;if(t.o&&t.e&&t.sl){const risk=Math.abs(t.e-t.sl);if(risk>0)return Math.round((t.o-t.e)*t.side/risk*100)/100}return null};
+// Rmax (t.rm) : risque du trade en fraction de 1 R (ex. 0,5 R). Un résultat calculé depuis les prix est ramené en R standard.
+const rmx=t=>t&&t.rm!=null&&t.rm!==''&&!isNaN(+t.rm)?+t.rm:1;
+const resR=t=>{if(t.r!==''&&t.r!=null&&!isNaN(+t.r))return +t.r;if(t.o&&t.e&&t.sl){const risk=Math.abs(t.e-t.sl);if(risk>0)return Math.round((t.o-t.e)*t.side/risk*rmx(t)*100)/100}return null};
 const closed=t=>resR(t)!=null;
 let mref=new Date();mref=new Date(mref.getFullYear(),mref.getMonth(),1);let selDay=null;
 const fM=new Intl.DateTimeFormat('fr-FR',{month:'long',year:'numeric'});
@@ -185,7 +187,7 @@ function render(){
  // liste
  const lst=mt.filter(t=>!selDay||ymd(t.d)===selDay).sort((a,b)=>new Date(b.d)-new Date(a.d));
  $('lhd').innerHTML=selDay?`Trades du ${new Date(selDay+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} <button type="button" class="lnk" id="alld">voir tout le mois</button>`:'Trades du mois';
- $('list').innerHTML=lst.length?lst.map(t=>{const r=resR(t);return `<button type="button" class="tr${r>0?' w':r<0?' l':''}" data-id="${t.id}"><span class="td">${fDT.format(new Date(t.d))}</span><span class="tp">${esc(t.pair||'—')} <em class="${t.side>0?'u':'d'}">${t.side>0?'Achat':'Vente'}</em></span><span class="ts">${esc(t.setup||'')}</span><span class="tpl">${t.plan==='oui'?'plan ✓':t.plan==='non'?'hors plan':''}</span><span class="tim">${(t.imgs||[]).length?'📷 '+t.imgs.length:''}</span><span class="tr2 ${cl(r)}">${r==null?'en cours':fR(r)}<small>${r==null?'':money(r*oneR())}</small></span></button>`}).join(''):'<p class="empty">Aucun trade'+(selDay?' ce jour-là':' ce mois-ci')+'. Clique sur « + Nouveau trade ».</p>';
+ $('list').innerHTML=lst.length?lst.map(t=>{const r=resR(t);return `<button type="button" class="tr${r>0?' w':r<0?' l':''}${t.ex?' ex':''}" data-id="${t.id}"><span class="td">${fDT.format(new Date(t.d))}</span><span class="tp">${t.ex?'<span class="etag">E</span> ':''}${esc(t.pair||'—')} <em class="${t.side>0?'u':'d'}">${t.side>0?'Achat':'Vente'}</em></span><span class="ts">${esc(t.setup||'')}</span><span class="tpl">${t.plan==='oui'?'plan ✓':t.plan==='non'?'hors plan':''}${rmx(t)!==1?`${t.plan?' · ':''}${String(rmx(t)).replace('.',',')} R max`:''}</span><span class="tim">${(t.imgs||[]).length?'📷 '+t.imgs.length:''}</span><span class="tr2 ${cl(r)}">${r==null?'en cours':fR(r)}<small>${r==null?'':money(r*oneR())}</small></span></button>`}).join(''):'<p class="empty">Aucun trade'+(selDay?' ce jour-là':' ce mois-ci')+'. Clique sur « + Nouveau trade ».</p>';
 }
 // ---------- formulaire ----------
 let edit=null,pend=[];
@@ -194,11 +196,11 @@ function toLocal(d){const x=new Date(d);x.setMinutes(x.getMinutes()-x.getTimezon
 function openForm(t){edit=t||null;pend=[];const n=t||{d:new Date().toISOString(),side:1,plan:''};
  $('ftitle').textContent=t?'Modifier le trade':'Nouveau trade';
  F('d').value=toLocal(n.d);F('x').value=n.x?toLocal(n.x):'';F('pair').value=n.pair||'';F('side').value=String(n.side||1);
- for(const k of ['e','sl','tp','o','r','setup','tf','why','lesson','emo'])F(k).value=n[k]??'';F('plan').value=n.plan||'';
+ for(const k of ['e','sl','tp','o','r','setup','tf','why','lesson','emo'])F(k).value=n[k]??'';F('plan').value=n.plan||'';F('rm').value=String(rmx(n));F('ex').checked=!!n.ex;
  $('fimgs').innerHTML='';(n.imgs||[]).forEach(im=>addThumb(im,true));$('fdel').hidden=!t;calc();$('dlg').showModal()}
-function calc(){const e=+F('e').value,sl=+F('sl').value,o=+F('o').value,tp=+F('tp').value,s=+F('side').value;let h='';
- if(e&&sl){const risk=Math.abs(e-sl);if(tp)h+=`Objectif = ${(Math.round(Math.abs(tp-e)/risk*100)/100).toLocaleString('fr-FR')} R · `;if(o&&!F('r').value)h+=`Résultat calculé : <b>${fR((o-e)*s/risk)}</b> · `}
- const rv=F('r').value!==''?+F('r').value:(e&&sl&&o?(o-e)*s/Math.abs(e-sl):null);if(rv!=null)h+=`soit ${money(rv*oneR())}`;
+function calc(){const e=+F('e').value,sl=+F('sl').value,o=+F('o').value,tp=+F('tp').value,s=+F('side').value,rm=+F('rm').value||1;let h=`Perte max : <b>${fR(-rm)}</b> (${money(-rm*oneR())}) · `;
+ if(e&&sl){const risk=Math.abs(e-sl);if(tp)h+=`Objectif = ${(Math.round(Math.abs(tp-e)/risk*rm*100)/100).toLocaleString('fr-FR')} R · `;if(o&&!F('r').value)h+=`Résultat calculé : <b>${fR((o-e)*s/risk*rm)}</b> · `}
+ const rv=F('r').value!==''?+F('r').value:(e&&sl&&o?(o-e)*s/Math.abs(e-sl)*rm:null);if(rv!=null)h+=`soit ${money(rv*oneR())}`;
  $('fcalc').innerHTML=h||'Indique le résultat en R, ou les prix d\'entrée, de stop et de sortie pour le calculer.'}
 async function shrink(file){const bmp=await createImageBitmap(file);const k=Math.min(1,1800/Math.max(bmp.width,bmp.height));const c=document.createElement('canvas');c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);return new Promise(ok=>c.toBlob(ok,'image/jpeg',.85))}
 async function addFiles(files){for(const f of files){if(!/^image\//.test(f.type))continue;const b=await shrink(f);const im={id:uid(),cap:''};await putImg(im.id,b);pend.push(im);addThumb(im,false)}}
@@ -206,13 +208,13 @@ async function addThumb(im,old){const u=await imgURL(im);const d=document.create
 async function saveForm(){const g=k=>F(k).value.trim(),num=k=>g(k)===''?'':+g(k).replace(',','.');
  const imgs=[...$('fimgs').querySelectorAll('.th')].map(d=>{const id=d.dataset.id,old=[...(edit?.imgs||[]),...pend].find(x=>x.id===id)||{id};return {...old,cap:d.querySelector('input').value.trim()}});
  const t={...(edit||{id:uid()}),d:new Date(F('d').value||Date.now()).toISOString(),x:g('x')?new Date(g('x')).toISOString():'',pair:g('pair').toUpperCase().replace(/[^A-Z0-9]/g,''),side:+g('side'),
-  e:num('e'),sl:num('sl'),tp:num('tp'),o:num('o'),r:num('r'),setup:g('setup'),tf:g('tf'),plan:g('plan'),why:F('why').value,lesson:F('lesson').value,emo:g('emo'),imgs,u:Date.now()};
+  e:num('e'),sl:num('sl'),tp:num('tp'),o:num('o'),r:num('r'),rm:+F('rm').value||1,ex:F('ex').checked,setup:g('setup'),tf:g('tf'),plan:g('plan'),why:F('why').value,lesson:F('lesson').value,emo:g('emo'),imgs,u:Date.now()};
  if(t.r===''&&resR(t)!=null)t.r=resR(t);
  await putTrade(t);const i=T.findIndex(x=>x.id===t.id);if(i>=0)T[i]=t;else T.push(t);
  const d=new Date(t.d);mref=new Date(d.getFullYear(),d.getMonth(),1);$('dlg').close();render();sync()}
 // ---------- fiche ----------
-async function show(t){const r=resR(t);$('vbody').innerHTML=`<h3>${esc(t.pair||'—')} · <span class="${t.side>0?'u':'d'}">${t.side>0?'Achat':'Vente'}</span> · <span class="${cl(r)}">${r==null?'en cours':fR(r)+' ('+money(r*oneR())+')'}</span></h3>
- <div class="vg"><div><span>Entrée</span><b>${fDT.format(new Date(t.d))}</b></div>${t.x?`<div><span>Sortie</span><b>${fDT.format(new Date(t.x))}</b></div>`:''}${t.e!==''?`<div><span>Prix d'entrée</span><b>${t.e}</b></div>`:''}${t.sl!==''?`<div><span>Stop</span><b>${t.sl}</b></div>`:''}${t.tp!==''?`<div><span>Objectif</span><b>${t.tp}</b></div>`:''}${t.o!==''?`<div><span>Prix de sortie</span><b>${t.o}</b></div>`:''}${t.tf?`<div><span>Unité de temps</span><b>${esc(t.tf)}</b></div>`:''}${t.setup?`<div><span>Setup</span><b>${esc(t.setup)}</b></div>`:''}<div><span>Plan</span><b>${t.plan==='oui'?'respecté':t.plan==='non'?'non respecté':'–'}</b></div>${t.emo?`<div><span>État d'esprit</span><b>${esc(t.emo)}</b></div>`:''}</div>
+async function show(t){const r=resR(t);$('vbody').innerHTML=`<h3>${t.ex?'<span class="etag">E</span> ':''}${esc(t.pair||'—')} · <span class="${t.side>0?'u':'d'}">${t.side>0?'Achat':'Vente'}</span> · <span class="${cl(r)}">${r==null?'en cours':fR(r)+' ('+money(r*oneR())+')'}</span></h3>
+ <div class="vg"><div><span>Entrée</span><b>${fDT.format(new Date(t.d))}</b></div>${t.x?`<div><span>Sortie</span><b>${fDT.format(new Date(t.x))}</b></div>`:''}${t.e!==''?`<div><span>Prix d'entrée</span><b>${t.e}</b></div>`:''}${t.sl!==''?`<div><span>Stop</span><b>${t.sl}</b></div>`:''}${t.tp!==''?`<div><span>Objectif</span><b>${t.tp}</b></div>`:''}${t.o!==''?`<div><span>Prix de sortie</span><b>${t.o}</b></div>`:''}${t.tf?`<div><span>Unité de temps</span><b>${esc(t.tf)}</b></div>`:''}${t.setup?`<div><span>Setup</span><b>${esc(t.setup)}</b></div>`:''}<div><span>Plan</span><b>${t.plan==='oui'?'respecté':t.plan==='non'?'non respecté':'–'}</b></div><div><span>Rmax</span><b>${String(rmx(t)).replace('.',',')} R (${money(rmx(t)*oneR()).replace('+','')})</b></div>${t.emo?`<div><span>État d'esprit</span><b>${esc(t.emo)}</b></div>`:''}</div>
  ${t.why?`<h4>Pourquoi ce trade</h4><p class="nt">${esc(t.why)}</p>`:''}${t.lesson?`<h4>Ce que j'en retiens</h4><p class="nt">${esc(t.lesson)}</p>`:''}${t.pair?`<p><a href="https://www.tradingview.com/chart/?symbol=${encodeURIComponent(t.pair)}" target="_blank" rel="noopener">Graphique ${esc(t.pair)} sur TradingView ↗</a></p>`:''}
  <div class="vimgs" id="vimgs">${(t.imgs||[]).map(im=>`<figure data-id="${im.id}"><div class="ph">chargement…</div>${im.cap?`<figcaption>${esc(im.cap)}</figcaption>`:''}</figure>`).join('')}</div>`;
  $('vedit').onclick=()=>{$('view').close();openForm(t)};$('view').showModal();
