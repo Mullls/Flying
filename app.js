@@ -460,10 +460,7 @@ if(PAGE==='forex'){let CBC=null;const cbOpen=(c,keep)=>{const dl=$('cbdlg'),inn=
 }
 
 
-// Radio financière en direct (page Forex) : lecteurs TuneIn officiels, chargés seulement à l'ouverture.
-if(document.body.dataset.page==='forex'&&document.getElementById('radio')){const $=id=>document.getElementById(id);const sel=$('rdsel'),box=$('rdbox'),pan=$('rdpan'),bt=$('rdbt');sel.value=localStorage.getItem('fx-radio')||'s165740';
- const load=()=>{box.innerHTML=`<iframe src="https://tunein.com/embed/player/${sel.value}/" title="Radio en direct" allow="autoplay; encrypted-media" loading="lazy" style="width:100%;height:100px;border:0;border-radius:8px"></iframe>`};
- bt.onclick=()=>{const op=pan.hidden;pan.hidden=!op;bt.setAttribute('aria-expanded',op);if(op&&!box.firstChild)load()};
- sel.onchange=()=>{localStorage.setItem('fx-radio',sel.value);load()};
- $('rdoff').onclick=()=>{box.innerHTML='';pan.hidden=true;bt.setAttribute('aria-expanded',false)};
- document.addEventListener('click',e=>{if(!pan.hidden&&!e.target.closest('#radio'))pan.hidden=true});}
+// Radio financière en direct (page Forex) : lecteurs TuneIn officiels, à droite des filtres du calendrier.
+if(document.body.dataset.page==='forex'&&document.getElementById('radio')){const $=id=>document.getElementById(id);const sel=$('rdsel'),box=$('rdbox');sel.value=localStorage.getItem('fx-radio')||'s165740';
+ const load=()=>{box.innerHTML=`<iframe src="https://tunein.com/embed/player/${sel.value}/" title="Radio en direct" allow="autoplay; encrypted-media" style="width:100%;height:100px;border:0;border-radius:8px"></iframe>`};
+ load();sel.onchange=()=>{localStorage.setItem('fx-radio',sel.value);load()};}
