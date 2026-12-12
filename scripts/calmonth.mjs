@@ -92,8 +92,43 @@ async function fromInvesting() {
   return out;
 }
 
+
+const fmtV = (v, unit, pot) => v == null || v === '' ? '' : (Math.round(v * 1000) / 1000) + ({ K: 'K', M: 'M', B: 'B', T: 'T' }[pot] || '') + (unit === '%' ? '%' : '');
+async function fromFXStreet() {
+  const from = new Date(now - 864e5).toISOString().slice(0, 10), to = new Date(+now + 45 * 864e5).toISOString().slice(0, 10);
+  const r = await fetch(`https://calendar-api.fxstreet.com/en/api/v1/eventDates/${from}T00:00:00Z/${to}T00:00:00Z?volatilities=NONE&volatilities=LOW&volatilities=MEDIUM&volatilities=HIGH&countries=US&countries=EMU&countries=DE&countries=FR&countries=IT&countries=ES&countries=UK&countries=CH&countries=AU&countries=CA&countries=NZ&countries=JP&countries=CN`, {
+    headers: { ...UA, accept: 'application/json', origin: 'https://www.fxstreet.com', referer: 'https://www.fxstreet.com/' }, signal: AbortSignal.timeout(25000) });
+  if (!r.ok) throw new Error('FXStreet HTTP ' + r.status);
+  const out = [];
+  for (const e of await r.json()) {
+    if (!CUR.includes(e.currencyCode) || !e.dateUtc) continue;
+    out.push({ d: new Date(e.dateUtc).toISOString(), c: e.currencyCode, i: { HIGH: 'High', MEDIUM: 'Medium' }[e.volatility] || 'Low', t: e.name, f: fmtV(e.consensus, e.unit, e.potency), p: fmtV(e.revised ?? e.previous, e.unit, e.potency) });
+  }
+  if (out.length < 50) throw new Error('FXStreet : trop peu d\'événements (' + out.length + ')');
+  return out;
+}
+const NQC = { 'United States': 'USD', 'Euro Zone': 'EUR', Germany: 'EUR', France: 'EUR', Italy: 'EUR', Spain: 'EUR', 'United Kingdom': 'GBP', Switzerland: 'CHF', Australia: 'AUD', Canada: 'CAD', 'New Zealand': 'NZD', Japan: 'JPY', China: 'CNY' };
+const NQH = /\b(CPI|GDP|Nonfarm|Non-Farm|Payrolls|Interest Rate Decision|Rate Decision|Unemployment Rate|Retail Sales|PMI|PCE|Employment Change|Inflation Rate)\b/i;
+async function fromNasdaq() {
+  const out = [];
+  for (let k = -1; k < 35; k++) {
+    const day = new Date(+now + k * 864e5).toISOString().slice(0, 10);
+    const r = await fetch('https://api.nasdaq.com/api/calendar/economicevents?date=' + day, { headers: { ...UA, accept: 'application/json', origin: 'https://www.nasdaq.com', referer: 'https://www.nasdaq.com/' }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error('Nasdaq HTTP ' + r.status);
+    const j = await r.json();
+    for (const e of (j.data && j.data.rows) || []) {
+      const c = NQC[e.country]; if (!c || !CUR.includes(c)) continue;
+      const tm = /^(\d{1,2}):(\d{2})$/.exec(e.gmt || ''); const d = new Date(day + 'T' + (tm ? tm[1].padStart(2, '0') + ':' + tm[2] : '00:00') + ':00Z');
+      const t = String(e.eventName || '').replace(/&amp;/g, '&').trim();
+      out.push({ d: d.toISOString(), c, i: NQH.test(t) ? 'High' : 'Low', t, f: (e.consensus || '').replace(/&nbsp;/g, '').trim(), p: (e.previous || '').replace(/&nbsp;/g, '').trim() });
+    }
+  }
+  if (out.length < 50) throw new Error('Nasdaq : trop peu d\'événements (' + out.length + ')');
+  return out;
+}
+
 let res = null; const errs = [];
-for (const [src, fn] of [['ForexFactory', fromFF], ['Investing.com', fromInvesting]]) {
+for (const [src, fn] of [['ForexFactory', fromFF], ['FXStreet', fromFXStreet], ['Investing.com', fromInvesting], ['Nasdaq', fromNasdaq]]) {
   try { res = { src, events: await fn() }; break; } catch (e) { errs.push(String(e.message || e)); }
 }
 if (res) {
