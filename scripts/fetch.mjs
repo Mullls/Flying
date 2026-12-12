@@ -167,6 +167,34 @@ async function main() {
     try { const prev = JSON.parse(await readFile(new URL('../data/archive.json', import.meta.url), 'utf8'));
       const m = new Map(prev.filter(e => e.a).map(e => [e.d + '|' + e.c + '|' + e.t, e.a]));
       for (const e of events) if (!e.a && m.has(e.d + '|' + e.c + '|' + e.t)) e.a = m.get(e.d + '|' + e.c + '|' + e.t); } catch {}
+    // Chiffres publiés via l'API publique du calendrier FXStreet (3 derniers jours), rapprochés par devise + heure
+    // + même prévision ou même précédent que ForexFactory.
+    try {
+      const from = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10), to = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
+      const cs = ['US', 'EMU', 'DE', 'FR', 'IT', 'ES', 'UK', 'CH', 'AU', 'CA', 'NZ'].map(c => '&countries=' + c).join('');
+      const r = await fetch(`https://calendar-api.fxstreet.com/en/api/v1/eventDates/${from}T00:00:00Z/${to}T00:00:00Z?volatilities=NONE&volatilities=LOW&volatilities=MEDIUM&volatilities=HIGH${cs}`,
+        { headers: { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', accept: 'application/json', origin: 'https://www.fxstreet.com', referer: 'https://www.fxstreet.com/' }, signal: AbortSignal.timeout(20000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const fx = (await r.json()).filter(e => e.actual != null && e.dateUtc && CUR.includes(e.currencyCode));
+      const fv = (v, e) => (Math.round(v * 1000) / 1000) + ({ K: 'K', M: 'M', B: 'B', T: 'T' }[e.potency] || '') + (e.unit === '%' ? '%' : '');
+      const nv = s => { const m = String(s || '').replace(/,/g, '').match(/^\s*([+-]?\d*\.?\d+)\s*([KMBT%]?)/i); return m ? [+m[1], m[2].toUpperCase()] : null; };
+      const eqv = (a, b) => { const x = nv(a), y = nv(b); return !!x && !!y && Math.abs(x[0] - y[0]) < 1e-9 && x[1] === y[1]; };
+      const wds = t => new Set(String(t).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2));
+      let n = 0;
+      for (const e of events) {
+        if (e.a || !(e.f || e.p)) continue;
+        const t = +new Date(e.d);
+        const sc = fx.filter(x => x.currencyCode === e.c && Math.abs(+new Date(x.dateUtc) - t) < 12e4).map(x => {
+          const fc = x.consensus != null ? fv(x.consensus, x) : '', pv = x.previous != null ? fv(x.previous, x) : '', rv = x.revised != null ? fv(x.revised, x) : '';
+          const okF = e.f && fc && eqv(e.f, fc), okP = e.p && (eqv(e.p, pv) || (rv && eqv(e.p, rv)));
+          const w1 = wds(e.t), w2 = wds(x.name); let c = 0; for (const w of w1) if (w2.has(w)) c++;
+          return { x, s: (okF ? 4 : 0) + (okP ? 2 : 0) + Math.min(c, 3) * 0.5, need: okF || okP };
+        }).filter(o => o.need).sort((a, b) => b.s - a.s);
+        if (sc.length && (sc.length === 1 || sc[0].s > sc[1].s)) { e.a = fv(sc[0].x.actual, sc[0].x); n++; }
+      }
+      sources.push({ label: 'Chiffres publiés (FXStreet)', ok: true, url: 'https://www.fxstreet.com/economic-calendar' });
+      console.log('Chiffres publiés FXStreet :', n, 'rapprochés sur', fx.length, 'publiés');
+    } catch (err) { sources.push({ label: 'Chiffres publiés (FXStreet)', ok: false, err: String(err.message || err) }); }
     const x = await get('https://www.myfxbook.com/rss/forex-economic-calendar-events', 'Chiffres publiés (Myfxbook)');
     if (x) {
       const items = [...x.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => m[1]);
