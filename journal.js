@@ -56,13 +56,14 @@ async function sync(){if(!syncOn()){sstat('Sur cet appareil uniquement (synchro 
 const PH=[['Canaliser et appliquer','2026-11','2027-01','nov. 2026 → janv. 2027'],['Démo régulière + méthode répétable','2027-02','2027-04','févr. → avril 2027'],['Test sérieux du process','2027-05','2027-07','mai → juil. 2027'],['Sélection + montée prudente','2027-08','2027-09','août → sept. 2027']];
 const plGet=()=>{try{const o=JSON.parse(localStorage.getItem('fx-plan'));if(o&&Array.isArray(o.c))return o}catch(e){}return {c:['','','',''],u:[0,0,0,0]}};
 const plSet=o=>{try{localStorage.setItem('fx-plan',JSON.stringify(o))}catch(e){}};
-function plRender(){const o=plGet(),m=new Date().toISOString().slice(0,7);const box=$('plan');if(!box)return;
- box.innerHTML=PH.map(([t,a,b,l],i)=>{const st=m<a?'à venir':m>b?'terminée':'en cours';return `<div class="pcol${st==='en cours'?' now':''}"><div class="pht"><span class="pn">${i+1}</span><div><b>${esc(t)}</b><small>${esc(l)} · ${st}</small></div></div><textarea data-i="${i}" rows="7" placeholder="Objectifs, règles, ce que je travaille…">${esc(o.c[i]||'')}</textarea></div>`}).join('')}
+const PHC=['#2563eb','#16a34a','#ea580c','#9333ea'];
+function plRender(){const o=plGet(),m=new Date().toISOString().slice(0,7);const box=$('plan');if(!box)return;const T=o.t||[];
+ box.innerHTML=PH.map(([t,a,b,l],i)=>{const st=m<a?'à venir':m>b?'terminée':'en cours';return `<div class="pcol${st==='en cours'?' now':''}" style="--pc:${PHC[i]}"><div class="pht"><span class="pn">${i+1}</span><div><input class="pti" data-ti="${i}" value="${esc(T[i]||t)}" aria-label="Titre de la phase ${i+1}" title="Clique pour modifier le titre"><small>${esc(l)} · ${st}</small></div></div><textarea data-i="${i}" rows="7" placeholder="Objectifs, règles, ce que je travaille…">${esc(o.c[i]||'')}</textarea></div>`}).join('')}
 let plT=null;
-document.addEventListener('input',e=>{const ta=e.target.closest('#plan textarea');if(!ta)return;const o=plGet(),i=+ta.dataset.i;o.c[i]=ta.value;o.u[i]=Date.now();plSet(o);clearTimeout(plT);plT=setTimeout(plSync,2500)});
+document.addEventListener('input',e=>{const ta=e.target.closest('#plan textarea,#plan .pti');if(!ta)return;const o=plGet();o.t=o.t||[];if(ta.dataset.ti!=null){const i=+ta.dataset.ti;o.t[i]=ta.value;o.u[i]=Date.now()}else{const i=+ta.dataset.i;o.c[i]=ta.value;o.u[i]=Date.now()}plSet(o);clearTimeout(plT);plT=setTimeout(plSync,2500)});
 async function plSync(){if(!syncOn())return;try{for(let k=0;k<3;k++){const r=await gh('journal/plan.json');let sha=null,rem=null;
   if(r.status===200){const j=await r.json();sha=j.sha;rem=JSON.parse(ub64(j.content||'')||'null')}else if(r.status!==404)return;
-  const o=plGet();let ch=false;if(rem&&Array.isArray(rem.c))for(let i=0;i<4;i++)if((rem.u[i]||0)>(o.u[i]||0)){o.c[i]=rem.c[i];o.u[i]=rem.u[i];ch=true}
+  const o=plGet();let ch=false;if(rem&&Array.isArray(rem.c))for(let i=0;i<4;i++)if((rem.u[i]||0)>(o.u[i]||0)){o.c[i]=rem.c[i];o.t=o.t||[];o.t[i]=(rem.t||[])[i];o.u[i]=rem.u[i];ch=true}
   if(ch){plSet(o);const a=document.activeElement;if(!(a&&a.closest&&a.closest('#plan')))plRender()}
   if(rem&&JSON.stringify(rem)===JSON.stringify(o))return;
   const p=await gh('journal/plan.json',{method:'PUT',body:JSON.stringify({message:'plan '+new Date().toISOString().slice(0,16),content:b64(JSON.stringify(o)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
