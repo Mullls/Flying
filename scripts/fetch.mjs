@@ -545,7 +545,7 @@ async function main() {
     const LBL = { cat: 'Catastrophe', cb: 'Banque centrale', geo: 'Geopolitique', eco: 'Economie', pol: 'Politique', mkt: 'Marches', oth: 'Info' };
     const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\x20-\x7e]/g, '');
     // Alex : notifications d'actualité seulement de 8 h à 20 h (heure de Paris) ; les actus majeures restent 24 h/24. Les infos de la nuit ne sont pas renvoyées le matin.
-    const hParis = +new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
+    const hParis = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
     if (topic && !first && fresh.length && hParis >= 8 && hParis < 20) {
       const site = 'https://mullls.github.io/Flying/';
       try {
