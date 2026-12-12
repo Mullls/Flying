@@ -473,6 +473,27 @@ async function main() {
     const cbAll = Object.values(cb).flat();
     const all = [...news, ...world, ...cbAll];
     for (const n of all) if (!n.x && sums[n.u]) n.x = sums[n.u];
+    // Titres Google News (pas de résumé dans leur flux) : on reprend l'extrait du flux RSS public de Bing News quand le même article y figure.
+    {
+      const nt = t => t.toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]/g, ' ').replace(/\s+/g, ' ').trim();
+      const words = t => new Set(nt(t).split(' ').filter(w => w.length > 3));
+      const B = [];
+      for (const q of [...Object.values(GN), 'world news', 'geopolitics OR sanctions OR war OR election OR earthquake']) {
+        const x = await get('https://www.bing.com/news/search?format=rss&q=' + encodeURIComponent(q), 'Résumés (Bing News)');
+        if (!x) continue;
+        for (const m of x.matchAll(/<item>([\s\S]*?)<\/item>/g)) { const t = tag(m[1], 'title'), d = tag(m[1], 'description').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); if (t && d.length > 40) B.push({ k: nt(t), w: words(t), d }); }
+      }
+      const bs = sources.filter(x => x.label === 'Résumés (Bing News)'); for (const x of bs) sources.splice(sources.indexOf(x), 1);
+      if (bs.length) sources.push({ label: 'Résumés des titres Google News (Bing News RSS)', ok: bs.some(x => x.ok), err: bs.some(x => x.ok) ? undefined : 'flux en échec' });
+      let hit = 0;
+      for (const n of all) {
+        if (n.x || !/news\.google\./.test(n.u)) continue;
+        const k = nt(n.t), w = words(n.t);
+        const b = B.find(b => b.k === k || b.k.startsWith(k.slice(0, 60)) || k.startsWith(b.k.slice(0, 60))) || B.find(b => { let c = 0; for (const x of w) if (b.w.has(x)) c++; return w.size >= 4 && c / Math.max(w.size, b.w.size) >= 0.7; });
+        if (b) { n.x = b.d.length > 420 ? b.d.slice(0, 400).replace(/\s+\S*$/, '') + '…' : b.d; sums[n.u] = n.x; hit++; }
+      }
+      console.log('Résumés Bing pour Google News :', hit, 'sur', all.filter(n => /news\.google\./.test(n.u)).length, '(', B.length, 'extraits Bing )');
+    }
     const need = all.filter(n => !n.x && !(n.u in sums) && !/news\.google\.|financialjuice/.test(n.u) && n.d && new Date(n.d) > Date.now() - 2 * 864e5).slice(0, 25);
     await Promise.all(need.map(async n => {
       try {
