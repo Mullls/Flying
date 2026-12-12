@@ -68,7 +68,7 @@ function plRender(focus){const o=plGet();const box=$('plan');if(!box)return;
  const line=(i,s,j,x)=>`<div class="pln${x.k==='c'||s==='N'?' ck':''}${x.d?' pdn':''}">${x.k==='c'||s==='N'?`<input type="checkbox" class="pcb" data-c="${i}" data-s="${s}" data-j="${j}"${x.d?' checked':''} aria-label="Fait">`:''}<textarea rows="1" class="plv" data-c="${i}" data-s="${s}" data-j="${j}" placeholder="${s==='N'?'Condition à remplir…':j===0?'Objectifs, règles, ce que je travaille…':''}">${esc(x.v||'')}</textarea></div>`;
  box.innerHTML=PH.map(([t,a,b,l],i)=>{const st=i<cur?'✅ validée':i===cur?'en cours':'🔒 à venir',N=o.N[i],nd=N.filter(x=>x.d).length;
   return `<div class="pcol${i===cur?' now':''}${i<cur?' ok':''}" style="--pc:${PHC[i]}"><div class="pht"><span class="pn">${i<cur?'✓':i+1}</span><div><textarea rows="1" class="pti" data-ti="${i}" aria-label="Titre de la phase ${i+1}" title="Clique pour modifier le titre">${esc(o.t[i]||t)}</textarea><small>${esc(l)} · ${st}</small></div></div>
-  <div class="pbody">${o.L[i].map((x,j)=>line(i,'L',j,x)).join('')}</div><div class="ptools"><button type="button" class="pck" data-tg="${i}" title="Transformer la ligne en case à cocher (ou l'inverse)">☑︎ Case à cocher</button></div>
+  <div class="pbody">${o.L[i].map((x,j)=>line(i,'L',j,x)).join('')}</div><button type="button" class="padd" data-ac="${i}">+ Ajouter une case à cocher</button>
   <div class="pnext"><div class="pnh"><b>Suivant si</b><small>${N.length?`${nd}/${N.length} coché${nd>1?'s':''}`:'aucune condition'}</small></div><div class="pnl">${N.map((x,j)=>line(i,'N',j,x)).join('')}</div><button type="button" class="padd" data-an="${i}">+ Ajouter une condition</button></div></div>`}).join('');
  box.querySelectorAll('.plv,.pti').forEach(growL);
  if(focus){const el=box.querySelector(`.plv[data-c="${focus[0]}"][data-s="${focus[1]}"][data-j="${focus[2]}"]`);if(el){el.focus();const p=focus[3]==null?el.value.length:focus[3];el.setSelectionRange(p,p)}}}
@@ -94,6 +94,7 @@ if($('plan')){const box=$('plan');
  box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=plGet();
   if(b.dataset.tg!=null){const i=+b.dataset.tg;let j=plLast&&plLast[0]===i?plLast[1]:o.L[i].length-1;const x=o.L[i][j];
    if(x.k==='c'){x.k='t';delete x.d}else if(x.v||j===o.L[i].length-1&&!x.v){x.k='c'}plSave(o,i);plRender([i,'L',j]);return}
+  if(b.dataset.ac!=null){const i=+b.dataset.ac,L=o.L[i];if(L.length===1&&!L[0].v&&L[0].k==='t')L.pop();L.push({k:'c',v:''});plSave(o,i);plRender([i,'L',L.length-1]);return}
   if(b.dataset.an!=null){const i=+b.dataset.an;o.N[i].push({v:''});plSave(o,i);plRender([i,'N',o.N[i].length-1]);return}});}
 async function plSync(){if(!syncOn())return;try{for(let k=0;k<3;k++){const r=await gh('journal/plan.json');let sha=null,rem=null;
   if(r.status===200){const j=await r.json();sha=j.sha;rem=JSON.parse(ub64(j.content||'')||'null')}else if(r.status!==404)return;
