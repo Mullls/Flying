@@ -107,7 +107,7 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
     <div>
       <div id="chart"></div>
       <div class="play">
-        <button id="s1" disabled>+1 bougie</button><button id="s10" disabled>+10</button><button id="s50" disabled>+50</button>
+        <button id="dm1" disabled title="Maj + ←">−1 jour</button><button id="s1" disabled>+1 bougie</button><button id="s10" disabled>+10</button><button id="s50" disabled>+50</button><button id="dp1" disabled title="Maj + →">+1 jour</button>
         <button id="auto" disabled>Lecture auto</button>
       </div>
       <div class="box" style="margin-top:14px">
@@ -248,7 +248,7 @@ function panels(){
  if(pos){const pl=(b[4]-pos.e)/PIP*pos.side;$('pos').innerHTML=`Position ouverte : <b>${pos.side>0?'achat':'vente'}</b> à ${pos.e.toFixed(5)}, stop ${pos.sl.toFixed(5)}, objectif ${pos.tp.toFixed(5)} · <b class="${pl>=0?'u':'d'}">${pl>=0?'+':''}${pl.toFixed(1)} pips</b> <button id="close" style="min-height:36px;margin-left:6px">Clôturer</button>`;$('close').onclick=()=>closePos(b[4],'manuel')}
  else $('pos').innerHTML='<span class="sm">Aucune position ouverte.</span>';
  $('buy').disabled=$('sell').disabled=!pair||!!pos||cur>=BARS.length-1;
- ['s1','s10','s50','auto'].forEach(id=>$(id).disabled=cur>=BARS.length-1);
+ ['s1','s10','s50','dp1','auto'].forEach(id=>$(id).disabled=cur>=BARS.length-1);$('dm1').disabled=cur<=0;
  clearTimeout(panels._t);panels._t=setTimeout(extras,timer?600:150);
 }
 function closePos(px,why){const pips=(px-pos.e)/PIP*pos.side;JR.unshift({pair,tf,side:pos.side,d:BARS[pos.i][0],x:BARS[cur][0],e:pos.e,o:px,pips:+pips.toFixed(1),r:+(pips/pos.risk).toFixed(2),why:pos.why,out:why});pos=null;saveJ();journal();panels()}
@@ -257,6 +257,10 @@ function step(n){for(let k=0;k<n&&cur<BARS.length-1;k++){cur++;const b=BARS[cur]
    if(hitSL){draw(false);closePos(pos.sl,'stop');continue}if(hitTP){draw(false);closePos(pos.tp,'objectif');continue}}
   draw(false)}
  if(cur>=BARS.length-1&&timer){clearInterval(timer);timer=null;$('auto').textContent='Lecture auto'}}
+function dayFwd(){if(!BARS.length)return;const t=BARS[cur][0]+86400;let n=0;while(cur+n<BARS.length-1&&BARS[cur+n][0]<t)n++;step(Math.max(1,n));$('status').textContent='Avancé d\'un jour : '+ymd(BARS[cur][0])+'.'}
+function dayBack(){if(!BARS.length||cur<=0)return;const t=BARS[cur][0]-86400;let i=cur-1;while(i>0&&BARS[i][0]>t)i--;cur=i;
+ let msg='Retour d\'un jour : '+ymd(BARS[cur][0])+'.';if(pos&&pos.i>cur){pos=null;msg+=' Le trade ouvert après cette date est annulé (pas compté au journal).'}
+ draw(true);$('status').textContent=msg}
 function open(side){const b=BARS[cur],sl=+$('sl').value||30,tp=+$('tp').value||60;pos={side,i:cur,e:b[4],sl:b[4]-side*sl*PIP,tp:b[4]+side*tp*PIP,risk:sl,why:$('why').value.trim()};$('why').value='';draw(false)}
 function journal(){const n=JR.length,w=JR.filter(t=>t.pips>0).length,tot=JR.reduce((a,t)=>a+t.pips,0),r=JR.reduce((a,t)=>a+t.r,0);
  $('stats').innerHTML=n?`<span><b>${n}</b>trades</span><span><b>${Math.round(100*w/n)} %</b>gagnants</span><span><b class="${tot>=0?'u':'d'}">${tot>=0?'+':''}${tot.toFixed(1)}</b>pips au total</span><span><b class="${r>=0?'u':'d'}">${r>=0?'+':''}${r.toFixed(2)} R</b>en multiples du risque</span>`:'<span class="empty">Pas encore de trade. Ouvre une session et passe ton premier trade.</span>';
@@ -270,7 +274,7 @@ async function start(){
  try{BARS=await j(`px-${pair||'EURUSD'}-${tf}.json`)}catch(e){$('status').textContent='Historique de prix pas encore disponible pour cette paire. Le robot le construit, réessaie dans quelques minutes.';return}
  const t0=new Date(sd+'T00:00:00Z').getTime()/1000;let i=BARS.findIndex(b=>b[0]>=t0);
  if(i<0){$('status').textContent=`Pas de données à cette date. Historique disponible du ${ymd(BARS[0][0])} au ${ymd(BARS[BARS.length-1][0])}.`;return}
- if(i<60){i=Math.min(60,BARS.length-1);$('status').textContent=`Début décalé au ${ymd(BARS[i][0])} pour avoir assez d'historique.`}else $('status').textContent=pair?'Session en cours. Avance avec les boutons ou les flèches → du clavier.':'Session sans paire : avance dans le temps et lis les données des devises choisies. Choisis une paire pour voir le graphique et trader.';
+ if(i<60){i=Math.min(60,BARS.length-1);$('status').textContent=`Début décalé au ${ymd(BARS[i][0])} pour avoir assez d'historique.`}else $('status').textContent=pair?'Session en cours. Avance avec les boutons ou la flèche → du clavier (Maj + → / ← : un jour).':'Session sans paire : avance dans le temps et lis les données des devises choisies. Choisis une paire pour voir le graphique et trader.';
  cur=i;if(pair)mkChart();draw(true)}
 $('go').onclick=start;
 async function switchPair(){if(!BARS.length)return;const np=$('pair').value,ntf=$('tf').value;if(np===pair&&ntf===tf)return;
@@ -283,10 +287,10 @@ async function switchPair(){if(!BARS.length)return;const np=$('pair').value,ntf=
  $('chart').hidden=!pair;if(pair)mkChart();draw(true);$('status').textContent=pair?`Graphique ${pair.slice(0,3)}/${pair.slice(3)} à la même date. La session continue.`:'Session sans paire : graphique masqué.'}
 $('pair').addEventListener('change',switchPair);$('tf').addEventListener('change',switchPair);
 $('rand').onclick=()=>{const a=new Date('2012-01-01').getTime(),b=Date.now()-120*864e5;$('start').value=new Date(a+Math.random()*(b-a)).toISOString().slice(0,10)};
-$('s1').onclick=()=>step(1);$('s10').onclick=()=>step(10);$('s50').onclick=()=>step(50);
+$('s1').onclick=()=>step(1);$('dp1').onclick=dayFwd;$('dm1').onclick=dayBack;$('s10').onclick=()=>step(10);$('s50').onclick=()=>step(50);
 $('auto').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('auto').textContent='Lecture auto'}else{timer=setInterval(()=>step(1),400);$('auto').textContent='Pause'}};
 $('buy').onclick=()=>open(1);$('sell').onclick=()=>open(-1);
-document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'&&BARS.length){e.preventDefault();step(1)}});
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'&&BARS.length){e.preventDefault();e.shiftKey?dayFwd():step(1)}if(e.key==='ArrowLeft'&&e.shiftKey&&BARS.length){e.preventDefault();dayBack()}});
 const chips=$('chips');
 function saveSel(){try{localStorage.setItem('fx-bt-cur',JSON.stringify([...sel]))}catch(e){}paintChips()}
 function paintChips(){CUR.forEach(c=>$('c-'+c).setAttribute('aria-pressed',sel.has(c)))}
