@@ -131,7 +131,7 @@ function cells(e){
  const st=e.st||{},has=st.sp!=null;
  const rng=has&&st.lo?`${esc(st.lo)} à ${esc(st.hi)}`:'–';
  const sp=has?`<span title="Sur ${st.n} publications : ${st.up} % au-dessus, ${st.dn} % en dessous">${st.sp} % <small>↑${st.up} ↓${st.dn}</small></span>`:`<span title="Historique en construction (${st.n||0}/4 publications)">à venir</span>`;
- return `<span class="n" data-l="Précédent">${esc(e.p||'–')}</span><span class="n" data-l="Prévision">${esc(e.f||'–')}</span><span class="n f act" data-l="Actuel">${e.a?(()=>{const a=parseFloat(e.a),f=parseFloat(e.f);const ar=isNaN(a)||isNaN(f)||a===f?'':a>f?' ↑':' ↓';return esc(e.a)+ar})():(e.d<new Date()?'<span class="na" title="Chiffre pas encore récupéré">…</span>':'')}</span><span class="n${has?'':' na'}" data-l="Fourchette">${rng}</span><span class="n${has?'':' na'}" data-l="Surprise">${sp}</span>`}
+ return `<span class="n" data-l="Précédent">${e.rv?`<span class="rev" title="Chiffre précédent révisé : ${esc(e.rv[0])} → ${esc(e.rv[1])}">♻️ ${esc(e.rv[1])} <s>${esc(e.rv[0])}</s></span>`:esc(e.p||'–')}</span><span class="n" data-l="Prévision">${esc(e.f||'–')}</span><span class="n f act" data-l="Actuel">${e.a?(()=>{const a=parseFloat(e.a),f=parseFloat(e.f);const ar=isNaN(a)||isNaN(f)||a===f?'':a>f?' ↑':' ↓';return esc(e.a)+ar})():(e.d<new Date()?'<span class="na" title="Chiffre pas encore récupéré">…</span>':'')}</span><span class="n${has?'':' na'}" data-l="Fourchette">${rng}</span><span class="n${has?'':' na'}" data-l="Surprise">${sp}</span>`}
 const updB=m=>{const t=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});return m?` <b class="updb m" title="Rechargé à la main (bouton Actualiser) à ${t}">M</b>`:` <b class="updb" title="Rechargé automatiquement à ${t}">A</b>`};
 const ORD=['EUR','GBP','AUD','NZD','USD','CAD','CHF'];
 async function load(ev){
@@ -459,3 +459,11 @@ if(PAGE==='forex'){let CBC=null;const cbOpen=(c,keep)=>{const dl=$('cbdlg'),inn=
  $('cbdlg').addEventListener('click',e=>{if(e.target.id==='cbfx'||e.target===$('cbdlg'))$('cbdlg').close()})}
 }
 
+
+// Radio financière en direct (page Forex) : lecteurs TuneIn officiels, chargés seulement à l'ouverture.
+if(document.body.dataset.page==='forex'&&document.getElementById('radio')){const $=id=>document.getElementById(id);const sel=$('rdsel'),box=$('rdbox'),pan=$('rdpan'),bt=$('rdbt');sel.value=localStorage.getItem('fx-radio')||'s165740';
+ const load=()=>{box.innerHTML=`<iframe src="https://tunein.com/embed/player/${sel.value}/" title="Radio en direct" allow="autoplay; encrypted-media" loading="lazy" style="width:100%;height:100px;border:0;border-radius:8px"></iframe>`};
+ bt.onclick=()=>{const op=pan.hidden;pan.hidden=!op;bt.setAttribute('aria-expanded',op);if(op&&!box.firstChild)load()};
+ sel.onchange=()=>{localStorage.setItem('fx-radio',sel.value);load()};
+ $('rdoff').onclick=()=>{box.innerHTML='';pan.hidden=true;bt.setAttribute('aria-expanded',false)};
+ document.addEventListener('click',e=>{if(!pan.hidden&&!e.target.closest('#radio'))pan.hidden=true});}

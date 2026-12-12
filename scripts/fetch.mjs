@@ -182,7 +182,7 @@ async function main() {
       const wds = t => new Set(String(t).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2));
       let n = 0;
       for (const e of events) {
-        if (e.a || !(e.f || e.p)) continue;
+        if (!(e.f || e.p)) continue;
         const t = +new Date(e.d);
         const sc = fx.filter(x => x.currencyCode === e.c && Math.abs(+new Date(x.dateUtc) - t) < 12e4).map(x => {
           const fc = x.consensus != null ? fv(x.consensus, x) : '', pv = x.previous != null ? fv(x.previous, x) : '', rv = x.revised != null ? fv(x.revised, x) : '';
@@ -190,7 +190,12 @@ async function main() {
           const w1 = wds(e.t), w2 = wds(x.name); let c = 0; for (const w of w1) if (w2.has(w)) c++;
           return { x, s: (okF ? 4 : 0) + (okP ? 2 : 0) + Math.min(c, 3) * 0.5, need: okF || okP };
         }).filter(o => o.need).sort((a, b) => b.s - a.s);
-        if (sc.length && (sc.length === 1 || sc[0].s > sc[1].s)) { e.a = fv(sc[0].x.actual, sc[0].x); n++; }
+        if (sc.length && (sc.length === 1 || sc[0].s > sc[1].s)) {
+          const x = sc[0].x;
+          if (!e.a) { e.a = fv(x.actual, x); n++; }
+          // Révision du chiffre précédent (FXStreet : previous = chiffre d'origine, revised = chiffre révisé).
+          if (x.revised != null && x.previous != null && Math.abs(x.revised - x.previous) > 1e-9) e.rv = [fv(x.previous, x), fv(x.revised, x)];
+        }
       }
       sources.push({ label: 'Chiffres publiés (FXStreet)', ok: true, url: 'https://www.fxstreet.com/economic-calendar' });
       console.log('Chiffres publiés FXStreet :', n, 'rapprochés sur', fx.length, 'publiés');
