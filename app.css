@@ -375,3 +375,4 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 
 .nlist .gmore{background:none;border:0;padding:4px 0;margin-top:2px;font:inherit;font-size:13px;color:var(--mute);cursor:pointer;min-height:0}.nlist .gmore:hover{color:inherit}.nlist .gnew{color:#16a34a;font-weight:700}
 .nlist .gsub{list-style:none;margin:4px 0 2px;padding:0 0 0 10px;border-left:2px solid light-dark(#e2e8f0,#2a323c)}.nlist .gsub li{display:block;padding:4px 0;border:0;margin:0;background:none}.nlist .gsub a{text-decoration:none;color:inherit;font-size:14px}.nlist .gsub li.gunr a{font-weight:600}
+.cbfomc{margin:8px 0 10px;border:1px solid light-dark(#e2e8f0,#2a323c);border-radius:10px;padding:8px 12px}.cbfomc summary{cursor:pointer;font-weight:700}.cbfomc[open] summary{margin-bottom:6px}
