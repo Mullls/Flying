@@ -67,6 +67,27 @@ async function plSync(){if(!syncOn())return;try{for(let k=0;k<3;k++){const r=awa
   if(rem&&JSON.stringify(rem)===JSON.stringify(o))return;
   const p=await gh('journal/plan.json',{method:'PUT',body:JSON.stringify({message:'plan '+new Date().toISOString().slice(0,16),content:b64(JSON.stringify(o)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
 plRender();plSync();
+// ---------- Plan de Trade (sous-sections libres : titre, sous-titre facultatif, corps) ----------
+const tpGet=()=>{try{const a=JSON.parse(localStorage.getItem('fx-tplan'));if(Array.isArray(a))return a}catch(e){}return []};
+const tpSet=a=>{try{localStorage.setItem('fx-tplan',JSON.stringify(a))}catch(e){}};
+const tpLive=()=>tpGet().filter(x=>!x.del).sort((a,b)=>(a.o||0)-(b.o||0));
+const grow=ta=>{ta.style.height='auto';ta.style.height=Math.max(90,ta.scrollHeight+2)+'px'};
+function tpRender(){const box=$('tplan');if(!box)return;const L=tpLive();
+ box.innerHTML=L.length?L.map((x,i)=>`<div class="tps" data-id="${x.id}"><div class="tpt"><input class="tpti" data-k="t" value="${esc(x.t||'')}" placeholder="Titre"><span class="tpb"><button type="button" data-mv="-1" title="Monter"${i?'':' disabled'}>↑</button><button type="button" data-mv="1" title="Descendre"${i<L.length-1?'':' disabled'}>↓</button><button type="button" data-del title="Supprimer">🗑</button></span></div><input class="tpst" data-k="st" value="${esc(x.st||'')}" placeholder="Sous-titre (facultatif)"><textarea data-k="b" placeholder="Écris ici…">${esc(x.b||'')}</textarea></div>`).join(''):'<p class="empty">Rien pour l\'instant. Ajoute une sous-section pour commencer ton plan de trade (setups, règles d\'entrée et de sortie, gestion du risque…).</p>';
+ box.querySelectorAll('textarea').forEach(grow)}
+let tpT=null;const tpSave=a=>{tpSet(a);clearTimeout(tpT);tpT=setTimeout(tpSync,2500)};
+$('tpadd')&&($('tpadd').onclick=()=>{const a=tpGet(),o=Math.max(0,...a.map(x=>x.o||0))+1,id=uid();a.push({id,t:'',st:'',b:'',o,u:Date.now()});tpSave(a);tpRender();const el=document.querySelector(`.tps[data-id="${id}"] .tpti`);el&&el.focus()});
+document.addEventListener('input',e=>{const el=e.target.closest('#tplan [data-k]');if(!el)return;const id=el.closest('.tps').dataset.id,a=tpGet(),x=a.find(x=>x.id===id);if(!x)return;x[el.dataset.k]=el.value;x.u=Date.now();if(el.tagName==='TEXTAREA')grow(el);tpSave(a)});
+document.addEventListener('click',e=>{const b=e.target.closest('#tplan button');if(!b)return;const id=b.closest('.tps').dataset.id,a=tpGet(),x=a.find(x=>x.id===id);if(!x)return;
+ if(b.hasAttribute('data-del')){if(b.dataset.c!=='1'&&(x.t||x.b)){b.dataset.c='1';b.textContent='Supprimer ?';b.classList.add('warn');setTimeout(()=>{if(b.isConnected){b.dataset.c='';b.textContent='🗑';b.classList.remove('warn')}},3000);return}x.del=1;x.u=Date.now();tpSave(a);tpRender();return}
+ if(b.dataset.mv){const L=tpLive(),i=L.findIndex(y=>y.id===id),j=i+ +b.dataset.mv;if(j<0||j>=L.length)return;L.forEach((y,k)=>{y.o=k});[L[i].o,L[j].o]=[L[j].o,L[i].o];const now=Date.now();for(const y of a){const z=L.find(z=>z.id===y.id);if(z&&y.o!==z.o){y.o=z.o;y.u=now}}tpSave(a);tpRender()}});
+async function tpSync(){if(!syncOn())return;try{for(let k=0;k<3;k++){const r=await gh('journal/tplan.json');let sha=null,rem=null;
+  if(r.status===200){const j=await r.json();sha=j.sha;rem=JSON.parse(ub64(j.content||'')||'null')}else if(r.status!==404)return;
+  const m=new Map(tpGet().map(x=>[x.id,x]));let ch=false;for(const x of (Array.isArray(rem)?rem:[])){const l=m.get(x.id);if(!l||(x.u||0)>(l.u||0)){m.set(x.id,x);ch=true}}
+  const a=[...m.values()];if(ch){tpSet(a);const f=document.activeElement;if(!(f&&f.closest&&f.closest('#tplan')))tpRender()}
+  if(rem&&JSON.stringify(rem)===JSON.stringify(a))return;
+  const p=await gh('journal/tplan.json',{method:'PUT',body:JSON.stringify({message:'plan de trade '+new Date().toISOString().slice(0,16),content:b64(JSON.stringify(a)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
+tpRender();tpSync();
 async function imgURL(im){let b=await getImg(im.id);
  if(!b&&syncOn()){try{const r=await gh('journal/img/'+im.id+'.jpg',{raw:1});if(r.ok){b=await r.blob();await putImg(im.id,b)}}catch(e){}}
  return b?URL.createObjectURL(b):null}

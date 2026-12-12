@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261212s">
+<link rel="stylesheet" href="app.css?v=20261212t">
 <style>
 .jtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
 .mnav{display:flex;align-items:center;gap:8px}.mnav button,.jb{font:inherit;font-weight:800;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:inherit;cursor:pointer}
@@ -65,6 +65,7 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 </div></header>
 <main><section class="band"><div class="wrap">
  <div class="plan"><h2 data-e="🧭">Plan d'action</h2><div class="pcols" id="plan"></div><p class="legend" id="plst">Écris directement dans chaque colonne : c'est enregistré tout seul (et synchronisé entre Mac et iPhone si la synchro du journal est configurée). La phase en cours est entourée en jaune.</p></div>
+ <div class="tplan"><div class="tph"><h2 data-e="📘">Plan de Trade</h2><button type="button" class="jb" id="tpadd">+ Ajouter une sous-section</button></div><div id="tplan"></div></div>
  <div class="jtop"><div class="mnav"><button type="button" id="prev" aria-label="Mois précédent">‹</button><h1 id="mlab">…</h1><button type="button" id="next" aria-label="Mois suivant">›</button></div><button type="button" class="jb pri" id="add">+ Nouveau trade</button></div>
  <div class="hero"><div id="net"></div><div class="set"><label>Capital<input id="cap" type="number" min="0" step="100" inputmode="decimal"></label><label>Risque par trade (1 R) en %<input id="risk" type="number" min="0.1" step="0.1" inputmode="decimal"></label><label>Devise<select id="dev"><option>$</option><option>€</option></select></label></div></div>
  <div class="kps" id="kpis"></div>
@@ -96,7 +97,7 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 </form></dialog>
 <dialog class="jd" id="view"><div class="vb"><div id="vbody"></div><div class="fbt"><button type="button" class="jb" id="vedit">Modifier</button><button type="button" class="jb" id="vclose">Fermer</button></div></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261212s"></script>
-<script src="journal.js?v=20261212s"></script>
+<script src="alerts.js?v=20261212t"></script>
+<script src="journal.js?v=20261212t"></script>
 </body>
 </html>
