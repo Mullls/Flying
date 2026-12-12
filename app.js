@@ -463,4 +463,5 @@ if(PAGE==='forex'){let CBC=null;const cbOpen=(c,keep)=>{const dl=$('cbdlg'),inn=
 // Radio financière en direct (page Forex) : lecteurs TuneIn officiels, à droite des filtres du calendrier.
 if(document.body.dataset.page==='forex'&&document.getElementById('radio')){const $=id=>document.getElementById(id);const sel=$('rdsel'),box=$('rdbox');sel.value=localStorage.getItem('fx-radio')||'s165740';
  const load=()=>{box.innerHTML=`<iframe src="https://tunein.com/embed/player/${sel.value}/" title="Radio en direct" allow="autoplay; encrypted-media" style="width:100%;height:100px;border:0;border-radius:8px"></iframe>`};
- load();sel.onchange=()=>{localStorage.setItem('fx-radio',sel.value);load()};}
+ load();sel.onchange=()=>{localStorage.setItem('fx-radio',sel.value);load()};
+ $('fjsq').onclick=()=>{const w=window.open('https://www.financialjuice.com/home','fjsquawk','popup,width=460,height=760');if(!w)location.href='https://www.financialjuice.com/home'};}
