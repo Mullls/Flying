@@ -2,7 +2,7 @@
 // ForexFactory hebdomadaire (qui ne donne que la semaine en cours).
 // Source 1 : pages mensuelles ForexFactory (données JSON intégrées à la page).
 // Source 2 (secours) : calendrier Investing.com (même service que leur page publique).
-// Mis à jour toutes les 2 heures (les prévisions arrivent au fil des jours).
+// Mis à jour une fois par jour, après 7 h 30 heure de Paris (en même temps que le récap du matin).
 // Résultat : data/calmonth.json = { at, src, ok, err, events: [{ d, c, i, t, f, p }] }
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -19,10 +19,10 @@ const paris = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'E
 const today = `${paris.year}-${paris.month}-${paris.day}`, hm = +paris.hour * 60 + +paris.minute;
 const force = process.argv.includes('--force');
 if (!force && old) {
-  // Mise à jour toutes les 2 h : les prévisions (consensus) des semaines suivantes arrivent au fil des jours.
-  const fresh = old.ok && old.at && now - new Date(old.at) < 2 * 36e5;
+  // Une fois par jour, après 7 h 30 heure de Paris (en même temps que le récap du matin). En cas d'échec : nouvel essai toutes les 30 min.
+  const okToday = old.ok && old.day === today;
   const triedRecently = !old.ok && old.tried && now - new Date(old.tried) < 30 * 6e4;
-  if (fresh || triedRecently) { console.log('Calendrier du mois : à jour'); process.exit(0); }
+  if (okToday || triedRecently || (old.ok && hm < 450)) { console.log('Calendrier du mois : à jour'); process.exit(0); }
 }
 
 // Extrait le tableau JSON qui suit « days: » dans la page ForexFactory (comptage des crochets, chaînes comprises).
