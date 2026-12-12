@@ -54,20 +54,55 @@ async function sync(){if(!syncOn()){sstat('Sur cet appareil uniquement (synchro 
  syncing=false;if(again){again=false;sync()}}
 // ---------- Plan d'action (4 phases, texte libre par colonne) ----------
 const PH=[['Canaliser et appliquer','2026-11','2027-01','nov. 2026 → janv. 2027'],['Démo régulière + méthode répétable','2027-02','2027-04','févr. → avril 2027'],['Test sérieux du process','2027-05','2027-07','mai → juil. 2027'],['Sélection + montée prudente','2027-08','2027-09','août → sept. 2027']];
-const plGet=()=>{try{const o=JSON.parse(localStorage.getItem('fx-plan'));if(o&&Array.isArray(o.c))return o}catch(e){}return {c:['','','',''],u:[0,0,0,0]}};
+// o = { t:[titres], L:[[{k:'t'|'c', v, d}]] corps (lignes de texte ou cases), N:[[{v,d}]] conditions « Suivant si », u:[horodatage par colonne] }
+const plGet=()=>{let o=null;try{o=JSON.parse(localStorage.getItem('fx-plan'))}catch(e){}o=o||{};o.u=o.u||[0,0,0,0];o.t=o.t||[];o.L=o.L||[];o.N=o.N||[];
+ for(let i=0;i<4;i++){if(!Array.isArray(o.L[i]))o.L[i]=String((o.c||[])[i]||'').split('\n').filter((x,j,a)=>x||a.length===1).map(v=>({k:'t',v}));if(!o.L[i].length)o.L[i]=[{k:'t',v:''}];if(!Array.isArray(o.N[i]))o.N[i]=[]}
+ delete o.c;return o};
 const plSet=o=>{try{localStorage.setItem('fx-plan',JSON.stringify(o))}catch(e){}};
+const growL=ta=>{ta.style.height='auto';ta.style.height=ta.scrollHeight+'px'};
 const PHC=['#2563eb','#16a34a','#ea580c','#9333ea'];
-function plRender(){const o=plGet(),m=new Date().toISOString().slice(0,7);const box=$('plan');if(!box)return;const T=o.t||[];
- box.innerHTML=PH.map(([t,a,b,l],i)=>{const st=m<a?'à venir':m>b?'terminée':'en cours';return `<div class="pcol${st==='en cours'?' now':''}" style="--pc:${PHC[i]}"><div class="pht"><span class="pn">${i+1}</span><div><input class="pti" data-ti="${i}" value="${esc(T[i]||t)}" aria-label="Titre de la phase ${i+1}" title="Clique pour modifier le titre"><small>${esc(l)} · ${st}</small></div></div><textarea data-i="${i}" rows="7" placeholder="Objectifs, règles, ce que je travaille…">${esc(o.c[i]||'')}</textarea></div>`}).join('')}
-let plT=null;
-document.addEventListener('input',e=>{const ta=e.target.closest('#plan textarea,#plan .pti');if(!ta)return;const o=plGet();o.t=o.t||[];if(ta.dataset.ti!=null){const i=+ta.dataset.ti;o.t[i]=ta.value;o.u[i]=Date.now()}else{const i=+ta.dataset.i;o.c[i]=ta.value;o.u[i]=Date.now()}plSet(o);clearTimeout(plT);plT=setTimeout(plSync,2500)});
+const plDone=(o,i)=>o.N[i].length>0&&o.N[i].every(x=>x.d);
+let plT=null;const plSave=(o,i)=>{o.u[i]=Date.now();plSet(o);clearTimeout(plT);plT=setTimeout(plSync,2500)};
+function plRender(focus){const o=plGet();const box=$('plan');if(!box)return;
+ let cur=PH.findIndex((_,i)=>!plDone(o,i));if(cur<0)cur=4;
+ const line=(i,s,j,x)=>`<div class="pln${x.k==='c'||s==='N'?' ck':''}${x.d?' pdn':''}">${x.k==='c'||s==='N'?`<input type="checkbox" class="pcb" data-c="${i}" data-s="${s}" data-j="${j}"${x.d?' checked':''} aria-label="Fait">`:''}<textarea rows="1" class="plv" data-c="${i}" data-s="${s}" data-j="${j}" placeholder="${s==='N'?'Condition à remplir…':j===0?'Objectifs, règles, ce que je travaille…':''}">${esc(x.v||'')}</textarea></div>`;
+ box.innerHTML=PH.map(([t,a,b,l],i)=>{const st=i<cur?'✅ validée':i===cur?'en cours':'🔒 à venir',N=o.N[i],nd=N.filter(x=>x.d).length;
+  return `<div class="pcol${i===cur?' now':''}${i<cur?' ok':''}" style="--pc:${PHC[i]}"><div class="pht"><span class="pn">${i<cur?'✓':i+1}</span><div><textarea rows="1" class="pti" data-ti="${i}" aria-label="Titre de la phase ${i+1}" title="Clique pour modifier le titre">${esc(o.t[i]||t)}</textarea><small>${esc(l)} · ${st}</small></div></div>
+  <div class="pbody">${o.L[i].map((x,j)=>line(i,'L',j,x)).join('')}</div><div class="ptools"><button type="button" class="pck" data-tg="${i}" title="Transformer la ligne en case à cocher (ou l'inverse)">☑︎ Case à cocher</button></div>
+  <div class="pnext"><div class="pnh"><b>Suivant si</b><small>${N.length?`${nd}/${N.length} coché${nd>1?'s':''}`:'aucune condition'}</small></div><div class="pnl">${N.map((x,j)=>line(i,'N',j,x)).join('')}</div><button type="button" class="padd" data-an="${i}">+ Ajouter une condition</button></div></div>`}).join('');
+ box.querySelectorAll('.plv,.pti').forEach(growL);
+ if(focus){const el=box.querySelector(`.plv[data-c="${focus[0]}"][data-s="${focus[1]}"][data-j="${focus[2]}"]`);if(el){el.focus();const p=focus[3]==null?el.value.length:focus[3];el.setSelectionRange(p,p)}}}
+const arr=(o,i,s)=>s==='N'?o.N[i]:o.L[i];
+let plLast=null;
+if($('plan')){const box=$('plan');
+ box.addEventListener('focusin',e=>{const t=e.target.closest('.plv');if(t&&t.dataset.s==='L')plLast=[+t.dataset.c,+t.dataset.j]});
+ box.addEventListener('input',e=>{const t=e.target;const o=plGet();
+  if(t.classList.contains('pti')){const i=+t.dataset.ti;o.t[i]=t.value.replace(/\n/g,' ');growL(t);plSave(o,i);return}
+  if(t.classList.contains('plv')){const i=+t.dataset.c,a=arr(o,i,t.dataset.s),j=+t.dataset.j;if(!a[j])return;a[j].v=t.value;growL(t);plSave(o,i)}});
+ box.addEventListener('change',e=>{const t=e.target;if(!t.classList.contains('pcb'))return;const o=plGet(),i=+t.dataset.c,a=arr(o,i,t.dataset.s),j=+t.dataset.j;if(!a[j])return;a[j].d=t.checked?1:0;plSave(o,i);plRender()});
+ box.addEventListener('keydown',e=>{const t=e.target;if(t.classList.contains('pti')&&e.key==='Enter'){e.preventDefault();t.blur();return}if(!t.classList.contains('plv'))return;const o=plGet(),i=+t.dataset.c,s=t.dataset.s,a=arr(o,i,s),j=+t.dataset.j;if(!a[j])return;
+  if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();const p=t.selectionStart,cur=a[j];
+   // Entrée sur une case vide : elle redevient une ligne de texte (comme dans Notes)
+   if(s==='L'&&cur.k==='c'&&!cur.v){cur.k='t';delete cur.d;plSave(o,i);plRender([i,s,j]);return}
+   const rest=cur.v.slice(p);cur.v=cur.v.slice(0,p);a.splice(j+1,0,s==='N'?{v:rest}:{k:cur.k,v:rest});plSave(o,i);plRender([i,s,j+1,0]);return}
+  if(e.key==='Backspace'&&t.selectionStart===0&&t.selectionEnd===0){
+   if(s==='L'&&a[j].k==='c'){e.preventDefault();a[j].k='t';delete a[j].d;plSave(o,i);plRender([i,s,j,0]);return}
+   if(j>0||(s==='N'&&!a[j].v)){e.preventDefault();if(j>0){const pv=a[j-1],l=pv.v.length;pv.v+=a[j].v;a.splice(j,1);plSave(o,i);plRender([i,s,j-1,l])}else{a.splice(j,1);plSave(o,i);plRender()}}}
+  if(e.key==='ArrowUp'&&j>0&&t.selectionStart===0){e.preventDefault();plRender([i,s,j-1])}
+  if(e.key==='ArrowDown'&&j<a.length-1&&t.selectionStart===t.value.length){e.preventDefault();plRender([i,s,j+1,0])}});
+ box.addEventListener('mousedown',e=>{if(e.target.closest('.pck'))e.preventDefault()});
+ box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=plGet();
+  if(b.dataset.tg!=null){const i=+b.dataset.tg;let j=plLast&&plLast[0]===i?plLast[1]:o.L[i].length-1;const x=o.L[i][j];
+   if(x.k==='c'){x.k='t';delete x.d}else if(x.v||j===o.L[i].length-1&&!x.v){x.k='c'}plSave(o,i);plRender([i,'L',j]);return}
+  if(b.dataset.an!=null){const i=+b.dataset.an;o.N[i].push({v:''});plSave(o,i);plRender([i,'N',o.N[i].length-1]);return}});}
 async function plSync(){if(!syncOn())return;try{for(let k=0;k<3;k++){const r=await gh('journal/plan.json');let sha=null,rem=null;
   if(r.status===200){const j=await r.json();sha=j.sha;rem=JSON.parse(ub64(j.content||'')||'null')}else if(r.status!==404)return;
-  const o=plGet();let ch=false;if(rem&&Array.isArray(rem.c))for(let i=0;i<4;i++)if((rem.u[i]||0)>(o.u[i]||0)){o.c[i]=rem.c[i];o.t=o.t||[];o.t[i]=(rem.t||[])[i];o.u[i]=rem.u[i];ch=true}
+  const o=plGet();let ch=false;
+  if(rem){if(!Array.isArray(rem.L))rem.L=(rem.c||[]).map(c=>String(c||'').split('\n').map(v=>({k:'t',v})));rem.N=rem.N||[];rem.t=rem.t||[];rem.u=rem.u||[];
+   for(let i=0;i<4;i++)if((rem.u[i]||0)>(o.u[i]||0)){o.L[i]=rem.L[i]||o.L[i];o.N[i]=rem.N[i]||[];o.t[i]=rem.t[i];o.u[i]=rem.u[i];ch=true}}
   if(ch){plSet(o);const a=document.activeElement;if(!(a&&a.closest&&a.closest('#plan')))plRender()}
   if(rem&&JSON.stringify(rem)===JSON.stringify(o))return;
   const p=await gh('journal/plan.json',{method:'PUT',body:JSON.stringify({message:'plan '+new Date().toISOString().slice(0,16),content:b64(JSON.stringify(o)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
-plRender();plSync();
 // ---------- Plan de Trade (sous-sections libres : titre, sous-titre facultatif, corps) ----------
 const tpGet=()=>{try{const a=JSON.parse(localStorage.getItem('fx-tplan'));if(Array.isArray(a))return a}catch(e){}return []};
 const tpSet=a=>{try{localStorage.setItem('fx-tplan',JSON.stringify(a))}catch(e){}};
@@ -88,7 +123,7 @@ async function tpSync(){if(!syncOn())return;try{for(let k=0;k<3;k++){const r=awa
   const a=[...m.values()];if(ch){tpSet(a);const f=document.activeElement;if(!(f&&f.closest&&f.closest('#tplan')))tpRender()}
   if(rem&&JSON.stringify(rem)===JSON.stringify(a))return;
   const p=await gh('journal/tplan.json',{method:'PUT',body:JSON.stringify({message:'plan de trade '+new Date().toISOString().slice(0,16),content:b64(JSON.stringify(a)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
-tpRender();tpSync();
+tpRender();tpSync();plRender();plSync();
 async function imgURL(im){let b=await getImg(im.id);
  if(!b&&syncOn()){try{const r=await gh('journal/img/'+im.id+'.jpg',{raw:1});if(r.ok){b=await r.blob();await putImg(im.id,b)}}catch(e){}}
  return b?URL.createObjectURL(b):null}
