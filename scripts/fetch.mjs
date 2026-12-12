@@ -152,7 +152,6 @@ async function main() {
     } catch { sources.at(-1).ok = false; sources.at(-1).err = 'JSON invalide'; }
   }
   // Au-delà de la semaine en cours : calendrier du mois (data/calmonth.json, scripts/calmonth.mjs, mis à jour chaque matin).
-  try { const { execFileSync } = await import('node:child_process'); console.log(execFileSync(process.execPath, [new URL('./ranges.mjs', import.meta.url).pathname], { encoding: 'utf8', timeout: 90000 }).trim()); } catch (e) { console.warn('ranges', e.message); }
   try { const { execFileSync } = await import('node:child_process'); console.log(execFileSync(process.execPath, [new URL('./calmonth.mjs', import.meta.url).pathname], { encoding: 'utf8', timeout: 120000 }).trim()); } catch (e) { console.warn('calmonth', e.message); }
   try {
     const cm = JSON.parse(await readFile(new URL('../data/calmonth.json', import.meta.url), 'utf8'));
