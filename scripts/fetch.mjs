@@ -483,15 +483,25 @@ async function main() {
         if (!x) continue;
         for (const m of x.matchAll(/<item>([\s\S]*?)<\/item>/g)) { const t = tag(m[1], 'title'), d = tag(m[1], 'description').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); if (t && d.length > 40) B.push({ k: nt(t), w: words(t), d }); }
       }
-      const bs = sources.filter(x => x.label === 'Résumés (Bing News)'); for (const x of bs) sources.splice(sources.indexOf(x), 1);
-      if (bs.length) sources.push({ label: 'Résumés des titres Google News (Bing News RSS)', ok: bs.some(x => x.ok), err: bs.some(x => x.ok) ? undefined : 'flux en échec' });
-      let hit = 0;
+      let hit = 0, asked = 0;
+      const pick = (n, list) => { const k = nt(n.t), w = words(n.t); return list.find(b => b.k === k || b.k.startsWith(k.slice(0, 60)) || k.startsWith(b.k.slice(0, 60))) || list.find(b => { let c = 0; for (const x of w) if (b.w.has(x)) c++; return w.size >= 4 && c / Math.max(w.size, Math.min(b.w.size, w.size + 3)) >= 0.6; }); };
+      const setX = (n, b) => { n.x = b.d.length > 420 ? b.d.slice(0, 400).replace(/\s+\S*$/, '') + '…' : b.d; sums[n.u] = n.x; hit++; };
       for (const n of all) {
         if (n.x || !/news\.google\./.test(n.u)) continue;
-        const k = nt(n.t), w = words(n.t);
-        const b = B.find(b => b.k === k || b.k.startsWith(k.slice(0, 60)) || k.startsWith(b.k.slice(0, 60))) || B.find(b => { let c = 0; for (const x of w) if (b.w.has(x)) c++; return w.size >= 4 && c / Math.max(w.size, b.w.size) >= 0.7; });
-        if (b) { n.x = b.d.length > 420 ? b.d.slice(0, 400).replace(/\s+\S*$/, '') + '…' : b.d; sums[n.u] = n.x; hit++; }
+        let b = pick(n, B);
+        // Pas trouvé dans les flux généraux : on cherche le titre lui-même sur Bing News (une fois par article, 15 par passage).
+        if (!b && !(('b|' + n.u) in sums) && asked < 15) {
+          asked++; sums['b|' + n.u] = '';
+          const x = await get('https://www.bing.com/news/search?format=rss&q=' + encodeURIComponent('"' + n.t.slice(0, 90) + '"'), 'Résumés (Bing News)');
+          const L = [];
+          if (x) for (const m of x.matchAll(/<item>([\s\S]*?)<\/item>/g)) { const t = tag(m[1], 'title'), d = tag(m[1], 'description').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); if (t && d.length > 40) L.push({ k: nt(t), w: words(t), d }); }
+          b = pick(n, L);
+        }
+        if (b) setX(n, b);
       }
+      const bs = sources.filter(x => x.label === 'Résumés (Bing News)'); for (const x of bs) sources.splice(sources.indexOf(x), 1);
+      if (bs.length) sources.push({ label: 'Résumés des titres Google News (Bing News RSS)', ok: bs.some(x => x.ok), err: bs.some(x => x.ok) ? undefined : 'flux en échec' });
+      const bsrc = sources.find(x => x.label === 'Résumés des titres Google News (Bing News RSS)'); if (bsrc) bsrc.n = { extraits: B.length, trouves: hit, demandes: asked };
       console.log('Résumés Bing pour Google News :', hit, 'sur', all.filter(n => /news\.google\./.test(n.u)).length, '(', B.length, 'extraits Bing )');
     }
     const need = all.filter(n => !n.x && !(n.u in sums) && !/news\.google\.|financialjuice/.test(n.u) && n.d && new Date(n.d) > Date.now() - 2 * 864e5).slice(0, 25);
@@ -508,7 +518,7 @@ async function main() {
         sums[n.u] = x; if (x) n.x = x;
       } catch { sums[n.u] = ''; }
     }));
-    const keep = new Set(all.map(n => n.u));
+    const keep = new Set(all.flatMap(n => [n.u, 'b|' + n.u]));
     sums = Object.fromEntries(Object.entries(sums).filter(([u]) => keep.has(u)));
     await writeFile(SUMS, JSON.stringify(sums));
     console.log('Résumés :', all.filter(n => n.x).length, 'sur', all.length, '(', need.length, 'pages lues )');
