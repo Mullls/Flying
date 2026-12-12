@@ -151,6 +151,15 @@ async function main() {
       }
     } catch { sources.at(-1).ok = false; sources.at(-1).err = 'JSON invalide'; }
   }
+  // Au-delà de la semaine en cours : calendrier du mois (data/calmonth.json, scripts/calmonth.mjs, mis à jour chaque matin).
+  try { const { execFileSync } = await import('node:child_process'); console.log(execFileSync(process.execPath, [new URL('./calmonth.mjs', import.meta.url).pathname], { encoding: 'utf8', timeout: 120000 }).trim()); } catch (e) { console.warn('calmonth', e.message); }
+  try {
+    const cm = JSON.parse(await readFile(new URL('../data/calmonth.json', import.meta.url), 'utf8'));
+    const lastW = events.reduce((m, e) => Math.max(m, +new Date(e.d)), 0);
+    let n = 0;
+    for (const e of cm.events || []) if (CUR.includes(e.c) && +new Date(e.d) > Math.max(lastW, Date.now() - 864e5) + 6e4) { events.push({ ...e, a: '' }); n++; }
+    sources.push({ label: 'Calendrier du mois (' + (cm.src || '?') + (cm.at ? ', ' + cm.at.slice(0, 10) : '') + ')', ok: !!cm.ok || n > 0, ...(cm.ok ? {} : { err: cm.err || 'pas encore récupéré' }), url: cm.src === 'Investing.com' ? 'https://www.investing.com/economic-calendar/' : 'https://www.forexfactory.com/calendar?month=this' });
+  } catch { sources.push({ label: 'Calendrier du mois', ok: false, err: 'pas encore récupéré' }); }
   // Chiffre publié (« actual ») : le flux ForexFactory ne le donne pas. On essaie le flux RSS public
   // du calendrier Myfxbook et on rapproche par devise + heure.
   {
