@@ -12,7 +12,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261212z">
+<link rel="stylesheet" href="app.css?v=20261213a">
 </head>
 <body data-page="home">
 <header class="band"><div class="wrap">
@@ -42,6 +42,7 @@
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
   <h2 data-e="📰">News</h2>
+  <div class="nsrch"><input type="search" id="nq" placeholder="🔎 Rechercher dans les news (ex. Fed, pétrole, Japon…)" autocomplete="off" enterkeyhint="search"><button type="button" id="nqx" hidden aria-label="Effacer">✕</button></div>
   <div class="filt nkf" id="nk"><button data-k="all">Toutes <small></small></button><button data-k="w">🌍 Monde <small></small></button><button data-k="fx">💱 Forex <small></small></button><button data-k="geo">⚔️ Géopolitique <small></small></button><button data-k="cat">🌪️ Catastrophes <small></small></button><button data-k="pol">🏛️ Politique <small></small></button><button data-k="eco">📊 Économie <small></small></button><button data-k="cb">🏦 Banques centrales <small></small></button><button data-k="mkt">📈 Marchés <small></small></button><button data-k="oth">📰 Autres <small></small></button></div>
   <div class="nf" id="nf"><button data-n="all">Toutes</button><button data-n="big">Celles qui ont fait bouger le prix</button></div>
   <p class="legend">Clique sur un titre suivi de ▾ pour lire son résumé, la source est juste en dessous. Sans ▾, le clic ouvre directement l'article. Glisse une info vers la gauche pour la marquer comme lue. Sous chaque info : la réaction sur 30 minutes des devises concernées de ta sélection (et du CAC 40 pour Monde), en jaune au-delà de 0,15 %.</p>
@@ -57,7 +58,7 @@
 </main>
 <dialog id="hist" aria-labelledby="hth"><div class="hh"><h2 id="hth" data-e="🕑">Historique des actus majeures</h2><button class="x" aria-label="Fermer">×</button></div><div class="hb"></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261212z"></script>
-<script src="app.js?v=20261212z"></script>
+<script src="alerts.js?v=20261213a"></script>
+<script src="app.js?v=20261213a"></script>
 </body>
 </html>
