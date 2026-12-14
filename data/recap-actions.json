@@ -1121,24 +1121,228 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-14T16:48:33Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Clôture en légère hausse sur le continent : Euro Stoxx 50 +0,28 % à 6 092, DAX +0,42 % à 25 421, CAC 40 stable (+0,03 %) à 8 232 ; le Stoxx 600 finit à plat (−0,02 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html"
+        }
+       ]
+      },
+      {
+       "t": "Londres à la traîne : FTSE 100 −0,1 % vers 10 780, freiné par les mineurs (Rio Tinto, Anglo American, Fresnillo, Endeavour) avec l'or en baisse de 1,5 %.",
+       "s": [
+        {
+         "n": "Tickmill",
+         "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "En hausse : télécoms (+1,8 %), immobilier, technologie (+0,6 %, ASML +0,5 %, SAP +0,6 %) ; à Londres, BP soutenu par la vente de ses actifs en mer du Nord à Serica (jusqu'à 3,6 Md$), Computacenter +2 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Tickmill",
+         "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
+        }
+       ]
+      },
+      {
+       "t": "En baisse : matières premières (−2,3 %), santé (Novo Nordisk −2,7 %), luxe (LVMH −1,6 %), Airbus −1 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Ambiance plus prudente l'après-midi : propos durs de Trump sur l'Iran, nouveau pétrolier en feu à Ormuz, Brent au-dessus de 85 $.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-risk-sentiment-deteriorates-no-clear-catalyst-except-trump-s-hawkish-iran-remarks/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893301/Iran-claims-another-tanker-caught-fire-in-Hormuz-on-Monday---Tasnim.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "BCE : Pablo Hernández de Cos nommé pour succéder à Christine Lagarde le 8 février 2027 ; l'euro reste sous pression avant la réunion de jeudi (EUR/USD 1,075).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893227/ECB-names-Hernandez-de-Cos-as-next-President-from-8-Feb-ECBs-Lagarde-to-step-down-Feb-8-2027.aspx?xy=rss"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3JjYWFiRFF0RVRRcklrTGNtRnktRjVNcnhQaGd5R3lCWVUwSjhoRm16WjZCZ3NudDRnZ3lKRGlDbWItMWNWeWxXM04xd19vYVUxSjNnblpmVXJWYVdUZlZhbllkX1RqUXhoa3c0WUM5emlCaWYwYnF1MGxRTXg5d2NqZzFMcEFQMHlMdldMb29WNlJGamphS3Y3bm5ra21D?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Ouverture en hausse et Euro Stoxx 50 au-dessus de 6 075 : confirmé, clôture à 6 092 (+0,28 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Semi-conducteurs (ASML) meilleurs que l'indice : confirmé, ASML +0,5 % et tech européenne +0,6 %, malgré le dossier des contrôles à l'export avant le G20.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Énergie à la traîne tant que le Brent reste sous 85 $ : démenti, le Brent a dépassé 85 $ et le pétrole et gaz (+0,2 %) a fait mieux que le Stoxx 600.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893301/Iran-claims-another-tanker-caught-fire-in-Hormuz-on-Monday---Tasnim.aspx?xy=rss"
+        }
+       ],
+       "v": "ko"
+      },
+      {
+       "t": "DAX au-dessus de 25 500 en séance : en partie, le DAX a regagné du terrain (+0,42 %) mais clôture à 25 421, sous ce seuil.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html"
+        }
+       ],
+       "v": "mixte"
+      },
+      {
+       "t": "EUR/GBP calme autour de 0,835 : confirmé, euro et livre ont tous deux fléchi face au dollar (EUR/USD 1,075, GBP/USD sous 1,29), soit environ 0,834.",
+       "s": [
+        {
+         "n": "Tickmill",
+         "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3JjYWFiRFF0RVRRcklrTGNtRnktRjVNcnhQaGd5R3lCWVUwSjhoRm16WjZCZ3NudDRnZ3lKRGlDbWItMWNWeWxXM04xd19vYVUxSjNnblpmVXJWYVdUZlZhbllkX1RqUXhoa3c0WUM5emlCaWYwYnF1MGxRTXg5d2NqZzFMcEFQMHlMdldMb29WNlJGamphS3Y3bm5ra21D?oc=5"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "L'Europe attend les banques centrales : rebond timide après la semaine de baisse, sans vrai catalyseur avant jeudi (BCE et BoE).",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html"
+        },
+        {
+         "n": "WSJ",
+         "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole et Ormuz restent le principal risque : un Brent qui monte pèse sur les mineurs, le luxe et soutient l'énergie.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-risk-sentiment-deteriorates-no-clear-catalyst-except-trump-s-hawkish-iran-remarks/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893301/Iran-claims-another-tanker-caught-fire-in-Hormuz-on-Monday---Tasnim.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Demain 8h00 (Paris), chômage britannique, puis inflation mercredi : les marchés voient environ 80 % de chances d'une hausse de la BoE à 4,25 %.",
+       "s": [
+        {
+         "n": "Tickmill",
+         "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-14T13:48:21Z",
+  "at": "2026-12-14T16:48:33Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Les futures américains montent avant l'ouverture de 15h30 (Paris), portés par un rebond des valeurs de l'IA après une semaine à −3,2 % pour le S&P 500.",
+      "t": "L'Europe a fini en légère hausse (Euro Stoxx 50 +0,28 %, DAX +0,42 %) mais Londres recule un peu (FTSE 100 −0,1 %) ; Wall Street est stable en séance.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
         "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+        "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html"
        }
       ]
      },
@@ -1165,6 +1369,15 @@
       ]
      },
      {
+      "t": "BCE : Pablo Hernández de Cos succédera à Christine Lagarde le 8 février 2027.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9893227/ECB-names-Hernandez-de-Cos-as-next-President-from-8-Feb-ECBs-Lagarde-to-step-down-Feb-8-2027.aspx?xy=rss"
+       }
+      ]
+     },
+     {
       "t": "Le Tankan japonais est au plus haut depuis 1991 (+27), ce qui renforce une hausse de taux de la BoJ cette semaine.",
       "s": [
        {
@@ -1174,15 +1387,6 @@
        {
         "n": "investingLive",
         "u": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/"
-       }
-      ]
-     },
-     {
-      "t": "Le pétrole remonte vers 85,5 $ (Brent) après les pétroliers touchés par des mines près d'Ormuz.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
        }
       ]
      }
@@ -1215,23 +1419,40 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "À la mi-journée, l'Europe progresse à peine : Euro Stoxx 50 +0,1 % vers 6 083, DAX +0,2 % vers 25 369, CAC 40 +0,1 %, FTSE 100 stable.",
+      "t": "Clôture : Euro Stoxx 50 6 092 (+0,28 %), DAX 25 421 (+0,42 %), CAC 40 8 232 (stable), FTSE 100 vers 10 780 (−0,1 %).",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Tickmill",
+        "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
        }
       ]
      },
      {
-      "t": "Vendredi, l'Europe avait fini en baisse (DAX −1,13 %, FTSE 100 −0,79 %) ; demain 8h00 (Paris), chômage britannique avant la BoE de jeudi.",
+      "t": "Tech et télécoms en tête ; mineurs, santé (Novo Nordisk −2,7 %) et luxe (LVMH −1,6 %) en queue.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "ForexFactory",
+        "n": "Tickmill",
+        "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
+       }
+      ]
+     },
+     {
+      "t": "Demain 8h00 (Paris) : chômage britannique, dernier test avant la BoE de jeudi (hausse à 4,25 % vue à 80 %).",
+      "s": [
+       {
+        "n": "Tickmill",
+        "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
+       },
+       {
+        "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
        }
       ]
@@ -1302,6 +1523,19 @@
         "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
        }
       ]
+     },
+     {
+      "t": "Londres et l'Europe : 3 prévisions confirmées (ouverture en hausse, ASML, EUR/GBP calme), 1 en partie (DAX sous 25 500) et 1 démentie (énergie).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Tickmill",
+        "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
+       }
+      ]
      }
     ]
    },
@@ -1309,11 +1543,11 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce soir 17h30 (Paris), clôture européenne : l'Europe a-t-elle suivi l'ouverture de New York ?",
+      "t": "Ce soir 22h00 (Paris), clôture de New York, puis résultats d'Oracle : test pour la tech avant l'Asie mardi.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---14th-december-2026-orcl"
        }
       ]
      },
