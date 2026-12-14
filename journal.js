@@ -124,7 +124,52 @@ async function tpSync(){if(!syncOn())return;try{for(let k=0;k<3;k++){const r=awa
   const a=[...m.values()];if(ch){tpSet(a);const f=document.activeElement;if(!(f&&f.closest&&f.closest('#tplan')))tpRender()}
   if(rem&&JSON.stringify(rem)===JSON.stringify(a))return;
   const p=await gh('journal/tplan.json',{method:'PUT',body:JSON.stringify({message:'plan de trade '+new Date().toISOString().slice(0,16),content:b64(JSON.stringify(a)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
-tpRender();tpSync();plRender();plSync();
+tpRender();tpSync();plRender();plSync();setTimeout(()=>{rcRender();rcSync()},0);
+// ---------- Récap perso (PDF par jour, par semaine, par mois) ----------
+// Fichiers dans IndexedDB (magasin imgs, clé rc-<type>-<période>), liste dans localStorage fx-rcp,
+// synchro vers journal/recaps.json + journal/recap/<clé>.pdf du dépôt privé.
+const RCT={d:['Quotidien','models/recap-quotidien.pdf'],w:['Hebdo','models/recap-hebdo.pdf'],m:['Mensuel','models/recap-mensuel.pdf']};
+let rcM=new Date(new Date().getFullYear(),new Date().getMonth(),1),rcPick=null;
+const rcGet=()=>{try{return JSON.parse(localStorage.getItem('fx-rcp'))||{}}catch(e){return {}}};
+const rcSet=o=>{try{localStorage.setItem('fx-rcp',JSON.stringify(o))}catch(e){}};
+const isoWk=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return [t.getUTCFullYear(),Math.ceil(((t-y)/864e5+1)/7)]};
+const rcKey=(t,p)=>'rc-'+t+'-'+p;
+function rcRender(){const box=$('rcp');if(!box)return;const o=rcGet(),y=rcM.getFullYear(),m=rcM.getMonth(),today=ymd(new Date());
+ const has=k=>o[k]&&!o[k].del;
+ const cell=(k,lab,sub,cls='')=>`<button type="button" class="rcc${has(k)?' on':''}${cls}" data-rk="${k}" title="${has(k)?'Ouvrir, remplacer ou supprimer le PDF':'Importer le PDF rempli'}"><b>${lab}</b>${sub?`<small>${sub}</small>`:''}<span class="rci">${has(k)?'📄':'＋'}</span></button>`;
+ const nd=new Date(y,m+1,0).getDate(),first=(new Date(y,m,1).getDay()+6)%7;
+ let days='';for(let i=0;i<first;i++)days+='<span class="rcc ph"></span>';
+ for(let d=1;d<=nd;d++){const dt=new Date(y,m,d),k=rcKey('d',ymd(dt)),we=dt.getDay()===0||dt.getDay()===6;days+=cell(k,d,'',(we?' we':'')+(ymd(dt)===today?' td':''))}
+ const wks=[];for(let d=1;d<=nd;d++){const [wy,wn]=isoWk(new Date(y,m,d));const k=rcKey('w',wy+'-S'+String(wn).padStart(2,'0'));if(!wks.some(x=>x[0]===k)){const mon=new Date(y,m,d-((new Date(y,m,d).getDay()+6)%7));wks.push([k,'Semaine '+wn,'du '+mon.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})])}}
+ const mk=rcKey('m',y+'-'+String(m+1).padStart(2,'0'));
+ const cnt=Object.keys(o).filter(k=>has(k)&&k.startsWith('rc-d-'+y+'-'+String(m+1).padStart(2,'0'))).length;
+ box.innerHTML=`<div class="rcnav"><button type="button" data-rm="-1" aria-label="Mois précédent">‹</button><b>${rcM.toLocaleDateString('fr-FR',{month:'long',year:'numeric'})}</b><button type="button" data-rm="1" aria-label="Mois suivant">›</button><span class="legend">${cnt} récap${cnt>1?'s':''} quotidien${cnt>1?'s':''} ce mois-ci</span></div>
+ <div class="rcg"><div><h3>Quotidien <a class="rcdl" href="${RCT.d[1]}" download>modèle PDF ↓</a></h3><div class="rcw">${['L','M','M','J','V','S','D'].map(x=>`<span class="rch">${x}</span>`).join('')}${days}</div></div>
+ <div><h3>Hebdo <a class="rcdl" href="${RCT.w[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${wks.map(([k,l,s])=>cell(k,l,s)).join('')}</div>
+ <h3 style="margin-top:14px">Mensuel <a class="rcdl" href="${RCT.m[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${cell(mk,rcM.toLocaleDateString('fr-FR',{month:'long'}),'récap du mois')}</div></div></div>
+ <div class="rcpop" id="rcpop" hidden></div><input type="file" id="rcfile" accept="application/pdf" hidden>`}
+async function rcOpen(k){const o=rcGet();let b=await getImg(k);if(!b&&syncOn()){try{const r=await gh('journal/recap/'+k+'.pdf',{raw:1});if(r.ok){b=await r.blob();await putImg(k,b)}}catch(e){}}
+ if(!b){sstat('PDF introuvable sur cet appareil.',1);return}const u=URL.createObjectURL(new Blob([b],{type:'application/pdf'}));window.open(u,'_blank')}
+if($('rcp')){const box=$('rcp');
+ box.addEventListener('click',async e=>{const nv=e.target.closest('[data-rm]');if(nv){rcM=new Date(rcM.getFullYear(),rcM.getMonth()+ +nv.dataset.rm,1);rcRender();return}
+  const act=e.target.closest('[data-ra]');if(act){const k=rcPick,a=act.dataset.ra;$('rcpop').hidden=true;if(a==='open')rcOpen(k);if(a==='rep')$('rcfile').click();
+   if(a==='del'){if(act.dataset.c!=='1'){act.dataset.c='1';act.textContent='Confirmer la suppression';$('rcpop').hidden=false;return}const o=rcGet();o[k]={...(o[k]||{}),del:1,u:Date.now()};rcSet(o);rcRender();rcSync()}return}
+  const c=e.target.closest('[data-rk]');if(!c)return;rcPick=c.dataset.rk;const o=rcGet();
+  if(!o[rcPick]||o[rcPick].del){$('rcfile').click();return}
+  const pop=$('rcpop'),r=c.getBoundingClientRect(),br=box.getBoundingClientRect();pop.style.left=Math.min(r.left-br.left,br.width-220)+'px';pop.style.top=(r.bottom-br.top+4)+'px';
+  pop.innerHTML=`<small>${esc(o[rcPick].n||'récap.pdf')}</small><button type="button" data-ra="open">📖 Ouvrir</button><button type="button" data-ra="rep">🔁 Remplacer</button><button type="button" data-ra="del">🗑 Supprimer</button>`;pop.hidden=false});
+ document.addEventListener('click',e=>{const p=$('rcpop');if(p&&!p.hidden&&!e.target.closest('#rcpop')&&!e.target.closest('[data-rk]'))p.hidden=true});
+ box.addEventListener('change',async e=>{if(e.target.id!=='rcfile')return;const f=e.target.files[0];e.target.value='';if(!f||!rcPick)return;
+  if(f.type&&f.type!=='application/pdf'&&!/\.pdf$/i.test(f.name)){sstat('Choisis un fichier PDF.',1);return}
+  await putImg(rcPick,f);const o=rcGet();o[rcPick]={n:f.name,s:f.size,u:Date.now(),up:0};rcSet(o);rcRender();rcSync()});}
+async function rcSync(){if(!syncOn())return;try{
+  const o=rcGet();for(const [k,v] of Object.entries(o))if(!v.del&&!v.up){const b=await getImg(k);if(!b)continue;
+   let sha;const h=await gh('journal/recap/'+k+'.pdf');if(h.ok)sha=(await h.json()).sha;
+   const p=await gh('journal/recap/'+k+'.pdf',{method:'PUT',body:JSON.stringify({message:'récap '+k,content:await blob64(b),...(sha?{sha}:{})})});if(p.ok){v.up=1;rcSet(o)}}
+  for(let t=0;t<3;t++){const r=await gh('journal/recaps.json');let sha=null,rem={};if(r.status===200){const j=await r.json();sha=j.sha;rem=JSON.parse(ub64(j.content||'')||'{}')}else if(r.status!==404)return;
+   const l=rcGet();let ch=false;for(const [k,v] of Object.entries(rem))if(!l[k]||(v.u||0)>(l[k].u||0)){l[k]={...v,up:1};ch=true;try{await tx('imgs','readwrite',s=>s.delete(k))}catch(e){}}
+   if(ch){rcSet(l);rcRender()}const out=Object.fromEntries(Object.entries(l).map(([k,v])=>[k,{n:v.n,s:v.s,u:v.u,...(v.del?{del:1}:{})}]));
+   if(JSON.stringify(out)===JSON.stringify(rem))return;const p=await gh('journal/recaps.json',{method:'PUT',body:JSON.stringify({message:'récaps',content:b64(JSON.stringify(out)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
 async function imgURL(im){let b=await getImg(im.id);
  if(!b&&syncOn()){try{const r=await gh('journal/img/'+im.id+'.jpg',{raw:1});if(r.ok){b=await r.blob();await putImg(im.id,b)}}catch(e){}}
  return b?URL.createObjectURL(b):null}

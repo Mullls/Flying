@@ -1,0 +1,338 @@
+"""Modèles PDF à remplir (formulaires) pour le Récap perso du Journal Flying.
+Usage : python3 scripts/recap_templates.py  →  models/recap-quotidien.pdf, recap-hebdo.pdf, recap-mensuel.pdf
+"""
+from reportlab.lib.pagesizes import A4
+from reportlab.pdfgen import canvas
+from reportlab.lib.colors import HexColor, white
+import os
+
+W, H = A4
+M = 36  # marge
+INK = HexColor('#101418'); Y = HexColor('#ffd84a'); MUTE = HexColor('#64748b'); LINE = HexColor('#cbd5e1'); FILL = HexColor('#f8fafc')
+ZONE = {'fx': HexColor('#2563eb'), 'stk': HexColor('#16a34a'), 'cry': HexColor('#ea580c'), 'eco': HexColor('#9333ea'), 'trd': HexColor('#101418')}
+
+
+class Doc:
+    def __init__(self, path, kind, title):
+        self.c = canvas.Canvas(path, pagesize=A4)
+        self.c.setTitle(title); self.c.setAuthor('Flying'); self.c.setSubject(kind)
+        self.kind, self.title, self.page, self.n = kind, title, 0, 0
+        self.y = H
+
+    def fid(self, base):
+        self.n += 1
+        return f'p{self.page}_{base}_{self.n}'
+
+    def new(self, title, sub='', zone='trd'):
+        if self.page:
+            self.c.showPage()
+        self.page += 1
+        c = self.c
+        c.setFillColor(INK); c.rect(0, H - 58, W, 58, stroke=0, fill=1)
+        c.setFillColor(ZONE[zone]); c.rect(0, H - 62, W, 4, stroke=0, fill=1)
+        # petit avion jaune
+        c.setFillColor(Y); p = c.beginPath(); p.moveTo(M, H - 38); p.lineTo(M + 18, H - 30); p.lineTo(M, H - 22); p.lineTo(M + 4, H - 30); p.close(); c.drawPath(p, stroke=0, fill=1)
+        c.setFillColor(white); c.setFont('Helvetica-Bold', 16); c.drawString(M + 28, H - 34, title)
+        c.setFont('Helvetica', 9); c.setFillColor(HexColor('#cbd5e1')); c.drawString(M + 28, H - 48, sub or self.title)
+        c.setFillColor(Y); c.setFont('Helvetica-Bold', 9); c.drawRightString(W - M, H - 34, self.kind.upper())
+        c.setFillColor(HexColor('#94a3b8')); c.setFont('Helvetica', 8); c.drawRightString(W - M, H - 48, f'page {self.page}')
+        c.setFillColor(MUTE); c.setFont('Helvetica', 7); c.drawString(M, 18, 'Flying · Récap perso · remplis les champs puis importe ce PDF dans le Journal')
+        self.y = H - 80
+
+    def h(self, txt, zone='trd'):
+        c = self.c
+        if self.y < 90:
+            return
+        c.setFillColor(ZONE[zone]); c.rect(M, self.y - 2, 3, 13, stroke=0, fill=1)
+        c.setFillColor(INK); c.setFont('Helvetica-Bold', 11); c.drawString(M + 8, self.y, txt)
+        self.y -= 16
+
+    def hint(self, txt):
+        self.c.setFillColor(MUTE); self.c.setFont('Helvetica-Oblique', 8); self.c.drawString(M, self.y, txt); self.y -= 12
+
+    def field(self, label, h=40, x=M, w=None, multi=True, advance=True, name='f'):
+        c = self.c; w = w or (W - 2 * M)
+        if label:
+            c.setFillColor(MUTE); c.setFont('Helvetica-Bold', 7.5); c.drawString(x, self.y, label.upper())
+        top = self.y - 3
+        c.acroForm.textfield(name=self.fid(name), x=x, y=top - h, width=w, height=h, borderColor=LINE, fillColor=FILL, textColor=INK,
+                             fontName='Helvetica', fontSize=9 if multi else 10, borderWidth=0.8, fieldFlags='multiline' if multi else '', forceBorder=True, tooltip=label or '')
+        if advance:
+            self.y = top - h - 12
+        return top - h
+
+    def row(self, labels, h=22, multi=False, ratios=None):
+        ratios = ratios or [1] * len(labels)
+        tot = sum(ratios); gap = 8; x = M; avail = W - 2 * M - gap * (len(labels) - 1); bottom = self.y
+        for lab, r in zip(labels, ratios):
+            w = avail * r / tot
+            bottom = self.field(lab, h=h, x=x, w=w, multi=multi, advance=False)
+            x += w + gap
+        self.y = bottom - 12
+
+    def table(self, cols, rows, ratios=None, rh=17, labels=None):
+        c = self.c; ratios = ratios or [1] * len(cols); tot = sum(ratios); w0 = W - 2 * M
+        xs = [M]; [xs.append(xs[-1] + w0 * r / tot) for r in ratios]
+        c.setFillColor(INK); c.rect(M, self.y - 4, w0, 14, stroke=0, fill=1)
+        c.setFillColor(white); c.setFont('Helvetica-Bold', 7.5)
+        for i, t in enumerate(cols):
+            c.drawString(xs[i] + 3, self.y, t)
+        self.y -= 4
+        for r in range(rows):
+            top = self.y
+            for i in range(len(cols)):
+                if labels and i == 0 and r < len(labels):
+                    c.setFillColor(HexColor('#eef2f7')); c.rect(xs[0], top - rh, xs[1] - xs[0], rh, stroke=0, fill=1)
+                    c.setFillColor(INK); c.setFont('Helvetica-Bold', 8); c.drawString(xs[0] + 4, top - rh + 5, labels[r])
+                    continue
+                c.acroForm.textfield(name=self.fid('t'), x=xs[i], y=top - rh, width=xs[i + 1] - xs[i], height=rh, borderColor=LINE, fillColor=white,
+                                     textColor=INK, fontName='Helvetica', fontSize=8, borderWidth=0.5, forceBorder=True)
+            self.y -= rh
+        self.y -= 12
+
+    def checks(self, items, cols=2):
+        c = self.c; w0 = (W - 2 * M) / cols
+        for i, t in enumerate(items):
+            x = M + (i % cols) * w0
+            c.acroForm.checkbox(name=self.fid('c'), x=x, y=self.y - 3, size=11, buttonStyle='check', borderColor=LINE, fillColor=white, textColor=INK, forceBorder=True)
+            c.setFillColor(INK); c.setFont('Helvetica', 8.5); c.drawString(x + 16, self.y, t)
+            if i % cols == cols - 1 or i == len(items) - 1:
+                self.y -= 16
+        self.y -= 4
+
+    def scale(self, label, n=5, lo='', hi=''):
+        c = self.c
+        c.setFillColor(MUTE); c.setFont('Helvetica-Bold', 7.5); c.drawString(M, self.y, label.upper())
+        x = M + 170
+        c.setFont('Helvetica', 7.5); c.drawRightString(x - 6, self.y, lo)
+        g = self.fid('s')
+        for i in range(1, n + 1):
+            c.acroForm.radio(name=g, value=str(i), x=x + (i - 1) * 26, y=self.y - 3, size=11, buttonStyle='circle', borderColor=LINE, fillColor=white, textColor=INK, forceBorder=True)
+            c.setFillColor(INK); c.drawString(x + (i - 1) * 26 + 13, self.y, str(i))
+        c.setFillColor(MUTE); c.drawString(x + n * 26 + 4, self.y, hi)
+        self.y -= 18
+
+    def rest(self, label, minh=40):
+        h = max(minh, self.y - 40)
+        self.field(label, h=h)
+
+    def save(self):
+        self.c.save()
+
+
+CUR = ['EUR', 'USD', 'GBP', 'CHF', 'AUD', 'CAD', 'NZD']
+IDX = ['S&P 500', 'Nasdaq 100', 'Dow Jones', 'CAC 40', 'DAX', 'Nikkei 225']
+
+
+def cover(d, period_label, extra=()):
+    d.row([period_label, 'Rédigé le', 'Heure'], h=22, ratios=[2, 1, 1])
+    d.scale('Énergie / concentration', 5, 'faible', 'au top')
+    d.scale('Confiance dans mon analyse', 5, 'faible', 'forte')
+    d.h('À retenir (3 points maximum)')
+    for i in range(3):
+        d.field(f'Point {i + 1}', h=34)
+    d.h('Biais général')
+    d.row(['Appétit pour le risque (risk-on / risk-off)', 'Dollar', 'Actions', 'Crypto'], h=22, ratios=[2, 1, 1, 1])
+    for e in extra:
+        d.field(e, h=50)
+
+
+def daily(path):
+    d = Doc(path, 'Récap quotidien', 'Récap quotidien · Forex, actions, crypto et économie')
+    d.new('Récap du jour', 'Vue d\'ensemble avant la séance')
+    cover(d, 'Date', ['Ce qui a bougé hier et cette nuit (Asie, Europe, US)'])
+    d.rest('Humeur, contexte perso, ce qui peut me perturber aujourd\'hui')
+
+    d.new('Économie générale', 'Calendrier du jour, banques centrales, géopolitique', 'eco')
+    d.h('Calendrier du jour (heure de Paris)', 'eco')
+    d.table(['Heure', 'Devise', 'Événement', 'Prévision', 'Précédent', 'Publié', 'Impact / réaction'], 9, [1, 1, 4, 1.3, 1.3, 1.3, 3])
+    d.h('Banques centrales (discours, décisions, minutes)', 'eco'); d.field('', h=60)
+    d.h('Géopolitique, politique, matières premières (pétrole, or)', 'eco'); d.field('', h=60)
+    d.rest('Ce que l\'économie me dit aujourd\'hui (synthèse)')
+
+    d.new('Forex', 'Force des devises, paires à surveiller', 'fx')
+    d.h('Les 7 devises', 'fx')
+    d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], labels=CUR)
+    d.h('Paires à surveiller', 'fx')
+    d.table(['Paire', 'Tendance D1 / H4', 'Niveaux clés', 'Scénario haussier', 'Scénario baissier'], 5, [1.2, 1.6, 2, 2.6, 2.6])
+    d.rest('Positionnement (COT, Retail) et sentiment')
+
+    d.new('Actions et crypto', 'Indices, secteurs, Bitcoin', 'stk')
+    d.h('Indices', 'stk')
+    d.table(['Indice', 'Clôture', 'Variation', 'Commentaire'], 6, [1.4, 1, 1, 5], labels=IDX)
+    d.h('Secteurs et valeurs qui ont marqué la séance', 'stk'); d.field('', h=55)
+    d.h('Crypto', 'cry')
+    d.table(['Actif', 'Prix', 'Variation 24 h', 'Commentaire'], 3, [1.4, 1, 1, 5], labels=['Bitcoin', 'Ether', 'Autre'])
+    d.rest('Sentiment (peur / avidité, volumes, flux ETF)')
+
+    d.new('Plan de trading du jour', 'Ce que je cherche, et à quelles conditions')
+    d.h('Setups prévus')
+    d.table(['Paire / actif', 'Sens', 'Entrée', 'Stop', 'Objectif', 'Rmax', 'Pourquoi (setup + données)'], 6, [1.4, .8, 1, 1, 1, .7, 4])
+    d.h('Avant d\'entrer, je vérifie')
+    d.checks(['Pas de news forte dans les 30 min', 'Le trade est dans mon plan de trade', 'Stop placé avant d\'entrer', 'Risque pas plus grand que le Rmax prévu', 'Biais D1 cohérent', 'Je suis calme (pas de revanche, pas de FOMO)'])
+    d.row(['Perte max du jour (R)', 'Nombre max de trades', 'J\'arrête si…'], h=22, ratios=[1, 1, 3])
+    d.rest('Notes')
+
+    d.new('Bilan de fin de journée', 'Ce que j\'ai fait, ce que j\'en retiens')
+    d.h('Trades réalisés')
+    d.table(['Heure', 'Paire', 'Sens', 'Résultat (R)', 'Plan respecté ?', 'Commentaire'], 6, [.8, 1.2, .8, 1, 1.1, 4])
+    d.row(['Résultat du jour (R)', 'Résultat du jour (€/$)', 'Note de la journée /10'], h=22)
+    d.h('Discipline')
+    d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'])
+    d.field('Ce que j\'ai bien fait', h=50)
+    d.field('Ce que je dois améliorer', h=50)
+    d.rest('Pour demain')
+    d.save()
+
+
+def weekly(path):
+    d = Doc(path, 'Récap hebdo', 'Récap hebdomadaire · Forex, actions, crypto et économie')
+    d.new('Récap de la semaine', 'Vue d\'ensemble')
+    cover(d, 'Semaine (n° et dates)', ['Le fait marquant de la semaine', 'Ce que le marché a « pricé » cette semaine'])
+    d.rest('Résumé en quelques lignes')
+
+    d.new('Économie : la semaine écoulée', 'Chiffres publiés et surprises', 'eco')
+    d.h('Principales publications', 'eco')
+    d.table(['Jour', 'Devise', 'Indicateur', 'Prévision', 'Publié', 'Surprise', 'Réaction du marché'], 12, [.8, .9, 3.2, 1.1, 1.1, 1, 3])
+    d.rest('Lecture d\'ensemble : croissance, inflation, emploi')
+
+    d.new('Banques centrales', 'Décisions, discours, attentes de taux', 'eco')
+    d.table(['Banque', 'Taux actuel', 'Ton (faucon / colombe)', 'Prochaine réunion', 'Ce qui a changé cette semaine'], 7, [1.2, 1, 1.6, 1.4, 4.5],
+            labels=['Fed', 'BCE', 'BoE', 'BNS', 'RBA', 'BdC', 'RBNZ'])
+    d.field('Discours et phrases importantes', h=90)
+    d.rest('Attentes de taux du marché (baisses / hausses prévues)')
+
+    d.new('Forex : force des devises', 'Classement et positionnement', 'fx')
+    d.table(['Devise', 'Perf. semaine', 'Rang', 'Biais semaine prochaine', 'Pourquoi'], 7, [1, 1.2, .8, 1.8, 5], labels=CUR)
+    d.h('Positionnement (COT, Retail)', 'fx')
+    d.table(['Devise', 'Institutionnels', 'Fonds spéculatifs', 'Retail', 'Lecture'], 7, [1, 1.3, 1.3, 1.1, 4.3], labels=CUR)
+    d.rest('Synthèse Forex')
+
+    for k in (1, 2):
+        d.new(f'Forex : paires en focus ({k}/2)', 'Analyse détaillée', 'fx')
+        for i in range(3):
+            d.row(['Paire', 'Tendance W1 / D1', 'Variation semaine'], h=20, ratios=[1, 2, 1])
+            d.row(['Niveaux clés (supports / résistances)', 'Scénario pour la semaine prochaine'], h=60, multi=True, ratios=[1, 1.4])
+
+    d.new('Actions', 'Indices, secteurs, résultats d\'entreprises', 'stk')
+    d.table(['Indice', 'Clôture', 'Variation semaine', 'Commentaire'], 6, [1.4, 1, 1.2, 5], labels=IDX)
+    d.field('Secteurs gagnants / perdants', h=70)
+    d.field('Résultats d\'entreprises et valeurs marquantes', h=70)
+    d.rest('Biais actions pour la semaine prochaine')
+
+    d.new('Crypto', 'Bitcoin, Ether, sentiment', 'cry')
+    d.table(['Actif', 'Prix', 'Variation semaine', 'Niveaux clés', 'Commentaire'], 4, [1.2, 1, 1.2, 2, 4], labels=['Bitcoin', 'Ether', 'TOTAL3', 'Autre'])
+    d.field('Flux (ETF, volumes), régulation, actualité', h=90)
+    d.rest('Biais crypto pour la semaine prochaine')
+
+    d.new('Géopolitique et matières premières', 'Ce qui peut faire bouger les marchés', 'eco')
+    d.table(['Thème', 'Ce qui s\'est passé', 'Impact probable'], 6, [1.5, 4, 3])
+    d.table(['Matière première', 'Prix', 'Variation', 'Commentaire'], 4, [1.4, 1, 1, 5], labels=['Pétrole (WTI)', 'Or', 'Gaz', 'Cuivre'])
+    d.rest('Risques à surveiller')
+
+    d.new('Bilan trading de la semaine', 'Chiffres et discipline')
+    d.row(['Nombre de trades', 'Gagnants', 'Perdants', 'Résultat (R)', 'Résultat (€/$)'], h=22)
+    d.row(['Meilleur trade', 'Pire trade', 'Drawdown max (R)'], h=22)
+    d.table(['Setup', 'Trades', 'Taux de réussite', 'Résultat (R)', 'Commentaire'], 5, [2, .8, 1.2, 1, 4])
+    d.checks(['Plan respecté sur tous les trades', 'Aucune journée au-delà de la perte max', 'Journal tenu chaque jour', 'Récaps quotidiens faits'])
+    d.field('Erreurs répétées', h=55)
+    d.rest('Ce qui a bien marché')
+
+    d.new('La semaine prochaine', 'Calendrier et rendez-vous', 'eco')
+    d.table(['Jour', 'Heure', 'Devise', 'Événement', 'Prévision', 'Ce que j\'attends'], 14, [.8, .8, .8, 3.5, 1.1, 3.2])
+    d.rest('Rendez-vous hors calendrier (sommets, élections, OPEP+)')
+
+    d.new('Plan et objectifs', 'Pour la semaine prochaine')
+    d.field('Mes 3 objectifs de la semaine', h=80)
+    d.field('Paires et actifs que je surveille, et pourquoi', h=80)
+    d.field('Règles sur lesquelles je me concentre', h=70)
+    d.rest('Notes libres')
+    d.save()
+
+
+def monthly(path):
+    d = Doc(path, 'Récap mensuel', 'Récap mensuel · Forex, actions, crypto et économie')
+    d.new('Récap du mois', 'Vue d\'ensemble')
+    cover(d, 'Mois', ['Les 3 grands thèmes du mois'])
+    d.rest('Résumé du mois')
+
+    d.new('Synthèse des marchés', 'Performances du mois')
+    d.table(['Marché', 'Début', 'Fin', 'Variation', 'Commentaire'], 12, [1.6, 1, 1, 1, 4.5],
+            labels=['EUR/USD', 'GBP/USD', 'USD/CHF', 'AUD/USD', 'USD/CAD', 'NZD/USD', 'S&P 500', 'CAC 40', 'Bitcoin', 'Or', 'Pétrole', 'US 10 ans'])
+    d.rest('Ce qui ressort')
+
+    zones = [('États-Unis (USD)', 'eco'), ('Zone euro (EUR)', 'eco'), ('Royaume-Uni et Suisse (GBP, CHF)', 'eco'), ('Australie, Canada, N.-Zélande', 'eco'), ('Chine, Japon et reste du monde', 'eco')]
+    for z, zo in zones:
+        d.new('Économie : ' + z, 'Croissance, inflation, emploi', zo)
+        d.table(['Indicateur', 'Dernier', 'Précédent', 'Tendance', 'Commentaire'], 7, [2, 1, 1, 1, 4],
+                labels=['Inflation (CPI)', 'Inflation sous-jacente', 'Chômage', 'Emploi', 'PIB', 'Ventes au détail', 'PMI / confiance'])
+        d.field('Lecture : où en est le cycle ?', h=80)
+        d.rest('Impact sur la devise et la banque centrale')
+
+    d.new('Banques centrales', 'Décisions du mois et attentes', 'eco')
+    d.table(['Banque', 'Taux début', 'Taux fin', 'Décision', 'Ton', 'Attentes du marché'], 7, [1.1, 1, 1, 1.4, 1.3, 3.5], labels=['Fed', 'BCE', 'BoE', 'BNS', 'RBA', 'BdC', 'RBNZ'])
+    d.rest('Divergences de politique monétaire et paires concernées')
+
+    d.new('Taux et obligations', 'Courbes, écarts de taux', 'eco')
+    d.table(['Taux', 'Début', 'Fin', 'Variation', 'Commentaire'], 6, [1.6, 1, 1, 1, 4.5], labels=['US 2 ans', 'US 10 ans', 'Bund 10 ans', 'Gilt 10 ans', 'JGB 10 ans', 'OAT 10 ans'])
+    d.rest('Écarts de taux et effet sur le Forex')
+
+    d.new('Forex : bilan des devises', 'Force relative sur le mois', 'fx')
+    d.table(['Devise', 'Perf. mois', 'Rang', 'Thème dominant', 'Biais mois prochain'], 7, [1, 1.2, .8, 4, 2], labels=CUR)
+    d.rest('Synthèse')
+    d.new('Forex : paires et positionnement', 'COT, Retail, paires en tendance', 'fx')
+    d.table(['Paire', 'Tendance', 'Niveaux clés', 'Scénario mois prochain'], 8, [1.2, 1.4, 2.4, 4])
+    d.rest('Positionnement COT et Retail : ce qui a changé')
+
+    d.new('Actions : indices et secteurs', 'US, Europe, Asie', 'stk')
+    d.table(['Indice', 'Variation mois', 'Plus haut', 'Plus bas', 'Commentaire'], 6, [1.4, 1, 1, 1, 4.5], labels=IDX)
+    d.rest('Rotation sectorielle')
+    d.new('Actions : thèmes et résultats', 'Ce qui a porté ou pesé', 'stk')
+    d.field('Résultats d\'entreprises marquants', h=150)
+    d.rest('Biais actions pour le mois prochain')
+
+    d.new('Crypto', 'Bitcoin, Ether, altcoins, flux', 'cry')
+    d.table(['Actif', 'Début', 'Fin', 'Variation', 'Commentaire'], 4, [1.2, 1, 1, 1, 5], labels=['Bitcoin', 'Ether', 'TOTAL3', 'Autre'])
+    d.field('Flux, régulation, adoption', h=110)
+    d.rest('Biais crypto pour le mois prochain')
+
+    d.new('Matières premières et géopolitique', 'Pétrole, or, conflits, élections', 'eco')
+    d.table(['Thème', 'Ce qui s\'est passé', 'Impact sur les marchés'], 7, [1.6, 4, 3])
+    d.rest('Risques pour le mois prochain')
+
+    d.new('Performance de trading (1/2)', 'Chiffres du mois')
+    d.row(['Trades', 'Gagnants', 'Taux de réussite', 'Résultat (R)', 'Résultat (€/$)'], h=22)
+    d.row(['R moyen gagnant', 'R moyen perdant', 'Espérance par trade (R)', 'Drawdown max (R)'], h=22)
+    d.table(['Setup', 'Trades', 'Réussite', 'Résultat (R)', 'Je garde / j\'ajuste / j\'arrête'], 6, [2, .8, 1, 1, 3.5])
+    d.table(['Paire / actif', 'Trades', 'Résultat (R)', 'Commentaire'], 6, [1.6, .8, 1, 5])
+    d.rest('Lecture des chiffres')
+    d.new('Performance de trading (2/2)', 'Discipline et process')
+    d.checks(['Plan respecté sur tous les trades', 'Aucune journée au-delà de la perte max', 'Journal tenu chaque jour', 'Récaps quotidiens et hebdo faits', 'Risque par trade respecté (Rmax)', 'Pas de trade hors plan'])
+    d.field('Mes 3 meilleurs trades et pourquoi', h=90)
+    d.field('Mes 3 pires trades et pourquoi', h=90)
+    d.rest('Erreurs à ne plus refaire')
+
+    d.new('Psychologie', 'État d\'esprit et habitudes')
+    d.scale('Discipline sur le mois', 5, 'faible', 'excellente')
+    d.scale('Gestion des émotions', 5, 'faible', 'excellente')
+    d.scale('Régularité du travail', 5, 'faible', 'excellente')
+    d.field('Moments difficiles et comment je les ai gérés', h=110)
+    d.rest('Ce qui m\'aide à bien trader')
+
+    d.new('Le mois prochain', 'Objectifs et plan')
+    d.field('Grands rendez-vous du mois (BC, chiffres, élections)', h=110)
+    d.field('Mes 3 objectifs (process, pas seulement résultat)', h=90)
+    d.field('Ajustements de mon plan de trade', h=80)
+    d.rest('Phase du Plan d\'action : où j\'en suis')
+
+    d.new('Notes libres', '')
+    d.rest('Notes', 200)
+    d.save()
+
+
+if __name__ == '__main__':
+    out = os.path.join(os.path.dirname(__file__), '..', 'models')
+    os.makedirs(out, exist_ok=True)
+    daily(os.path.join(out, 'recap-quotidien.pdf'))
+    weekly(os.path.join(out, 'recap-hebdo.pdf'))
+    monthly(os.path.join(out, 'recap-mensuel.pdf'))
