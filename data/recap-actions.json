@@ -1537,16 +1537,372 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-14T22:49:16Z",
+   "slot": "pre-syd",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Lundi, l'ASX 200 a fini presque stable à 8 865,7 points (−0,1 %) : Woodside a chuté de 4,6 % avec le pétrole, les mineurs et les compagnies aériennes ont monté.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      },
+      {
+       "t": "Ensuite, Wall Street a reculé d'environ 1 % (S&P 500 −1,15 % à 6 985, Nasdaq −1,18 %) : Meta, Nvidia et les banques ont pesé, le VIX est monté à 24,6.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Seeking Alpha",
+         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD est passé sous 0,65 pour la première fois depuis 13 mois (vers 0,646) : la Fed vient de monter ses taux alors que la RBA est restée à 4,85 %, et NAB prévoit désormais des baisses de la RBA en 2027.",
+       "s": [
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0M4NVRHcENna1hyZ3pvNXhPa01zYzdrRDREcXZxdG9pdHJZdVYzSGwwdlpGQ0gyS3A4UHVMTlhnSjNDc05maFlUMllWWDhET2hPalJaX1RmZHh3REYtSGZyWUhhcTVlU3J2aFlFMmZPUW5aQU9nOENGV1FIdy1MR2xDWDJ3SDhkTjhJenNXSGJNZ0Q4TU52UUttM3NkT1B2bDFOSFhTUmljVkN0R0loUW5HUThTZw?oc=5"
+        },
+        {
+         "n": "mpamag.com",
+         "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOby01MlNFNmZRX21RV0F6ZEhkVmFoSW1xUG1CZXZWR25qTk12M0ZrcXpxcHMtYjAzVWszbTNwMTJBQ3RKNm9UanB0QVM1c2V2ZU5JbG50SWZRLVppMmZRbkF2cXoySF9sd1F5dl8tYUp3UTJ6bGFxRGowcWc3ZGRoM3JKbS1LZjJiaDlibUkzWkdPd045?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Juste avant l'ouverture, Christopher Kent (RBA) a parlé des réserves de change : la RBA a vendu environ 36 tonnes d'or, un peu moins de la moitié de son stock.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893793/Reserve-Bank-of-Australia-assistant-gov-Kent-RBA-has-sold-about-36-tonnes-of-gold--just-below-half-of-its-reserves.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "L'or a perdu 1,5 % et le Brent tient vers 84,5 $ après les propos de Trump sur une « offensive » contre l'Iran.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Scénario central : ouverture en baisse de l'ASX 200 (sillage de Wall Street) et clôture sous 8 865,7 points, la clôture de lundi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      },
+      {
+       "t": "Les mineurs d'or (Northern Star, Evolution) font moins bien que l'indice après la baisse de l'or de 1,5 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La tech australienne (WiseTech, Xero, NextDC) limite ses pertes grâce aux bons résultats d'Oracle publiés après la clôture de New York.",
+       "s": [
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893703/ORCL-Oracle-Q2-Earnings--Q3FY-Guidance.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD reste sous 0,6500 pendant toute la séance de Sydney : écart Fed-RBA et dollar près de ses plus hauts de l'année.",
+       "s": [
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "0h30 (Paris) : confiance des consommateurs Westpac (−2,7 % le mois dernier).",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        }
+       ]
+      },
+      {
+       "t": "0h00 (Paris) : ouverture de Sydney ; seuils à suivre : 8 865,7 (clôture de lundi) et 8 800 points.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD autour de 0,6450-0,6500 : un rebond au-dessus de 0,65 montrerait que la vente s'essouffle.",
+       "s": [
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0M4NVRHcENna1hyZ3pvNXhPa01zYzdrRDREcXZxdG9pdHJZdVYzSGwwdlpGQ0gyS3A4UHVMTlhnSjNDc05maFlUMllWWDhET2hPalJaX1RmZHh3REYtSGZyWUhhcTVlU3J2aFlFMmZPUW5aQU9nOENGV1FIdy1MR2xDWDJ3SDhkTjhJenNXSGJNZ0Q4TU52UUttM3NkT1B2bDFOSFhTUmljVkN0R0loUW5HUThTZw?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Pétrole et Moyen-Orient : toute nouvelle attaque près d'Ormuz ferait bouger Woodside et Santos.",
+       "s": [
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T22:49:16Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Lundi, le Nikkei 225 a rebondi de 1,94 % à 58 683,6 points, porté par les valeurs liées à l'IA (SoftBank +7 %, Lasertec +5,7 %, Advantest +3,4 %).",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ]
+      },
+      {
+       "t": "Le Tankan de la BoJ est sorti à +27 pour les grands industriels, au plus haut depuis 1991 : la hausse de taux de la BoJ vendredi (1,25 % → 1,50 %) reste le scénario principal.",
+       "s": [
+        {
+         "n": "piQ",
+         "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        }
+       ]
+      },
+      {
+       "t": "Le yen n'en a pas profité : le dollar-yen est monté vers 161,8 (plus haut 161,99), au-dessus de la zone de 160 où Tokyo est déjà intervenu cette année.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        }
+       ]
+      },
+      {
+       "t": "Ensuite, la tech américaine a rechuté (Nvidia −3,1 % avec des enquêtes de la Justice, Nasdaq −1,18 %), mais Oracle a battu les attentes après la clôture.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893647/US-AG-Blanche-on-Nvidia-scandal-Multiple-investigations-underway-NVDA.aspx?xy=rss"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "SK Hynix prévoit de construire sa première usine de puces au Japon, selon le Nikkei.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893617/SK-Hynix-plans-to-build-its-first-Japan-chip-plant---Nikkei.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Scénario central : le Nikkei rend une partie du rebond de lundi et termine en baisse, sans repasser sous 57 500 points.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ]
+      },
+      {
+       "t": "Les valeurs liées à l'IA (Advantest, Tokyo Electron, SoftBank) font moins bien que l'indice après la baisse de Nvidia.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893647/US-AG-Blanche-on-Nvidia-scandal-Multiple-investigations-underway-NVDA.aspx?xy=rss"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen reste entre 161 et 162,5 : pas d'intervention de Tokyo avant la décision de la BoJ vendredi.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        },
+        {
+         "n": "TradingNews",
+         "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
+        }
+       ]
+      },
+      {
+       "t": "Les banques japonaises (MUFG, SMFG) font mieux que l'indice, soutenues par l'attente d'une hausse de taux.",
+       "s": [
+        {
+         "n": "piQ",
+         "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "1h00 (Paris) : ouverture de Tokyo ; niveaux : 58 683 (clôture de lundi), 57 564 (clôture de vendredi) et 60 000 points.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen près de 162 : Tokyo a fixé 160 comme premier niveau d'alerte, 162-163 comme zone d'intervention probable.",
+       "s": [
+        {
+         "n": "TradingNews",
+         "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        }
+       ]
+      },
+      {
+       "t": "Oracle et Nvidia : la réaction des valeurs japonaises de semi-conducteurs dira si la confiance dans l'IA revient.",
+       "s": [
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893647/US-AG-Blanche-on-Nvidia-scandal-Multiple-investigations-underway-NVDA.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Réunion de la BoJ jeudi et vendredi (17-18 décembre) : tout commentaire de responsables japonais sur le yen ou les taux compte.",
+       "s": [
+        {
+         "n": "TradingNews",
+         "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-14T21:48:29Z",
+  "at": "2026-12-14T22:49:16Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Wall Street a cédé environ 1 % (S&P 500 6 985, sous 7 000) après un départ en hausse : Meta, Nvidia et les banques ont pesé.",
+      "t": "Wall Street a cédé environ 1 % lundi (S&P 500 6 985, sous 7 000) après un départ en hausse : Meta, Nvidia et les banques ont pesé, le VIX monte à 24,6.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -1559,20 +1915,33 @@
       ]
      },
      {
-      "t": "Oracle a publié après la clôture des résultats meilleurs que prévu, avec un cloud en hausse de 80 %, et son action monte hors séance.",
+      "t": "Oracle a battu les attentes après la clôture (cloud +80 %) : premier test cette nuit en Asie pour la confiance dans l'IA.",
       "s": [
+       {
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+       },
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9893703/ORCL-Oracle-Q2-Earnings--Q3FY-Guidance.aspx?xy=rss"
-       },
-       {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
        }
       ]
      },
      {
-      "t": "Géopolitique toujours présente : Trump évoque une « offensive » contre l'Iran, le Brent reste vers 85 $, l'or recule de 1,6 %.",
+      "t": "Le dollar reste fort : l'AUD/USD casse 0,65 (plus bas depuis 13 mois) et le dollar-yen frôle 162 malgré un Tankan record.",
+      "s": [
+       {
+        "n": "FXStreet",
+        "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
+       },
+       {
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+       }
+      ]
+     },
+     {
+      "t": "Géopolitique : Trump évoque une « offensive » contre l'Iran, le Brent reste vers 84,5 $, l'or recule de 1,5 %.",
       "s": [
        {
         "n": "CNBC",
@@ -1583,32 +1952,6 @@
         "u": "https://mullls.github.io/Flying/"
        }
       ]
-     },
-     {
-      "t": "La Fed reste dure (Musalem veut encore quelques hausses de taux) mais le taux américain à 10 ans se détend un peu, à 4,86 %.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9893087/Feds-Musalem-To-bring-inflation-towards-2-by-first-half-of-2028-the-Fed-needs-to-do-more-work-with-a-few-more-increases-through-the-spring.aspx"
-       },
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Semaine des banques centrales : BoJ, BCE et BoE décident cette semaine, et le dollar reste près de ses plus hauts de l'année.",
-      "s": [
-       {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
-       },
-       {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
-       }
-      ]
      }
     ]
    },
@@ -1616,24 +1959,41 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Sydney presque stable (ASX 200 −0,1 % à 8 865,7) : l'énergie a reculé (Woodside −4,6 %), les mineurs et les compagnies aériennes ont monté.",
+      "t": "Lundi : ASX 200 presque stable (−0,1 % à 8 865,7), Nikkei +1,94 % à 58 683,6 grâce à la tech.",
       "s": [
        {
         "n": "ABC News",
         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+       },
+       {
+        "n": "Trading Economics",
+        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
        }
       ]
      },
      {
-      "t": "Tokyo a rebondi (Nikkei +1,9 % à 58 684) grâce à la tech, et le Tankan à +27, au plus haut depuis 1991, renforce l'idée d'une hausse de taux de la BoJ cette semaine.",
+      "t": "Cette nuit, prévision centrale : ouverture en baisse des deux places après Wall Street ; ASX sous 8 865,7 à la clôture, Nikkei en baisse mais au-dessus de 57 500.",
       "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
        {
         "n": "Trading Economics",
         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+       }
+      ]
+     },
+     {
+      "t": "Rendez-vous : confiance Westpac à 0h30 (Paris), ouverture de Tokyo à 1h ; BoJ vendredi, hausse à 1,50 % attendue.",
+      "s": [
+       {
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
        },
        {
-        "n": "piQ",
-        "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
        }
       ]
      }
@@ -1643,37 +2003,33 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Clôtures définitives un peu plus faibles qu'en fin d'après-midi, avec la baisse de Wall Street : Euro Stoxx 50 stable à 6 075, DAX +0,17 %, CAC 40 −0,17 %, FTSE 100 −0,31 % à 10 758.",
+      "t": "Lundi : Euro Stoxx 50 +0,28 %, DAX +0,42 %, CAC 40 stable, FTSE 100 −0,1 % freiné par les mineurs.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Londres freinée par les mineurs et l'or ; la tech européenne (ASML, SAP) a fait mieux, le luxe et Novo Nordisk moins bien.",
-      "s": [
+       },
        {
         "n": "Tickmill",
         "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
-       },
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "BCE : Pablo Hernández de Cos succédera à Christine Lagarde le 8 février 2027 ; l'EUR/USD reste vers 1,075 avant la réunion de jeudi.",
+      "t": "L'ambiance s'est dégradée l'après-midi avec les propos de Trump sur l'Iran et un pétrolier en feu à Ormuz.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9893227/ECB-names-Hernandez-de-Cos-as-next-President-from-8-Feb-ECBs-Lagarde-to-step-down-Feb-8-2027.aspx?xy=rss"
-       },
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-risk-sentiment-deteriorates-no-clear-catalyst-except-trump-s-hawkish-iran-remarks/"
+       }
+      ]
+     },
+     {
+      "t": "Mardi 8h (Paris) : chômage et salaires britanniques ; 11h : ZEW allemand ; BCE et BoE jeudi.",
+      "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
        }
       ]
      }
@@ -1683,7 +2039,47 @@
     "title": "New York",
     "points": [
      {
-      "t": "S&P 500 −1,15 %, Nasdaq −1,18 %, Dow Jones −1,01 % : la tech (−1,9 %) et la communication (−1,9 %) ont mené la baisse, seuls les services publics montent nettement.",
+      "t": "Plus fortes baisses lundi : Meta −4,1 % (panne), Nvidia −3,1 % (enquêtes), JPMorgan −2,9 %, Bristol-Myers −8,4 %.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9893647/US-AG-Blanche-on-Nvidia-scandal-Multiple-investigations-underway-NVDA.aspx?xy=rss"
+       },
+       {
+        "n": "Seeking Alpha",
+        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
+       }
+      ]
+     },
+     {
+      "t": "Oracle grimpe hors séance après ses résultats et de nouveaux contrats cloud ; la directrice financière a retiré certaines commandes liées aux nouvelles règles chinoises.",
+      "s": [
+       {
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9893705/Oracle-CFO-removed-some-bookings-due-to-new-China-rules-ORCL.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Mardi 14h30 (Paris) : prix à la production (PPI) et indice Empire State.",
+      "s": [
+       {
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Prévisions : bilan",
+    "points": [
+     {
+      "t": "New York lundi : 4 prévisions confirmées sur 5 (ouverture en hausse, VIX au-dessus de 20, Meta en retrait) ; le rebond attendu n'a pas tenu.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -1694,72 +2090,6 @@
         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
        }
       ]
-     },
-     {
-      "t": "Nvidia (−3,1 %) reste sous pression avec les enquêtes en cours et l'appel de sénateurs à bloquer ses ventes de puces en Chine et en Asie du Sud-Est.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9893647/US-AG-Blanche-on-Nvidia-scandal-Multiple-investigations-underway-NVDA.aspx?xy=rss"
-       },
-       {
-        "n": "MarketWatch",
-        "u": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
-       }
-      ]
-     },
-     {
-      "t": "Le VIX monte à 24,6 : la nervosité reste forte avant l'échéance d'options record de vendredi.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "MarketWatch",
-        "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Prévisions : bilan",
-    "points": [
-     {
-      "t": "New York : 4 prévisions confirmées sur 5 (ouverture en hausse, VIX au-dessus de 20, Meta à la traîne), mais le rebond attendu s'est transformé en baisse.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Londres et l'Europe : 3 confirmées, 1 démentie (l'énergie, car le Brent a dépassé 85 $), 1 en partie (DAX sous 25 500).",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Tickmill",
-        "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
-       }
-      ]
-     },
-     {
-      "t": "Sydney : 2 confirmées et 2 en partie ; Tokyo : 2 confirmées, 2 démenties (Tankan bien plus fort que prévu).",
-      "s": [
-       {
-        "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-       },
-       {
-        "n": "Trading Economics",
-        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-       }
-      ]
      }
     ]
    },
@@ -1767,41 +2097,37 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Cette nuit : Kent (RBA) à 23h30 (Paris) et confiance Westpac à 0h30 pour Sydney ; à Tokyo, regarder si la tech profite d'Oracle et le dollar-yen près de 161.",
+      "t": "Si la hausse d'Oracle tient en Asie et en Europe, la tech peut se stabiliser ; sinon, la vente de l'IA continue.",
       "s": [
        {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
        },
        {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
-       },
-       {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
        }
       ]
      },
      {
-      "t": "Demain : chômage britannique à 8h00, Bowman (Fed) vers 13h00, prix à la production américains (PPI) à 14h30 (Paris).",
+      "t": "Le dollar-yen vers 162-163 : zone où Tokyo pourrait intervenir avant la BoJ de vendredi.",
+      "s": [
+       {
+        "n": "TradingNews",
+        "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
+       },
+       {
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+       }
+      ]
+     },
+     {
+      "t": "PPI américain mardi 14h30 (Paris), puis BCE et BoE jeudi : de quoi faire bouger le dollar et les taux.",
       "s": [
        {
         "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
-       },
-       {
-        "n": "Tickmill",
-        "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
-       }
-      ]
-     },
-     {
-      "t": "Niveaux à suivre : S&P 500 7 000 (repassé dessous ce soir), Nasdaq 23 300, VIX 25.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
