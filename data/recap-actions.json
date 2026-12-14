@@ -933,37 +933,221 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-14T13:48:21Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Vendredi, Wall Street a fini partagée : Nasdaq +1,09 % à 23 588, S&P 500 +0,28 % à 7 066, Dow −0,31 % à 48 994 ; la semaine reste lourde (S&P 500 −3,2 %).",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Ce matin, les futures américains montent (Dow ≈ +150 points) : les valeurs de l'IA reprennent un peu de terrain et les taux longs se détendent légèrement.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
+        },
+        {
+         "n": "Invezz",
+         "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjNTbXBlMWdsWlNPaG1xOExoU1I5SjBscWVUa2JwVDhUaHBXc2wxWmlhSE1aV2hnRHZ4Q3JSU2Y0LWs5ektfTjFGbVYzY0FrQVFkZVlXTXdwSXFPamFzUEZOZFRCZlBIVkMzRTBFOEpnR1BfRGdsSEhJX0tpcjNFOEhwaG9ROGphVTdSX0w5WGFrVzBSUzBvb3l4T1ZaaEJuV2hpRGQtTi1WRGN2?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Musalem (Fed de Saint-Louis), à 14h30, reste dur : l'économie est solide et « quelques » hausses de taux de plus seraient nécessaires d'ici le printemps.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893087/Feds-Musalem-To-bring-inflation-towards-2-by-first-half-of-2028-the-Fed-needs-to-do-more-work-with-a-few-more-increases-through-the-spring.aspx"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893090/Feds-Musalem-The-economy-is-strong-and-can-support-higher-rates.aspx"
+        }
+       ]
+      },
+      {
+       "t": "L'inflation canadienne ralentit plus que prévu (2,4 % sur un an contre 2,6 % attendu), ce qui pèse un peu sur le dollar canadien.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893098/Canadian-CPI-YoY-Actual-24-Forecast-26-Previous-31.aspx"
+        }
+       ]
+      },
+      {
+       "t": "L'Europe monte à peine à la mi-journée (Euro Stoxx 50 +0,1 %, DAX +0,2 %), loin du rebond de l'Asie ; le Brent remonte vers 85,5 $ après les mines près d'Ormuz.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Scénario central : ouverture en hausse du S&P 500, au-dessus de 7 066 (clôture de vendredi), portée par la tech.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
+        },
+        {
+         "n": "Invezz",
+         "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjNTbXBlMWdsWlNPaG1xOExoU1I5SjBscWVUa2JwVDhUaHBXc2wxWmlhSE1aV2hnRHZ4Q3JSU2Y0LWs5ektfTjFGbVYzY0FrQVFkZVlXTXdwSXFPamFzUEZOZFRCZlBIVkMzRTBFOEpnR1BfRGdsSEhJX0tpcjNFOEhwaG9ROGphVTdSX0w5WGFrVzBSUzBvb3l4T1ZaaEJuV2hpRGQtTi1WRGN2?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Le Nasdaq fait mieux que le Dow Jones à l'ouverture, comme vendredi, car le rebond vient des valeurs de l'IA.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Le VIX reste au-dessus de 20 toute la séance : la prudence domine avant Oracle ce soir et l'échéance d'options record de vendredi.",
+       "s": [
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Le rebond reste limité (S&P 500 sous 7 150 en clôture) : les propos durs de Musalem et l'attente d'Oracle freinent les achats.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9893087/Feds-Musalem-To-bring-inflation-towards-2-by-first-half-of-2028-the-Fed-needs-to-do-more-work-with-a-few-more-increases-through-the-spring.aspx"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Meta, en tête vendredi, est surveillée après une panne d'Instagram, Facebook et WhatsApp ce lundi ; elle pourrait faire moins bien que la tech.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "15h30 (Paris) : ouverture de New York ; clôture à 22h00. Niveaux : S&P 500 7 066, Nasdaq 23 588, Dow Jones 48 994.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Ce soir après 22h00 (Paris) : résultats d'Oracle, test du moral sur les dépenses dans l'IA après la chute de Nvidia ; Micron suit dans la semaine.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---14th-december-2026-orcl"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Audience de Lisa Cook (Fed) aujourd'hui : le ministère de la Justice n'a finalement pas de dossier contre elle, un sujet pour l'indépendance de la Fed.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+        }
+       ]
+      },
+      {
+       "t": "Dollar : indice vers 105,8 ; demain 14h30 (Paris) prix à la production (PPI), mercredi 14h30 ventes au détail.",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        },
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec16.2026"
+        }
+       ]
+      },
+      {
+       "t": "Vendredi 18 décembre : échéance d'options record (≈ 7 700 milliards de dollars), qui peut accentuer les mouvements en fin de semaine.",
+       "s": [
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-14T06:49:48Z",
+  "at": "2026-12-14T13:48:21Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "L'Asie rebondit ce lundi après une semaine dure : Nikkei +1,9 % porté par la tech, mais l'ASX 200 reste stable (−0,1 %) à cause de l'énergie.",
+      "t": "Les futures américains montent avant l'ouverture de 15h30 (Paris), portés par un rebond des valeurs de l'IA après une semaine à −3,2 % pour le S&P 500.",
       "s": [
        {
-        "n": "Trading Economics",
-        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
        },
        {
-        "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
        }
       ]
      },
      {
-      "t": "Le Tankan japonais est au plus haut depuis 1991 (+27), ce qui renforce une hausse de taux de la BoJ cette semaine.",
+      "t": "La Fed reste dure : Musalem veut encore « quelques » hausses de taux d'ici le printemps, après celle de la semaine dernière.",
       "s": [
        {
-        "n": "piQ",
-        "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
-       },
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9893087/Feds-Musalem-To-bring-inflation-towards-2-by-first-half-of-2028-the-Fed-needs-to-do-more-work-with-a-few-more-increases-through-the-spring.aspx"
        }
       ]
      },
@@ -981,15 +1165,24 @@
       ]
      },
      {
-      "t": "Le pétrole reste sous 85 $ malgré des pétroliers touchés par des mines près d'Ormuz : à surveiller pour l'énergie et l'inflation.",
+      "t": "Le Tankan japonais est au plus haut depuis 1991 (+27), ce qui renforce une hausse de taux de la BoJ cette semaine.",
+      "s": [
+       {
+        "n": "piQ",
+        "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/"
+       }
+      ]
+     },
+     {
+      "t": "Le pétrole remonte vers 85,5 $ (Brent) après les pétroliers touchés par des mines près d'Ormuz.",
       "s": [
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
-       },
-       {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        }
       ]
      }
@@ -1022,24 +1215,20 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Vendredi : DAX −1,13 %, FTSE 100 −0,79 %, CAC 40 −0,37 % ; ouverture attendue en hausse ce matin à 9h00 (Paris).",
+      "t": "À la mi-journée, l'Europe progresse à peine : Euro Stoxx 50 +0,1 % vers 6 083, DAX +0,2 % vers 25 369, CAC 40 +0,1 %, FTSE 100 stable.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
-       },
-       {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
        }
       ]
      },
      {
-      "t": "Risque politique en Belgique (démission de De Wever) et chômage britannique mardi 8h00 avant la BoE.",
+      "t": "Vendredi, l'Europe avait fini en baisse (DAX −1,13 %, FTSE 100 −0,79 %) ; demain 8h00 (Paris), chômage britannique avant la BoE de jeudi.",
       "s": [
        {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
        },
        {
         "n": "ForexFactory",
@@ -1053,24 +1242,37 @@
     "title": "New York",
     "points": [
      {
-      "t": "Vendredi : Nasdaq +1,09 %, S&P 500 +0,28 % à 7 066, Dow −0,31 % ; ce matin, les futures montent d'environ 0,4 %.",
+      "t": "Vendredi : Nasdaq +1,09 %, S&P 500 +0,28 % à 7 066, Dow −0,31 % ; futures en hausse ce lundi (Dow ≈ +150 points).",
       "s": [
        {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+       },
+       {
+        "n": "Invezz",
+        "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjNTbXBlMWdsWlNPaG1xOExoU1I5SjBscWVUa2JwVDhUaHBXc2wxWmlhSE1aV2hnRHZ4Q3JSU2Y0LWs5ektfTjFGbVYzY0FrQVFkZVlXTXdwSXFPamFzUEZOZFRCZlBIVkMzRTBFOEpnR1BfRGdsSEhJX0tpcjNFOEhwaG9ROGphVTdSX0w5WGFrVzBSUzBvb3l4T1ZaaEJuV2hpRGQtTi1WRGN2?oc=5"
        }
       ]
      },
      {
-      "t": "Aujourd'hui : inflation canadienne et Musalem (Fed) à 14h30 (Paris), résultats d'Oracle après la clôture.",
+      "t": "Ce soir : résultats d'Oracle après la clôture ; vendredi, échéance d'options record d'environ 7 700 milliards de dollars.",
       "s": [
        {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---14th-december-2026-orcl"
        },
        {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
+       }
+      ]
+     },
+     {
+      "t": "Meta est surveillée après une panne d'Instagram, Facebook et WhatsApp ce lundi.",
+      "s": [
+       {
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
        }
       ]
      }
@@ -1107,37 +1309,37 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "L'Europe confirme-t-elle le rebond asiatique à l'ouverture, ou le pétrole et Ormuz reprennent-ils la main ?",
+      "t": "Ce soir 17h30 (Paris), clôture européenne : l'Europe a-t-elle suivi l'ouverture de New York ?",
       "s": [
        {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5"
        }
       ]
      },
      {
-      "t": "Ce soir, Oracle : un test pour le moral sur l'IA avant Micron jeudi.",
+      "t": "Après 22h00 (Paris), Oracle : une déception relancerait la vente sur l'IA, une bonne surprise soutiendrait la tech mardi en Asie.",
       "s": [
        {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories"
+       },
+       {
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---14th-december-2026-orcl"
        }
       ]
      },
      {
-      "t": "Dollar-yen vers 161 : zone d'intervention possible avant la BoJ de vendredi.",
+      "t": "Mardi 14h30 (Paris) : prix à la production américains (PPI), puis mercredi ventes au détail.",
       "s": [
        {
-        "n": "Saxo",
-        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec16.2026"
        }
       ]
      }
