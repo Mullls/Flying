@@ -144,9 +144,9 @@ function rcRender(){const box=$('rcp');if(!box)return;const o=rcGet(),y=rcM.getF
  const mk=rcKey('m',y+'-'+String(m+1).padStart(2,'0'));
  const cnt=Object.keys(o).filter(k=>has(k)&&k.startsWith('rc-d-'+y+'-'+String(m+1).padStart(2,'0'))).length;
  box.innerHTML=`<div class="rcnav"><button type="button" data-rm="-1" aria-label="Mois précédent">‹</button><b>${rcM.toLocaleDateString('fr-FR',{month:'long',year:'numeric'})}</b><button type="button" data-rm="1" aria-label="Mois suivant">›</button><span class="legend">${cnt} récap${cnt>1?'s':''} quotidien${cnt>1?'s':''} ce mois-ci</span></div>
- <div class="rcg"><div><h3>Quotidien <a class="rcdl" href="${RCT.d[1]}" download>modèle PDF ↓</a></h3><div class="rcw">${['L','M','M','J','V','S','D'].map(x=>`<span class="rch">${x}</span>`).join('')}${days}</div></div>
- <div><h3>Hebdo <a class="rcdl" href="${RCT.w[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${wks.map(([k,l,s])=>cell(k,l,s)).join('')}</div>
- <h3 style="margin-top:14px">Mensuel <a class="rcdl" href="${RCT.m[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${cell(mk,rcM.toLocaleDateString('fr-FR',{month:'long'}),'récap du mois')}</div></div></div>
+ <div class="rcg"><div class="rkd"><h3><i class="rkdot"></i>Quotidien <a class="rcdl" href="${RCT.d[1]}" download>modèle PDF ↓</a></h3><div class="rcw">${['L','M','M','J','V','S','D'].map(x=>`<span class="rch">${x}</span>`).join('')}${days}</div></div>
+ <div><div class="rkw"><h3><i class="rkdot"></i>Hebdo <a class="rcdl" href="${RCT.w[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${wks.map(([k,l,s])=>cell(k,l,s)).join('')}</div></div>
+ <div class="rkm"><h3 style="margin-top:14px"><i class="rkdot"></i>Mensuel <a class="rcdl" href="${RCT.m[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${cell(mk,rcM.toLocaleDateString('fr-FR',{month:'long'}),'récap du mois')}</div></div></div></div>
  <div class="rcpop" id="rcpop" hidden></div><input type="file" id="rcfile" accept="application/pdf" hidden>`}
 async function rcOpen(k){const o=rcGet();let b=await getImg(k);if(!b&&syncOn()){try{const r=await gh('journal/recap/'+k+'.pdf',{raw:1});if(r.ok){b=await r.blob();await putImg(k,b)}}catch(e){}}
  if(!b){sstat('PDF introuvable sur cet appareil.',1);return}const u=URL.createObjectURL(new Blob([b],{type:'application/pdf'}));window.open(u,'_blank')}

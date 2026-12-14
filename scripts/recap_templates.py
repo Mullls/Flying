@@ -9,6 +9,7 @@ import os
 W, H = A4
 M = 36  # marge
 INK = HexColor('#101418'); Y = HexColor('#ffd84a'); MUTE = HexColor('#64748b'); LINE = HexColor('#cbd5e1'); FILL = HexColor('#f8fafc')
+THEMES = {'Récap quotidien': ('#0284c7', '#e0f2fe', '#0c4a6e', 'QUOTIDIEN'), 'Récap hebdo': ('#7c3aed', '#ede9fe', '#3b0764', 'HEBDO'), 'Récap mensuel': ('#059669', '#d1fae5', '#064e3b', 'MENSUEL')}
 ZONE = {'fx': HexColor('#2563eb'), 'stk': HexColor('#16a34a'), 'cry': HexColor('#ea580c'), 'eco': HexColor('#9333ea'), 'trd': HexColor('#101418')}
 
 
@@ -18,6 +19,8 @@ class Doc:
         self.c.setTitle(title); self.c.setAuthor('Flying'); self.c.setSubject(kind)
         self.kind, self.title, self.page, self.n = kind, title, 0, 0
         self.y = H
+        a, l, d, tag = THEMES[kind]
+        self.A, self.L, self.D, self.tag = HexColor(a), HexColor(l), HexColor(d), tag
 
     def fid(self, base):
         self.n += 1
@@ -28,24 +31,46 @@ class Doc:
             self.c.showPage()
         self.page += 1
         c = self.c
-        c.setFillColor(INK); c.rect(0, H - 58, W, 58, stroke=0, fill=1)
-        c.setFillColor(ZONE[zone]); c.rect(0, H - 62, W, 4, stroke=0, fill=1)
-        # petit avion jaune
-        c.setFillColor(Y); p = c.beginPath(); p.moveTo(M, H - 38); p.lineTo(M + 18, H - 30); p.lineTo(M, H - 22); p.lineTo(M + 4, H - 30); p.close(); c.drawPath(p, stroke=0, fill=1)
-        c.setFillColor(white); c.setFont('Helvetica-Bold', 16); c.drawString(M + 28, H - 34, title)
-        c.setFont('Helvetica', 9); c.setFillColor(HexColor('#cbd5e1')); c.drawString(M + 28, H - 48, sub or self.title)
-        c.setFillColor(Y); c.setFont('Helvetica-Bold', 9); c.drawRightString(W - M, H - 34, self.kind.upper())
-        c.setFillColor(HexColor('#94a3b8')); c.setFont('Helvetica', 8); c.drawRightString(W - M, H - 48, f'page {self.page}')
-        c.setFillColor(MUTE); c.setFont('Helvetica', 7); c.drawString(M, 18, 'Flying · Récap perso · remplis les champs puis importe ce PDF dans le Journal')
-        self.y = H - 80
+        # bandeau en dégradé (couleur de la temporalité)
+        steps = 40
+        for i in range(steps):
+            t = i / (steps - 1)
+            r = self.D.red + (self.A.red - self.D.red) * t; g = self.D.green + (self.A.green - self.D.green) * t; b = self.D.blue + (self.A.blue - self.D.blue) * t
+            c.setFillColorRGB(r, g, b); c.rect(W * i / steps, H - 70, W / steps + 1, 70, stroke=0, fill=1)
+        # formes décoratives
+        c.setFillColor(white); c.setFillAlpha(0.08); c.circle(W - 60, H - 10, 70, stroke=0, fill=1); c.circle(W - 150, H - 80, 40, stroke=0, fill=1); c.setFillAlpha(1)
+        c.setFillColor(Y); p = c.beginPath(); p.moveTo(M, H - 44); p.lineTo(M + 20, H - 35); p.lineTo(M, H - 26); p.lineTo(M + 5, H - 35); p.close(); c.drawPath(p, stroke=0, fill=1)
+        c.setFillColor(white); c.setFont('Helvetica-Bold', 18); c.drawString(M + 30, H - 38, title)
+        c.setFont('Helvetica', 9); c.setFillColor(HexColor('#e2e8f0')); c.drawString(M + 30, H - 53, sub or self.title)
+        # étiquette de temporalité
+        tw = c.stringWidth(self.tag, 'Helvetica-Bold', 8) + 16
+        c.setFillColor(Y); c.roundRect(W - M - tw, H - 41, tw, 15, 7, stroke=0, fill=1)
+        c.setFillColor(INK); c.setFont('Helvetica-Bold', 8); c.drawCentredString(W - M - tw / 2, H - 36.5, self.tag)
+        # pastille de zone (Forex, actions, crypto, économie)
+        if zone != 'trd':
+            zl = {'fx': 'FOREX', 'stk': 'ACTIONS', 'cry': 'CRYPTO', 'eco': 'ÉCONOMIE'}[zone]
+            zw = c.stringWidth(zl, 'Helvetica-Bold', 7) + 14
+            c.setFillColor(ZONE[zone]); c.roundRect(W - M - zw, H - 60, zw, 13, 6, stroke=0, fill=1)
+            c.setFillColor(white); c.setFont('Helvetica-Bold', 7); c.drawCentredString(W - M - zw / 2, H - 56, zl)
+        # pied de page
+        c.setFillColor(self.A); c.rect(0, 0, W, 4, stroke=0, fill=1)
+        c.setFillColor(self.A); c.circle(W - M - 8, 20, 9, stroke=0, fill=1)
+        c.setFillColor(white); c.setFont('Helvetica-Bold', 8); c.drawCentredString(W - M - 8, 17.5, str(self.page))
+        c.setFillColor(MUTE); c.setFont('Helvetica', 7); c.drawString(M, 17, 'Flying · Récap perso · remplis les champs puis importe ce PDF dans le Journal')
+        self.y = H - 90
 
     def h(self, txt, zone='trd'):
         c = self.c
         if self.y < 90:
             return
-        c.setFillColor(ZONE[zone]); c.rect(M, self.y - 2, 3, 13, stroke=0, fill=1)
-        c.setFillColor(INK); c.setFont('Helvetica-Bold', 11); c.drawString(M + 8, self.y, txt)
-        self.y -= 16
+        if self.y < H - 100:
+            self.y -= 8
+        col = ZONE[zone] if zone != 'trd' else self.A
+        tw = c.stringWidth(txt, 'Helvetica-Bold', 10.5)
+        c.setFillColor(self.L); c.roundRect(M, self.y - 4, tw + 22, 17, 8, stroke=0, fill=1)
+        c.setFillColor(col); c.circle(M + 8, self.y + 4.5, 3.2, stroke=0, fill=1)
+        c.setFillColor(self.D); c.setFont('Helvetica-Bold', 10.5); c.drawString(M + 16, self.y, txt)
+        self.y -= 20
 
     def hint(self, txt):
         self.c.setFillColor(MUTE); self.c.setFont('Helvetica-Oblique', 8); self.c.drawString(M, self.y, txt); self.y -= 12
@@ -53,9 +78,10 @@ class Doc:
     def field(self, label, h=40, x=M, w=None, multi=True, advance=True, name='f'):
         c = self.c; w = w or (W - 2 * M)
         if label:
-            c.setFillColor(MUTE); c.setFont('Helvetica-Bold', 7.5); c.drawString(x, self.y, label.upper())
+            c.setFillColor(self.A); c.setFont('Helvetica-Bold', 7.5); c.drawString(x, self.y, label.upper())
         top = self.y - 3
-        c.acroForm.textfield(name=self.fid(name), x=x, y=top - h, width=w, height=h, borderColor=LINE, fillColor=FILL, textColor=INK,
+        c.setFillColor(self.A); c.rect(x, top - h, 2.5, h, stroke=0, fill=1)
+        c.acroForm.textfield(name=self.fid(name), x=x + 2.5, y=top - h, width=w - 2.5, height=h, borderColor=self.L, fillColor=FILL, textColor=INK,
                              fontName='Helvetica', fontSize=9 if multi else 10, borderWidth=0.8, fieldFlags='multiline' if multi else '', forceBorder=True, tooltip=label or '')
         if advance:
             self.y = top - h - 12
@@ -73,7 +99,7 @@ class Doc:
     def table(self, cols, rows, ratios=None, rh=17, labels=None):
         c = self.c; ratios = ratios or [1] * len(cols); tot = sum(ratios); w0 = W - 2 * M
         xs = [M]; [xs.append(xs[-1] + w0 * r / tot) for r in ratios]
-        c.setFillColor(INK); c.rect(M, self.y - 4, w0, 14, stroke=0, fill=1)
+        c.setFillColor(self.A); c.roundRect(M, self.y - 4, w0, 15, 4, stroke=0, fill=1)
         c.setFillColor(white); c.setFont('Helvetica-Bold', 7.5)
         for i, t in enumerate(cols):
             c.drawString(xs[i] + 3, self.y, t)
@@ -82,10 +108,10 @@ class Doc:
             top = self.y
             for i in range(len(cols)):
                 if labels and i == 0 and r < len(labels):
-                    c.setFillColor(HexColor('#eef2f7')); c.rect(xs[0], top - rh, xs[1] - xs[0], rh, stroke=0, fill=1)
-                    c.setFillColor(INK); c.setFont('Helvetica-Bold', 8); c.drawString(xs[0] + 4, top - rh + 5, labels[r])
+                    c.setFillColor(self.L); c.rect(xs[0], top - rh, xs[1] - xs[0], rh, stroke=0, fill=1)
+                    c.setFillColor(self.D); c.setFont('Helvetica-Bold', 8); c.drawString(xs[0] + 4, top - rh + 5, labels[r])
                     continue
-                c.acroForm.textfield(name=self.fid('t'), x=xs[i], y=top - rh, width=xs[i + 1] - xs[i], height=rh, borderColor=LINE, fillColor=white,
+                c.acroForm.textfield(name=self.fid('t'), x=xs[i], y=top - rh, width=xs[i + 1] - xs[i], height=rh, borderColor=LINE, fillColor=white if r % 2 == 0 else FILL,
                                      textColor=INK, fontName='Helvetica', fontSize=8, borderWidth=0.5, forceBorder=True)
             self.y -= rh
         self.y -= 12
@@ -94,7 +120,7 @@ class Doc:
         c = self.c; w0 = (W - 2 * M) / cols
         for i, t in enumerate(items):
             x = M + (i % cols) * w0
-            c.acroForm.checkbox(name=self.fid('c'), x=x, y=self.y - 3, size=11, buttonStyle='check', borderColor=LINE, fillColor=white, textColor=INK, forceBorder=True)
+            c.acroForm.checkbox(name=self.fid('c'), x=x, y=self.y - 3, size=11, buttonStyle='check', borderColor=self.A, fillColor=white, textColor=self.A, forceBorder=True)
             c.setFillColor(INK); c.setFont('Helvetica', 8.5); c.drawString(x + 16, self.y, t)
             if i % cols == cols - 1 or i == len(items) - 1:
                 self.y -= 16
@@ -102,12 +128,12 @@ class Doc:
 
     def scale(self, label, n=5, lo='', hi=''):
         c = self.c
-        c.setFillColor(MUTE); c.setFont('Helvetica-Bold', 7.5); c.drawString(M, self.y, label.upper())
+        c.setFillColor(self.A); c.setFont('Helvetica-Bold', 7.5); c.drawString(M, self.y, label.upper())
         x = M + 170
         c.setFont('Helvetica', 7.5); c.drawRightString(x - 6, self.y, lo)
         g = self.fid('s')
         for i in range(1, n + 1):
-            c.acroForm.radio(name=g, value=str(i), x=x + (i - 1) * 26, y=self.y - 3, size=11, buttonStyle='circle', borderColor=LINE, fillColor=white, textColor=INK, forceBorder=True)
+            c.acroForm.radio(name=g, value=str(i), x=x + (i - 1) * 26, y=self.y - 3, size=11, buttonStyle='circle', borderColor=self.A, fillColor=white, textColor=self.A, forceBorder=True)
             c.setFillColor(INK); c.drawString(x + (i - 1) * 26 + 13, self.y, str(i))
         c.setFillColor(MUTE); c.drawString(x + n * 26 + 4, self.y, hi)
         self.y -= 18
