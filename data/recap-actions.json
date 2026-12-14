@@ -450,59 +450,546 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-14T06:49:48Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'ASX 200 finit presque stable : −0,1 % à 8 865,7 points, après −2,44 % vendredi ; il a passé la séance un peu sous la clôture de vendredi (8 874,8).",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://marketindex.com.au/news/asx-200-live-today-monday-14th-december"
+        }
+       ]
+      },
+      {
+       "t": "Plus forte baisse : l'énergie, Woodside chute de 4,6 % après la baisse du pétrole sur l'espoir de désescalade au Moyen-Orient.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      },
+      {
+       "t": "Woolworths recule d'environ 3 à 5 % : la cyberattaque coûtera près de 180 millions de dollars de ventes ; Coles en profite (+2,4 %).",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      },
+      {
+       "t": "En hausse : les mineurs (BHP +1,2 %, Rio Tinto +1,6 %), les compagnies aériennes (Qantas +4,6 %, Virgin +5,3 %) et la tech (NextDC +2,6 %).",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      },
+      {
+       "t": "Les grandes banques reculent encore de 0,5 à 1 % ; l'AUD/USD tient vers 0,652.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : petit rebond à l'ouverture, mais sous 9 000 points à la clôture. Résultat : les futures annonçaient +0,3 %, mais l'indice a vite reculé (−0,2 % à la mi-journée) et finit à 8 865,7, bien sous 9 000.",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://marketindex.com.au/news/asx-200-live-today-monday-14th-december"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ],
+       "v": "mixte"
+      },
+      {
+       "t": "Prévu : les pétrolières font moins bien que l'indice. Résultat : Woodside −4,6 % contre −0,1 % pour l'ASX 200.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : les grandes banques se stabilisent (proche de 0 % ou en hausse). Résultat : elles baissent encore de 0,5 à 1 %, moins fort que la semaine dernière.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ],
+       "v": "mixte"
+      },
+      {
+       "t": "Prévu : l'AUD/USD reste sous 0,6550. Résultat : il tourne vers 0,6520-0,6523.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Le pétrole explique l'essentiel de la séance : il pénalise Woodside mais aide les compagnies aériennes ; l'indice reste presque inchangé.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      },
+      {
+       "t": "Prochain rendez-vous pour Sydney : discours de Kent (RBA) lundi 23h30 (Paris) puis confiance Westpac mardi 0h30.",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T06:49:48Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 rebondit d'environ 2 % à 58 683,6 points (+1,94 %), après −3,76 % vendredi ; le Kospi coréen gagne lui aussi environ 1,5 à 2 %.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        },
+        {
+         "n": "FX Broker Trust",
+         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes hausses : les valeurs liées à l'IA, SoftBank Group +7 %, Lasertec +5,7 %, Ibiden +4,7 %, Advantest +3,4 % ; Fast Retailing +3 %, Toyota +2 %.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ]
+      },
+      {
+       "t": "Le Tankan de la BoJ est sorti à +27 pour les grands industriels (+24 en septembre, +26 attendu), au plus haut depuis 1991, ce qui conforte une hausse de taux de la BoJ cette semaine.",
+       "s": [
+        {
+         "n": "piQ",
+         "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/"
+        },
+        {
+         "n": "FX Broker Trust",
+         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
+        }
+       ]
+      },
+      {
+       "t": "Le taux japonais à 10 ans monte de 4 points de base à 2,58 % ; la baisse du pétrole a aidé ce pays importateur.",
+       "s": [
+        {
+         "n": "FX Broker Trust",
+         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
+        },
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ]
+      },
+      {
+       "t": "Plus faibles : la finance hors banques (−2,1 %) et les banques (≈ 0 %), d'après les ETF sectoriels TOPIX-17.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : rebond technique, le Nikkei repasse au-dessus de 58 000 en séance. Résultat : clôture à 58 683,6, nettement au-dessus.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : Tankan des grands industriels autour de +21 à +23. Résultat : +27, bien au-dessus (le précédent était en fait +24 et le consensus +26).",
+       "s": [
+        {
+         "n": "piQ",
+         "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+        },
+        {
+         "n": "FX Broker Trust",
+         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
+        }
+       ],
+       "v": "ko"
+      },
+      {
+       "t": "Prévu : si le Tankan surprend en hausse, les exportateurs (auto, machines) font moins bien que l'indice. Résultat : Toyota +2 %, comme l'indice ; le mouvement du yen n'a pas pu être vérifié avec une source fiable ce matin.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        },
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        }
+       ],
+       "v": "ko"
+      },
+      {
+       "t": "Prévu : si la tech rechute, le Nikkei casse 57 500. Résultat : la tech a rebondi au contraire, et le Nikkei est resté loin de 57 500.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Un Tankan très fort ne fait pas forcément monter le yen tout de suite : les taux japonais montent, mais le dollar-yen restait vers 161,4 vendredi, près des niveaux où Tokyo menace d'intervenir.",
+       "s": [
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        },
+        {
+         "n": "FX Broker Trust",
+         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
+        }
+       ]
+      },
+      {
+       "t": "Le rebond vient surtout de la tech : il reste fragile tant que les doutes sur le financement de l'IA (Nvidia) ne sont pas levés.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9892617/NVIDIA-China-partner-H3C-cuts-financial-backing-for-chip-purchases---FT.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T06:49:48Z",
+   "slot": "pre-ldn",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Vendredi, l'Europe a fini en baisse : DAX −1,13 % à 25 315,6, Euro Stoxx 50 −0,74 %, FTSE 100 −0,79 % à 10 790,9, CAC 40 −0,37 % à 8 230,3 ; le Stoxx 600 a perdu 2 % sur la semaine.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
+        },
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        }
+       ]
+      },
+      {
+       "t": "Ce matin, l'Asie rebondit sur la tech (Nikkei ≈ +2 %, Kospi en hausse) et les futures américains gagnent environ 0,4 %.",
+       "s": [
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        },
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ]
+      },
+      {
+       "t": "Géopolitique : l'Iran dit que trois pétroliers ont touché des mines près du détroit d'Ormuz, revendique une attaque de drone sur une base au Koweït ; le Brent remonte un peu vers 84,5 $.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+        }
+       ]
+      },
+      {
+       "t": "En Belgique, le Premier ministre De Wever a démissionné, ce qui ajoute un risque politique en zone euro.",
+       "s": [
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        }
+       ]
+      },
+      {
+       "t": "La BCE et la Banque d'Angleterre devraient toutes deux monter leurs taux jeudi, pour contrer l'inflation liée à la guerre avec l'Iran.",
+       "s": [
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WTERCZlVWSnFsMHlPVnYtaTVUZnhlaXd3TlFaaGtYcDR5Wmg1Y0lBRXZUSTJiLUVGYlUtQU9XOW1UalRYMDVHamRuSlpvdTNJYlllNVFpcW5tME1DY2dKam5PdF82VGdzanhBSDMwRmNJQ2M4aExRVTNpZHdrSVU?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Scénario central : ouverture en hausse de l'Europe (Euro Stoxx 50 au-dessus de 6 075), dans le sillage de l'Asie et des futures américains.",
+       "s": [
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        },
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        }
+       ]
+      },
+      {
+       "t": "Les semi-conducteurs (ASML) font mieux que l'indice grâce au rebond des puces asiatiques, mais la nouvelle sur le partenaire chinois de Nvidia (H3C) peut limiter la hausse.",
+       "s": [
+        {
+         "n": "Trading Economics",
+         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9892617/NVIDIA-China-partner-H3C-cuts-financial-backing-for-chip-purchases---FT.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "L'énergie (TotalEnergies, BP, Shell) reste à la traîne du marché tant que le Brent reste sous 85 $, malgré les incidents à Ormuz.",
+       "s": [
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le DAX, le plus touché vendredi, regagne une partie de sa baisse et repasse au-dessus de 25 500 points en séance.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
+        }
+       ]
+      },
+      {
+       "t": "L'EUR/GBP reste calme autour de 0,835 avant les décisions de jeudi, avec peu de chiffres européens aujourd'hui.",
+       "s": [
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5"
+        },
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "9h00 (Paris) : ouverture de Paris, Francfort et Londres ; clôture à 17h30. Niveaux : DAX 25 315, CAC 40 8 230, FTSE 100 10 791, Euro Stoxx 50 6 075.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
+        }
+       ]
+      },
+      {
+       "t": "Pétrole et Ormuz : toute nouvelle attaque peut faire repartir le Brent et inverser le mouvement sur l'énergie et le transport aérien.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss"
+        }
+       ]
+      },
+      {
+       "t": "14h30 (Paris) : inflation canadienne et discours de Musalem (Fed) ; ce soir après la clôture de New York : résultats d'Oracle (IA).",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
+        },
+        {
+         "n": "Saxo",
+         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        }
+       ]
+      },
+      {
+       "t": "Mardi 8h00 (Paris) : chômage britannique, dernier gros chiffre avant la BoE de jeudi.",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-13T22:48:52Z",
+  "at": "2026-12-14T06:49:48Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Semaine dure pour les actions : S&P 500 −3,2 %, ASX 200 −3,1 %, Nikkei −4 %, Euro Stoxx 50 −2 %, sur les doutes autour du financement de l'IA et la hausse de taux de la Fed.",
+      "t": "L'Asie rebondit ce lundi après une semaine dure : Nikkei +1,9 % porté par la tech, mais l'ASX 200 reste stable (−0,1 %) à cause de l'énergie.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+        "n": "Trading Economics",
+        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
        },
        {
-        "n": "Smallcaps",
-        "u": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
-       },
-       {
-        "n": "InvestingCube",
-        "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
        }
       ]
      },
      {
-      "t": "Le pétrole a chuté vendredi (Brent −8 % vers 83 $) sur l'espoir d'une désescalade avec l'Iran, mais les attaques des Houthis contre l'Arabie saoudite ce week-end relancent le risque.",
+      "t": "Le Tankan japonais est au plus haut depuis 1991 (+27), ce qui renforce une hausse de taux de la BoJ cette semaine.",
       "s": [
        {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+        "n": "piQ",
+        "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/"
+       }
+      ]
+     },
+     {
+      "t": "Semaine des banques centrales : BCE et BoE jeudi, BoJ vendredi, toutes attendues en hausse.",
+      "s": [
+       {
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        },
        {
         "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
+        "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WTERCZlVWSnFsMHlPVnYtaTVUZnhlaXd3TlFaaGtYcDR5Wmg1Y0lBRXZUSTJiLUVGYlUtQU9XOW1UalRYMDVHamRuSlpvdTNJYlllNVFpcW5tME1DY2dKam5PdF82VGdzanhBSDMwRmNJQ2M4aExRVTNpZHdrSVU?oc=5"
        }
       ]
      },
      {
-      "t": "Semaine des banques centrales : la BoJ, la BCE et la BoE devraient toutes monter leurs taux.",
+      "t": "Le pétrole reste sous 85 $ malgré des pétroliers touchés par des mines près d'Ormuz : à surveiller pour l'énergie et l'inflation.",
       "s": [
        {
-        "n": "Bloomberg",
-        "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
-       }
-      ]
-     },
-     {
-      "t": "Trump doit recevoir le nouveau Premier ministre israélien Eisenkot, alors qu'il envisage des frappes sur l'Iran.",
-      "s": [
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
+       },
        {
-        "n": "Axios",
-        "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5"
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        }
       ]
      }
@@ -512,24 +999,20 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Vendredi : ASX 200 −2,44 % à 8 874,8 et Nikkei −3,76 % à 57 564,6 ; un rebond technique est le scénario central lundi après la remontée du Nasdaq.",
+      "t": "ASX 200 : 8 865,7 (−0,1 %) ; Woodside −4,6 %, Woolworths en baisse après sa cyberattaque, mineurs et compagnies aériennes en hausse.",
       "s": [
        {
-        "n": "Journal Arta",
-        "u": "https://journalarta.com/en/2026/12/11/sp-asx-200-falls-2-44-as-budget-outlook-and-tech-selloff-weigh/"
-       },
-       {
-        "n": "InvestingCube",
-        "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
        }
       ]
      },
      {
-      "t": "Tankan de la BoJ à 0h50 (Paris) lundi : clé pour le yen et pour la hausse de taux attendue les 17-18 décembre.",
+      "t": "Nikkei : 58 683,6 (+1,9 %) ; SoftBank +7 %, Lasertec +5,7 %, Advantest +3,4 %.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/"
+        "n": "Trading Economics",
+        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
        }
       ]
      }
@@ -539,24 +1022,28 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Vendredi : DAX −1,13 %, Euro Stoxx 50 −0,74 %, FTSE 100 −0,79 %, CAC 40 −0,37 %.",
+      "t": "Vendredi : DAX −1,13 %, FTSE 100 −0,79 %, CAC 40 −0,37 % ; ouverture attendue en hausse ce matin à 9h00 (Paris).",
       "s": [
        {
         "n": "investingLive",
         "u": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
+       },
+       {
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        }
       ]
      },
      {
-      "t": "Mardi 8h00 (Paris) : chômage britannique (4,6 % attendu) avant la réunion de la BoE.",
+      "t": "Risque politique en Belgique (démission de De Wever) et chômage britannique mardi 8h00 avant la BoE.",
       "s": [
+       {
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+       },
        {
         "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
-       },
-       {
-        "n": "Bloomberg",
-        "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
        }
       ]
      }
@@ -566,24 +1053,51 @@
     "title": "New York",
     "points": [
      {
-      "t": "Vendredi : Nasdaq +1,09 % à 23 588, S&P 500 +0,28 % à 7 066, Dow −0,31 % ; Meta +5,9 %, l'énergie −4,8 %.",
+      "t": "Vendredi : Nasdaq +1,09 %, S&P 500 +0,28 % à 7 066, Dow −0,31 % ; ce matin, les futures montent d'environ 0,4 %.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        }
       ]
      },
      {
-      "t": "Lundi 14h30 (Paris) : inflation canadienne et discours de Musalem (Fed) ; mardi 14h30 : prix à la production américains.",
+      "t": "Aujourd'hui : inflation canadienne et Musalem (Fed) à 14h30 (Paris), résultats d'Oracle après la clôture.",
       "s": [
        {
         "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
        },
        {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Prévisions : bilan",
+    "points": [
+     {
+      "t": "Sydney : 2 prévisions confirmées (énergie en retrait, AUD/USD sous 0,6550) et 2 en partie (pas de vrai rebond, banques encore en baisse).",
+      "s": [
+       {
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+       }
+      ]
+     },
+     {
+      "t": "Tokyo : rebond au-dessus de 58 000 confirmé, mais le Tankan a été bien plus fort que prévu (+27 contre +21 à +23).",
+      "s": [
+       {
+        "n": "Trading Economics",
+        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+       },
+       {
+        "n": "piQ",
+        "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
        }
       ]
      }
@@ -593,37 +1107,37 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Tankan à 0h50 puis ouverture de Tokyo à 1h00 : le Nikkei repasse-t-il 58 000 ?",
+      "t": "L'Europe confirme-t-elle le rebond asiatique à l'ouverture, ou le pétrole et Ormuz reprennent-ils la main ?",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/"
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        },
        {
-        "n": "InvestingCube",
-        "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9892559/Irans-navy-three-tankers-disabled-after-hitting-naval-mines-east-of-Strait-of-Hormuz-this-morning---Tasnim.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Réaction du pétrole à la réouverture après les attaques en Arabie saoudite, effet sur l'énergie à Sydney.",
+      "t": "Ce soir, Oracle : un test pour le moral sur l'IA avant Micron jeudi.",
       "s": [
        {
-        "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        }
       ]
      },
      {
-      "t": "Dollar-yen autour de 160-162 et AUD/USD autour de 0,65 avant la BoJ.",
+      "t": "Dollar-yen vers 161 : zone d'intervention possible avant la BoJ de vendredi.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/"
+        "n": "Saxo",
+        "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
        },
        {
-        "n": "Journal Arta",
-        "u": "https://journalarta.com/en/2026/12/11/sp-asx-200-falls-2-44-as-budget-outlook-and-tech-selloff-weigh/"
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
        }
       ]
      }
