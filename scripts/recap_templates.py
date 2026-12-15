@@ -242,8 +242,7 @@ def daily(path):
     d.h('Avant d\'entrer, je vérifie')
     d.checks(['Pas de news forte dans les 30 min', 'Le trade est dans mon plan de trade', 'Stop placé avant d\'entrer', 'Risque pas plus grand que le Rmax', 'Biais D1 cohérent', 'Je suis calme (pas de FOMO)'])
     d.row(['Perte max du jour (R)', 'Trades max', 'J\'arrête si…'], h=20, ratios=[1, 1, 3])
-    d.h('Trades réalisés')
-    d.table(['Heure', 'Paire', 'Sens', 'Résultat (R)', 'Plan respecté ?', 'Commentaire'], 4, [.8, 1.2, .8, 1, 1.1, 4], rh=16)
+    d.h('Bilan du jour')
     d.row(['Résultat (R)', 'Résultat (€/$)', 'Note /10'], h=20)
     d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'], cols=4)
     yb = d.y
