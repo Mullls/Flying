@@ -75,6 +75,15 @@ class Doc:
         c.setFillColor(self.D); c.setFont('Helvetica-Bold', 10.5); c.drawString(M + 16, self.y, txt)
         self.y -= 20
 
+    def band(self, txt, col=None):
+        # gros titre de partie, barre pleine largeur
+        c = self.c; col = col or self.A
+        self.y -= 18
+        c.setFillColor(col); c.roundRect(M, self.y - 8, W - 2 * M, 26, 8, stroke=0, fill=1)
+        c.setFillColor(Y); c.roundRect(M + 10, self.y - 1, 4, 12, 2, stroke=0, fill=1)
+        c.setFillColor(white); c.setFont('Helvetica-Bold', 15); c.drawString(M + 22, self.y - 1, txt)
+        self.y -= 26
+
     def hint(self, txt):
         self.c.setFillColor(MUTE); self.c.setFont('Helvetica-Oblique', 8); self.c.drawString(M, self.y, txt); self.y -= 12
 
@@ -221,6 +230,7 @@ def daily(path):
     d.h('Contexte', 'eco')
     d.row(['Ce qui a bougé hier et cette nuit', 'Géopolitique, matières premières'], h=40, multi=True)
     d.row(['Ce que l\'économie me dit (synthèse)', 'Humeur, ce qui peut me perturber'], h=40, multi=True)
+    d.band('Forex', ZONE['fx'])
     d.h('Les 7 devises', 'fx')
     d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], rh=16, labels=CUR)
 
