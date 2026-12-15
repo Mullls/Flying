@@ -1893,63 +1893,604 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-15T06:49:12Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'ASX 200 finit en baisse de 0,31 % à 8 838,3 points (All Ordinaries −0,20 % à 8 961,3), après la chute de Wall Street lundi.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes hausses : Silex Systems +6,9 %, Ora Banda Mining +5,8 %, A2 Milk +5,6 % ; Coles +1,9 % grâce à des livraisons supplémentaires.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes baisses : APA Group environ −8 %, Elsight −3,8 %, Barrenjoey −3 %.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        }
+       ]
+      },
+      {
+       "t": "Par secteur : immobilier (+2 %) et consommation de base (+1,9 %) en tête ; services publics (−2,7 %) et finance (−1,5 %) en queue.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        }
+       ]
+      },
+      {
+       "t": "Le moral des ménages (Westpac) a rebondi de 6,7 % à 83,5 après la pause de la RBA, mais reste près de ses plus bas historiques.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        },
+        {
+         "n": "Bloomberg",
+         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXRjTHlfSHhSU0dPeFIwdlE2cmtHRFJ6c3FfYndnWDRpal94NXd0cTVfY2IzcjJiamc5XzRQUVM0WXRHYlgybGpHM0FvODQzMDVpUWZnRTg5Rm1LVU5OODl3emNrTUdnbWlMNnBGUktmQU9FWHJVdkhPNFYzZFpWVkloaDdQWTM0REJiazctOGhmaHBmeUhQNWR3NkRvQlFCQVhDcnZqSjMyajF0RFc2eVJaZ0tHQQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD est tombé vers 0,644, plus bas depuis plus d'un an : dollar fort et Fed plus dure que la RBA ; la RBA a aussi annoncé avoir vendu près de la moitié de son or.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZxblUwQ0NJX3pLbmYzNHN2Uk5UNlV1em5OaFBUSmNOd2x4Y1RPQUR6dXVzTFhJRFR3MDY0eGE2R2d2Zi1mWExMdmxyaVl0bVplbmprMUlGd1RiLWc0YzJuNFF2Y3kxTDUwd2o1Y0l3aWNvZlhvNTVtOUxyWGhvbzJsSXBjbUN3S1VjWkZqZkhLQlBEZ2QtaGVNRjhKR3hkdzN6dXh5VVJnY1FDOHY3OHh5ekt2dEtKc19qVTZRb3BQODZMQjFJ?oc=5"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : ouverture en baisse et clôture sous 8 865,7. Résultat : clôture à 8 838,3 (−0,31 %).",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : les mineurs d'or font moins bien que l'indice. Résultat : l'or a un peu remonté (+0,3 %) et Ora Banda a pris 5,8 %.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        }
+       ],
+       "v": "ko"
+      },
+      {
+       "t": "Prévu : la tech limite ses pertes grâce à Oracle. Résultat : l'indice a peu baissé, mais les gains sont venus de l'immobilier et de la consommation de base, pas de la tech.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        }
+       ],
+       "v": "mixte"
+      },
+      {
+       "t": "Prévu : l'AUD/USD reste sous 0,6500 toute la séance. Résultat : il a fini vers 0,644.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZxblUwQ0NJX3pLbmYzNHN2Uk5UNlV1em5OaFBUSmNOd2x4Y1RPQUR6dXVzTFhJRFR3MDY0eGE2R2d2Zi1mWExMdmxyaVl0bVplbmprMUlGd1RiLWc0YzJuNFF2Y3kxTDUwd2o1Y0l3aWNvZlhvNTVtOUxyWGhvbzJsSXBjbUN3S1VjWkZqZkhLQlBEZ2QtaGVNRjhKR3hkdzN6dXh5VVJnY1FDOHY3OHh5ekt2dEtKc19qVTZRb3BQODZMQjFJ?oc=5"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Sydney a mieux résisté que le reste de l'Asie (Kospi −4 %) : peu de valeurs de puces dans l'indice australien.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD reste la devise faible de la région : sous 0,65, avec les chiffres chinois décevants et l'écart de taux avec la Fed.",
+       "s": [
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZxblUwQ0NJX3pLbmYzNHN2Uk5UNlV1em5OaFBUSmNOd2x4Y1RPQUR6dXVzTFhJRFR3MDY0eGE2R2d2Zi1mWExMdmxyaVl0bVplbmprMUlGd1RiLWc0YzJuNFF2Y3kxTDUwd2o1Y0l3aWNvZlhvNTVtOUxyWGhvbzJsSXBjbUN3S1VjWkZqZkhLQlBEZ2QtaGVNRjhKR3hkdzN6dXh5VVJnY1FDOHY3OHh5ekt2dEtKc19qVTZRb3BQODZMQjFJ?oc=5"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T06:49:12Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 finit en baisse de 0,83 % à 58 198 points, après avoir perdu jusqu'à 1,1 % dans la matinée.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "AP (News4Jax)",
+         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        }
+       ]
+      },
+      {
+       "t": "Les valeurs de puces et d'IA ont pesé : Advantest −3,9 % et SoftBank Group −2 % en matinée, dans le sillage de Nvidia.",
+       "s": [
+        {
+         "n": "AP (News4Jax)",
+         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        },
+        {
+         "n": "WSJ",
+         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Par secteur (ETF TOPIX-17) : banques −2,4 %, pharmacie −2,2 %, énergie −2 % ; électricité et gaz +0,8 %, machines +0,5 %, transport +0,4 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le reste de l'Asie a souffert : Kospi −4 % sous 5 000, Hang Seng −1 %, après des chiffres chinois décevants (production industrielle +4,6 %, ventes au détail +0,5 %).",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen est resté vers 161,7-161,8, près de son plus haut depuis 21 mois.",
+       "s": [
+        {
+         "n": "AP (News4Jax)",
+         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le Nikkei rend une partie du rebond de lundi sans passer sous 57 500. Résultat : −0,83 % à 58 198.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "AP (News4Jax)",
+         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : les valeurs d'IA font moins bien que l'indice. Résultat : Advantest −3,9 % et SoftBank −2 % en matinée, contre −1,1 % pour l'indice.",
+       "s": [
+        {
+         "n": "AP (News4Jax)",
+         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : le dollar-yen reste entre 161 et 162,5, sans intervention. Résultat : vers 161,7-161,8, pas d'intervention.",
+       "s": [
+        {
+         "n": "AP (News4Jax)",
+         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : les banques (MUFG, SMFG) font mieux que l'indice. Résultat : l'ETF des banques a perdu 2,4 %, plus que l'indice.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ko"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Les bons résultats d'Oracle n'ont pas suffi : les doutes sur le financement de l'IA (Nvidia qui laisse Amazon payer plus tard) pèsent encore sur les puces asiatiques.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9894317/Nvidia-tells-Amazon-it-can-postpone-chip-payments-for-up-to-a-year-FT.aspx?xy=rss"
+        },
+        {
+         "n": "WSJ",
+         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Les banques japonaises n'ont pas profité de l'attente d'une hausse de la BoJ vendredi : le marché vend le risque avant les décisions de la semaine.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T06:49:12Z",
+   "slot": "pre-ldn",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Depuis la clôture de lundi, Wall Street a fini en baisse d'environ 1 % (S&P 500 −1,15 % à 6 985), mais les futures américains remontent de 0,7 % ce matin.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ]
+      },
+      {
+       "t": "Oracle a battu les attentes et gagne environ 1,8 % hors séance, porté par de nouveaux contrats cloud.",
+       "s": [
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ]
+      },
+      {
+       "t": "L'Asie a reculé : Nikkei −0,83 %, ASX 200 −0,31 %, Kospi −4 % ; les chiffres chinois de novembre sont tous sous les attentes (investissement immobilier −22 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+        }
+       ]
+      },
+      {
+       "t": "Le cuivre est tombé à son plus bas depuis un an (doutes sur l'IA, Fed) : mauvais signe pour Rio Tinto, Anglo American, Glencore.",
+       "s": [
+        {
+         "n": "Bloomberg",
+         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar reste à son plus haut depuis 21 mois : l'EUR/USD vise 1,0700, le dollar-yen tient 161,7.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGZiOXEyMG5qR2FpRC1tbHEyNFd5LVBLamY5WEdGNzdGV0RBa3pncFVDVkZrUEpKQ040RGhNaFNzSklCVTlySVhlVmdYbmhrNzgxSndtVW9zTDZwVjcwQTVTbWJjUTRyWW1xdXZ3a0Nla1FfSWdZdEJNVW1SUjBxZ1c0b0JPRHhoaW9ZLTlHVVVZV1pFSEZqeXJZcGZuckxuT29VNEoxRXNfeUh1M2k4OXhpUFk?oc=5"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Scénario central : ouverture prudente, Euro Stoxx 50 et DAX entre −0,3 % et +0,3 % à 9h, les futures européens étant « sans élan » malgré le rebond des futures américains.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le FTSE 100 fait moins bien que le DAX à la clôture : les mineurs restent pénalisés par le cuivre et la Chine.",
+       "s": [
+        {
+         "n": "Bloomberg",
+         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+        }
+       ]
+      },
+      {
+       "t": "La tech européenne (ASML, SAP) fait mieux que le Stoxx 600, soutenue par Oracle et les futures du Nasdaq.",
+       "s": [
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ]
+      },
+      {
+       "t": "La livre bouge de plus de 0,3 % contre l'euro à 8h si le chômage britannique s'écarte des 4,6 % attendus, à deux jours de la BoE.",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ]
+      },
+      {
+       "t": "L'EUR/USD reste sous 1,0800 toute la journée, avant la BCE jeudi.",
+       "s": [
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGZiOXEyMG5qR2FpRC1tbHEyNFd5LVBLamY5WEdGNzdGV0RBa3pncFVDVkZrUEpKQ040RGhNaFNzSklCVTlySVhlVmdYbmhrNzgxSndtVW9zTDZwVjcwQTVTbWJjUTRyWW1xdXZ3a0Nla1FfSWdZdEJNVW1SUjBxZ1c0b0JPRHhoaW9ZLTlHVVVZV1pFSEZqeXJZcGZuckxuT29VNEoxRXNfeUh1M2k4OXhpUFk?oc=5"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "8h00 (Paris) : chômage britannique (4,6 % attendu) et salaires (3,4 % attendu contre 3,6 %).",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        }
+       ]
+      },
+      {
+       "t": "9h00 : ouverture de Londres et de l'Europe ; niveaux de lundi : FTSE 100 10 758, DAX 25 358, CAC 40 8 216, Euro Stoxx 50 6 075.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "11h00 : moral des investisseurs ZEW en Allemagne (31,5 attendu contre 35,6).",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        }
+       ]
+      },
+      {
+       "t": "14h30 : prix à la production américains (PPI), le gros test de la journée ; Michelle Bowman (Fed) parle à 13h et 16h.",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        }
+       ]
+      },
+      {
+       "t": "Cette semaine : BCE et BoE jeudi, BoJ vendredi ; l'EUR/USD vers 1,0700 et l'EUR/GBP avant ces décisions.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGZiOXEyMG5qR2FpRC1tbHEyNFd5LVBLamY5WEdGNzdGV0RBa3pncFVDVkZrUEpKQ040RGhNaFNzSklCVTlySVhlVmdYbmhrNzgxSndtVW9zTDZwVjcwQTVTbWJjUTRyWW1xdXZ3a0Nla1FfSWdZdEJNVW1SUjBxZ1c0b0JPRHhoaW9ZLTlHVVVZV1pFSEZqeXJZcGZuckxuT29VNEoxRXNfeUh1M2k4OXhpUFk?oc=5"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-14T22:49:16Z",
+  "at": "2026-12-15T06:49:12Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Wall Street a cédé environ 1 % lundi (S&P 500 6 985, sous 7 000) après un départ en hausse : Meta, Nvidia et les banques ont pesé, le VIX monte à 24,6.",
+      "t": "Asie en baisse ce mardi après la chute de Wall Street : Nikkei −0,83 %, ASX 200 −0,31 %, Kospi −4 % sous 5 000.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Seeking Alpha",
-        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
        }
       ]
      },
      {
-      "t": "Oracle a battu les attentes après la clôture (cloud +80 %) : premier test cette nuit en Asie pour la confiance dans l'IA.",
+      "t": "Les doutes sur le financement de l'IA restent le thème principal, malgré les bons résultats d'Oracle.",
       "s": [
+       {
+        "n": "WSJ",
+        "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5"
+       },
        {
         "n": "MarketWatch",
         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
        },
        {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9893703/ORCL-Oracle-Q2-Earnings--Q3FY-Guidance.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9894317/Nvidia-tells-Amazon-it-can-postpone-chip-payments-for-up-to-a-year-FT.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Le dollar reste fort : l'AUD/USD casse 0,65 (plus bas depuis 13 mois) et le dollar-yen frôle 162 malgré un Tankan record.",
+      "t": "La Chine déçoit : production, consommation et investissement de novembre sous les attentes ; le cuivre au plus bas depuis un an.",
       "s": [
        {
-        "n": "FXStreet",
-        "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
        },
+       {
+        "n": "Bloomberg",
+        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar reste au plus haut depuis 21 mois avant une semaine chargée en banques centrales (BCE et BoE jeudi, BoJ vendredi).",
+      "s": [
        {
         "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
-       }
-      ]
-     },
-     {
-      "t": "Géopolitique : Trump évoque une « offensive » contre l'Iran, le Brent reste vers 84,5 $, l'or recule de 1,5 %.",
-      "s": [
-       {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+        "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
        }
       ]
      }
@@ -1959,41 +2500,24 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Lundi : ASX 200 presque stable (−0,1 % à 8 865,7), Nikkei +1,94 % à 58 683,6 grâce à la tech.",
+      "t": "ASX 200 −0,31 % à 8 838,3 : finance et services publics en baisse, immobilier en hausse ; l'AUD vers 0,644.",
       "s": [
        {
         "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-       },
-       {
-        "n": "Trading Economics",
-        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
+        "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
        }
       ]
      },
      {
-      "t": "Cette nuit, prévision centrale : ouverture en baisse des deux places après Wall Street ; ASX sous 8 865,7 à la clôture, Nikkei en baisse mais au-dessus de 57 500.",
+      "t": "Nikkei −0,83 % à 58 198 : Advantest et SoftBank en recul, banques −2,4 % ; dollar-yen vers 161,7.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Trading Economics",
-        "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-       }
-      ]
-     },
-     {
-      "t": "Rendez-vous : confiance Westpac à 0h30 (Paris), ouverture de Tokyo à 1h ; BoJ vendredi, hausse à 1,50 % attendue.",
-      "s": [
-       {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
-       },
-       {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        "n": "AP (News4Jax)",
+        "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
        }
       ]
      }
@@ -2003,33 +2527,37 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Lundi : Euro Stoxx 50 +0,28 %, DAX +0,42 %, CAC 40 stable, FTSE 100 −0,1 % freiné par les mineurs.",
+      "t": "Lundi : Euro Stoxx 50 à 6 075, DAX 25 358, CAC 40 8 216, FTSE 100 10 758, freiné par les mineurs.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Tickmill",
-        "u": "https://www.tickmill.com/blog/ftse-flat-as-bp-north-sea-exit-and-financials-offset-mining-drag-ahead-of-boe-decision"
        }
       ]
      },
      {
-      "t": "L'ambiance s'est dégradée l'après-midi avec les propos de Trump sur l'Iran et un pétrolier en feu à Ormuz.",
+      "t": "Ce matin, ouverture prudente attendue : futures européens sans élan, mineurs fragiles avec le cuivre.",
       "s": [
        {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-risk-sentiment-deteriorates-no-clear-catalyst-except-trump-s-hawkish-iran-remarks/"
+        "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+       },
+       {
+        "n": "Bloomberg",
+        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5"
        }
       ]
      },
      {
-      "t": "Mardi 8h (Paris) : chômage et salaires britanniques ; 11h : ZEW allemand ; BCE et BoE jeudi.",
+      "t": "8h : chômage britannique ; 11h : ZEW allemand ; EUR/USD vers 1,07.",
       "s": [
        {
         "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+       },
+       {
+        "n": "FXStreet",
+        "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGZiOXEyMG5qR2FpRC1tbHEyNFd5LVBLamY5WEdGNzdGV0RBa3pncFVDVkZrUEpKQ040RGhNaFNzSklCVTlySVhlVmdYbmhrNzgxSndtVW9zTDZwVjcwQTVTbWJjUTRyWW1xdXZ3a0Nla1FfSWdZdEJNVW1SUjBxZ1c0b0JPRHhoaW9ZLTlHVVVZV1pFSEZqeXJZcGZuckxuT29VNEoxRXNfeUh1M2k4OXhpUFk?oc=5"
        }
       ]
      }
@@ -2065,8 +2593,12 @@
       ]
      },
      {
-      "t": "Mardi 14h30 (Paris) : prix à la production (PPI) et indice Empire State.",
+      "t": "Ce matin, les futures américains remontent de 0,7 % ; 14h30 (Paris) : prix à la production (PPI) et indice Empire State.",
       "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+       },
        {
         "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
@@ -2079,15 +2611,24 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "New York lundi : 4 prévisions confirmées sur 5 (ouverture en hausse, VIX au-dessus de 20, Meta en retrait) ; le rebond attendu n'a pas tenu.",
+      "t": "Tokyo : 3 prévisions sur 4 confirmées (baisse limitée, IA en retrait, yen stable) ; les banques ont déçu.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Seeking Alpha",
-        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
+        "n": "AP (News4Jax)",
+        "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+       }
+      ]
+     },
+     {
+      "t": "Sydney : 2 sur 4 confirmées (clôture sous 8 865,7, AUD sous 0,65) ; mineurs d'or et tech mal anticipés.",
+      "s": [
+       {
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
        }
       ]
      }
@@ -2097,37 +2638,41 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Si la hausse d'Oracle tient en Asie et en Europe, la tech peut se stabiliser ; sinon, la vente de l'IA continue.",
+      "t": "Europe : réaction des mineurs au cuivre et de la livre aux chiffres de l'emploi avant la BoE.",
       "s": [
        {
-        "n": "MarketWatch",
-        "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        "n": "Bloomberg",
+        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5"
        },
        {
-        "n": "MarketWatch",
-        "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
        }
       ]
      },
      {
-      "t": "Le dollar-yen vers 162-163 : zone où Tokyo pourrait intervenir avant la BoJ de vendredi.",
+      "t": "New York : le PPI à 14h30 dira si la Fed peut encore monter ses taux ; un chiffre élevé pèserait sur les actions.",
       "s": [
        {
-        "n": "TradingNews",
-        "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
        },
        {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
        }
       ]
      },
      {
-      "t": "PPI américain mardi 14h30 (Paris), puis BCE et BoE jeudi : de quoi faire bouger le dollar et les taux.",
+      "t": "Asie demain : PMI australiens en fin de soirée (heure de Paris) et suite de la vente des puces.",
       "s": [
        {
         "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
        }
       ]
      }
