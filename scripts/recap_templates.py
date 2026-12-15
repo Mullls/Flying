@@ -238,19 +238,15 @@ def daily(path):
     d.field('Positionnement (COT, Retail) et sentiment', h=36)
 
     # Page 2 : actions, crypto, plan et bilan
-    d.new('Actions, crypto, plan et bilan', 'Les autres marchés, ce que je cherche, ce que j\'en retiens')
+    d.new('Actions, crypto et bilan', 'Les autres marchés, puis ce que j\'en retiens')
     d.band('Actions', ZONE['stk'])
-    d.row(['Indices (S&P, Nasdaq, CAC, DAX…)', 'Secteurs et valeurs à surveiller', 'Mon biais actions'], h=50, multi=True)
+    d.row(['Indices (S&P, Nasdaq, CAC, DAX…)', 'Secteurs et valeurs à surveiller', 'Mon biais actions'], h=180, multi=True)
     d.band('Crypto', ZONE['cry'])
-    d.row(['Bitcoin, Ether : niveaux, tendance', 'Sentiment (peur / avidité, flux ETF)', 'Mon biais crypto'], h=50, multi=True)
-    d.band('Plan de trading')
-    d.table(['Paire / actif', 'Sens', 'Entrée', 'Stop', 'Objectif', 'Rmax', 'Pourquoi'], 6, [1.4, .8, 1, 1, 1, .7, 4], rh=16)
-    d.checks(['Pas de news forte dans les 30 min', 'Le trade est dans mon plan de trade', 'Stop placé avant d\'entrer', 'Risque pas plus grand que le Rmax', 'Biais D1 cohérent', 'Je suis calme (pas de FOMO)'])
-    d.row(['Perte max du jour (R)', 'Trades max', 'J\'arrête si…'], h=20, ratios=[1, 1, 3])
+    d.row(['Bitcoin, Ether : niveaux, tendance', 'Sentiment (peur / avidité, flux ETF)', 'Mon biais crypto'], h=180, multi=True)
     d.band('Bilan du jour')
     d.row(['Résultat (R)', 'Résultat (€/$)', 'Note /10'], h=20)
     d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'], cols=4)
-    d.row(['Ce que j\'ai bien fait', 'Ce que je dois améliorer', 'Pour demain'], h=60, multi=True)
+    d.row(['Ce que j\'ai bien fait', 'Ce que je dois améliorer', 'Pour demain'], h=75, multi=True)
     d.save()
 
 
