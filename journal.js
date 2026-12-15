@@ -148,6 +148,7 @@ function rcRender(){const box=$('rcp');if(!box)return;const o=rcGet(),y=rcM.getF
  <div><div class="rkw"><h3><i class="rkdot"></i>Hebdo <a class="rcdl" href="${RCT.w[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${wks.map(([k,l,s])=>cell(k,l,s)).join('')}</div></div>
  <div class="rkm"><h3 style="margin-top:14px"><i class="rkdot"></i>Mensuel <a class="rcdl" href="${RCT.m[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${cell(mk,rcM.toLocaleDateString('fr-FR',{month:'long'}),'récap du mois')}</div></div></div></div>
  <div class="rcpop" id="rcpop" hidden></div><input type="file" id="rcfile" accept="application/pdf" hidden>`}
+let rcB={k:'',b:null};
 async function rcOpen(k,w){const o=rcGet();let b=await getImg(k);if(!b&&syncOn()){try{const r=await gh('journal/recap/'+k+'.pdf',{raw:1});if(r.ok){b=await r.blob();await putImg(k,b)}}catch(e){}}
  if(!b){if(w)w.close();sstat(syncOn()?'PDF introuvable (ni sur cet appareil, ni dans le dépôt du journal).':'PDF introuvable sur cet appareil : active la synchro du journal dans Paramètres pour le retrouver sur tes autres appareils.',1);return}
  const u=URL.createObjectURL(new Blob([b],{type:'application/pdf'}));
@@ -155,12 +156,15 @@ async function rcOpen(k,w){const o=rcGet();let b=await getImg(k);if(!b&&syncOn()
  if(w&&!w.closed){w.location.href=u}else if(!window.open(u,'_blank')){location.href=u}}
 if($('rcp')){const box=$('rcp');
  box.addEventListener('click',async e=>{const nv=e.target.closest('[data-rm]');if(nv){rcM=new Date(rcM.getFullYear(),rcM.getMonth()+ +nv.dataset.rm,1);rcRender();return}
-  const act=e.target.closest('[data-ra]');if(act){const k=rcPick,a=act.dataset.ra;$('rcpop').hidden=true;if(a==='open'){let w=null;try{w=window.open('','_blank');if(w)w.document.write('<p style="font:16px -apple-system,sans-serif;padding:20px">Ouverture du PDF…</p>')}catch(e){}rcOpen(k,w)}if(a==='rep')$('rcfile').click();
+  const act=e.target.closest('[data-ra]');if(act){const k=rcPick,a=act.dataset.ra;$('rcpop').hidden=true;if(a==='open'&&rcB.k===k&&rcB.b){const u=URL.createObjectURL(new Blob([rcB.b],{type:'application/pdf'}));if(!window.open(u,'_blank'))location.href=u;return}
+   if(a==='shr'){const go=b=>{const f=new File([b],(rcGet()[k]||{}).n||(k+'.pdf'),{type:'application/pdf'});navigator.share({files:[f]}).catch(e=>{if(e.name!=='AbortError')sstat('Partage impossible : '+e.message,1)})};
+    if(rcB.k===k&&rcB.b)go(rcB.b);else getImg(k).then(b=>b?go(b):sstat('PDF introuvable sur cet appareil.',1));return}
+   if(a==='open'){let w=null;try{w=window.open('','_blank');if(w)w.document.write('<p style="font:16px -apple-system,sans-serif;padding:20px">Ouverture du PDF…</p>')}catch(e){}rcOpen(k,w)}if(a==='rep')$('rcfile').click();
    if(a==='del'){if(act.dataset.c!=='1'){act.dataset.c='1';act.textContent='Confirmer la suppression';$('rcpop').hidden=false;return}const o=rcGet();o[k]={...(o[k]||{}),del:1,u:Date.now()};rcSet(o);rcRender();rcSync()}return}
   const c=e.target.closest('[data-rk]');if(!c)return;rcPick=c.dataset.rk;const o=rcGet();
   if(!o[rcPick]||o[rcPick].del){$('rcfile').click();return}
   const pop=$('rcpop'),r=c.getBoundingClientRect(),br=box.getBoundingClientRect();pop.style.left=Math.min(r.left-br.left,br.width-220)+'px';pop.style.top=(r.bottom-br.top+4)+'px';
-  pop.innerHTML=`<small>${esc(o[rcPick].n||'récap.pdf')}</small><button type="button" data-ra="open">📖 Ouvrir</button><button type="button" data-ra="rep">🔁 Remplacer</button><button type="button" data-ra="del">🗑 Supprimer</button>`;pop.hidden=false});
+  pop.innerHTML=`<small>${esc(o[rcPick].n||'récap.pdf')}</small><button type="button" data-ra="open">📖 Ouvrir</button>${navigator.share?'<button type="button" data-ra="shr">📤 Ouvrir dans… / Partager</button>':''}<button type="button" data-ra="rep">🔁 Remplacer</button><button type="button" data-ra="del">🗑 Supprimer</button>`;pop.hidden=false;rcB={k:rcPick,b:null};getImg(rcPick).then(b=>{if(rcB.k===rcPick)rcB.b=b}).catch(()=>{})});
  document.addEventListener('click',e=>{const p=$('rcpop');if(p&&!p.hidden&&!e.target.closest('#rcpop')&&!e.target.closest('[data-rk]'))p.hidden=true});
  box.addEventListener('change',async e=>{if(e.target.id!=='rcfile')return;const f=e.target.files[0];e.target.value='';if(!f||!rcPick)return;
   if(f.type&&f.type!=='application/pdf'&&!/\.pdf$/i.test(f.name)){sstat('Choisis un fichier PDF.',1);return}
