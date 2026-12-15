@@ -219,36 +219,24 @@ def daily(path):
     d.field('En une phrase', h=20, x=x2, w=half, multi=False, advance=False)
     d.y = yl_end
     d.h('Contexte', 'eco')
-    d.field('Ce qui a bougé hier et cette nuit (Asie, Europe, US)', h=48)
-    d.field('Géopolitique, politique, matières premières (pétrole, or)', h=48)
-    d.field('Ce que l\'économie me dit aujourd\'hui (synthèse)', h=48)
-    d.field('Humeur, contexte perso, ce qui peut me perturber', h=36)
-
-    # Page 2 : marchés
-    d.new('Marchés', 'Forex, actions et crypto', 'fx')
+    d.row(['Ce qui a bougé hier et cette nuit', 'Géopolitique, matières premières'], h=40, multi=True)
+    d.row(['Ce que l\'économie me dit (synthèse)', 'Humeur, ce qui peut me perturber'], h=40, multi=True)
     d.h('Les 7 devises', 'fx')
     d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], rh=16, labels=CUR)
+
+    # Page 2 : marchés, plan et bilan
+    d.new('Marchés, plan et bilan', 'Ce que je surveille, ce que je cherche, ce que j\'en retiens')
     d.h('Paires à surveiller', 'fx')
     d.table(['Paire', 'Tendance D1 / H4', 'Niveaux clés', 'Scénario haussier', 'Scénario baissier'], 4, [1.2, 1.6, 2, 2.6, 2.6], rh=16)
-    d.field('Positionnement (COT, Retail) et sentiment', h=40)
-    d.h('Actions et crypto', 'stk')
-    d.field('Secteurs et valeurs qui ont marqué la séance', h=40)
-    d.field('Sentiment crypto (peur / avidité, volumes, flux ETF)', h=40)
-
-    # Page 3 : plan et bilan
-    d.new('Plan et bilan du jour', 'Ce que je cherche, puis ce que j\'en retiens')
+    d.row(['Positionnement (COT, Retail)', 'Actions : secteurs, valeurs', 'Sentiment crypto'], h=36, multi=True)
     d.h('Setups prévus')
     d.table(['Paire / actif', 'Sens', 'Entrée', 'Stop', 'Objectif', 'Rmax', 'Pourquoi'], 4, [1.4, .8, 1, 1, 1, .7, 4], rh=16)
-    d.h('Avant d\'entrer, je vérifie')
     d.checks(['Pas de news forte dans les 30 min', 'Le trade est dans mon plan de trade', 'Stop placé avant d\'entrer', 'Risque pas plus grand que le Rmax', 'Biais D1 cohérent', 'Je suis calme (pas de FOMO)'])
     d.row(['Perte max du jour (R)', 'Trades max', 'J\'arrête si…'], h=20, ratios=[1, 1, 3])
     d.h('Bilan du jour')
     d.row(['Résultat (R)', 'Résultat (€/$)', 'Note /10'], h=20)
     d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'], cols=4)
-    yb = d.y
-    d.field('Ce que j\'ai bien fait', h=40, w=half, advance=False)
-    d.y = yb; d.field('Ce que je dois améliorer', h=40, x=x2, w=half)
-    d.field('Pour demain', h=36)
+    d.row(['Ce que j\'ai bien fait', 'Ce que je dois améliorer', 'Pour demain'], h=40, multi=True)
     d.save()
 
 
