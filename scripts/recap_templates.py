@@ -233,20 +233,20 @@ def daily(path):
     d.band('Forex', ZONE['fx'])
     d.h('Les 7 devises', 'fx')
     d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], rh=16, labels=CUR)
-
-    # Page 2 : marchés, plan et bilan
-    d.new('Marchés, plan et bilan', 'Ce que je surveille, ce que je cherche, ce que j\'en retiens')
     d.h('Paires à surveiller', 'fx')
     d.table(['Paire', 'Tendance D1 / H4', 'Niveaux clés', 'Scénario haussier', 'Scénario baissier'], 4, [1.2, 1.6, 2, 2.6, 2.6], rh=16)
     d.row(['Positionnement (COT, Retail)', 'Actions : secteurs, valeurs', 'Sentiment crypto'], h=36, multi=True)
+
+    # Page 2 : marchés, plan et bilan
+    d.new('Plan et bilan du jour', 'Ce que je cherche, puis ce que j\'en retiens')
     d.h('Setups prévus')
-    d.table(['Paire / actif', 'Sens', 'Entrée', 'Stop', 'Objectif', 'Rmax', 'Pourquoi'], 4, [1.4, .8, 1, 1, 1, .7, 4], rh=16)
+    d.table(['Paire / actif', 'Sens', 'Entrée', 'Stop', 'Objectif', 'Rmax', 'Pourquoi'], 6, [1.4, .8, 1, 1, 1, .7, 4], rh=16)
     d.checks(['Pas de news forte dans les 30 min', 'Le trade est dans mon plan de trade', 'Stop placé avant d\'entrer', 'Risque pas plus grand que le Rmax', 'Biais D1 cohérent', 'Je suis calme (pas de FOMO)'])
     d.row(['Perte max du jour (R)', 'Trades max', 'J\'arrête si…'], h=20, ratios=[1, 1, 3])
     d.h('Bilan du jour')
     d.row(['Résultat (R)', 'Résultat (€/$)', 'Note /10'], h=20)
     d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'], cols=4)
-    d.row(['Ce que j\'ai bien fait', 'Ce que je dois améliorer', 'Pour demain'], h=40, multi=True)
+    d.row(['Ce que j\'ai bien fait', 'Ce que je dois améliorer', 'Pour demain'], h=60, multi=True)
     d.save()
 
 
