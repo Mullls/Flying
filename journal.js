@@ -149,14 +149,32 @@ function rcRender(){const box=$('rcp');if(!box)return;const o=rcGet(),y=rcM.getF
  <div class="rkm"><h3 style="margin-top:14px"><i class="rkdot"></i>Mensuel <a class="rcdl" href="${RCT.m[1]}" download>modèle PDF ↓</a></h3><div class="rcl">${cell(mk,rcM.toLocaleDateString('fr-FR',{month:'long'}),'récap du mois')}</div></div></div></div>
  <div class="rcpop" id="rcpop" hidden></div><input type="file" id="rcfile" accept="application/pdf" hidden>`}
 let rcB={k:'',b:null};
+// Lecteur PDF intégré (iPhone/iPad : les fenêtres et onglets blob y sont peu fiables)
+const PDFJS='https://unpkg.com/pdfjs-dist@4.10.38/legacy/build/';
+const rcTouch=()=>/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
+async function rcView(k,b){let ov=$('rcview');if(!ov){ov=document.createElement('div');ov.id='rcview';document.body.appendChild(ov)}
+ const n=(rcGet()[k]||{}).n||'récap.pdf';
+ ov.innerHTML=`<div class="rvh"><b>${esc(n)}</b>${navigator.share?'<button type="button" data-rv="shr">📤 Ouvrir dans…</button>':''}<button type="button" data-rv="x">✕ Fermer</button></div><div class="rvb" id="rvb"><p class="rvw">Chargement du PDF…</p></div>`;
+ ov.hidden=false;document.body.style.overflow='hidden';
+ ov.onclick=e=>{const a=e.target.closest('[data-rv]');if(!a)return;if(a.dataset.rv==='x'){ov.hidden=true;ov.innerHTML='';document.body.style.overflow=''}
+  if(a.dataset.rv==='shr')navigator.share({files:[new File([b],n,{type:'application/pdf'})]}).catch(()=>{})};
+ try{const lib=await import(PDFJS+'pdf.min.mjs');lib.GlobalWorkerOptions.workerSrc=PDFJS+'pdf.worker.min.mjs';
+  const doc=await lib.getDocument({data:new Uint8Array(await b.arrayBuffer())}).promise;const box=$('rvb');box.innerHTML='';
+  const wd=Math.min(box.clientWidth-16,900),dpr=Math.min(window.devicePixelRatio||1,2.5);
+  for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i),v0=pg.getViewport({scale:1}),sc=wd/v0.width,v=pg.getViewport({scale:sc*dpr});
+   const c=document.createElement('canvas');c.width=v.width;c.height=v.height;c.style.width=wd+'px';c.style.height=(v.height/dpr)+'px';box.appendChild(c);
+   await pg.render({canvasContext:c.getContext('2d'),viewport:v,annotationMode:lib.AnnotationMode.ENABLE_FORMS}).promise}
+ }catch(e){$('rvb').innerHTML='<p class="rvw">Impossible d\'afficher le PDF ici ('+esc(e.message||e)+'). Utilise « Ouvrir dans… ».</p>'}}
 async function rcOpen(k,w){const o=rcGet();let b=await getImg(k);if(!b&&syncOn()){try{const r=await gh('journal/recap/'+k+'.pdf',{raw:1});if(r.ok){b=await r.blob();await putImg(k,b)}}catch(e){}}
  if(!b){if(w)w.close();sstat(syncOn()?'PDF introuvable (ni sur cet appareil, ni dans le dépôt du journal).':'PDF introuvable sur cet appareil : active la synchro du journal dans Paramètres pour le retrouver sur tes autres appareils.',1);return}
+ if(rcTouch()&&!w){rcView(k,b);return}
  const u=URL.createObjectURL(new Blob([b],{type:'application/pdf'}));
  // iPhone : la fenêtre est ouverte pendant le clic (sinon Safari la bloque), puis on y charge le PDF
  if(w&&!w.closed){w.location.href=u}else if(!window.open(u,'_blank')){location.href=u}}
 if($('rcp')){const box=$('rcp');
  box.addEventListener('click',async e=>{const nv=e.target.closest('[data-rm]');if(nv){rcM=new Date(rcM.getFullYear(),rcM.getMonth()+ +nv.dataset.rm,1);rcRender();return}
-  const act=e.target.closest('[data-ra]');if(act){const k=rcPick,a=act.dataset.ra;$('rcpop').hidden=true;if(a==='open'&&rcB.k===k&&rcB.b){const u=URL.createObjectURL(new Blob([rcB.b],{type:'application/pdf'}));if(!window.open(u,'_blank'))location.href=u;return}
+  const act=e.target.closest('[data-ra]');if(act){const k=rcPick,a=act.dataset.ra;$('rcpop').hidden=true;if(a==='open'&&rcTouch()){if(rcB.k===k&&rcB.b)rcView(k,rcB.b);else getImg(k).then(b=>b?rcView(k,b):rcOpen(k,null));return}
+   if(a==='open'&&rcB.k===k&&rcB.b){const u=URL.createObjectURL(new Blob([rcB.b],{type:'application/pdf'}));if(!window.open(u,'_blank'))location.href=u;return}
    if(a==='shr'){const go=b=>{const f=new File([b],(rcGet()[k]||{}).n||(k+'.pdf'),{type:'application/pdf'});navigator.share({files:[f]}).catch(e=>{if(e.name!=='AbortError')sstat('Partage impossible : '+e.message,1)})};
     if(rcB.k===k&&rcB.b)go(rcB.b);else getImg(k).then(b=>b?go(b):sstat('PDF introuvable sur cet appareil.',1));return}
    if(a==='open'){let w=null;try{w=window.open('','_blank');if(w)w.document.write('<p style="font:16px -apple-system,sans-serif;padding:20px">Ouverture du PDF…</p>')}catch(e){}rcOpen(k,w)}if(a==='rep')$('rcfile').click();
