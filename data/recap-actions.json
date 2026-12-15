@@ -2630,16 +2630,195 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-15T16:48:47Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'Europe finit en nette baisse : FTSE 100 −1,23 % à 10 625, CAC 40 −1,05 % à 8 130, Euro Stoxx 50 −0,92 % à 6 019, DAX −0,76 % à 25 165 ; Stoxx 600 −1,08 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes baisses parmi les grandes valeurs suivies : TotalEnergies −2,75 %, Siemens −2,75 %, LVMH −2,54 %, Novo Nordisk −1,63 % ; Nestlé résiste (+0,26 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Par secteur (ETF Stoxx 600) : banques −2,25 %, pétrole et gaz −1,88 % avec un Brent en chute de 3,7 % vers 81,7 $ ; télécoms et services publics stables.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Ce qui a pesé : le moral ZEW allemand tombe à 24 (31,5 attendu, 35,6 avant) et le chômage britannique monte à 4,7 % (4,6 % attendu), salaires 3,3 %.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-uk-jobs-data-disappoints-long-usd-becomes-most-crowded-trade/"
+        },
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/"
+        }
+       ]
+      },
+      {
+       "t": "L'après-midi, le PPI « cœur » américain plus chaud que prévu (+0,4 %) n'a pas aidé : Wall Street repasse sous 7 000 (S&P 500 vers 6 950) pendant la fin de séance européenne.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9894985/US-Core-PPI-MoM-Actual-04-Forecast-02-Previous-03-Revised-0.aspx?xy=rss"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : ouverture prudente, Euro Stoxx 50 et DAX entre −0,3 % et +0,3 % à 9h. Résultat : départ hésitant, mais la baisse s'est creusée jusqu'à −0,9 % (Euro Stoxx 50) en clôture.",
+       "v": "mixte",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-uk-jobs-data-disappoints-long-usd-becomes-most-crowded-trade/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le FTSE 100 fait moins bien que le DAX. Résultat : confirmé (−1,23 % contre −0,76 %), surtout à cause de l'énergie (Brent −3,7 %) plus que des mineurs (matières premières −1,18 %).",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : la tech européenne fait mieux que le Stoxx 600. Résultat : ASML (−0,82 %) et SAP (−0,36 %) ont mieux tenu, mais l'ETF tech du Stoxx 600 recule plus (−1,27 % contre −1,08 %).",
+       "v": "mixte",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : la livre bouge de plus de 0,3 % contre l'euro si le chômage s'écarte des 4,6 %. Résultat : chômage à 4,7 % et EUR/GBP +0,32 % sur la journée à 0,8376 (livre plus faible), sans détail du mouvement à 8h.",
+       "v": "mixte",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'EUR/USD reste sous 1,0800. Résultat : confirmé, vers 1,0758 (−0,25 %).",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "L'Europe a suivi la baisse mondiale malgré le rebond des futures américains du matin : les secteurs cycliques (banques, énergie, luxe) ont été vendus, les valeurs défensives ont mieux tenu.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-uk-jobs-data-disappoints-long-usd-becomes-most-crowded-trade/"
+        }
+       ]
+      },
+      {
+       "t": "La livre s'affaiblit avant deux rendez-vous : inflation britannique demain à 8h (3,7 % attendu) et BoE jeudi à 13h, où une hausse à 4,25 % est attendue.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Jeudi, la BCE (14h15) est aussi attendue en hausse (2,90 % contre 2,65 %) : l'EUR/USD et l'EUR/GBP restent dépendants de ces deux décisions.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-15T13:48:50Z",
+  "at": "2026-12-15T16:48:47Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Marchés sous pression depuis lundi : Wall Street −1 %, l'Asie en baisse mardi (Kospi −4 %), l'Europe recule d'environ 0,7 % cet après-midi.",
+      "t": "Deuxième journée de baisse : l'Asie recule mardi, l'Europe finit vers −1 % et Wall Street hésite (S&P 500 sous 7 000, Dow −1,1 %, Nasdaq stable en fin d'après-midi).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -2648,37 +2827,37 @@
       ]
      },
      {
-      "t": "Le thème central : une Fed qui remonte ses taux sous Warsh et les doutes sur les dépenses IA ; JPMorgan et Jefferies abaissent leurs objectifs 2027.",
-      "s": [
-       {
-        "n": "MarketWatch",
-        "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHJtZ2dRd09jRGN2ZEVCdkYydFFoWHhMMUhDMXU5cUJUTjdoVjRhWEFJMHFoeEVPS1p0REx6VTM2UmltTVFjV3hrbkh2VTlEbkpGRVM1NXplSnNnc25INnI2aFdQaF9VRmhSMEJVTU5VNHlrUUxMamk4RktPeHVGMmJPRzJ4Yk5QQ240dk9rYVJTaVRJNUd0dFMzczQ3NHp5RWZEVDZZSzlZdlZ1ZTdDTzV4QVNGOWtZb0MzLUNieGRweWVSUzJ0azVsVQ?oc=5"
-       },
-       {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNenRDSDVTb3ZMd3hQTmxEdHdRZ1BkblVfSVdqNmhpcVNJQ3NpMzNXQjNwdDk5NklmYmVqbUlHSTlmcGhqaktsb19OTG1HOGR1WjNMU0kzbkk4bzN6T0ZscmxSSXNNeE1CNmZSMVNxak10Q3VJSTJwSUpDTnlvOXB3MjJOb1EwNnZNcVZwWHdxZXRtX1Ntd0JXSS1KRXJhVWZ6dFhjYjhVbVhCUTdzdnJocVU1QkR1NXlKVTYzaXpCdEZORTNEU1dKZnd6TWludk50VWc?oc=5"
-       }
-      ]
-     },
-     {
-      "t": "PPI US de novembre mitigé : globale conforme, mais « cœur » +0,4 % contre +0,2 % attendu.",
+      "t": "Le thème central reste une Fed qui remonte ses taux et les doutes sur les dépenses IA ; le PPI « cœur » américain (+0,4 % contre +0,2 %) entretient la crainte d'inflation.",
       "s": [
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9894985/US-Core-PPI-MoM-Actual-04-Forecast-02-Previous-03-Revised-0.aspx?xy=rss"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9894983/US-PPI-YoY-Actual-57-Forecast-59-Previous-65-Revised-63.aspx?xy=rss"
+        "n": "MarketWatch",
+        "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHJtZ2dRd09jRGN2ZEVCdkYydFFoWHhMMUhDMXU5cUJUTjdoVjRhWEFJMHFoeEVPS1p0REx6VTM2UmltTVFjV3hrbkh2VTlEbkpGRVM1NXplSnNnc25INnI2aFdQaF9VRmhSMEJVTU5VNHlrUUxMamk4RktPeHVGMmJPRzJ4Yk5QQ240dk9rYVJTaVRJNUd0dFMzczQ3NHp5RWZEVDZZSzlZdlZ1ZTdDTzV4QVNGOWtZb0MzLUNieGRweWVSUzJ0azVsVQ?oc=5"
        }
       ]
      },
      {
-      "t": "Le dollar reste au plus haut depuis 21 mois avant la BCE et la BoE jeudi et la BoJ vendredi.",
+      "t": "Chiffres européens décevants : ZEW allemand à 24 (31,5 attendu), chômage britannique à 4,7 %.",
       "s": [
        {
-        "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-uk-jobs-data-disappoints-long-usd-becomes-most-crowded-trade/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar reste près de son plus haut depuis 21 mois (EUR/USD 1,0758) ; c'est désormais la position la plus encombrée selon BofA.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
         "n": "investingLive",
@@ -2692,41 +2871,41 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "ASX 200 −0,31 % à 8 838 (finance et services publics en baisse) ; l'AUD près de son plus bas depuis 13 mois.",
+      "t": "ASX 200 −0,31 % à 8 838 : Sydney a mieux résisté que le reste de l'Asie (Kospi −4 %).",
       "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
        {
         "n": "ABC News",
         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-       }
-      ]
-     },
-     {
-      "t": "Nikkei −0,83 % à 58 198 : banques et valeurs liées à l'IA (Advantest, SoftBank) en recul ; dollar-yen vers 161,7.",
-      "s": [
+       },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "AP (News4Jax)",
-        "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
        }
       ]
      },
      {
-      "t": "Chiffres chinois de novembre tous décevants, cuivre au plus bas depuis un an.",
+      "t": "Nikkei −0,83 % à 58 198 : puces et IA (Advantest −3,9 %) et banques en baisse ; dollar-yen vers 161,7.",
+      "s": [
+       {
+        "n": "AP (News4Jax)",
+        "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+       },
+       {
+        "n": "WSJ",
+        "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Chiffres chinois de novembre tous décevants : mauvais signe pour l'AUD et les matières premières.",
       "s": [
        {
         "n": "investingLive",
         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
-       },
-       {
-        "n": "Bloomberg",
-        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5"
        }
       ]
      }
@@ -2736,7 +2915,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "En séance : Euro Stoxx 50 vers 6 032, DAX 25 194, CAC 40 8 168, FTSE 100 10 670 (−0,8 %), mineurs et Siemens en baisse.",
+      "t": "Clôture : FTSE 100 −1,23 % à 10 625, CAC 40 −1,05 %, Euro Stoxx 50 −0,92 %, DAX −0,76 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -2745,19 +2924,24 @@
       ]
      },
      {
-      "t": "Emploi britannique décevant et moral ZEW allemand en chute (24 contre 31 attendu) ; la livre au plus bas depuis avril 2025.",
+      "t": "Banques (−2,25 %) et pétrole et gaz (−1,88 %, Brent −3,7 %) en tête des baisses ; TotalEnergies, Siemens et LVMH perdent plus de 2,5 %.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "La livre faiblit (EUR/GBP +0,32 % à 0,8376) après l'emploi britannique.",
       "s": [
        {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-uk-jobs-data-disappoints-long-usd-becomes-most-crowded-trade/"
+        "u": "https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/"
        },
        {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
-       },
-       {
-        "n": "Bloomberg",
-        "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRXV3UXBwOTFVdkZQY182TmxHdXRlSFJvWUVKbUE5alVGZlg0Y0VJdEV2eTVobmViYmdBNV9tbWd3WEl0cWFpcEk2OS1CR0o5RXVzR1RMVzhrTVpGZkllZk9KMlZnbm1xSDNrTTJNQ3V0X3RfbVc4QzctLVR1UlFWelNqNEdnTzJRejktVVdiMDF1cm5LT3ZrTG5hTXQydnpNWkQtc083V1VNSkd5RF9IUTRIWUFWbUViYkp3alBzQ0NjUmxPbnh6OGpKaHhQNmt2VW1nM2x3dV9Ha21qd3gtODNSYk1wMnNya3dN?oc=5"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -2767,7 +2951,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Lundi : S&P 500 −1,15 % à 6 985, Nasdaq −1,18 %, Dow −1,01 % ; Meta −4,1 %, Nvidia −3,1 %.",
+      "t": "Lundi : S&P 500 −1,15 % à 6 985, Nasdaq −1,18 %, Dow −1,01 %, après un retournement en séance.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -2776,19 +2960,55 @@
       ]
      },
      {
-      "t": "Avant l'ouverture : futures en rebond grâce à Oracle, mais le PPI « cœur » plus chaud pousse les taux à 4,87 %.",
+      "t": "Mardi en séance (17h45 à Paris) : S&P 500 −0,5 % vers 6 948, Dow −1,1 %, Nasdaq +0,1 % ; le rebond du matin, porté par Oracle, ne tient pas.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
         "n": "MarketWatch",
         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+       }
+      ]
+     },
+     {
+      "t": "VIX à 24,5 et taux US 10 ans à 4,86 % : la nervosité reste élevée.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Prévisions : bilan",
+    "points": [
+     {
+      "t": "Europe : 2 prévisions confirmées (FTSE plus faible que le DAX, EUR/USD sous 1,08), 3 en partie (ouverture prudente, tech, livre).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9894985/US-Core-PPI-MoM-Actual-04-Forecast-02-Previous-03-Revised-0.aspx?xy=rss"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/"
+       }
+      ]
+     },
+     {
+      "t": "Asie : Sydney et Tokyo ont reculé comme prévu, le dollar-yen est resté entre 161 et 162,5 sans intervention.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -2798,12 +3018,21 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "À New York, le S&P 500 tiendra-t-il 7 000 ? Bowman au Sénat à 16h, Williams à 19h15 (heure de Paris).",
+      "t": "Ce soir : clôture de New York à 22h ; le S&P 500 finira-t-il sous 7 000 pour la deuxième fois ? John Williams (Fed) parle à 19h15.",
       "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
        {
         "n": "Stocktwits",
         "u": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw"
-       },
+       }
+      ]
+     },
+     {
+      "t": "Cette nuit : PMI australiens à 23h, puis Sydney et Tokyo ; demain 8h l'inflation britannique (3,7 % attendu), 9h15-10h30 les PMI européens, 14h30 les ventes au détail américaines.",
+      "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
@@ -2811,24 +3040,15 @@
       ]
      },
      {
-      "t": "Clôture de New York à 22h, puis Sydney et Tokyo dans la nuit, avant les PMI australiens à 23h.",
+      "t": "Jeudi : BoE à 13h et BCE à 14h15, toutes deux attendues en hausse ; vendredi la BoJ.",
       "s": [
+       {
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
+       },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Jeudi : décisions de la BCE et de la BoE, vendredi la BoJ ; résultats de Micron cette semaine.",
-      "s": [
-       {
-        "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5"
-       },
-       {
-        "n": "Stocktwits",
-        "u": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw"
        }
       ]
      }
