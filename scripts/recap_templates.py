@@ -189,6 +189,13 @@ def daily(path):
 
     # Page 1 : vue d'ensemble
     d.new('Récap du jour', 'Vue d\'ensemble avant la séance')
+    # emplacement pour un titre dans le bandeau
+    c = d.c; tx, tw2 = M + 195, W - 2 * M - 195 - 90
+    c.setFillColor(white); c.setFillAlpha(0.14); c.setStrokeColor(white); c.setStrokeAlpha(0.45); c.setLineWidth(0.8)
+    c.roundRect(tx, H - 52, tw2, 28, 9, stroke=1, fill=1); c.setFillAlpha(1); c.setStrokeAlpha(1)
+    c.setFillColor(HexColor('#bae6fd')); c.setFont('Helvetica-Bold', 6.5); c.drawString(tx + 8, H - 20, 'TITRE DU JOUR')
+    c.acroForm.textfield(name=d.fid('titre'), x=tx + 6, y=H - 51, width=tw2 - 12, height=26, borderWidth=0, fillColor=None, borderColor=None,
+                         textColor=white, fontName='Helvetica-Bold', fontSize=13, tooltip='Titre du jour')
     d.field('Date et heure', h=20, w=half, multi=False)
     d.scale('Énergie / concentration', 5, 'faible', 'au top')
     d.scale('Confiance dans mon analyse', 5, 'faible', 'forte')
