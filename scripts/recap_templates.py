@@ -14,7 +14,8 @@ ZONE = {'fx': HexColor('#2563eb'), 'stk': HexColor('#16a34a'), 'cry': HexColor('
 
 
 class Doc:
-    def __init__(self, path, kind, title):
+    def __init__(self, path, kind, title, soft=False):
+        self.soft = soft  # fond coloré + cases arrondies
         self.c = canvas.Canvas(path, pagesize=A4)
         self.c.setTitle(title); self.c.setAuthor('Flying'); self.c.setSubject(kind)
         self.kind, self.title, self.page, self.n = kind, title, 0, 0
@@ -31,6 +32,8 @@ class Doc:
             self.c.showPage()
         self.page += 1
         c = self.c
+        if self.soft:
+            c.setFillColor(self.L); c.rect(0, 0, W, H, stroke=0, fill=1)
         # bandeau en dégradé (couleur de la temporalité)
         steps = 40
         for i in range(steps):
@@ -80,6 +83,14 @@ class Doc:
         if label:
             c.setFillColor(self.A); c.setFont('Helvetica-Bold', 7.5); c.drawString(x, self.y, label.upper())
         top = self.y - 3
+        if self.soft:
+            c.setFillColor(white); c.setStrokeColor(self.A); c.setStrokeAlpha(0.35); c.setLineWidth(0.8)
+            c.roundRect(x, top - h, w, h, min(8, h / 2.5), stroke=1, fill=1); c.setStrokeAlpha(1)
+            c.acroForm.textfield(name=self.fid(name), x=x + 4, y=top - h + 1, width=w - 8, height=h - 2, borderWidth=0, fillColor=None, borderColor=None, textColor=INK,
+                                 fontName='Helvetica', fontSize=9 if multi else 10, fieldFlags='multiline' if multi else '', tooltip=label or '')
+            if advance:
+                self.y = top - h - 11
+            return top - h
         c.setFillColor(self.A); c.rect(x, top - h, 2.5, h, stroke=0, fill=1)
         c.acroForm.textfield(name=self.fid(name), x=x + 2.5, y=top - h, width=w - 2.5, height=h, borderColor=self.L, fillColor=FILL, textColor=INK,
                              fontName='Helvetica', fontSize=9 if multi else 10, borderWidth=0.8, fieldFlags='multiline' if multi else '', forceBorder=True, tooltip=label or '')
@@ -104,12 +115,21 @@ class Doc:
         for i, t in enumerate(cols):
             c.drawString(xs[i] + 3, self.y, t)
         self.y -= 4
+        if self.soft:
+            c.setFillColor(white); c.setStrokeColor(self.A); c.setStrokeAlpha(0.35); c.setLineWidth(0.8)
+            c.roundRect(M, self.y - rows * rh - 3, w0, rows * rh + 3, 6, stroke=1, fill=1); c.setStrokeAlpha(1)
         for r in range(rows):
             top = self.y
             for i in range(len(cols)):
                 if labels and i == 0 and r < len(labels):
                     c.setFillColor(self.L); c.rect(xs[0], top - rh, xs[1] - xs[0], rh, stroke=0, fill=1)
                     c.setFillColor(self.D); c.setFont('Helvetica-Bold', 8); c.drawString(xs[0] + 4, top - rh + 5, labels[r])
+                    continue
+                if self.soft:
+                    if i: c.setStrokeColor(LINE); c.setLineWidth(0.4); c.line(xs[i], top - rh + 2, xs[i], top - 1)
+                    if r < rows - 1: c.setStrokeColor(LINE); c.setLineWidth(0.4); c.line(xs[i] + 2, top - rh, xs[i + 1] - 2, top - rh)
+                    c.acroForm.textfield(name=self.fid('t'), x=xs[i] + 2, y=top - rh + 1, width=xs[i + 1] - xs[i] - 4, height=rh - 2, borderWidth=0, fillColor=None, borderColor=None,
+                                         textColor=INK, fontName='Helvetica', fontSize=8)
                     continue
                 c.acroForm.textfield(name=self.fid('t'), x=xs[i], y=top - rh, width=xs[i + 1] - xs[i], height=rh, borderColor=LINE, fillColor=white if r % 2 == 0 else FILL,
                                      textColor=INK, fontName='Helvetica', fontSize=8, borderWidth=0.5, forceBorder=True)
@@ -164,50 +184,65 @@ def cover(d, period_label, extra=()):
 
 
 def daily(path):
-    d = Doc(path, 'Récap quotidien', 'Récap quotidien · Forex, actions, crypto et économie')
+    d = Doc(path, 'Récap quotidien', 'Récap quotidien · Forex, actions, crypto et économie', soft=True)
+    half = (W - 2 * M - 12) / 2; x2 = M + half + 12
+
+    # Page 1 : vue d'ensemble
     d.new('Récap du jour', 'Vue d\'ensemble avant la séance')
-    cover(d, 'Date', ['Ce qui a bougé hier et cette nuit (Asie, Europe, US)'])
-    d.rest('Humeur, contexte perso, ce qui peut me perturber aujourd\'hui')
+    d.field('Date et heure', h=20, w=half, multi=False)
+    d.scale('Énergie / concentration', 5, 'faible', 'au top')
+    d.scale('Confiance dans mon analyse', 5, 'faible', 'forte')
+    y0 = d.y
+    d.h('À retenir (3 points)')
+    yl = d.y
+    for i in range(3):
+        d.y = d.field(f'Point {i + 1}', h=20, w=half, multi=False, advance=False) - 10
+    yl_end = d.y
+    d.y = y0
+    # titre « Biais général » dans la colonne de droite
+    c = d.c; tw = c.stringWidth('Biais général', 'Helvetica-Bold', 10.5)
+    d.y -= 8
+    c.setFillColor(d.L); c.roundRect(x2, d.y - 4, tw + 22, 17, 8, stroke=0, fill=1)
+    c.setFillColor(d.A); c.circle(x2 + 8, d.y + 4.5, 3.2, stroke=0, fill=1)
+    c.setFillColor(d.D); c.setFont('Helvetica-Bold', 10.5); c.drawString(x2 + 16, d.y, 'Biais général')
+    d.y = yl
+    q = (half - 8) / 2
+    d.field('Risk-on / risk-off', h=20, x=x2, w=q, multi=False, advance=False); d.y = d.field('Dollar', h=20, x=x2 + q + 8, w=q, multi=False, advance=False) - 10
+    d.field('Actions', h=20, x=x2, w=q, multi=False, advance=False); d.y = d.field('Crypto', h=20, x=x2 + q + 8, w=q, multi=False, advance=False) - 10
+    d.field('En une phrase', h=20, x=x2, w=half, multi=False, advance=False)
+    d.y = yl_end
+    d.h('Contexte', 'eco')
+    d.field('Ce qui a bougé hier et cette nuit (Asie, Europe, US)', h=48)
+    d.field('Géopolitique, politique, matières premières (pétrole, or)', h=48)
+    d.field('Ce que l\'économie me dit aujourd\'hui (synthèse)', h=48)
+    d.field('Humeur, contexte perso, ce qui peut me perturber', h=36)
 
-    d.new('Économie générale', 'Calendrier du jour, banques centrales, géopolitique', 'eco')
-    d.h('Calendrier du jour (heure de Paris)', 'eco')
-    d.table(['Heure', 'Devise', 'Événement', 'Prévision', 'Précédent', 'Publié', 'Impact / réaction'], 9, [1, 1, 4, 1.3, 1.3, 1.3, 3])
-    d.h('Banques centrales (discours, décisions, minutes)', 'eco'); d.field('', h=60)
-    d.h('Géopolitique, politique, matières premières (pétrole, or)', 'eco'); d.field('', h=60)
-    d.rest('Ce que l\'économie me dit aujourd\'hui (synthèse)')
-
-    d.new('Forex', 'Force des devises, paires à surveiller', 'fx')
+    # Page 2 : marchés
+    d.new('Marchés', 'Forex, actions et crypto', 'fx')
     d.h('Les 7 devises', 'fx')
-    d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], labels=CUR)
+    d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], rh=16, labels=CUR)
     d.h('Paires à surveiller', 'fx')
-    d.table(['Paire', 'Tendance D1 / H4', 'Niveaux clés', 'Scénario haussier', 'Scénario baissier'], 5, [1.2, 1.6, 2, 2.6, 2.6])
-    d.rest('Positionnement (COT, Retail) et sentiment')
+    d.table(['Paire', 'Tendance D1 / H4', 'Niveaux clés', 'Scénario haussier', 'Scénario baissier'], 4, [1.2, 1.6, 2, 2.6, 2.6], rh=16)
+    d.field('Positionnement (COT, Retail) et sentiment', h=40)
+    d.h('Actions et crypto', 'stk')
+    d.field('Secteurs et valeurs qui ont marqué la séance', h=40)
+    d.field('Sentiment crypto (peur / avidité, volumes, flux ETF)', h=40)
 
-    d.new('Actions et crypto', 'Indices, secteurs, Bitcoin', 'stk')
-    d.h('Indices', 'stk')
-    d.table(['Indice', 'Clôture', 'Variation', 'Commentaire'], 6, [1.4, 1, 1, 5], labels=IDX)
-    d.h('Secteurs et valeurs qui ont marqué la séance', 'stk'); d.field('', h=55)
-    d.h('Crypto', 'cry')
-    d.table(['Actif', 'Prix', 'Variation 24 h', 'Commentaire'], 3, [1.4, 1, 1, 5], labels=['Bitcoin', 'Ether', 'Autre'])
-    d.rest('Sentiment (peur / avidité, volumes, flux ETF)')
-
-    d.new('Plan de trading du jour', 'Ce que je cherche, et à quelles conditions')
+    # Page 3 : plan et bilan
+    d.new('Plan et bilan du jour', 'Ce que je cherche, puis ce que j\'en retiens')
     d.h('Setups prévus')
-    d.table(['Paire / actif', 'Sens', 'Entrée', 'Stop', 'Objectif', 'Rmax', 'Pourquoi (setup + données)'], 6, [1.4, .8, 1, 1, 1, .7, 4])
+    d.table(['Paire / actif', 'Sens', 'Entrée', 'Stop', 'Objectif', 'Rmax', 'Pourquoi'], 4, [1.4, .8, 1, 1, 1, .7, 4], rh=16)
     d.h('Avant d\'entrer, je vérifie')
-    d.checks(['Pas de news forte dans les 30 min', 'Le trade est dans mon plan de trade', 'Stop placé avant d\'entrer', 'Risque pas plus grand que le Rmax prévu', 'Biais D1 cohérent', 'Je suis calme (pas de revanche, pas de FOMO)'])
-    d.row(['Perte max du jour (R)', 'Nombre max de trades', 'J\'arrête si…'], h=22, ratios=[1, 1, 3])
-    d.rest('Notes')
-
-    d.new('Bilan de fin de journée', 'Ce que j\'ai fait, ce que j\'en retiens')
+    d.checks(['Pas de news forte dans les 30 min', 'Le trade est dans mon plan de trade', 'Stop placé avant d\'entrer', 'Risque pas plus grand que le Rmax', 'Biais D1 cohérent', 'Je suis calme (pas de FOMO)'])
+    d.row(['Perte max du jour (R)', 'Trades max', 'J\'arrête si…'], h=20, ratios=[1, 1, 3])
     d.h('Trades réalisés')
-    d.table(['Heure', 'Paire', 'Sens', 'Résultat (R)', 'Plan respecté ?', 'Commentaire'], 6, [.8, 1.2, .8, 1, 1.1, 4])
-    d.row(['Résultat du jour (R)', 'Résultat du jour (€/$)', 'Note de la journée /10'], h=22)
-    d.h('Discipline')
-    d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'])
-    d.field('Ce que j\'ai bien fait', h=50)
-    d.field('Ce que je dois améliorer', h=50)
-    d.rest('Pour demain')
+    d.table(['Heure', 'Paire', 'Sens', 'Résultat (R)', 'Plan respecté ?', 'Commentaire'], 4, [.8, 1.2, .8, 1, 1.1, 4], rh=16)
+    d.row(['Résultat (R)', 'Résultat (€/$)', 'Note /10'], h=20)
+    d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'], cols=4)
+    yb = d.y
+    d.field('Ce que j\'ai bien fait', h=40, w=half, advance=False)
+    d.y = yb; d.field('Ce que je dois améliorer', h=40, x=x2, w=half)
+    d.field('Pour demain', h=36)
     d.save()
 
 
