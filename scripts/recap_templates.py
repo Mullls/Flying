@@ -233,8 +233,9 @@ def daily(path):
     d.band('Forex', ZONE['fx'])
     d.h('Les 7 devises', 'fx')
     d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], rh=16, labels=CUR)
-    d.h('Paires à surveiller', 'fx')
-    d.table(['Paire', 'Tendance D1 / H4', 'Niveaux clés', 'Scénario haussier', 'Scénario baissier'], 4, [1.2, 1.6, 2, 2.6, 2.6], rh=16)
+    d.h('Notes Forex', 'fx')
+    d.y += 10
+    d.field('', h=102)
     d.field('Positionnement (COT, Retail) et sentiment', h=36)
 
     # Page 2 : actions, crypto, plan et bilan
