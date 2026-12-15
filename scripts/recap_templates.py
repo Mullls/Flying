@@ -239,10 +239,18 @@ def daily(path):
 
     # Page 2 : actions, crypto, plan et bilan
     d.new('Actions, crypto et bilan', 'Les autres marchés, puis ce que j\'en retiens')
+    def market(main, side):
+        # partie principale à gauche, sentiment et biais empilés à droite (moitié de hauteur)
+        hh = 180; mw = (W - 2 * M) * 0.64; sx = M + mw + 10; sw = W - M - sx; y0 = d.y
+        d.field(main, h=hh, w=mw, advance=False)
+        sh = (hh - 13) / 2
+        d.y = d.field(side[0], h=sh, x=sx, w=sw, advance=False) - 10
+        d.field(side[1], h=sh, x=sx, w=sw, advance=False)
+        d.y = y0 - 3 - hh - 11
     d.band('Actions', ZONE['stk'])
-    d.row(['Indices (S&P, Nasdaq, CAC, DAX…)', 'Secteurs et valeurs à surveiller', 'Mon biais actions'], h=180, multi=True)
+    market('Indices (S&P, Nasdaq, CAC, DAX…), secteurs et valeurs à surveiller', ['Sentiment actions', 'Mon biais actions'])
     d.band('Crypto', ZONE['cry'])
-    d.row(['Bitcoin, Ether : niveaux, tendance', 'Sentiment (peur / avidité, flux ETF)', 'Mon biais crypto'], h=180, multi=True)
+    market('Bitcoin, Ether, altcoins : niveaux, tendance, actus', ['Sentiment (peur / avidité, flux ETF)', 'Mon biais crypto'])
     d.band('Bilan du jour')
     d.row(['Résultat (R)', 'Résultat (€/$)', 'Note /10'], h=20)
     d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'], cols=4)
