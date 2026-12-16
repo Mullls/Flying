@@ -333,17 +333,26 @@ $('pairs').innerHTML=[...PAIRS,...OTHER].map(p=>`<option value="${p}">`).join(''
 window.JR={sync,cfg};
 // ---------- Force des actifs : jauges −5 … +5 (pas de 0,25) ----------
 const GZD=['EUR','USD','GBP','CAD','CHF','NZD','AUD','IA','BTC','Or','Pétrole'];
-const gzGet=()=>{try{const o=JSON.parse(localStorage.getItem('fx-gauge'));if(o&&Array.isArray(o.it))return o}catch(e){}const d={it:GZD.map(n=>({id:uid(),n,v:0})),u:0};try{localStorage.setItem('fx-gauge',JSON.stringify(d))}catch(e){}return d};
+const GZC={fx:'Forex',stk:'Actions',cry:'Crypto',com:'Matières premières',oth:'Autres'};
+const gzGuess=n=>{const t=String(n).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ if(/^(eur|usd|gbp|chf|jpy|aud|cad|nzd|cny|sek|nok|mxn|dxy)$|\/|dollar|euro|yen|livre|franc/.test(t))return 'fx';
+ if(/btc|bitcoin|eth|ether|crypto|sol|xrp|altcoin|total3/.test(t))return 'cry';
+ if(/^or$|gold|argent|silver|petrole|oil|brent|wti|gaz|cuivre|copper|ble|mais|platine|uranium|commod|matiere/.test(t))return 'com';
+ return 'stk'};
+const gzGet=()=>{try{const o=JSON.parse(localStorage.getItem('fx-gauge'));if(o&&Array.isArray(o.it)){o.it.forEach(x=>{if(!x.c)x.c=gzGuess(x.n)});return o}}catch(e){}const d={it:GZD.map(n=>({id:uid(),n,v:0,c:gzGuess(n)})),u:0};try{localStorage.setItem('fx-gauge',JSON.stringify(d))}catch(e){}return d};
 const gzSet=o=>{try{localStorage.setItem('fx-gauge',JSON.stringify(o))}catch(e){}};
 let gzT=null;const gzSave=o=>{o.u=Date.now();gzSet(o);clearTimeout(gzT);gzT=setTimeout(gzSync,2500);gzStamp()};
 const gzF=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2});
 const gzPct=v=>(5-v)/10*100; // position verticale en % depuis le haut
 function gzStamp(){const o=gzGet(),e=$('gzst');if(e)e.textContent=o.u?'Mis à jour le '+new Date(o.u).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}
+let gzFl=localStorage.getItem('fx-gzf')||'all';
 function gzRender(){const box=$('gz');if(!box)return;const o=gzGet();
+ const fb=$('gzfl');if(fb){const cnt=c=>o.it.filter(x=>x.c===c).length;fb.innerHTML=[['all','Tout',o.it.length],...Object.entries(GZC).map(([k,l])=>[k,l,cnt(k)])].filter(([k,,n])=>k==='all'||n).map(([k,l,n])=>`<button type="button" class="gzf gzc-${k}${gzFl===k?' on':''}" data-gf="${k}">${l} <small>${n}</small></button>`).join('')}
+ const vis=o.it.filter(x=>gzFl==='all'||x.c===gzFl);
  let ax='';for(let i=5;i>=-5;i--)ax+=`<span style="top:${gzPct(i)}%">${i>0?'+'+i:i<0?'−'+(-i):'0'}</span>`;
- const cols=o.it.map(x=>{const v=x.v||0,t=Math.min(gzPct(v),50),h=Math.abs(gzPct(v)-50);
-  return `<div class="gzc" data-id="${x.id}"><div class="gzt" tabindex="0" role="slider" aria-label="${esc(x.n)}" aria-valuemin="-5" aria-valuemax="5" aria-valuenow="${v}"><i class="gzb ${v>0?'gzu':v<0?'gzd':''}" style="top:${t}%;height:${h}%"></i><b class="gzk" style="top:${gzPct(v)}%"></b></div><span class="gzv ${v>0?'gzu':v<0?'gzd':''}">${gzF(v)}</span><span class="gzn" title="${esc(x.n)}">${esc(x.n)}</span></div>`}).join('');
- box.innerHTML=`<div class="gzg"><div class="gzax">${ax}</div><div class="gzp"><div class="gzgrid"></div>${cols||'<p class="legend" style="padding:20px">Aucun élément : ajoute-en avec ＋ / −.</p>'}</div></div>`;gzStamp()}
+ const cols=vis.map(x=>{const v=x.v||0,t=Math.min(gzPct(v),50),h=Math.abs(gzPct(v)-50);
+  return `<div class="gzc" data-id="${x.id}"><div class="gzt" tabindex="0" role="slider" aria-label="${esc(x.n)}" aria-valuemin="-5" aria-valuemax="5" aria-valuenow="${v}"><i class="gzb ${v>0?'gzu':v<0?'gzd':''}" style="top:${t}%;height:${h}%"></i><b class="gzk" style="top:${gzPct(v)}%"></b></div><span class="gzv ${v>0?'gzu':v<0?'gzd':''}">${gzF(v)}</span><span class="gzn" title="${esc(x.n)} · ${GZC[x.c]||''}"><i class="gzdot gzc-${x.c}"></i>${esc(x.n)}</span></div>`}).join('');
+ box.innerHTML=`<div class="gzg"><div class="gzax">${ax}</div><div class="gzp"><div class="gzgrid"></div>${cols||'<p class="legend" style="padding:20px">Aucun élément dans ce filtre : ajoute-en avec ＋ / −.</p>'}</div></div>`;gzStamp()}
 function gzSetV(id,v,save){v=Math.max(-5,Math.min(5,Math.round(v*4)/4));const o=gzGet(),x=o.it.find(x=>x.id===id);if(!x)return;if(x.v===v&&!save)return;x.v=v;
  const c=document.querySelector(`.gzc[data-id="${id}"]`);if(c){const b=c.querySelector('.gzb'),k=c.querySelector('.gzk'),t=c.querySelector('.gzv');
   b.style.top=Math.min(gzPct(v),50)+'%';b.style.height=Math.abs(gzPct(v)-50)+'%';b.className='gzb '+(v>0?'gzu':v<0?'gzd':'');k.style.top=gzPct(v)+'%';t.textContent=gzF(v);t.className='gzv '+(v>0?'gzu':v<0?'gzd':'');c.querySelector('.gzt').setAttribute('aria-valuenow',v)}
@@ -357,11 +366,13 @@ function gzSetV(id,v,save){v=Math.max(-5,Math.min(5,Math.round(v*4)/4));const o=
  box.addEventListener('dblclick',e=>{const tr=e.target.closest('.gzt');if(tr)gzSetV(tr.closest('.gzc').dataset.id,0,1)});
  box.addEventListener('keydown',e=>{const tr=e.target.closest('.gzt');if(!tr)return;const d={ArrowUp:.25,ArrowRight:.25,ArrowDown:-.25,ArrowLeft:-.25,PageUp:1,PageDown:-1}[e.key];if(d==null&&e.key!=='0')return;e.preventDefault();
   const id=tr.closest('.gzc').dataset.id,x=gzGet().it.find(x=>x.id===id);gzSetV(id,e.key==='0'?0:(x.v||0)+d,1)});
+ const fl=$('gzfl');fl&&fl.addEventListener('click',e=>{const b=e.target.closest('[data-gf]');if(!b)return;gzFl=b.dataset.gf;try{localStorage.setItem('fx-gzf',gzFl)}catch(e){}gzRender();if(!$('gzedp').hidden)edR()});
  // éditeur ＋ / −
  const ed=$('gzedp'),bt=$('gzed');
- const edR=()=>{const o=gzGet();ed.innerHTML=`<div class="gze">${o.it.map((x,i)=>`<div class="gzr" data-id="${x.id}"><input value="${esc(x.n)}" data-gn maxlength="18"><button type="button" data-gm="-1" title="Vers la gauche"${i?'':' disabled'}>←</button><button type="button" data-gm="1" title="Vers la droite"${i<o.it.length-1?'':' disabled'}>→</button><button type="button" data-gd title="Enlever">✕</button></div>`).join('')}</div>
-  <form class="gza" id="gzaf"><input id="gzan" placeholder="Nouvel élément (ex. Nasdaq, Argent, Tech…)" maxlength="18"><button type="submit" class="jb">+ Ajouter</button><button type="button" class="jb" data-gz0>Tout remettre à 0</button></form>`};
+ const edR=()=>{const o=gzGet();ed.innerHTML=`<div class="gze">${o.it.map((x,i)=>`<div class="gzr" data-id="${x.id}"><input value="${esc(x.n)}" data-gn maxlength="18"><select data-gc title="Catégorie">${Object.entries(GZC).map(([k,l])=>`<option value="${k}"${x.c===k?' selected':''}>${l}</option>`).join('')}</select><button type="button" data-gm="-1" title="Vers la gauche"${i?'':' disabled'}>←</button><button type="button" data-gm="1" title="Vers la droite"${i<o.it.length-1?'':' disabled'}>→</button><button type="button" data-gd title="Enlever">✕</button></div>`).join('')}</div>
+  <form class="gza" id="gzaf"><input id="gzan" placeholder="Nouvel élément (ex. Nasdaq, Argent, Tech…)" maxlength="18"><select id="gzac" title="Catégorie"><option value="">Catégorie auto</option>${Object.entries(GZC).map(([k,l])=>`<option value="${k}"${gzFl===k?' selected':''}>${l}</option>`).join('')}</select><button type="submit" class="jb">+ Ajouter</button><button type="button" class="jb" data-gz0>Tout remettre à 0</button></form>`};
  bt.onclick=()=>{const op=ed.hidden;ed.hidden=!op;bt.setAttribute('aria-expanded',op);bt.textContent=op?'✓ Terminé':'＋ / −';if(op)edR()};
+ ed.addEventListener('change',e=>{const sl=e.target.closest('[data-gc]');if(!sl)return;const o=gzGet(),x=o.it.find(x=>x.id===sl.closest('.gzr').dataset.id);if(x){x.c=sl.value;gzSave(o);gzRender()}});
  ed.addEventListener('input',e=>{const i=e.target.closest('[data-gn]');if(!i)return;const o=gzGet(),x=o.it.find(x=>x.id===i.closest('.gzr').dataset.id);if(x){x.n=i.value.trim()||'?';gzSave(o);gzRender()}});
  ed.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=gzGet();
   if(b.hasAttribute('data-gz0')){if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent='Confirmer : tout à 0';return}o.it.forEach(x=>x.v=0);gzSave(o);gzRender();edR();return}
@@ -369,7 +380,7 @@ function gzSetV(id,v,save){v=Math.max(-5,Math.min(5,Math.round(v*4)/4));const o=
   if(b.hasAttribute('data-gd'))o.it.splice(i,1);
   if(b.dataset.gm){const j=i+ +b.dataset.gm;if(j<0||j>=o.it.length)return;[o.it[i],o.it[j]]=[o.it[j],o.it[i]]}
   gzSave(o);gzRender();edR()});
- ed.addEventListener('submit',e=>{e.preventDefault();const n=$('gzan').value.trim();if(!n)return;const o=gzGet();o.it.push({id:uid(),n,v:0});gzSave(o);gzRender();edR();$('gzan').focus()});
+ ed.addEventListener('submit',e=>{e.preventDefault();const n=$('gzan').value.trim();if(!n)return;const o=gzGet();o.it.push({id:uid(),n,v:0,c:$('gzac').value||gzGuess(n)});gzSave(o);gzRender();edR();$('gzan').focus()});
  gzRender();setTimeout(gzSync,0)})();
 async function gzSync(){if(typeof syncOn!=='function'||!syncOn())return;try{for(let k=0;k<3;k++){const r=await gh('journal/gauges.json');let sha=null,rem=null;
   if(r.status===200){const j=await r.json();sha=j.sha;rem=JSON.parse(ub64(j.content||'')||'null')}else if(r.status!==404)return;

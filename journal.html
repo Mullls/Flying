@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261216a">
+<link rel="stylesheet" href="app.css?v=20261216b">
 <style>
 .jtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
 .mnav{display:flex;align-items:center;gap:8px}.mnav button,.jb{font:inherit;font-weight:800;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:inherit;cursor:pointer}
@@ -65,7 +65,7 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 </div></header>
 <main><section class="band"><div class="wrap">
  <div class="rcpw"><h2 data-e="🗒️">Récap perso</h2><p class="legend">Télécharge le modèle, remplis-le (Aperçu sur Mac, Fichiers sur iPhone, ou Acrobat), puis clique sur la case du jour, de la semaine ou du mois pour l'importer. Clique sur une case remplie (📄) pour l'ouvrir, la remplacer ou la supprimer.</p><div id="rcp"></div></div>
- <div class="gzw"><div class="gzh"><h2 data-e="🎚️">Force des actifs</h2><button type="button" class="jb" id="gzed" aria-expanded="false" title="Ajouter, réordonner ou enlever des éléments">＋ / −</button></div><p class="legend">Fais glisser chaque jauge entre −5 et +5 (pas de 0,25) pour noter la force d'un actif ou d'un secteur selon tes biais, le sentiment et les news. Double-clic sur une jauge pour la remettre à 0. Enregistré tout seul, synchronisé si la synchro du journal est configurée.</p><div id="gzedp" hidden></div><div id="gz"></div><p class="legend" id="gzst"></p></div>
+ <div class="gzw"><div class="gzh"><h2 data-e="🎚️">Force des actifs</h2><button type="button" class="jb" id="gzed" aria-expanded="false" title="Ajouter, réordonner ou enlever des éléments">＋ / −</button></div><p class="legend">Fais glisser chaque jauge entre −5 et +5 (pas de 0,25) pour noter la force d'un actif ou d'un secteur selon tes biais, le sentiment et les news. Double-clic sur une jauge pour la remettre à 0. Enregistré tout seul, synchronisé si la synchro du journal est configurée.</p><div id="gzedp" hidden></div><div class="gzfl" id="gzfl"></div><div id="gz"></div><p class="legend" id="gzst"></p></div>
  <div class="plan"><h2 data-e="🧭">Plan d'action</h2><div class="pcols" id="plan"></div><p class="legend" id="plst">Écris directement dans chaque colonne. « + Ajouter une case à cocher » ajoute une ligne à cocher ; Entrée crée une nouvelle ligne du même type (Entrée sur une case vide la retransforme en texte). La phase suivante ne s'ouvre que quand toutes les conditions « Suivant si » sont cochées. Clique sur un titre pour le modifier. Enregistré tout seul et synchronisé entre Mac et iPhone si la synchro du journal est configurée.</p></div>
  <div class="tplan"><div class="tph"><h2 data-e="📘">Plan de Trade</h2><button type="button" class="jb" id="tpadd">+ Ajouter une sous-section</button></div><div id="tplan"></div></div>
  <div class="jtop"><div class="mnav"><button type="button" id="prev" aria-label="Mois précédent">‹</button><h1 id="mlab">…</h1><button type="button" id="next" aria-label="Mois suivant">›</button></div><button type="button" class="jb pri" id="add">+ Nouveau trade</button></div>
@@ -101,7 +101,7 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 </form></dialog>
 <dialog class="jd" id="view"><div class="vb"><div id="vbody"></div><div class="fbt"><button type="button" class="jb" id="vedit">Modifier</button><button type="button" class="jb" id="vclose">Fermer</button></div></div></dialog>
 <script>(()=>{const h=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');f();new ResizeObserver(f).observe(h)})()</script>
-<script src="alerts.js?v=20261216a"></script>
-<script src="journal.js?v=20261216a"></script>
+<script src="alerts.js?v=20261216b"></script>
+<script src="journal.js?v=20261216b"></script>
 </body>
 </html>
