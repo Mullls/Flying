@@ -4554,10 +4554,369 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-16T22:49:10Z",
+   "slot": "pre-syd",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Mercredi, l'ASX 200 a chuté de 1,32 % à 8 721,8 points, sa 7e baisse en 8 séances : banques −2,5 %, Viva Energy −13 %, PMI australiens au plus bas depuis 2020.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ]
+      },
+      {
+       "t": "Ensuite, Wall Street a rebondi : S&P 500 +1,17 % à 6 974, Nasdaq +1,48 %, tirés par la tech (Nvidia +3,4 %) ; Trump se dit prêt à coopérer avec la Chine sur les puces « non haut de gamme ».",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897550/Trump-US-willing-to-cooperate-with-China-on-the-non-elite-chips.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole remonte fort (Brent 86,18 $ à la clôture, +3,6 %) après un pétrolier touché par un projectile ; dans la soirée, une centrale électrique saoudienne a été attaquée à Jazan (pas de victime).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897457/Brent-crude-futures-settle-at-8618bbl-up-301-362.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897633/Attack-on-power-generation-plant-in-Saudi-Arabias-Jazan-causes-no-casualties-Saudi-state-news-agency-citing-energy-ministry-source.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar reste au plus haut depuis 21 mois : l'AUD/USD tombe vers 0,639 (−1 %), et l'or recule de 1,6 % vers 3 677 $, ce qui pèse sur les mines d'or.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/"
+        }
+       ]
+      },
+      {
+       "t": "À 22h45, le PIB néo-zélandais a déçu (+0,3 % sur le trimestre contre +0,5 % attendu, 1,7 % sur un an) : le kiwi recule, l'AUD/NZD vers 1,199.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897603/New-Zealand-GDP-QoQ-Actual-03-Forecast-05-Previous-02.aspx?xy=rss"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Rebond technique après le rebond de Wall Street : l'ASX 200 termine au-dessus de 8 721,8 (clôture de mercredi), sans revenir au-dessus de 8 838 (clôture de mardi).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ]
+      },
+      {
+       "t": "L'énergie (Woodside, Santos) fait mieux que l'indice grâce au Brent au-dessus de 85 $, alors que les mines d'or font moins bien que l'indice avec l'or en baisse.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897457/Brent-crude-futures-settle-at-8618bbl-up-301-362.aspx?xy=rss"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La tech australienne (WiseTech, Xero) fait mieux que les banques : elle suit le Nasdaq, alors que les banques restent pénalisées par les craintes de récession et de créances douteuses.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ]
+      },
+      {
+       "t": "Emploi de novembre (1h30) : l'emploi rebondit (+20 000 ou plus) et le chômage reste à 4,9 % ; même dans ce cas, l'AUD/USD reste sous 0,645 face à un dollar fort.",
+       "s": [
+        {
+         "n": "Westpac IQ",
+         "u": "https://www.westpaciq.com.au/economics/2026/12/labour-force-preview-november-2026/"
+        },
+        {
+         "n": "The Nightly",
+         "u": "https://thenightly.com.au/politics/job-numbers-likely-to-further-reflect-weakening-economy-c-23291923"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "0h : ouverture de Sydney ; niveaux clés de l'ASX 200 : 8 721,8 (clôture mercredi, proche de la clôture 2025 à 8 714) puis 8 838 (clôture mardi). Clôture à 6h.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ]
+      },
+      {
+       "t": "1h30 : emploi australien de novembre, consensus +21 500 emplois et chômage à 4,9 % (Westpac : +35 000) ; en octobre, −43 500 emplois avaient fait sauter le chômage à 4,9 %.",
+       "s": [
+        {
+         "n": "Westpac IQ",
+         "u": "https://www.westpaciq.com.au/economics/2026/12/labour-force-preview-november-2026/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/australian-unemployment-jumps-to-4-9-as-jobs-fall-43-500-taking-rba-hikes-off-the-table/"
+        }
+       ]
+      },
+      {
+       "t": "1h : anticipations d'inflation de Melbourne Institute (précédent 5,3 %), un indicateur suivi par la RBA, qui garde ses taux en attente selon les économistes.",
+       "s": [
+        {
+         "n": "The Nightly",
+         "u": "https://thenightly.com.au/politics/job-numbers-likely-to-further-reflect-weakening-economy-c-23291923"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "AUD/USD vers 0,639, au plus bas depuis plus d'un an : un chômage au-dessus de 4,9 % le ferait reculer encore, un emploi solide le soutiendrait.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/australian-unemployment-jumps-to-4-9-as-jobs-fall-43-500-taking-rba-hikes-off-the-table/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T22:49:10Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Mercredi, le Nikkei 225 a fini à 58 033 points (−0,28 %) après avoir perdu jusqu'à 1,9 % à l'ouverture ; automobile (−3,1 %), pharmacie et immobilier ont pesé, l'acier a résisté.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        }
+       ]
+      },
+      {
+       "t": "Ensuite, Wall Street a rebondi grâce aux puces : Nasdaq +1,48 %, Nvidia +3,4 % ; Apollo et Goldman monteraient un financement pour un projet de puces Nvidia de 500 milliards $.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897677/Apollo-Goldman-devise-innovative-structure-to-back-500-billion-Nvidia-chip-project-the-information.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Trump se dit prêt à coopérer avec la Chine sur les puces « non haut de gamme », après son dîner avec Xi : un soutien pour Advantest et Tokyo Electron.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897550/Trump-US-willing-to-cooperate-with-China-on-the-non-elite-chips.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar au plus haut depuis 21 mois maintient le yen faible, autour de 161-162 pour un dollar, une zone où Tokyo a déjà multiplié les avertissements.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        },
+        {
+         "n": "TradingNews",
+         "u": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le Nikkei finit en hausse, au-dessus de 58 033, porté par les valeurs de puces après le rebond du Nasdaq.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897550/Trump-US-willing-to-cooperate-with-China-on-the-non-elite-chips.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le secteur électronique (TOPIX-17) fait mieux que l'automobile et l'immobilier, comme la tendance de mercredi le laisse attendre.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen reste au-dessus de 160 toute la séance : avant la décision de la BoJ vendredi, le marché attend plutôt qu'il n'agit, sauf intervention de Tokyo.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        }
+       ]
+      },
+      {
+       "t": "Le Nikkei reste entre 57 300 (plus bas de mercredi) et 59 000 : séance d'attente avant BoJ, BoE et BCE.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "1h : ouverture de Tokyo ; pause de 3h30 à 4h30 ; clôture à 7h30. Niveaux : 58 033 (clôture mercredi), 57 296 (plus bas de mercredi), 58 198 (clôture mardi).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        }
+       ]
+      },
+      {
+       "t": "Début de la réunion de la Banque du Japon (2 jours) : décision vendredi, les 70 économistes interrogés par Reuters attendent une hausse à 1,50 %.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027"
+        }
+       ]
+      },
+      {
+       "t": "Dollar-yen autour de 161-162 : toute déclaration du ministère des Finances (Katayama, Mimura) peut faire bondir le yen et peser sur les exportateurs.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        },
+        {
+         "n": "TradingNews",
+         "u": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach"
+        }
+       ]
+      },
+      {
+       "t": "Jeudi soir (après la clôture de Tokyo) : résultats de Micron, qui influenceront les puces japonaises vendredi.",
+       "s": [
+        {
+         "n": "Finviz",
+         "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-16T21:48:26Z",
+  "at": "2026-12-16T22:49:10Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -4621,6 +4980,19 @@
         "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWHpJY2djeGJYcWpCRGY0UjRtSk5iVkVxMWJ0VmtCa044MXR4R0JSZHpxUVhMdEFDUU44YUV3cGlET1hVcFFuQ1E1Wlo2VVRwNTQwVXVCNkpHNDNMaEsybUtsV2duMFZGRnNFTmJNbDdlOVY5ejl6TVE0QkRYOU5kaWJlTUVnX1ZOWlptZ21XSDBocm1OOF9RV2VzU2VBQVl3Mm54Wg?oc=5"
        }
       ]
+     },
+     {
+      "t": "À 22h45, le PIB néo-zélandais a déçu (+0,3 % contre +0,5 % attendu) : le kiwi et l'AUD restent sous pression face au dollar.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9897603/New-Zealand-GDP-QoQ-Actual-03-Forecast-05-Previous-02.aspx?xy=rss"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/"
+       }
+      ]
      }
     ]
    },
@@ -4658,6 +5030,23 @@
        {
         "n": "CNBC",
         "u": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+       }
+      ]
+     },
+     {
+      "t": "Cette nuit : rebond attendu après Wall Street, mais emploi australien à 1h30 et yen vers 161-162 avant la BoJ de vendredi (hausse à 1,50 % attendue).",
+      "s": [
+       {
+        "n": "Westpac IQ",
+        "u": "https://www.westpaciq.com.au/economics/2026/12/labour-force-preview-november-2026/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -4770,41 +5159,41 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Cette nuit : PIB néo-zélandais (22h45), puis emploi australien à 1h30 ; ouvertures de Sydney (0h) et Tokyo (1h).",
+      "t": "Cette nuit : ouvertures de Sydney (0h) et Tokyo (1h), emploi australien à 1h30 (+21 500 attendus, chômage 4,9 %).",
       "s": [
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec16.2026"
+        "n": "Westpac IQ",
+        "u": "https://www.westpaciq.com.au/economics/2026/12/labour-force-preview-november-2026/"
        },
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec17.2026"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Jeudi : BoE à 13h (4,25 % attendu) puis BCE à 14h15 (2,90 % attendu), conférence de presse à 14h45 ; dans la nuit, début de la réunion de la BoJ.",
+      "t": "Jeudi : BoE à 13h (4,25 % attendu) puis BCE à 14h15 (2,90 % attendu), conférence à 14h45 ; début de la réunion de la BoJ, décision vendredi.",
       "s": [
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec17.2026"
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
        },
        {
-        "n": "Khaleej Times",
-        "u": "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2"
+        "n": "Banque d'Angleterre",
+        "u": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+       },
+       {
+        "n": "BCE",
+        "u": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
        }
       ]
      },
      {
-      "t": "Jeudi soir : résultats de Micron après la clôture et audition de Lutnick sur Nvidia, deux tests pour le rebond de la tech.",
+      "t": "Jeudi soir : résultats de Micron après la clôture, test pour le rebond de la tech.",
       "s": [
        {
         "n": "Finviz",
         "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
-       },
-       {
-        "n": "MarketWatch",
-        "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
        }
       ]
      }
