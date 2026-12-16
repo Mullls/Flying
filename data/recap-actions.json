@@ -3957,67 +3957,290 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-16T13:48:27Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Mardi, troisième baisse d'affilée à Wall Street : S&P 500 −1,30 % à 6 893, Nasdaq −0,87 % à 23 106, Dow Jones −1,62 % à 47 714 ; le Dow et le Nasdaq sont repassés dans le rouge sur 2026.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Ventes au détail de novembre (14h30) : 0,0 % sur un mois comme prévu, 0,0 % hors automobiles contre −0,1 % attendu ; +6,2 % sur un an (6,8 % le mois d'avant). Pas de mauvaise surprise.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896819/US-Retail-Sales-MoM-Actual-0-Forecast-0-Previous-02.aspx"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896820/US-Core-Retail-Sales-MoM-Actual-0-Forecast--01-Previous-06.aspx"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896822/US-Retail-Sales-YoY-Actual-62-Forecast---Previous-682.aspx"
+        }
+       ]
+      },
+      {
+       "t": "Les futures américains remontent (S&P 500 +0,5 %, Nasdaq +1 %), alors que l'Europe recule (DAX −0,8 %, CAC 40 −1 %) après des PMI flash décevants en Allemagne et au Royaume-Uni.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar marque de nouveaux plus hauts depuis 21 mois (EUR/USD vers 1,071, franc suisse au plus bas depuis 20 mois) ; le taux US 10 ans rebondit vers 4,87 % après 5 jours de baisse.",
+       "s": [
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMlAtV2ZmaGJVMXhfdTBHUlpnQkxMREZSQXh3dW9vTE5ISF93S3hvd2p6MjE4X2FEQ0c5VmRUU0ZWdWF0Tk9CblViQXRVbzBudXFNbmVvSjVvdXBMbkE4X1F3NVlRSnZ2MmlWN0tlTjFiMFZKZXhIdm9kaE1kM0ZjODNIQ0FfWUJlamdGdGRjNWZla0xWSElSNjJsMWtYU0FxdG1RVEJJSlhEY2p6YVFoRk5WSHFvZw?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Nvidia accumule les mauvaises nouvelles : enquête du procureur de New York sur Jensen Huang, nouvelles révélations sur sa vie privée, et audition au Sénat jeudi de Howard Lutnick sur Nvidia. Quatre États américains poursuivent aussi des groupes d'IA (OpenAI, Alphabet, Meta…).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Ouverture en hausse (environ +0,5 % pour le S&P 500), mais l'indice termine la séance sous 7 000 : les deux derniers rebonds du matin se sont retournés en séance.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le Nasdaq fait mieux que le Dow Jones sur la séance : la tech rebondit après sa chute (Nasdaq-100 en hausse en préouverture), mais Nvidia fait moins bien que le Nasdaq à cause des affaires qui la visent.",
+       "s": [
+        {
+         "n": "StoneX",
+         "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWFjdFg2QVhuLXdnUzdRWUxwUjYzWTZTNWxyb1ZNUXVyQ2g2eHJhdVpBTWFJLWsyQUgtMmJZTHNwc2tISGVrTy1PejRzcXgxV0xzTURadUVaLTNwYVNWX192c2xzYzBxeW5oR2NXdEZGR2FacTN4VlhMM1h4VDZ1M3ZrWDhsTG45MDhZVy1kNG9GXzZWNTJoajFOZGFFY3JjbHpEbUM0M2FEd0xFcjlrQ3psYmJKOEdkSzAwQmNVNTh5M2VQZV96aA?oc=5"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar reste fort jusqu'à la clôture : EUR/USD sous 1,0750 et taux 10 ans entre 4,80 % et 4,95 %, les grandes banques attendant des hausses de la Fed en 2027.",
+       "s": [
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301"
+        }
+       ]
+      },
+      {
+       "t": "L'énergie fait mieux que le S&P 500 après −9 % en cinq jours : le Brent remonte vers 84 $ avec les attaques de drones contre des navires en Irak et la tension autour du blocus de l'Iran.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896755/Iraq-Two-vessels-got-attacked-by-drones-in-its-water---INA.aspx"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss"
+        }
+       ]
+      },
+      {
+       "t": "La nervosité reste élevée : le VIX reste au-dessus de 20 toute la journée.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "15h00 : Michelle Bowman (Fed) ; 15h15 : production industrielle (+0,1 % attendu) ; 15h30 : ouverture ; 15h45 : PMI flash (services 54,5 attendu) ; 16h00 : indice immobilier NAHB ; 16h30 : stocks de pétrole.",
+       "s": [
+        {
+         "n": "Flying (calendrier)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : S&P 500 6 893 (clôture de mardi) puis 7 000 ; Nasdaq 23 106 ; Dow Jones 47 714. VIX à 24,4 avant l'ouverture.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Devise : indice dollar à 106,3 et taux 10 ans à 4,875 %. Une poussée des taux pèserait d'abord sur la tech et l'immobilier.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301"
+        }
+       ]
+      },
+      {
+       "t": "Ce soir et demain : PIB néo-zélandais à 22h45, emploi australien à 1h30, puis jeudi la BoE (13h), l'audition de Lutnick et les résultats de Micron après la clôture, vrai test pour l'IA.",
+       "s": [
+        {
+         "n": "Flying (calendrier)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
+        },
+        {
+         "n": "Finviz",
+         "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-16T06:50:50Z",
+  "at": "2026-12-16T13:48:27Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "La baisse continue : Wall Street −1,3 % mardi (Dow et Nasdaq négatifs sur 2026), puis Sydney −1,32 % ce matin ; Tokyo limite la casse (−0,28 %).",
+      "t": "Après trois baisses d'affilée à Wall Street (S&P 500 −5 % en une semaine), les futures américains remontent avant l'ouverture, mais l'Europe reste dans le rouge (environ −0,6 %).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "MarketWatch",
-        "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/"
        }
       ]
      },
      {
-      "t": "Le moteur reste une Fed qui monte ses taux : Goldman attend la prochaine hausse dès janvier.",
+      "t": "Le thème central reste une Fed qui monterait encore ses taux en 2027 : le dollar est au plus haut depuis 21 mois.",
       "s": [
        {
-        "n": "Durham Herald Sun",
-        "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43eERXQ3FSTnpaVlIwSVgyMUxEOG1pbFo1QjdkbUJSWXo2UVNoNU9ZSTZzTnhoa2o0UjVuemdhQzM0N2JuUDByV1NsZGtCMkZzM3N2d1lRSE13VVphdmxhZ29ZR1lQYmV4R1Z5MkpB?oc=5"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5"
        },
        {
-        "n": "Investing.com",
-        "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
+        "n": "Reuters",
+        "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
        }
       ]
      },
      {
-      "t": "Lueur d'espoir sur les puces : Trump et Xi veulent poursuivre la coopération, l'Asie a réduit ses pertes et les futures US remontent.",
+      "t": "Ventes au détail américaines conformes (0,0 %) ; PMI flash européens et britanniques décevants ; inflation britannique un peu plus faible que prévu (3,6 % contre 3,7 %).",
       "s": [
        {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9896819/US-Retail-Sales-MoM-Actual-0-Forecast-0-Previous-02.aspx"
        },
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/"
+       },
+       {
+        "n": "Reuters",
+        "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXZJRmI0ZC1YM3pjdG5wM0FWMFhDYnJuRk51amFBQUEzOXFsY3ladzRMTkQ0enNjblhNb0xjTUM1dnA2aHNzMlA1aE9hS3hRNVZHYVNUUkRRVl9JM2ZtT0ZIN0Z3MFFfTVNTMkxZeWJUdHJINmstMGROc0xnc0lzY3RKRU5YdlgxWk1RZkRhME42SG9VSjFtTjUtSjNJN09nZnM5SWUzaXVtNjF5dVg4?oc=5"
        }
       ]
      },
      {
-      "t": "Semaine des banques centrales : inflation britannique ce matin, BoE jeudi (hausse à 4,25 % attendue), BoJ jeudi-vendredi (1,50 % attendu).",
+      "t": "Nvidia concentre les inquiétudes (enquête à New York, audition au Sénat jeudi) avant les résultats de Micron jeudi soir.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss"
        },
        {
-        "n": "Flying (calendrier)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
        },
        {
-        "n": "IBTimes",
-        "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        "n": "Finviz",
+        "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
        }
       ]
      }
@@ -4066,28 +4289,28 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Mardi, l'Europe a fini vers −1 % (FTSE 100 −1,23 %, CAC 40 −1,05 %, DAX −0,76 %), plombée par le ZEW allemand et le chômage britannique.",
+      "t": "En séance ce mercredi, l'Europe recule : Euro Stoxx 50 −0,6 % vers 5 973, DAX −0,7 % sous 25 000, CAC 40 −1 % à 8 044, FTSE 100 −0,7 % à 10 530.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/"
        }
       ]
      },
      {
-      "t": "Ce matin : ouverture attendue stable à légèrement positive ; inflation britannique à 8h et PMI flash européens entre 9h15 et 10h30.",
+      "t": "PMI flash décevants (industrie allemande 52,1 contre 54,8 attendu, services britanniques 50,5 contre 53,0) ; la livre recule (GBP/USD vers 1,275) mais la hausse de la BoE jeudi reste attendue.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
-       },
-       {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/"
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/"
        },
        {
-        "n": "Flying (calendrier)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Reuters",
+        "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXZJRmI0ZC1YM3pjdG5wM0FWMFhDYnJuRk51amFBQUEzOXFsY3ladzRMTkQ0enNjblhNb0xjTUM1dnA2aHNzMlA1aE9hS3hRNVZHYVNUUkRRVl9JM2ZtT0ZIN0Z3MFFfTVNTMkxZeWJUdHJINmstMGROc0xnc0lzY3RKRU5YdlgxWk1RZkRhME42SG9VSjFtTjUtSjNJN09nZnM5SWUzaXVtNjF5dVg4?oc=5"
        }
       ]
      }
@@ -4097,7 +4320,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Mardi, 3e baisse d'affilée : S&P 500 −1,30 % à 6 893, Nasdaq −0,87 %, Dow −1,62 % ; Nvidia à moitié de son record, VIX à 25,4.",
+      "t": "Mardi : S&P 500 −1,30 % à 6 893, Nasdaq −0,87 %, Dow −1,62 % ; VIX à 25,4 à la clôture, 24,4 ce midi.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -4110,15 +4333,15 @@
       ]
      },
      {
-      "t": "Les futures américains remontent cette nuit ; Nvidia reste sous la menace d'une enquête du procureur de New York.",
+      "t": "Avant l'ouverture : futures S&P 500 +0,5 % et Nasdaq +1 % ; scénario retenu : ouverture en hausse mais clôture sous 7 000, Nasdaq meilleur que le Dow.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss"
+        "n": "StoneX",
+        "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWFjdFg2QVhuLXdnUzdRWUxwUjYzWTZTNWxyb1ZNUXVyQ2g2eHJhdVpBTWFJLWsyQUgtMmJZTHNwc2tISGVrTy1PejRzcXgxV0xzTURadUVaLTNwYVNWX192c2xzYzBxeW5oR2NXdEZGR2FacTN4VlhMM1h4VDZ1M3ZrWDhsTG45MDhZVy1kNG9GXzZWNTJoajFOZGFFY3JjbHpEbUM0M2FEd0xFcjlrQ3psYmJKOEdkSzAwQmNVNTh5M2VQZV96aA?oc=5"
        }
       ]
      }
@@ -4159,7 +4382,16 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "14h30 : ventes au détail américaines (0,0 % attendu), qui pèseront sur l'ouverture de New York à 15h30.",
+      "t": "17h30 : clôture de l'Europe ; 22h : clôture de New York (le rebond du matin tient-il ?).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Cette nuit : PIB néo-zélandais à 22h45 puis emploi australien à 1h30 (heure de Paris).",
       "s": [
        {
         "n": "Flying (calendrier)",
@@ -4168,28 +4400,19 @@
       ]
      },
      {
-      "t": "Cette nuit : PIB néo-zélandais à 22h45 puis emploi australien à 1h30 (Paris).",
+      "t": "Jeudi : BoE à 13h, début de la réunion de la BoJ, audition de Lutnick sur Nvidia et résultats de Micron après la clôture.",
       "s": [
        {
         "n": "Flying (calendrier)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/australia-jobs-preview-employment-seen-rebounding-unemployment-tipped-at-4-9/"
-       }
-      ]
-     },
-     {
-      "t": "Jeudi : BoE à 13h et début de la réunion de la BoJ.",
-      "s": [
-       {
-        "n": "Flying (calendrier)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
        },
        {
-        "n": "IBTimes",
-        "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        "n": "Finviz",
+        "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
        }
       ]
      }
