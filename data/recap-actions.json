@@ -3398,16 +3398,575 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-16T06:50:50Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'ASX 200 a chuté de 1,32 % à 8 721,8 points, sa 7e baisse en 8 séances : il revient à son niveau de début 2026 (clôture 2025 : 8 714).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ]
+      },
+      {
+       "t": "10 secteurs sur 11 ont reculé : banques −2,5 % (CBA environ −3 %), consommation discrétionnaire −2,3 %, énergie −2,1 % ; la technologie est restée stable et l'or a légèrement monté (+0,2 %).",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        },
+        {
+         "n": "Mitrade",
+         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
+        }
+       ]
+      },
+      {
+       "t": "Plus forte baisse : Viva Energy (−13 %) après une perte de raffinage au 4e trimestre ; Centaurus Metals perd environ 20 %. En hausse : a2 Milk et Treasury Wine (+2,2 %), WiseTech (+1,6 %).",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ]
+      },
+      {
+       "t": "Ce qui a pesé : Wall Street (−1,3 % mardi), les PMI australiens au plus bas depuis mai 2020 (composite 42,4) et Westpac qui prévoit plus de créances douteuses.",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        },
+        {
+         "n": "Mitrade",
+         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
+        }
+       ]
+      },
+      {
+       "t": "AMP prévoit une « récession légère » en Australie en 2027 et quatre baisses de taux de la RBA, ce qui a pesé sur les banques.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD est resté sous 0,6450, vers 0,6425 ; supports cités à 0,6400 puis 0,6350.",
+       "s": [
+        {
+         "n": "Mitrade",
+         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSFo5RWw2eTl4TnNXYWtPSUs2OGJGSnhrWl94UFk5bVJQTlkxSTNsbnVlR0tmd3hIdUk2eUV5TThya2UzVElSeEdVdGtzTWdqdFZ5S3NkQkg4UnJoVk9zM3NkMkxHdUJOdDdfdHl0cDQwZVRDYWpmYktKQkd5UG5UR2VqZnZVN3k0VjlaeE5jQno0T0hHNFkySUdvNmhTc3JoaEVxaGRMT1FOM1huVENJQ29IVHExMVBsTXJ1d1F1emFJM1hieGc?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "ASX 200 sous 8 838 en clôture sans casser 8 700 : confirmé, clôture à 8 721,8 (plus bas cité vers 8 713).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Mitrade",
+         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "L'énergie fait moins bien que l'indice : confirmé, secteur −2,1 % contre −1,3 % pour l'ASX, avec Viva Energy −13 %.",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Les mineurs d'or font mieux que l'indice : confirmé, indice des valeurs aurifères +0,2 % dans un marché en baisse.",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        },
+        {
+         "n": "Mitrade",
+         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "L'AUD/USD reste sous 0,6500 toute la séance : confirmé (vers 0,6425) ; le passage sous 0,6400 n'a pas eu lieu.",
+       "s": [
+        {
+         "n": "Mitrade",
+         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSFo5RWw2eTl4TnNXYWtPSUs2OGJGSnhrWl94UFk5bVJQTlkxSTNsbnVlR0tmd3hIdUk2eUV5TThya2UzVElSeEdVdGtzTWdqdFZ5S3NkQkg4UnJoVk9zM3NkMkxHdUJOdDdfdHl0cDQwZVRDYWpmYktKQkd5UG5UR2VqZnZVN3k0VjlaeE5jQno0T0hHNFkySUdvNmhTc3JoaEVxaGRMT1FOM1huVENJQ29IVHExMVBsTXJ1d1F1emFJM1hieGc?oc=5"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Banques sous pression : confirmé, −2,5 %, avec Westpac et la prévision de baisses de taux d'AMP.",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "5 prévisions sur 5 confirmées : la séance a suivi Wall Street et les PMI faibles, sans surprise.",
+       "s": [
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prochain test pour l'AUD et l'ASX : l'emploi australien jeudi à 1h30 (Paris), +23 000 attendus après −43 500, chômage vu à 4,9 %.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/australia-jobs-preview-employment-seen-rebounding-unemployment-tipped-at-4-9/"
+        },
+        {
+         "n": "Flying (calendrier)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T06:50:50Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 a limité la casse : −0,28 % à 58 033 points, après avoir perdu jusqu'à 1,9 % à l'ouverture (57 296 vers 10h heure de Tokyo).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        }
+       ]
+      },
+      {
+       "t": "Le Topix a fait moins bien (environ −1,4 % à la mi-séance). Par secteur (TOPIX-17), automobile −3,1 %, pharmacie −2,8 %, immobilier −2,6 % ; acier et métaux (+0,2 %) et informatique (−0,15 %) ont résisté.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le rebond en cours de séance est venu des puces : Trump et Xi ont convenu de « poursuivre la coopération sur les puces », et Pékin dit les États-Unis ouverts à plus de ventes ; Taïwan a fini par gagner plus de 2 %.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896107/Taiwan-stocks-gain-over-2.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Chiffres japonais : exportations +11,5 % sur un an en novembre (sous les attentes), importations +27,5 %, déficit de 1 220 milliards de yens ; PMI flash au plus haut de 4 mois (53,0) mais confiance au plus bas depuis 2020.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/japan-flash-pmi-rises-to-four-month-high-of-53-0-but-confidence-is-weakest-since-2020/"
+        }
+       ]
+      },
+      {
+       "t": "Le prix du pétrole importé en yens atteint un record en novembre avec la guerre en Iran, ce qui pèse sur la balance commerciale.",
+       "s": [
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Nikkei sous 58 198 en clôture en testant 57 500 : confirmé, clôture à 58 033 après un plus bas vers 57 296.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Les semi-conducteurs font moins bien que l'indice : en partie, le secteur électronique (−0,77 %) a fait moins bien que le Nikkei, mais l'annonce Trump-Xi sur les puces a soutenu le secteur en séance.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
+        }
+       ],
+       "v": "mixte"
+      },
+      {
+       "t": "Dollar-yen entre 161 et 162,5 sans intervention : confirmé, autour de 162 et aucune intervention signalée.",
+       "s": [
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Le yen se renforce face à l'AUD : confirmé en tendance, l'AUD a reculé (vers 0,6425 $) pendant que le dollar-yen restait stable, donc l'AUD/JPY a baissé légèrement.",
+       "s": [
+        {
+         "n": "Mitrade",
+         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
+        },
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Tokyo a mieux résisté que Sydney grâce à la détente Chine-États-Unis sur les puces, mais la baisse du Topix montre que le marché reste fragile.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/"
+        }
+       ]
+      },
+      {
+       "t": "Tout se joue maintenant à la BoJ jeudi et vendredi : une hausse à 1,50 % est attendue, du jamais vu depuis près de 40 ans.",
+       "s": [
+        {
+         "n": "IBTimes",
+         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T06:50:50Z",
+   "slot": "pre-ldn",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Depuis la clôture de mardi (Europe environ −1 %), Wall Street a fini en baisse : S&P 500 −1,3 % à 6 893, Dow repassé négatif sur 2026 ; mais les futures américains remontent cette nuit.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "L'Asie a reculé (ASX 200 −1,32 %, Nikkei −0,28 %) mais a réduit ses pertes après le dîner Trump-Xi : accord pour poursuivre la coopération sur les puces ; Taïwan gagne plus de 2 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896107/Taiwan-stocks-gain-over-2.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "La Fed reste le thème : Goldman Sachs avance à janvier sa prévision de prochaine hausse de taux après les propos de Williams ; le dollar reste à son plus haut depuis 21 mois.",
+       "s": [
+        {
+         "n": "Durham Herald Sun",
+         "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43eERXQ3FSTnpaVlIwSVgyMUxEOG1pbFo1QjdkbUJSWXo2UVNoNU9ZSTZzTnhoa2o0UjVuemdhQzM0N2JuUDByV1NsZGtCMkZzM3N2d1lRSE13VVphdmxhZ29ZR1lQYmV4R1Z5MkpB?oc=5"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
+        }
+       ]
+      },
+      {
+       "t": "Nvidia sous pression hors séance : le procureur de New York enquête sur les intérêts de Jensen Huang et les transactions Megaspeed (WSJ).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "En Europe, le départ anticipé de Lagarde brouille les perspectives de la BCE ; l'UE et le Royaume-Uni sont proches d'un accord sur les droits de douane sur l'acier.",
+       "s": [
+        {
+         "n": "Bloomberg",
+         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1RxdkdUNW5tSVp3aGNJRVRqNWJ4NHBrRUFENFA1dXp6SnVjcEpPQjRLdmtNa2tmVHhYdHJiNng5VFhZZEVHU0FxaXZDb0djcEFDZVFHTS1FeEFGS2J2OVU1U3VZUGlMOTZKYkFVYW5yLW9ISGVWOU4zZjN3VkI3RloyQnAtTU5qdnM2Sm1Gak5sYjNITWppRERZckRVMW1WU29lZXVoZw?oc=5"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896208/EU-and-UK-near-steel-tariff-agreement-Brussels-trade-negotiator.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Scénario central : ouverture stable à légèrement positive (Euro Stoxx 50 entre −0,3 % et +0,5 % à 9h), portée par les futures américains et la détente sur les puces.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/"
+        }
+       ]
+      },
+      {
+       "t": "Les valeurs de puces européennes (ASML, Infineon, STMicro) font mieux que l'Euro Stoxx 50 sur la séance, après l'accord Trump-Xi.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/"
+        }
+       ]
+      },
+      {
+       "t": "L'énergie (TotalEnergies, BP, Shell) reste à la traîne avec un Brent vers 82 $, près de son plus bas de 4 mois.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+        }
+       ]
+      },
+      {
+       "t": "Si l'inflation des services britannique dépasse 3,8 % à 8h, la livre monte et le FTSE 100 fait moins bien que le DAX ; la hausse de la BoE jeudi reste très probable (environ 92 %).",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/"
+        }
+       ]
+      },
+      {
+       "t": "L'EUR/USD reste sous 1,0750 toute la séance, le dollar étant soutenu par les paris de hausse de la Fed.",
+       "s": [
+        {
+         "n": "FXStreet",
+         "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDJoZ1diZTNRSGJEa2RWeXI2UHpucWV2VkZPUElFUm5RQjhYUkZ4ZjJCenBEMG5kbDdpenFaVk45VV9RNmNQc3Q0SkJRdTAxR2dWZEhQVFctQVBtZHlFRE1XaGZRbktiQVVZWHVGUWtnZDRyN0xwbkVxWVhGYmk0LWg0aEVKb005bEhpTUFzQmVJdjFCQVg0SkhiczJEdkU4a3c?oc=5"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "8h00 : inflation britannique de novembre (3,7 % sur un an attendu, services 3,8 %), dernier test avant la BoE de jeudi 13h.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/"
+        },
+        {
+         "n": "Flying (calendrier)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "9h15, 9h30, 10h00 : PMI flash France (services 48,1 attendu), Allemagne (54,6) et zone euro (51,6) ; 10h30 : PMI britanniques.",
+       "s": [
+        {
+         "n": "Flying (calendrier)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : Euro Stoxx 50 6 008 (clôture de mardi) puis 6 000 ; DAX 25 142 puis 25 000 ; CAC 40 8 124 puis 8 100 ; FTSE 100 vers 10 600.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "14h30 : ventes au détail américaines (0,0 % attendu) ; 15h00 : Michelle Bowman (Fed).",
+       "s": [
+        {
+         "n": "Flying (calendrier)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le sommet UE-Inde à Bruxelles, où un accord commercial doit être signé.",
+       "s": [
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-15T22:58:00Z",
+  "at": "2026-12-16T06:50:50Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Mardi, baisse partout : Asie (Nikkei −0,83 %, ASX −0,31 %), Europe vers −1 %, Wall Street −1,3 % (S&P 500 à 6 893) ; Dow et Nasdaq repassent négatifs sur 2026.",
+      "t": "La baisse continue : Wall Street −1,3 % mardi (Dow et Nasdaq négatifs sur 2026), puis Sydney −1,32 % ce matin ; Tokyo limite la casse (−0,28 %).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -3420,41 +3979,45 @@
       ]
      },
      {
-      "t": "Le thème central reste une Fed qui monte ses taux : PPI « cœur » à +0,4 % et Williams qui voit d'autres hausses en 2027.",
+      "t": "Le moteur reste une Fed qui monte ses taux : Goldman attend la prochaine hausse dès janvier.",
       "s": [
        {
-        "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5"
+        "n": "Durham Herald Sun",
+        "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43eERXQ3FSTnpaVlIwSVgyMUxEOG1pbFo1QjdkbUJSWXo2UVNoNU9ZSTZzTnhoa2o0UjVuemdhQzM0N2JuUDByV1NsZGtCMkZzM3N2d1lRSE13VVphdmxhZ29ZR1lQYmV4R1Z5MkpB?oc=5"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Investing.com",
+        "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
        }
       ]
      },
      {
-      "t": "L'IA inquiète : Nvidia −3,6 %, à moitié de son record ; Trump dit que cette situation a « abîmé l'économie ».",
+      "t": "Lueur d'espoir sur les puces : Trump et Xi veulent poursuivre la coopération, l'Asie a réduit ses pertes et les futures US remontent.",
       "s": [
        {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9895623/Nvidia-drops-50-from-record-erasing-29-trillion-in-value-NVDA.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9895755/Trump-Nvidia-situation-has-definitely-damaged-the-economy.aspx?xy=rss"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
        }
       ]
      },
      {
-      "t": "Cette nuit, les PMI australiens s'effondrent (services 42,4) et l'AUD/USD est à 0,644, plus bas depuis 13 mois.",
+      "t": "Semaine des banques centrales : inflation britannique ce matin, BoE jeudi (hausse à 4,25 % attendue), BoJ jeudi-vendredi (1,50 % attendu).",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9895685/Australian-Services-PMI-Flash-Actual-424-Forecast---Previous-463.aspx?xy=rss"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
+        "n": "Flying (calendrier)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "IBTimes",
+        "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
        }
       ]
      }
@@ -3464,37 +4027,36 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Avant Sydney : scénario d'une nouvelle baisse sous 8 838 points, énergie plus faible, mineurs d'or plus solides, AUD sous 0,65.",
+      "t": "ASX 200 à 8 721,8 (−1,32 %) : banques −2,5 %, Viva Energy −13 %, PMI au plus bas depuis 2020 ; AMP prévoit une récession légère en 2027.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9895685/Australian-Services-PMI-Flash-Actual-424-Forecast---Previous-463.aspx?xy=rss"
+        "n": "Market Index",
+        "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/"
        }
       ]
      },
      {
-      "t": "Avant Tokyo : scénario d'un Nikkei sous 58 198 avec les puces en retrait ; dollar-yen attendu entre 161 et 162,5 avant la BoJ de vendredi.",
+      "t": "Nikkei à 58 033 (−0,28 %) après −1,9 % à l'ouverture ; exportations japonaises sous les attentes, dollar-yen vers 162.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "TradingNews",
-        "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
-       }
-      ]
-     },
-     {
-      "t": "Takaichi a parlé 35 minutes avec Trump au G20 : à surveiller pour le yen.",
-      "s": [
+        "n": "IBTimes",
+        "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+       },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9895754/Japan-PM-Takaichi-talks-with-US-President-Trump-for-about-35-minutes-on-sidelines-of-G20-NHK-reports-citing-Japan-government.aspx?xy=rss"
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
        }
       ]
      }
@@ -3504,7 +4066,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Mardi : FTSE 100 −1,23 % à 10 625, CAC 40 −1,05 %, DAX −0,76 % ; banques et pétrole en tête des baisses.",
+      "t": "Mardi, l'Europe a fini vers −1 % (FTSE 100 −1,23 %, CAC 40 −1,05 %, DAX −0,76 %), plombée par le ZEW allemand et le chômage britannique.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -3513,14 +4075,18 @@
       ]
      },
      {
-      "t": "ZEW allemand à 24 (31,5 attendu) et chômage britannique à 4,7 % : la livre a faibli.",
+      "t": "Ce matin : ouverture attendue stable à légèrement positive ; inflation britannique à 8h et PMI flash européens entre 9h15 et 10h30.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-uk-jobs-data-disappoints-long-usd-becomes-most-crowded-trade/"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/"
+       },
+       {
+        "n": "Flying (calendrier)",
         "u": "https://mullls.github.io/Flying/"
        }
       ]
@@ -3531,20 +4097,28 @@
     "title": "New York",
     "points": [
      {
-      "t": "Clôture : S&P 500 −1,30 %, Nasdaq −0,87 %, Dow −1,62 % ; troisième baisse de suite, VIX à 25,4.",
+      "t": "Mardi, 3e baisse d'affilée : S&P 500 −1,30 % à 6 893, Nasdaq −0,87 %, Dow −1,62 % ; Nvidia à moitié de son record, VIX à 25,4.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
        }
       ]
      },
      {
-      "t": "Énergie et matériaux en queue (Brent −3,4 %), Tesla et Oracle font exception.",
+      "t": "Les futures américains remontent cette nuit ; Nvidia reste sous la menace d'une enquête du procureur de New York.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss"
        }
       ]
      }
@@ -3554,11 +4128,28 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Mardi, New York : 3 prévisions confirmées, 1 en partie, 1 démentie ; Europe : 2 confirmées, 3 en partie ; Asie : Sydney et Tokyo ont reculé comme prévu.",
+      "t": "Sydney : 5 prévisions sur 5 confirmées (indice sous 8 838, énergie en retrait, or en hausse, AUD sous 0,65, banques en baisse).",
+      "s": [
+       {
+        "n": "Market Index",
+        "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Tokyo : 3 confirmées, 1 en partie (les puces ont été soutenues par l'annonce Trump-Xi).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
        }
       ]
      }
@@ -3568,33 +4159,37 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Cette nuit : Sydney (0h) et Tokyo (1h) ; regarder 8 800 sur l'ASX, 58 000 sur le Nikkei, et l'AUD/USD vers 0,64.",
+      "t": "14h30 : ventes au détail américaines (0,0 % attendu), qui pèseront sur l'ouverture de New York à 15h30.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
+        "n": "Flying (calendrier)",
         "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Mercredi : inflation britannique à 8h (3,7 % attendu), PMI européens 9h15-10h30.",
+      "t": "Cette nuit : PIB néo-zélandais à 22h45 puis emploi australien à 1h30 (Paris).",
       "s": [
        {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec16.2026"
+        "n": "Flying (calendrier)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/australia-jobs-preview-employment-seen-rebounding-unemployment-tipped-at-4-9/"
        }
       ]
      },
      {
-      "t": "Jeudi : BoE et BCE ; vendredi : BoJ, attendue à 1,50 %.",
+      "t": "Jeudi : BoE à 13h et début de la réunion de la BoJ.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027"
+        "n": "Flying (calendrier)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
+        "n": "IBTimes",
+        "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
        }
       ]
      }
