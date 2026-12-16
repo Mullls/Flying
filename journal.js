@@ -331,4 +331,49 @@ $('imp').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)ret
 $('pairs').innerHTML=[...PAIRS,...OTHER].map(p=>`<option value="${p}">`).join('');
 (async()=>{T=await allTrades();render();sync();setInterval(()=>{if(!document.hidden&&!$('dlg').open)sync()},120000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()})})();
 window.JR={sync,cfg};
+// ---------- Force des actifs : jauges −5 … +5 (pas de 0,25) ----------
+const GZD=['EUR','USD','GBP','CAD','CHF','NZD','AUD','IA','BTC','Or','Pétrole'];
+const gzGet=()=>{try{const o=JSON.parse(localStorage.getItem('fx-gauge'));if(o&&Array.isArray(o.it))return o}catch(e){}const d={it:GZD.map(n=>({id:uid(),n,v:0})),u:0};try{localStorage.setItem('fx-gauge',JSON.stringify(d))}catch(e){}return d};
+const gzSet=o=>{try{localStorage.setItem('fx-gauge',JSON.stringify(o))}catch(e){}};
+let gzT=null;const gzSave=o=>{o.u=Date.now();gzSet(o);clearTimeout(gzT);gzT=setTimeout(gzSync,2500);gzStamp()};
+const gzF=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const gzPct=v=>(5-v)/10*100; // position verticale en % depuis le haut
+function gzStamp(){const o=gzGet(),e=$('gzst');if(e)e.textContent=o.u?'Mis à jour le '+new Date(o.u).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}
+function gzRender(){const box=$('gz');if(!box)return;const o=gzGet();
+ let ax='';for(let i=5;i>=-5;i--)ax+=`<span style="top:${gzPct(i)}%">${i>0?'+'+i:i<0?'−'+(-i):'0'}</span>`;
+ const cols=o.it.map(x=>{const v=x.v||0,t=Math.min(gzPct(v),50),h=Math.abs(gzPct(v)-50);
+  return `<div class="gzc" data-id="${x.id}"><div class="gzt" tabindex="0" role="slider" aria-label="${esc(x.n)}" aria-valuemin="-5" aria-valuemax="5" aria-valuenow="${v}"><i class="gzb ${v>0?'gzu':v<0?'gzd':''}" style="top:${t}%;height:${h}%"></i><b class="gzk" style="top:${gzPct(v)}%"></b></div><span class="gzv ${v>0?'gzu':v<0?'gzd':''}">${gzF(v)}</span><span class="gzn" title="${esc(x.n)}">${esc(x.n)}</span></div>`}).join('');
+ box.innerHTML=`<div class="gzg"><div class="gzax">${ax}</div><div class="gzp"><div class="gzgrid"></div>${cols||'<p class="legend" style="padding:20px">Aucun élément : ajoute-en avec ＋ / −.</p>'}</div></div>`;gzStamp()}
+function gzSetV(id,v,save){v=Math.max(-5,Math.min(5,Math.round(v*4)/4));const o=gzGet(),x=o.it.find(x=>x.id===id);if(!x)return;if(x.v===v&&!save)return;x.v=v;
+ const c=document.querySelector(`.gzc[data-id="${id}"]`);if(c){const b=c.querySelector('.gzb'),k=c.querySelector('.gzk'),t=c.querySelector('.gzv');
+  b.style.top=Math.min(gzPct(v),50)+'%';b.style.height=Math.abs(gzPct(v)-50)+'%';b.className='gzb '+(v>0?'gzu':v<0?'gzd':'');k.style.top=gzPct(v)+'%';t.textContent=gzF(v);t.className='gzv '+(v>0?'gzu':v<0?'gzd':'');c.querySelector('.gzt').setAttribute('aria-valuenow',v)}
+ if(save)gzSave(o);else gzSet(o)}
+(()=>{const box=$('gz');if(!box)return;let drag=null;
+ const val=(tr,y)=>{const r=tr.getBoundingClientRect();return 5-((y-r.top)/r.height)*10};
+ box.addEventListener('pointerdown',e=>{const tr=e.target.closest('.gzt');if(!tr)return;e.preventDefault();drag={tr,id:tr.closest('.gzc').dataset.id};tr.setPointerCapture(e.pointerId);tr.classList.add('on');gzSetV(drag.id,val(tr,e.clientY))});
+ box.addEventListener('pointermove',e=>{if(drag)gzSetV(drag.id,val(drag.tr,e.clientY))});
+ const end=()=>{if(!drag)return;drag.tr.classList.remove('on');const o=gzGet();gzSave(o);drag=null};
+ box.addEventListener('pointerup',end);box.addEventListener('pointercancel',end);
+ box.addEventListener('dblclick',e=>{const tr=e.target.closest('.gzt');if(tr)gzSetV(tr.closest('.gzc').dataset.id,0,1)});
+ box.addEventListener('keydown',e=>{const tr=e.target.closest('.gzt');if(!tr)return;const d={ArrowUp:.25,ArrowRight:.25,ArrowDown:-.25,ArrowLeft:-.25,PageUp:1,PageDown:-1}[e.key];if(d==null&&e.key!=='0')return;e.preventDefault();
+  const id=tr.closest('.gzc').dataset.id,x=gzGet().it.find(x=>x.id===id);gzSetV(id,e.key==='0'?0:(x.v||0)+d,1)});
+ // éditeur ＋ / −
+ const ed=$('gzedp'),bt=$('gzed');
+ const edR=()=>{const o=gzGet();ed.innerHTML=`<div class="gze">${o.it.map((x,i)=>`<div class="gzr" data-id="${x.id}"><input value="${esc(x.n)}" data-gn maxlength="18"><button type="button" data-gm="-1" title="Vers la gauche"${i?'':' disabled'}>←</button><button type="button" data-gm="1" title="Vers la droite"${i<o.it.length-1?'':' disabled'}>→</button><button type="button" data-gd title="Enlever">✕</button></div>`).join('')}</div>
+  <form class="gza" id="gzaf"><input id="gzan" placeholder="Nouvel élément (ex. Nasdaq, Argent, Tech…)" maxlength="18"><button type="submit" class="jb">+ Ajouter</button><button type="button" class="jb" data-gz0>Tout remettre à 0</button></form>`};
+ bt.onclick=()=>{const op=ed.hidden;ed.hidden=!op;bt.setAttribute('aria-expanded',op);bt.textContent=op?'✓ Terminé':'＋ / −';if(op)edR()};
+ ed.addEventListener('input',e=>{const i=e.target.closest('[data-gn]');if(!i)return;const o=gzGet(),x=o.it.find(x=>x.id===i.closest('.gzr').dataset.id);if(x){x.n=i.value.trim()||'?';gzSave(o);gzRender()}});
+ ed.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=gzGet();
+  if(b.hasAttribute('data-gz0')){if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent='Confirmer : tout à 0';return}o.it.forEach(x=>x.v=0);gzSave(o);gzRender();edR();return}
+  const r=b.closest('.gzr');if(!r)return;const i=o.it.findIndex(x=>x.id===r.dataset.id);if(i<0)return;
+  if(b.hasAttribute('data-gd'))o.it.splice(i,1);
+  if(b.dataset.gm){const j=i+ +b.dataset.gm;if(j<0||j>=o.it.length)return;[o.it[i],o.it[j]]=[o.it[j],o.it[i]]}
+  gzSave(o);gzRender();edR()});
+ ed.addEventListener('submit',e=>{e.preventDefault();const n=$('gzan').value.trim();if(!n)return;const o=gzGet();o.it.push({id:uid(),n,v:0});gzSave(o);gzRender();edR();$('gzan').focus()});
+ gzRender();setTimeout(gzSync,0)})();
+async function gzSync(){if(typeof syncOn!=='function'||!syncOn())return;try{for(let k=0;k<3;k++){const r=await gh('journal/gauges.json');let sha=null,rem=null;
+  if(r.status===200){const j=await r.json();sha=j.sha;rem=JSON.parse(ub64(j.content||'')||'null')}else if(r.status!==404)return;
+  let o=gzGet();if(rem&&Array.isArray(rem.it)&&(rem.u||0)>(o.u||0)){o=rem;gzSet(o);if(!document.querySelector('.gzt.on')&&!(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#gzedp')))gzRender()}
+  if(!o.u||(rem&&JSON.stringify(rem)===JSON.stringify(o)))return;
+  const p=await gh('journal/gauges.json',{method:'PUT',body:JSON.stringify({message:'jauges '+new Date().toISOString().slice(0,16),content:b64(JSON.stringify(o)),...(sha?{sha}:{})})});if(p.ok)return}}catch(e){}}
 }
