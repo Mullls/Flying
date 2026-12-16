@@ -365,7 +365,9 @@ async function main() {
         r.timestamp.forEach((_, i) => { if (q.close[i] != null && q.high[i] != null) { H.push(q.high[i]); L.push(q.low[i]); C.push(q.close[i]); } });
         if (grp > 1) { const h = [], l = [], c = []; for (let i = 0; i + grp <= C.length; i += grp) { h.push(Math.max(...H.slice(i, i + grp))); l.push(Math.min(...L.slice(i, i + grp))); c.push(C[i + grp - 1]); } H = h; L = l; C = c; }
         out[k] = dmi(H, L, C); out.px = C.at(-1);
-        if (k === 'd1' && C.length > 6) { out.ch1 = +((C.at(-1) / C.at(-2) - 1) * 100).toFixed(3); out.ch5 = +((C.at(-1) / C.at(-6) - 1) * 100).toFixed(3); }
+        if (k === 'd1' && C.length > 6) { out.ch1 = +((C.at(-1) / C.at(-2) - 1) * 100).toFixed(3); out.ch5 = +((C.at(-1) / C.at(-6) - 1) * 100).toFixed(3);
+          const chN = n => C.length > n ? +((C.at(-1) / C.at(-1 - n) - 1) * 100).toFixed(3) : null;
+          out.ch21 = chN(21); out.ch63 = chN(63); out.ch250 = +((C.at(-1) / C[0] - 1) * 100).toFixed(3); }
       } catch { out[k] = null; }
     }
     tech[p] = out;

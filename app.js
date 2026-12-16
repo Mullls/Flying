@@ -21,7 +21,7 @@ const fD=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'lo
 const fS=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const fN=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short'});
 const dk=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
-let MRA=+(localStorage.getItem('fx-mra')||0),WKO=0,DYO=0,MRD=new Set(JSON.parse(localStorage.getItem('fx-mread')||'[]')),RKH=new Set(JSON.parse(localStorage.getItem('fx-rk')||'[]')),RT=null,RH=[],AN=[],AQ=[],MJ=[],DEC=null,shw='ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
+let MRA=+(localStorage.getItem('fx-mra')||0),WKO=0,DYO=0,MRD=new Set(JSON.parse(localStorage.getItem('fx-mread')||'[]')),RKH=new Set(JSON.parse(localStorage.getItem('fx-rk')||'[]')),RT=null,RH=[],AN=[],AQ=[],MJ=[],DEC=null,shw=localStorage.getItem('fx-strk')||'ch1',EV=[],NW=[],CB={},UPD=null,SRC=[],COT={},TECH={},WD=[],ARC=[],AG=[],RC=null,view='list',mref=null,selDay=null;const openSc=new Set();
 // Week-end : la semaine en cours est terminée, la vue Semaine s'ouvre sur la semaine suivante (avec ses alertes ⏰).
 {const wd=new Date().getDay();if(wd===6||wd===0)WKO=1}
 let sel=new Set(CUR),imp='all',imps=new Set(['High','Medium']),typ='all';
@@ -266,7 +266,7 @@ function renderExtra(now,pr,s){
   $('dmi').innerHTML=tp.length?`<thead><tr><th>Paire</th><th>Prix</th><th>Jour</th><th>5 jours</th><th title="Taux de la 1re devise moins taux de la 2e">Écart de taux</th><th>Tendance journalière</th><th>Tendance 4 heures</th></tr></thead><tbody>${tp.map(p=>{const t=TECH[p],a=R[p.slice(0,3)],b=R[p.slice(3)];const dif=a&&b&&a.v!=null&&b.v!=null?a.v-b.v:null;
    return `<tr><td><a href="https://www.tradingview.com/chart/?symbol=FX:${p}" target="_blank" rel="noopener"><b>${p.slice(0,3)}/${p.slice(3)}</b></a></td><td>${t.px?(+t.px).toFixed(p.includes('JPY')?3:5):'–'}</td><td>${chg(t.ch1)}</td><td>${chg(t.ch5)}</td><td>${dif==null?'–':`<span class="${dif>0?'u':dif<0?'d':''}">${dif>0?'+':''}${dif.toFixed(2).replace('.',',')}</span>`}</td><td>${trd(t.d1)}</td><td>${trd(t.h4)}</td></tr>`}).join('')}</tbody>`:'<tbody><tr><td class="empty">Choisis au moins deux devises pour voir des paires.</td></tr></tbody>';
  }}
-$('fstr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;shw=b.dataset.k;render()});
+$('fstr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;shw=b.dataset.k;try{localStorage.setItem('fx-strk',shw)}catch(e){}render()});
 // Historique des actus majeures
 const hd=$('hist');
 $('histbtn').addEventListener('click',()=>{const all=[...MJ.map(n=>({...n,d:new Date(n.d)}))];const k=new Set(all.map(n=>n.u));[...NW,...WD].filter(n=>n.major&&n.d&&!k.has(n.u)).forEach(n=>all.push(n));all.sort((a,b)=>b.d-a.d);
