@@ -4363,16 +4363,207 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-16T21:48:26Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Fin de trois jours de baisse : S&P 500 +1,17 % à 6 974, Nasdaq +1,48 % à 23 448, Dow Jones +0,43 % à 47 916, Russell 2000 +0,82 %. Le S&P a fini tout près de son plus haut du jour (6 990).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La technologie mène (XLK +3,0 %) : Nvidia +3,4 % malgré l'enquête de New York sur son conseil d'administration, Meta +3,1 %, Alphabet +1,3 %. Microsoft stable, Apple −0,3 %, Tesla −0,7 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le reste de la cote suit de loin : finance +0,7 %, énergie +0,4 % seulement alors que le Brent finit à 86,18 $ (+3,6 %) après un pétrolier touché par un projectile ; consommation discrétionnaire et de base légèrement en baisse.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897457/Brent-crude-futures-settle-at-8618bbl-up-301-362.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897475/UKMTO-Verified-source-reports-a-tanker-was-struck-by-an-unknown-projectile.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Après la séance européenne, Bessent (Trésor) a jugé que la Fed « regarde en arrière » et que ses craintes pèsent sur les actions ; il a aussi soutenu la vente de puces d'entrée de gamme à la Chine, comme Trump après son dîner avec Xi.",
+       "s": [
+        {
+         "n": "Bloomberg",
+         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897469/US-Treasury-Secretary-Bessent-Good-for-US-companies-to-sell-China-low-end-AI-chips-and-reinvest-in-new-generation-chips.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897550/Trump-US-willing-to-cooperate-with-China-on-the-non-elite-chips.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar reste au plus haut depuis 21 mois (indice 106,6, +0,8 % ; EUR/USD 1,0672) et le taux 10 ans remonte à 4,895 % ; l'or tombe au plus bas depuis deux semaines (−1,6 %). Le VIX recule à 23,8 (−6,4 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "« Ouverture en hausse (~+0,5 %), mais le S&P 500 termine sous 7 000 » : confirmé dans les chiffres (ouverture vers +0,5 %, clôture à 6 974), mais pas pour la raison prévue : le rebond n'a pas été effacé, l'indice a fini près de ses plus hauts.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "« Le Nasdaq fait mieux que le Dow, mais Nvidia fait moins bien que le Nasdaq » : Nasdaq +1,48 % contre Dow +0,43 %, oui ; en revanche Nvidia a pris +3,4 %, plus que le Nasdaq.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "mixte"
+      },
+      {
+       "t": "« Le dollar reste fort : EUR/USD sous 1,0750 et taux 10 ans entre 4,80 % et 4,95 % » : EUR/USD 1,0672 et 10 ans à 4,895 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "« L'énergie fait mieux que le S&P 500 » : le Brent a bien monté (86,18 $), mais l'énergie US n'a gagné que 0,4 % contre +1,17 % pour le S&P 500.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9897457/Brent-crude-futures-settle-at-8618bbl-up-301-362.aspx?xy=rss"
+        }
+       ],
+       "v": "ko"
+      },
+      {
+       "t": "« Le VIX reste au-dessus de 20 toute la journée » : entre 25,2 en séance et 23,8 à la clôture.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Le rebond a été porté par la tech, pas par toute la cote : le Dow et les secteurs défensifs ont peu suivi. Un rebond étroit est plus fragile qu'une hausse générale.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Actions et dollar ont monté ensemble : le marché a digéré l'idée de hausses de la Fed en 2027 sans paniquer, mais le VIX au-dessus de 20 montre que la nervosité n'est pas partie.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Jeudi est la vraie épreuve : BoE et BCE dans la journée, puis Micron après la clôture et l'audition de Lutnick sur Nvidia.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec17.2026"
+        },
+        {
+         "n": "Finviz",
+         "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-16T16:48:42Z",
+  "at": "2026-12-16T21:48:26Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Journée à deux vitesses : l'Europe a fini en net recul (Euro Stoxx 50 −1,1 %, CAC 40 −1,4 %) pendant que Wall Street rebondit (S&P 500 +0,5 %, Nasdaq +0,4 %) après trois baisses d'affilée.",
+      "t": "Journée à deux vitesses : l'Europe a fini en net recul (Euro Stoxx 50 −1,0 %, CAC 40 −1,4 %, DAX −1,3 %) pendant que Wall Street a rebondi (S&P 500 +1,17 %, Nasdaq +1,48 %) après trois baisses d'affilée.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -4381,19 +4572,36 @@
       ]
      },
      {
-      "t": "Le thème central reste une Fed qui monterait encore ses taux en 2027 : dollar au plus haut depuis 21 mois, or −2,8 %, EUR/USD vers 1,0676.",
+      "t": "Le thème central reste une Fed qui monterait encore ses taux en 2027 : dollar au plus haut depuis 21 mois, EUR/USD 1,0672, taux US 10 ans 4,895 %, or au plus bas depuis deux semaines.",
       "s": [
-       {
-        "n": "BullionVault",
-        "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeElabGhvUldaaHR0TDhLOVlPel92dnhRX1JkSFowQ0JwdzJDRVNXbWN2ZnJURWNfTVM1aHlnbk1Fb3hqZWNwXzNnWW1nYmZ2Nm5QeTNWMF9JZGNPQ3ZnYXZhaE1udnZDUUZDN0haRTNKNEF6WDVyTEVFcWV0N0hxbUY1VXlpeFh0Wkg0clZDejNuVzBRbTNmMHNvdm4?oc=5"
-       },
        {
         "n": "Reuters",
         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
        },
        {
+        "n": "Reuters",
+        "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5"
+       },
+       {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Le pétrole repart (Brent 86,18 $, +3,6 %) après un pétrolier touché par un projectile ; Bessent critique une Fed qui « regarde en arrière ».",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9897457/Brent-crude-futures-settle-at-8618bbl-up-301-362.aspx?xy=rss"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9897475/UKMTO-Verified-source-reports-a-tanker-was-struck-by-an-unknown-projectile.aspx?xy=rss"
+       },
+       {
+        "n": "Bloomberg",
+        "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5"
        }
       ]
      },
@@ -4411,19 +4619,6 @@
        {
         "n": "Morningstar",
         "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWHpJY2djeGJYcWpCRGY0UjRtSk5iVkVxMWJ0VmtCa044MXR4R0JSZHpxUVhMdEFDUU44YUV3cGlET1hVcFFuQ1E1Wlo2VVRwNTQwVXVCNkpHNDNMaEsybUtsV2duMFZGRnNFTmJNbDdlOVY5ejl6TVE0QkRYOU5kaWJlTUVnX1ZOWlptZ21XSDBocm1OOF9RV2VzU2VBQVl3Mm54Wg?oc=5"
-       }
-      ]
-     },
-     {
-      "t": "Nvidia reste sous surveillance (enquête à New York, sénatrice Warren sur des puces parties en Chine) avant l'audition de Lutnick jeudi et les résultats de Micron.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9897078/Senator-Warren-Nvidia-chips-potentially-went-to-Chinese-military-NVDA.aspx?xy=rss"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9897076/Senator-Warren-Lutnick-to-be-asked-about-China-getting-Nvidia-chips-NVDA.aspx?xy=rss"
        }
       ]
      }
@@ -4495,7 +4690,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "En séance (17h45) : S&P 500 +0,46 % à 6 925, Nasdaq +0,44 %, Dow +0,18 % ; technologie +1,6 % ; VIX à 25,2.",
+      "t": "Fin de trois jours de baisse : S&P 500 +1,17 % à 6 974, Nasdaq +1,48 % à 23 448, Dow Jones +0,43 % à 47 916, Russell 2000 +0,82 %. Le S&P a fini tout près de son plus haut du jour (6 990).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -4504,7 +4699,20 @@
       ]
      },
      {
-      "t": "Données mitigées : ventes au détail stables (0,0 %), production industrielle −0,1 %, PMI services 51,7 ; Michelle Bowman (Fed) dit surveiller surtout le risque d'inflation.",
+      "t": "La technologie mène (XLK +3,0 %) : Nvidia +3,4 % malgré l'enquête de New York sur son conseil d'administration, Meta +3,1 %, Alphabet +1,3 %. Microsoft stable, Apple −0,3 %, Tesla −0,7 %.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
+       }
+      ]
+     },
+     {
+      "t": "Données du jour mitigées : ventes au détail stables (0,0 %), production industrielle −0,1 %, PMI services 51,7 contre 54,4 attendu.",
       "s": [
        {
         "n": "investingLive",
@@ -4512,11 +4720,7 @@
        },
        {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/"
-       },
-       {
-        "n": "WSJ",
-        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkhaS2F2ajlRMGJ2YUZucU10X0tUaEwzenB6SHJieEJOLVhCYUNqUWdYeC1LeEM5NjcwZjBHN05MRHdCbFJ6cVBTeHh1Sk1CcW5RcUN5VmxWUnlybXljWVFCaXlDcEY0ZlFMbDhlRVU0X1BGb0hJS1UtX0NrVF9VeHpfYmFQNWZGQXZ0TzZCcUZNeHpLSHpNV1RsTjZjQ1dnbDVfZk9nRHV6eWdGQm5lbQ?oc=5"
+        "u": "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/"
        }
       ]
      }
@@ -4525,6 +4729,15 @@
    {
     "title": "Prévisions : bilan",
     "points": [
+     {
+      "t": "New York : 3 prévisions confirmées (S&P sous 7 000, dollar fort, VIX au-dessus de 20), 1 en partie (Nasdaq devant le Dow mais Nvidia en tête), 1 démentie (énergie à la traîne).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
      {
       "t": "Londres et l'Europe : 2 prévisions confirmées (puces, EUR/USD), 2 démenties (ouverture positive, énergie à la traîne), 1 en partie (livre et BoE).",
       "s": [
@@ -4557,11 +4770,15 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "22h : clôture de New York (le rebond tient-il ?) ; 22h45 : PIB néo-zélandais ; 1h30 : emploi australien (21 500 créations attendues).",
+      "t": "Cette nuit : PIB néo-zélandais (22h45), puis emploi australien à 1h30 ; ouvertures de Sydney (0h) et Tokyo (1h).",
       "s": [
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec16.2026"
+       },
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec17.2026"
        }
       ]
      },
@@ -4579,11 +4796,15 @@
       ]
      },
      {
-      "t": "Jeudi soir : résultats de Micron après la clôture de Wall Street, test pour les valeurs de puces.",
+      "t": "Jeudi soir : résultats de Micron après la clôture et audition de Lutnick sur Nvidia, deux tests pour le rebond de la tech.",
       "s": [
        {
         "n": "Finviz",
         "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+       },
+       {
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
        }
       ]
      }
