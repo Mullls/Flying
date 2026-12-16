@@ -407,3 +407,5 @@ h2::before{content:none!important}h2[data-e]::before{content:attr(data-e)!import
 .gzf:not(.on)::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gzk)}.gzf.gzc-all::before{display:none}
 .gzdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gzk);margin-right:4px;vertical-align:1px}
 .gzr select,.gza select{border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:12px;padding:3px}
+.gzp{display:block}.gzin{position:relative;display:flex;gap:4px;min-width:100%;width:max-content}.gzin .gzgrid{top:0}.gzp{padding-top:6px}
+.gzc{flex:1 0 62px}.gzn{white-space:normal;text-align:center;max-width:72px;line-height:1.2;font-size:11.5px;min-height:28px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}

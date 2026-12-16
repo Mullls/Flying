@@ -333,13 +333,15 @@ $('pairs').innerHTML=[...PAIRS,...OTHER].map(p=>`<option value="${p}">`).join(''
 window.JR={sync,cfg};
 // ---------- Force des actifs : jauges −5 … +5 (pas de 0,25) ----------
 const GZD=['EUR','USD','GBP','CAD','CHF','NZD','AUD','IA','BTC','Or','Pétrole'];
+// ajoutés le 16 déc. (demande d'Alex) : actions et matières premières
+const GZ2=[['S&P 500','stk'],['Nasdaq 100','stk'],['Dow Jones','stk'],['Russell 2000','stk'],['CAC 40','stk'],['DAX','stk'],['Nikkei 225','stk'],['Tech','stk'],['Semi-conducteurs','stk'],['Banques','stk'],['Énergie','stk'],['Défense','stk'],['Luxe','stk'],['Argent','com'],['Cuivre','com'],['Gaz naturel','com'],['Platine','com'],['Blé','com']];
 const GZC={fx:'Forex',stk:'Actions',cry:'Crypto',com:'Matières premières',oth:'Autres'};
 const gzGuess=n=>{const t=String(n).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  if(/^(eur|usd|gbp|chf|jpy|aud|cad|nzd|cny|sek|nok|mxn|dxy)$|\/|dollar|euro|yen|livre|franc/.test(t))return 'fx';
  if(/btc|bitcoin|eth|ether|crypto|sol|xrp|altcoin|total3/.test(t))return 'cry';
  if(/^or$|gold|argent|silver|petrole|oil|brent|wti|gaz|cuivre|copper|ble|mais|platine|uranium|commod|matiere/.test(t))return 'com';
  return 'stk'};
-const gzGet=()=>{try{const o=JSON.parse(localStorage.getItem('fx-gauge'));if(o&&Array.isArray(o.it)){o.it.forEach(x=>{if(!x.c)x.c=gzGuess(x.n)});return o}}catch(e){}const d={it:GZD.map(n=>({id:uid(),n,v:0,c:gzGuess(n)})),u:0};try{localStorage.setItem('fx-gauge',JSON.stringify(d))}catch(e){}return d};
+const gzGet=()=>{try{const o=JSON.parse(localStorage.getItem('fx-gauge'));if(o&&Array.isArray(o.it)){o.it.forEach(x=>{if(!x.c)x.c=gzGuess(x.n)});if(!o.m2){const have=new Set(o.it.map(x=>x.n.toLowerCase()));for(const [n,c] of GZ2)if(!have.has(n.toLowerCase()))o.it.push({id:uid(),n,v:0,c});o.m2=1;o.u=Date.now();try{localStorage.setItem('fx-gauge',JSON.stringify(o))}catch(e){}}return o}}catch(e){}const d={it:[...GZD.map(n=>({id:uid(),n,v:0,c:gzGuess(n)})),...GZ2.map(([n,c])=>({id:uid(),n,v:0,c}))],u:0,m2:1};try{localStorage.setItem('fx-gauge',JSON.stringify(d))}catch(e){}return d};
 const gzSet=o=>{try{localStorage.setItem('fx-gauge',JSON.stringify(o))}catch(e){}};
 let gzT=null;const gzSave=o=>{o.u=Date.now();gzSet(o);clearTimeout(gzT);gzT=setTimeout(gzSync,2500);gzStamp()};
 const gzF=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -352,7 +354,7 @@ function gzRender(){const box=$('gz');if(!box)return;const o=gzGet();
  let ax='';for(let i=5;i>=-5;i--)ax+=`<span style="top:${gzPct(i)}%">${i>0?'+'+i:i<0?'−'+(-i):'0'}</span>`;
  const cols=vis.map(x=>{const v=x.v||0,t=Math.min(gzPct(v),50),h=Math.abs(gzPct(v)-50);
   return `<div class="gzc" data-id="${x.id}"><div class="gzt" tabindex="0" role="slider" aria-label="${esc(x.n)}" aria-valuemin="-5" aria-valuemax="5" aria-valuenow="${v}"><i class="gzb ${v>0?'gzu':v<0?'gzd':''}" style="top:${t}%;height:${h}%"></i><b class="gzk" style="top:${gzPct(v)}%"></b></div><span class="gzv ${v>0?'gzu':v<0?'gzd':''}">${gzF(v)}</span><span class="gzn" title="${esc(x.n)} · ${GZC[x.c]||''}"><i class="gzdot gzc-${x.c}"></i>${esc(x.n)}</span></div>`}).join('');
- box.innerHTML=`<div class="gzg"><div class="gzax">${ax}</div><div class="gzp"><div class="gzgrid"></div>${cols||'<p class="legend" style="padding:20px">Aucun élément dans ce filtre : ajoute-en avec ＋ / −.</p>'}</div></div>`;gzStamp()}
+ box.innerHTML=`<div class="gzg"><div class="gzax">${ax}</div><div class="gzp"><div class="gzin"><div class="gzgrid"></div>${cols||'<p class="legend" style="padding:20px">Aucun élément dans ce filtre : ajoute-en avec ＋ / −.</p>'}</div></div></div>`;gzStamp()}
 function gzSetV(id,v,save){v=Math.max(-5,Math.min(5,Math.round(v*4)/4));const o=gzGet(),x=o.it.find(x=>x.id===id);if(!x)return;if(x.v===v&&!save)return;x.v=v;
  const c=document.querySelector(`.gzc[data-id="${id}"]`);if(c){const b=c.querySelector('.gzb'),k=c.querySelector('.gzk'),t=c.querySelector('.gzv');
   b.style.top=Math.min(gzPct(v),50)+'%';b.style.height=Math.abs(gzPct(v)-50)+'%';b.className='gzb '+(v>0?'gzu':v<0?'gzd':'');k.style.top=gzPct(v)+'%';t.textContent=gzF(v);t.className='gzv '+(v>0?'gzu':v<0?'gzd':'');c.querySelector('.gzt').setAttribute('aria-valuenow',v)}
