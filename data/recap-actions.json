@@ -2,172 +2,6 @@
  "items": [
   {
    "at": "2026-12-13T22:48:52Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Vendredi, l'ASX 200 a chuté de 2,44 % à 8 874,8 points, sa pire séance depuis mars : budget de mi-année plus sombre (chômage et inflation revus en hausse) et vente des valeurs tech mondiales.",
-       "s": [
-        {
-         "n": "Journal Arta",
-         "u": "https://journalarta.com/en/2026/12/11/sp-asx-200-falls-2-44-as-budget-outlook-and-tech-selloff-weigh/"
-        }
-       ]
-      },
-      {
-       "t": "Sur la semaine, l'indice perd 3,13 % ; la finance (−4,77 %) et la consommation de base (−4,20 %) ont le plus reculé, les télécoms seules ont monté. La RBA a gardé son taux à 4,85 %.",
-       "s": [
-        {
-         "n": "Smallcaps",
-         "u": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
-        }
-       ]
-      },
-      {
-       "t": "Après la clôture de Sydney, Wall Street a fini partagée : Nasdaq +1,09 %, S&P 500 +0,28 %, Dow −0,31 %. Le pétrole a plongé (Brent −8 % vers 83 $) sur l'espoir d'une désescalade avec l'Iran.",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
-        }
-       ]
-      },
-      {
-       "t": "Ce week-end, les Houthis ont revendiqué des attaques contre le port de Djeddah et un oléoduc saoudien, et Trump doit recevoir le nouveau Premier ministre israélien Eisenkot alors qu'il envisage des frappes sur l'Iran.",
-       "s": [
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
-        },
-        {
-         "n": "Axios",
-         "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD a fini la semaine vers 0,6499 ; Citi voit le dollar australien baisser encore si l'aversion au risque continue.",
-       "s": [
-        {
-         "n": "Journal Arta",
-         "u": "https://journalarta.com/en/2026/12/11/sp-asx-200-falls-2-44-as-budget-outlook-and-tech-selloff-weigh/"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Scénario central : petit rebond de l'ASX 200 à l'ouverture (dans le sillage du Nasdaq vendredi), mais l'indice reste sous 9 000 points à la clôture.",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
-        },
-        {
-         "n": "Smallcaps",
-         "u": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
-        }
-       ]
-      },
-      {
-       "t": "Les valeurs pétrolières (Woodside, Santos) font moins bien que l'indice après la chute du Brent, sauf si les attaques du week-end en Arabie saoudite font remonter le pétrole à la réouverture.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
-        },
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Les grandes banques, les plus vendues la semaine dernière, se stabilisent (secteur finance proche de 0 % ou en hausse).",
-       "s": [
-        {
-         "n": "Smallcaps",
-         "u": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD reste sous 0,6550 : la Fed vient de monter ses taux alors que la RBA est restée immobile, ce qui pèse sur l'AUD.",
-       "s": [
-        {
-         "n": "FOREX.com",
-         "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpjNE5WWV90QzNHTHI2dlMyejhoUmV0d1JQd1Rld1VoLWxuY1N6ZGpMa2VMbkZWQXNMajJnNXIyZ0lLTVBseWtMbER3eWRyM0NJX1RiQWdBc2JVMlJIWVpBSm5zR3ZfVUp1S0Z3X3FhdldvYi1XdXIyQVJMaEF1Z1prZk8xeE1yczVydTV0VjZVNmZEREREZXBvQklDNmZVV1BkbS00SDJMdFBSTVB3bW1sQW5yZ05Yamxqcg?oc=5"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0h00 (Paris) : ouverture de Sydney ; clôture à 6h00. Niveaux : 8 874,8 (clôture de vendredi), 9 000 au-dessus, plus bas de la semaine en dessous.",
-       "s": [
-        {
-         "n": "Journal Arta",
-         "u": "https://journalarta.com/en/2026/12/11/sp-asx-200-falls-2-44-as-budget-outlook-and-tech-selloff-weigh/"
-        }
-       ]
-      },
-      {
-       "t": "0h50 : Tankan de la Banque du Japon, qui peut faire bouger le yen et l'humeur en Asie pendant la séance australienne.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/"
-        }
-       ]
-      },
-      {
-       "t": "Prix du pétrole à la réouverture des futures (effet sur l'énergie de l'ASX) après les attaques des Houthis.",
-       "s": [
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Lundi 23h30 (Paris) : discours de Kent (RBA), puis mardi 0h30 confiance des consommateurs Westpac, au-delà de cette séance.",
-       "s": [
-        {
-         "n": "ForexFactory",
-         "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
-        },
-        {
-         "n": "Westpac IQ",
-         "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSjB5ckpJanBmQjJDRGVmNVVhZVVqX29ELTdSTHpURG1va3NnLUpXWnRzNDFIVEhiRThvRFdOQ1JNZmpSU2pwdEZIWXFyZDBWcVdKOGJESlZ5S0UtblhITmlsdVU2dC14bnpyak9YZ3lZX3k2Znl4cEhSOHhMbnRTQk1lZEhMemtPclliWEZB?oc=5"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-13T22:48:52Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -5479,10 +5313,193 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-17T16:48:26Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Fort rebond après la baisse de mercredi : Euro Stoxx 50 +1,7 % à 6 049,9, DAX +1,4 % à 25 168, CAC 40 +0,8 % à 8 077, FTSE 100 +0,9 % à 10 590, Stoxx 600 +1,2 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes hausses : la technologie (+3,8 % pour le secteur, ASML +6,3 %, Siemens +3,6 %, SAP +2,1 %), le pétrole et gaz (+2,9 %, TotalEnergies +2,2 %), les matières premières (+2,5 %) et les banques (+2 %) ; Milan +2,1 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes baisses : alimentation et boissons (−1,6 %, Nestlé −2,2 %) ; la santé et l'automobile finissent en léger recul (−0,2 %) et la Bourse suisse est stable.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Ce qui a fait bouger : le rebond de la tech mondiale (Tokyo +2,7 % cette nuit, Wall Street en forte hausse avec Nvidia +10 %) et un dollar en léger recul (indice −0,4 %, EUR/USD 1,072).",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La BoE a surpris en gardant son taux à 4 % (une hausse à 4,25 % était attendue) et la livre a chuté ; les marchés parient maintenant sur trois hausses de 0,25 point l'an prochain.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJzTUlSOVdBSFZTcTZIOEhESFdhUklvbEV0VWRUWWtWZUVQY0dXMkNaRDBLS3BMRDdUNDMxRkZHYkphc0VVS3E0Tk1tTzl0dXJZalhsbEpUQklXSFlMQlVXT3NqaGtVNExFNEx2Vy1FMnFmMFlCc3luWWxoUUZ4Y1J6ZF9xOXBLbWozMjhDSkpLUVNKNU9QMHJHNmdQQ0xYWTZZSV9TclRGQQ?oc=5"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3RJcF84ZE5kX2Qxb0hXNmFSRzdDMUhtOFVySkdQeVNhQXRLTDFLX1JYVWE4SDdMN1dIZ0VPMDVZUGZoTmNmSE1qNVJNWDFfMnlBZ2VnMHhsemxKNnAyako2WDl5ZHQ1U1QtS193X3BublBVV2U4TjAzeFRMc2VHNW1Sc0Y2Y0Z1S3luTXNFVWZQd25sNXBJc0pIUG5JMEVCTENOVEdBeXdudldD?oc=5"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899279/Traders-add-to-BoE-rate-bets-favor-three-25bps-hikes-next-year.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "La BCE a monté son taux de dépôt à 2,75 %, sa troisième hausse de l'année, et juge les risques d'inflation plus équilibrés ; une hausse de plus est déjà anticipée.",
+       "s": [
+        {
+         "n": "Euronews",
+         "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjdIT0FPQmNrSjFBdnA4dkVoOElJLXdxOEVTdEM3VXNDNDFHbERYTGpSbkY5R0Z6ZVJOSlF6SWV6a2xPelpEV1U3SjNGRzAxN1hMVDUzZURGUW5DXzhVcnUwbXQ3d3NqQUpLdEZyZ1NYeVNVeHBsUmNwNjRiRFFMTE1Ra1RvaEZ2VzdJTktfRXRVU2UxdkRoV2VXdUZSOUJCb3dCTEd4TnEyOEcyeUp2M0xrLUlXLUN2U2IyLUl3?oc=5"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9898799/Traders-add-to-ECB-rate-bets-fully-price-another-25-BPS-hike.aspx"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "« Ouverture en hausse, Euro Stoxx 50 au-dessus de 5 948,7 » : confirmé, l'indice a rebondi toute la journée et finit à 6 049,9.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "« La tech européenne fait mieux que l'Euro Stoxx 50 » : confirmé, secteur technologie +3,8 % et ASML +6,3 % contre +1,7 % pour l'indice.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "« La BoE relève son taux à 4,25 % » : démenti, elle l'a laissé à 4 %, et la livre a baissé au lieu de monter.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJzTUlSOVdBSFZTcTZIOEhESFdhUklvbEV0VWRUWWtWZUVQY0dXMkNaRDBLS3BMRDdUNDMxRkZHYkphc0VVS3E0Tk1tTzl0dXJZalhsbEpUQklXSFlMQlVXT3NqaGtVNExFNEx2Vy1FMnFmMFlCc3luWWxoUUZ4Y1J6ZF9xOXBLbWozMjhDSkpLUVNKNU9QMHJHNmdQQ0xYWTZZSV9TclRGQQ?oc=5"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3RJcF84ZE5kX2Qxb0hXNmFSRzdDMUhtOFVySkdQeVNhQXRLTDFLX1JYVWE4SDdMN1dIZ0VPMDVZUGZoTmNmSE1qNVJNWDFfMnlBZ2VnMHhsemxKNnAyako2WDl5ZHQ1U1QtS193X3BublBVV2U4TjAzeFRMc2VHNW1Sc0Y2Y0Z1S3luTXNFVWZQd25sNXBJc0pIUG5JMEVCTENOVEdBeXdudldD?oc=5"
+        }
+       ],
+       "v": "ko"
+      },
+      {
+       "t": "« La BCE monte son dépôt à 2,75 % et l'EUR/USD reste sous 1,0750 » : la hausse est confirmée et l'EUR/USD finit vers 1,072 (plus haut du jour non vérifié).",
+       "s": [
+        {
+         "n": "Euronews",
+         "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjdIT0FPQmNrSjFBdnA4dkVoOElJLXdxOEVTdEM3VXNDNDFHbERYTGpSbkY5R0Z6ZVJOSlF6SWV6a2xPelpEV1U3SjNGRzAxN1hMVDUzZURGUW5DXzhVcnUwbXQ3d3NqQUpLdEZyZ1NYeVNVeHBsUmNwNjRiRFFMTE1Ra1RvaEZ2VzdJTktfRXRVU2UxdkRoV2VXdUZSOUJCb3dCTEd4TnEyOEcyeUp2M0xrLUlXLUN2U2IyLUl3?oc=5"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "« Séance d'attente, l'Euro Stoxx 50 ne repasse pas au-dessus de 6 008 » : démenti, l'indice clôture à 6 049,9, bien au-dessus.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ko"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "La tendance mondiale (rebond de la tech venu de New York et Tokyo) a pesé plus lourd que l'attente des banques centrales : 3 prévisions sur 5 confirmées.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
+        }
+       ]
+      },
+      {
+       "t": "Le consensus sur une banque centrale peut se tromper : la pause de la BoE a fait chuter la livre en quelques minutes, un rappel de rester prudent à l'heure d'une décision.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJzTUlSOVdBSFZTcTZIOEhESFdhUklvbEV0VWRUWWtWZUVQY0dXMkNaRDBLS3BMRDdUNDMxRkZHYkphc0VVS3E0Tk1tTzl0dXJZalhsbEpUQklXSFlMQlVXT3NqaGtVNExFNEx2Vy1FMnFmMFlCc3luWWxoUUZ4Y1J6ZF9xOXBLbWozMjhDSkpLUVNKNU9QMHJHNmdQQ0xYWTZZSV9TclRGQQ?oc=5"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899279/Traders-add-to-BoE-rate-bets-favor-three-25bps-hikes-next-year.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-17T13:48:12Z",
+  "at": "2026-12-17T16:48:26Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5492,7 +5509,7 @@
       "s": [
        {
         "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJzTUlSOVdBSFZTcTZIOEhESFdhUklvbEV0VWRUWWtWZUVQY0dXMkNaRDBLS3BMRDdUNDMxRkZHYkphc0VVS3E0Tk1tTzl0dXJZalhsbEpUQklXSFlMQlVXT3NqaGtVNExFNEx2Vy1FMnFmMFlCc3luWWxoUUZ4Y1J6ZF9xOXBLbWozMjhDSkpLUVNKNU9QMHJHNmdQQ0xYWTZZSV9TclRGQQ?oc=5"
        },
        {
         "n": "Reuters",
@@ -5501,32 +5518,24 @@
       ]
      },
      {
-      "t": "Le rebond mené par la tech se poursuit : Tokyo +2,85 % cette nuit, l'Europe +1 % à +1,3 % aujourd'hui, et les futures américains en hausse d'environ 1 %.",
+      "t": "Le rebond mené par la tech s'est amplifié : Tokyo +2,7 %, Euro Stoxx 50 +1,7 % à la clôture, et à New York le S&P 500 gagne environ 2,7 % en séance (Nvidia +10 %).",
       "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
-       },
-       {
-        "n": "Yahoo Finance UK",
-        "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0lWN3FtZWVOZWZkc2RpWm9SZ1Z3TUhQWnpud2dmWmVsWVRhX2RzeF9FeEVZOEdxM3lGaklnQlZsVzZMY01iUVplMTdFVXNHZkFWMTczOHNpb2Q0V3lzYzM4U2V3Sk1SWFVwRDhxc0p2X0RGdDdhNVlQTlVDQWkycg?oc=5"
-       },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
        }
       ]
      },
      {
-      "t": "Le dollar recule un peu de son plus haut depuis 21 mois (indice 106,1, EUR/USD 1,071) ; le taux US 10 ans est vers 4,95 %.",
+      "t": "Le dollar recule un peu de son plus haut depuis 21 mois (indice 106,2, EUR/USD 1,072) ; le VIX retombe vers 21 et le taux US 10 ans est vers 4,97 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
        }
       ]
      },
@@ -5539,7 +5548,7 @@
        },
        {
         "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec17.2026"
+        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
        }
       ]
      }
@@ -5580,7 +5589,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Rebond en cours après la baisse de mercredi : Euro Stoxx 50 +1,3 % vers 6 027, DAX +1,1 % vers 25 095, CAC 40 +0,5 %, FTSE 100 +0,6 % ; ASML +4,9 %, Siemens +3,5 %.",
+      "t": "Clôture en forte hausse : Euro Stoxx 50 +1,7 % à 6 049,9, DAX +1,4 % à 25 168, CAC 40 +0,8 %, FTSE 100 +0,9 % à 10 590 ; ASML +6,3 %, Siemens +3,6 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5593,11 +5602,20 @@
       ]
      },
      {
-      "t": "BCE : troisième hausse de l'année, risques d'inflation « plus équilibrés » ; les marchés parient déjà sur une hausse de plus.",
+      "t": "Seuls l'alimentation (Nestlé −2,2 %), la santé et l'automobile ont reculé.",
       "s": [
        {
-        "n": "Euronews",
-        "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjdIT0FPQmNrSjFBdnA4dkVoOElJLXdxOEVTdEM3VXNDNDFHbERYTGpSbkY5R0Z6ZVJOSlF6SWV6a2xPelpEV1U3SjNGRzAxN1hMVDUzZURGUW5DXzhVcnUwbXQ3d3NqQUpLdEZyZ1NYeVNVeHBsUmNwNjRiRFFMTE1Ra1RvaEZ2VzdJTktfRXRVU2UxdkRoV2VXdUZSOUJCb3dCTEd4TnEyOEcyeUp2M0xrLUlXLUN2U2IyLUl3?oc=5"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Après la pause de la BoE, les marchés parient sur trois hausses de taux britanniques en 2027 ; la BCE devrait encore monter une fois.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899279/Traders-add-to-BoE-rate-bets-favor-three-25bps-hikes-next-year.aspx?xy=rss"
        },
        {
         "n": "Financial Juice",
@@ -5611,28 +5629,28 @@
     "title": "New York",
     "points": [
      {
-      "t": "Mercredi : S&P 500 +1,17 % à 6 974, Nasdaq +1,48 %, Dow +0,43 %, porté par Nvidia et Meta.",
+      "t": "En séance vers 17h45 : S&P 500 +2,7 % vers 7 165, Nasdaq +3,6 %, Dow Jones +1,9 %, après des chiffres contrastés à 14h30 (chômage bas, Philly Fed faible).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Avant l'ouverture de ce jeudi : futures en hausse d'environ 1 %, chiffres de 14h30 contrastés (chômage bas, Philly Fed faible, logement en recul).",
-      "s": [
-       {
-        "n": "Yahoo Finance UK",
-        "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0lWN3FtZWVOZWZkc2RpWm9SZ1Z3TUhQWnpud2dmWmVsWVRhX2RzeF9FeEVZOEdxM3lGaklnQlZsVzZMY01iUVplMTdFVXNHZkFWMTczOHNpb2Q0V3lzYzM4U2V3Sk1SWFVwRDhxc0p2X0RGdDdhNVlQTlVDQWkycg?oc=5"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9898812/US-Initial-Jobless-Claims-Actual-181k-Forecast-195k-Previous-193k-Revised-195K.aspx"
        },
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9898814/US-Philly-Fed-Business-Index-Actual-23-Forecast-12-Previous-63.aspx"
+       }
+      ]
+     },
+     {
+      "t": "Nvidia +10 % malgré les questions au Congrès sur la contrebande de puces vers la Chine (audition de Lutnick).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899258/US-Commerce-Secretary-Lutnick-I-think-China-blocked-H200s-at-the-border-NVDA.aspx?xy=rss"
        }
       ]
      }
@@ -5642,24 +5660,24 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Tokyo : 3 prévisions confirmées sur 4 ; seule la fourchette 57 300-59 000 a été dépassée par le haut.",
+      "t": "Londres et l'Europe : 3 prévisions confirmées sur 5 ; ratées : la hausse de taux de la BoE et la séance d'attente sous 6 008.",
       "s": [
        {
-        "n": "Flying (marchés)",
+        "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "CNBC",
+        "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJzTUlSOVdBSFZTcTZIOEhESFdhUklvbEV0VWRUWWtWZUVQY0dXMkNaRDBLS3BMRDdUNDMxRkZHYkphc0VVS3E0Tk1tTzl0dXJZalhsbEpUQklXSFlMQlVXT3NqaGtVNExFNEx2Vy1FMnFmMFlCc3luWWxoUUZ4Y1J6ZF9xOXBLbWozMjhDSkpLUVNKNU9QMHJHNmdQQ0xYWTZZSV9TclRGQQ?oc=5"
        }
       ]
      },
      {
-      "t": "Sydney : 1 confirmée, 2 en partie, 1 invérifiable ; l'indice a fini juste au-dessus du seuil prévu (8 724,4 contre 8 721,8).",
+      "t": "Tokyo : 3 sur 4 confirmées ; Sydney : 1 confirmée, 2 en partie, 1 invérifiable.",
       "s": [
        {
-        "n": "Flying (marchés)",
+        "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/"
        }
       ]
      }
@@ -5669,16 +5687,7 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "17h30 : clôture européenne, pour voir si l'Euro Stoxx 50 tient au-dessus de 6 008 (clôture de mardi).",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "22h : clôture de New York (S&P 500 au-dessus de 6 974 ?) puis résultats de Micron vers 22h05.",
+      "t": "22h : clôture de New York (S&P 500 au-dessus de 6 974 ?) puis résultats de Micron vers 22h05, test pour ASML et Tokyo vendredi.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5691,7 +5700,7 @@
       ]
      },
      {
-      "t": "Vendredi vers 4h : Banque du Japon ; 8h : ventes au détail britanniques (−0,3 % attendu) après la pause de la BoE.",
+      "t": "Vendredi vers 4h : Banque du Japon (yen vers 162) ; 8h : ventes au détail britanniques, à suivre pour la livre après la pause de la BoE.",
       "s": [
        {
         "n": "Forex Factory",
