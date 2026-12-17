@@ -1,155 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-13T22:48:52Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Vendredi, le Nikkei 225 a plongé de 3,76 % à 57 564,61 points, au plus bas de la séance : 207 valeurs sur 225 en baisse, doutes sur le financement de l'IA et hausse de taux de la Fed.",
-       "s": [
-        {
-         "n": "InvestingCube",
-         "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
-        }
-       ]
-      },
-      {
-       "t": "Plus fortes baisses : Resonac −9,9 %, Recruit −9,2 %, Shift −8,7 % ; la tech a fait environ 42 % de la chute. Le Kospi coréen a perdu 5,4 %.",
-       "s": [
-        {
-         "n": "InvestingCube",
-         "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
-        }
-       ]
-      },
-      {
-       "t": "Ensuite, Wall Street a rebondi sur la tech (Nasdaq +1,09 %, Nvidia +1,6 %), ce qui peut aider les valeurs de semi-conducteurs japonaises lundi.",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Le yen reste faible : le dollar-yen tourne autour de 160-161, et le marché attend une hausse de la BoJ à 1,50 % cette semaine.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/"
-        },
-        {
-         "n": "Bloomberg",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Scénario central : rebond technique du Nikkei, qui repasse au-dessus de 58 000 points en séance après la chute de vendredi.",
-       "s": [
-        {
-         "n": "InvestingCube",
-         "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Le Tankan montre des grands industriels autour de +21 à +23 (contre +24 en septembre) : assez solide pour garder une hausse de la BoJ les 17-18 décembre comme scénario principal.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/"
-        },
-        {
-         "n": "Bloomberg",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Si le Tankan surprend en hausse, le yen se renforce (dollar-yen sous 160) et les exportateurs (auto, machines) font moins bien que l'indice.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/"
-        },
-        {
-         "n": "InvestingCube",
-         "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
-        }
-       ]
-      },
-      {
-       "t": "Si la tech mondiale rechute, le Nikkei casse 57 500 points et les valeurs liées à l'IA (Advantest, SoftBank, Tokyo Electron) mènent la baisse.",
-       "s": [
-        {
-         "n": "InvestingCube",
-         "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0h50 (Paris) : Tankan de la BoJ (grands industriels, grands non-industriels, plans d'investissement).",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/"
-        }
-       ]
-      },
-      {
-       "t": "1h00 : ouverture de Tokyo ; pause de 3h30 à 4h30 ; clôture à 7h30 (Paris).",
-       "s": [
-        {
-         "n": "InvestingCube",
-         "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux du Nikkei : support 57 500 puis 57 560 (plus bas de vendredi), résistances 58 000 puis 58 800-58 870.",
-       "s": [
-        {
-         "n": "InvestingCube",
-         "u": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen : zone 160-162 ; une hausse de la BoJ attendue les 17-18 décembre, avec la BCE et la BoE la même semaine.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/"
-        },
-        {
-         "n": "Bloomberg",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-14T06:49:48Z",
    "slot": "close-syd",
    "blocks": [
@@ -5496,10 +5347,177 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-17T21:48:10Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Très forte hausse : S&P 500 +3,2 % à 7 196,6, Nasdaq +4,1 % à 24 420, Dow Jones +2,2 % à 48 974, Russell 2000 +2,3 %. Deuxième séance de hausse d'affilée.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La tech mène tout (secteur +5,7 %) : Nvidia +11,8 %, Alphabet +5,2 %, Microsoft +4 %, Meta +3,8 %, Amazon +3,7 %. Apple traîne (+0,7 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les secteurs défensifs montent à peine : consommation de base +0,3 %, santé +0,8 %, immobilier +1 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le VIX (peur) chute de 14 % à 20,4 ; le taux US 10 ans remonte à 4,97 % ; l'indice dollar recule de 0,5 % à 106,07 ; le Brent prend 4 % à 89,66 $.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899480/Brent-crude-futures-settle-at-8966bbl-up-348-404.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Dans la soirée, Trump défend Lutnick sur les puces envoyées en Chine, se dit prêt à prolonger l'accord commercial avec la Chine après le 10 janvier, et « déçu » du président de la Fed Warsh.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899494/Trump-on-chips-sent-to-China-We-fight-very-hard-for-advanced-chips-to-remain-in-our-control-NVDA.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Après la clôture, Micron publie : la demande en mémoire pour les data centers est revue en hausse pour 2027-2028, mais la demande PC et grand public recule ; le contrat S&P 500 bouge à peine (−0,1 %).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899565/Micron-Q1-2027-Earnings-MU.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899583/Micron-Industry-data-center-demand-projection-for-DRAM-has-strengthened-above-prior-estimates-for-both-calendar-2027-and-2028-MU.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "S&P 500 au-dessus de 6 974 en clôture, deuxième hausse d'affilée : clôture à 7 196,6 (+3,2 %).",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Nasdaq meilleur que le Dow Jones : +4,1 % contre +2,2 %, tiré par les puces.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Taux 10 ans au-dessus de 4,90 % : il finit à 4,97 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "VIX sous 22 : il termine à 20,4.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Indice dollar sous 106,6 : il finit à 106,07 (−0,5 %) ; le plus haut de la séance n'est pas vérifié minute par minute.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "5 prévisions sur 5 confirmées : le rebond de la tech, amorcé mercredi, s'est transformé en très forte séance avec un retour au calme (VIX en baisse).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Ces hausses restent fragiles : le S&P 500 est encore 2 % sous son niveau d'il y a un mois, et Micron signale une demande grand public en recul.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-17T16:48:26Z",
+  "at": "2026-12-17T21:48:10Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5518,20 +5536,7 @@
       ]
      },
      {
-      "t": "Le rebond mené par la tech s'est amplifié : Tokyo +2,7 %, Euro Stoxx 50 +1,7 % à la clôture, et à New York le S&P 500 gagne environ 2,7 % en séance (Nvidia +10 %).",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
-       }
-      ]
-     },
-     {
-      "t": "Le dollar recule un peu de son plus haut depuis 21 mois (indice 106,2, EUR/USD 1,072) ; le VIX retombe vers 21 et le taux US 10 ans est vers 4,97 %.",
+      "t": "Le rebond de la tech a fait le tour du monde : Tokyo +2,85 %, Euro Stoxx 50 +1,7 %, puis S&P 500 +3,2 % et Nasdaq +4,1 % à New York (Nvidia +11,8 %).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5540,15 +5545,28 @@
       ]
      },
      {
-      "t": "Ce soir : résultats de Micron après la clôture de New York, puis Banque du Japon vendredi vers 4h.",
+      "t": "Retour au calme : VIX à 20,4 (−14 %), indice dollar 106,07 (−0,5 %) ; le taux US 10 ans reste haut à 4,97 % et le Brent bondit de 4 %.",
       "s": [
        {
-        "n": "The Motley Fool",
-        "u": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899480/Brent-crude-futures-settle-at-8966bbl-up-348-404.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Micron, après la clôture : demande data centers en hausse pour 2027-2028 mais demande PC et grand public en baisse ; réaction très faible du contrat S&P 500.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899583/Micron-Industry-data-center-demand-projection-for-DRAM-has-strengthened-above-prior-estimates-for-both-calendar-2027-and-2028-MU.aspx?xy=rss"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
        }
       ]
      }
@@ -5629,20 +5647,16 @@
     "title": "New York",
     "points": [
      {
-      "t": "En séance vers 17h45 : S&P 500 +2,7 % vers 7 165, Nasdaq +3,6 %, Dow Jones +1,9 %, après des chiffres contrastés à 14h30 (chômage bas, Philly Fed faible).",
+      "t": "Clôture : S&P 500 +3,2 % à 7 196,6, Nasdaq +4,1 % à 24 420, Dow Jones +2,2 % à 48 974 ; tech +5,7 %, défensives presque stables.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9898814/US-Philly-Fed-Business-Index-Actual-23-Forecast-12-Previous-63.aspx"
        }
       ]
      },
      {
-      "t": "Nvidia +10 % malgré les questions au Congrès sur la contrebande de puces vers la Chine (audition de Lutnick).",
+      "t": "Nvidia +11,8 % malgré l'audition de Lutnick sur les puces passées en Chine ; Trump veut prolonger l'accord commercial avec la Chine au-delà du 10 janvier.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5650,7 +5664,24 @@
        },
        {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9899258/US-Commerce-Secretary-Lutnick-I-think-China-blocked-H200s-at-the-border-NVDA.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9899494/Trump-on-chips-sent-to-China-We-fight-very-hard-for-advanced-chips-to-remain-in-our-control-NVDA.aspx?xy=rss"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Trump se dit « déçu » du président de la Fed Warsh, alors que le taux 10 ans est vers 4,97 %.",
+      "s": [
+       {
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5660,7 +5691,16 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Londres et l'Europe : 3 prévisions confirmées sur 5 ; ratées : la hausse de taux de la BoE et la séance d'attente sous 6 008.",
+      "t": "New York : 5 prévisions sur 5 confirmées (S&P au-dessus de 6 974, Nasdaq devant le Dow, 10 ans au-dessus de 4,90 %, VIX sous 22, dollar sous 106,6).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Londres et l'Europe : 3 sur 5 (ratées : la hausse de taux de la BoE et la séance d'attente) ; Tokyo : 3 sur 4 ; Sydney : 1 confirmée, 2 en partie.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5671,15 +5711,6 @@
         "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJzTUlSOVdBSFZTcTZIOEhESFdhUklvbEV0VWRUWWtWZUVQY0dXMkNaRDBLS3BMRDdUNDMxRkZHYkphc0VVS3E0Tk1tTzl0dXJZalhsbEpUQklXSFlMQlVXT3NqaGtVNExFNEx2Vy1FMnFmMFlCc3luWWxoUUZ4Y1J6ZF9xOXBLbWozMjhDSkpLUVNKNU9QMHJHNmdQQ0xYWTZZSV9TclRGQQ?oc=5"
        }
       ]
-     },
-     {
-      "t": "Tokyo : 3 sur 4 confirmées ; Sydney : 1 confirmée, 2 en partie, 1 invérifiable.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
      }
     ]
    },
@@ -5687,20 +5718,29 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "22h : clôture de New York (S&P 500 au-dessus de 6 974 ?) puis résultats de Micron vers 22h05, test pour ASML et Tokyo vendredi.",
+      "t": "Cette nuit : Sydney et Tokyo devraient suivre Wall Street ; réaction des valeurs de puces à Micron (Tokyo, puis ASML en Europe).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "The Motley Fool",
-        "u": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899565/Micron-Q1-2027-Earnings-MU.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Vendredi vers 4h : Banque du Japon (yen vers 162) ; 8h : ventes au détail britanniques, à suivre pour la livre après la pause de la BoE.",
+      "t": "Vendredi vers 4h : Banque du Japon (yen vers 162) ; 8h : ventes au détail britanniques (−0,3 % attendu) pour la livre après la pause de la BoE.",
+      "s": [
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+       }
+      ]
+     },
+     {
+      "t": "Vendredi 16h : moral des ménages de l'Université du Michigan et attentes d'inflation (3,5 % le mois dernier).",
       "s": [
        {
         "n": "Forex Factory",
