@@ -2,294 +2,6 @@
  "items": [
   {
    "at": "2026-12-14T06:49:48Z",
-   "slot": "close-syd",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "L'ASX 200 finit presque stable : −0,1 % à 8 865,7 points, après −2,44 % vendredi ; il a passé la séance un peu sous la clôture de vendredi (8 874,8).",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        },
-        {
-         "n": "Market Index",
-         "u": "https://marketindex.com.au/news/asx-200-live-today-monday-14th-december"
-        }
-       ]
-      },
-      {
-       "t": "Plus forte baisse : l'énergie, Woodside chute de 4,6 % après la baisse du pétrole sur l'espoir de désescalade au Moyen-Orient.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ]
-      },
-      {
-       "t": "Woolworths recule d'environ 3 à 5 % : la cyberattaque coûtera près de 180 millions de dollars de ventes ; Coles en profite (+2,4 %).",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ]
-      },
-      {
-       "t": "En hausse : les mineurs (BHP +1,2 %, Rio Tinto +1,6 %), les compagnies aériennes (Qantas +4,6 %, Virgin +5,3 %) et la tech (NextDC +2,6 %).",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ]
-      },
-      {
-       "t": "Les grandes banques reculent encore de 0,5 à 1 % ; l'AUD/USD tient vers 0,652.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : petit rebond à l'ouverture, mais sous 9 000 points à la clôture. Résultat : les futures annonçaient +0,3 %, mais l'indice a vite reculé (−0,2 % à la mi-journée) et finit à 8 865,7, bien sous 9 000.",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://marketindex.com.au/news/asx-200-live-today-monday-14th-december"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ],
-       "v": "mixte"
-      },
-      {
-       "t": "Prévu : les pétrolières font moins bien que l'indice. Résultat : Woodside −4,6 % contre −0,1 % pour l'ASX 200.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : les grandes banques se stabilisent (proche de 0 % ou en hausse). Résultat : elles baissent encore de 0,5 à 1 %, moins fort que la semaine dernière.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ],
-       "v": "mixte"
-      },
-      {
-       "t": "Prévu : l'AUD/USD reste sous 0,6550. Résultat : il tourne vers 0,6520-0,6523.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ],
-       "v": "ok"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Le pétrole explique l'essentiel de la séance : il pénalise Woodside mais aide les compagnies aériennes ; l'indice reste presque inchangé.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ]
-      },
-      {
-       "t": "Prochain rendez-vous pour Sydney : discours de Kent (RBA) lundi 23h30 (Paris) puis confiance Westpac mardi 0h30.",
-       "s": [
-        {
-         "n": "ForexFactory",
-         "u": "https://www.forexfactory.com/calendar?day=dec14.2026"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-14T06:49:48Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 rebondit d'environ 2 % à 58 683,6 points (+1,94 %), après −3,76 % vendredi ; le Kospi coréen gagne lui aussi environ 1,5 à 2 %.",
-       "s": [
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        },
-        {
-         "n": "FX Broker Trust",
-         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
-        }
-       ]
-      },
-      {
-       "t": "Plus fortes hausses : les valeurs liées à l'IA, SoftBank Group +7 %, Lasertec +5,7 %, Ibiden +4,7 %, Advantest +3,4 % ; Fast Retailing +3 %, Toyota +2 %.",
-       "s": [
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        }
-       ]
-      },
-      {
-       "t": "Le Tankan de la BoJ est sorti à +27 pour les grands industriels (+24 en septembre, +26 attendu), au plus haut depuis 1991, ce qui conforte une hausse de taux de la BoJ cette semaine.",
-       "s": [
-        {
-         "n": "piQ",
-         "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/"
-        },
-        {
-         "n": "FX Broker Trust",
-         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
-        }
-       ]
-      },
-      {
-       "t": "Le taux japonais à 10 ans monte de 4 points de base à 2,58 % ; la baisse du pétrole a aidé ce pays importateur.",
-       "s": [
-        {
-         "n": "FX Broker Trust",
-         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
-        },
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        }
-       ]
-      },
-      {
-       "t": "Plus faibles : la finance hors banques (−2,1 %) et les banques (≈ 0 %), d'après les ETF sectoriels TOPIX-17.",
-       "s": [
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : rebond technique, le Nikkei repasse au-dessus de 58 000 en séance. Résultat : clôture à 58 683,6, nettement au-dessus.",
-       "s": [
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : Tankan des grands industriels autour de +21 à +23. Résultat : +27, bien au-dessus (le précédent était en fait +24 et le consensus +26).",
-       "s": [
-        {
-         "n": "piQ",
-         "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
-        },
-        {
-         "n": "FX Broker Trust",
-         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
-        }
-       ],
-       "v": "ko"
-      },
-      {
-       "t": "Prévu : si le Tankan surprend en hausse, les exportateurs (auto, machines) font moins bien que l'indice. Résultat : Toyota +2 %, comme l'indice ; le mouvement du yen n'a pas pu être vérifié avec une source fiable ce matin.",
-       "s": [
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        },
-        {
-         "n": "Saxo",
-         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
-        }
-       ],
-       "v": "ko"
-      },
-      {
-       "t": "Prévu : si la tech rechute, le Nikkei casse 57 500. Résultat : la tech a rebondi au contraire, et le Nikkei est resté loin de 57 500.",
-       "s": [
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        }
-       ],
-       "v": "ok"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Un Tankan très fort ne fait pas forcément monter le yen tout de suite : les taux japonais montent, mais le dollar-yen restait vers 161,4 vendredi, près des niveaux où Tokyo menace d'intervenir.",
-       "s": [
-        {
-         "n": "Saxo",
-         "u": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
-        },
-        {
-         "n": "FX Broker Trust",
-         "u": "https://www.fxbrokertrust.com/insights/tech-rebound-lifts-japanese-and-korean-shares-kospi-up-over-2"
-        }
-       ]
-      },
-      {
-       "t": "Le rebond vient surtout de la tech : il reste fragile tant que les doutes sur le financement de l'IA (Nvidia) ne sont pas levés.",
-       "s": [
-        {
-         "n": "Trading Economics",
-         "u": "https://tradingeconomics.com/japan/stock-market/news/591648"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9892617/NVIDIA-China-partner-H3C-cuts-financial-backing-for-chip-purchases---FT.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-14T06:49:48Z",
    "slot": "pre-ldn",
    "blocks": [
     {
@@ -5514,41 +5226,424 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-17T22:49:24Z",
+   "slot": "pre-syd",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Jeudi, l'ASX 200 a fini quasi stable à 8 724,4 (+0,03 %) après avoir rendu son gain du matin ; il reste à −4,1 % sur 5 jours. Emploi mitigé : chômage à 4,8 %, mais 41 800 emplois à temps plein perdus.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/"
+        }
+       ]
+      },
+      {
+       "t": "Ensuite, Wall Street a flambé : S&P 500 +3,2 % à 7 196,6, Nasdaq +4,1 %, Nvidia +11,8 % ; le VIX (peur) recule de 14 % à 20,4.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar recule (indice −0,5 % à 106,05) et l'AUD a été la devise la plus forte de la séance américaine ; l'or prend 2 % vers 3 714 $, le Brent finit à 89,66 $ (+4 %).",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899480/Brent-crude-futures-settle-at-8966bbl-up-348-404.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Après la clôture américaine, Micron recule d'environ 5 % : demande data centers revue en hausse pour 2027-2028, mais demande PC et grand public en baisse.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899583/Micron-Industry-data-center-demand-projection-for-DRAM-has-strengthened-above-prior-estimates-for-both-calendar-2027-and-2028-MU.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Goldman Sachs repousse sa prévision de baisse de taux de la RBA à août 2027, en voyant un risque de ralentissement de l'Australie.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmdFdno5YVZOdkQtT0JaWDJ1SVFVVFBHcXlNV3ZuR3dpcGdhRGh3d1dvWXljR0EwZ3BhV3NqT1ZxODhzSm14d08zTFVHR0lqV2E0NENyTU5rR19Kc3pFcl80YVFvbWNHLVpLXzk2RHhHXzNZbDduc2pGRGpVVnk5bEV4c3Q3cmNmaFBhRmJQOVo0UURCUTUtR09QMXZBejF1Qi12RGhCM1BZNG1aUzNHbHFwYmFvRkRFdU55dGYtbFZkdmdsREpqbg?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "L'ASX 200 suit Wall Street et finit au-dessus de 8 724,4 (clôture de jeudi), mais sous 8 838 (clôture de mardi), car le rebond australien reste plus timide que celui des États-Unis.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-thursday-17th-december"
+        }
+       ]
+      },
+      {
+       "t": "La tech australienne (WiseTech, Xero) fait mieux que l'indice après le +4,1 % du Nasdaq.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        }
+       ]
+      },
+      {
+       "t": "Les mines d'or et l'énergie (Woodside, Santos) font mieux que l'indice, portées par l'or (+2 %) et le Brent proche de 90 $.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899480/Brent-crude-futures-settle-at-8966bbl-up-348-404.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD reste au-dessus de 0,64 pendant toute la séance de Sydney, aidé par le recul du dollar.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "0h : ouverture de Sydney, clôture à 6h. Niveaux de l'ASX 200 : 8 724,4 (clôture jeudi), 8 721,8 (clôture mercredi) puis 8 838 (clôture mardi).",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Market Index",
+         "u": "https://www.marketindex.com.au/news/asx-200-live-today-thursday-17th-december"
+        }
+       ]
+      },
+      {
+       "t": "0h30 : inflation japonaise de novembre (2,3 % le mois précédent), puis vers 4h la décision de la Banque du Japon : elles peuvent faire bouger le yen et l'appétit pour le risque en Asie.",
+       "s": [
+        {
+         "n": "Forex Fundamentals",
+         "u": "https://forexfundamentals.com/economic-calendar/jp-cpi/2026-12-17"
+        },
+        {
+         "n": "Forex Fundamentals",
+         "u": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+        }
+       ]
+      },
+      {
+       "t": "Pétrole et Moyen-Orient : l'Arabie saoudite a signalé une menace dans la province de Najran, puis levé l'alerte ; le Brent est près de 90 $.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899669/Saudi-Arabia-warns-of-possible-threat-in-Najran-province.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899676/Saudi-civil-defence-danger-has-passed-in-Najran-province.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899480/Brent-crude-futures-settle-at-8966bbl-up-348-404.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Chine : Trump se dit prêt à prolonger l'accord commercial au-delà du 10 janvier, un soutien possible pour les mineurs de fer (BHP, Rio Tinto, Fortescue).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-17T22:49:24Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Jeudi, le Nikkei 225 a bondi de 2,85 % vers 59 700 points, porté par l'électronique (+3,8 %), l'acier (+3,1 %) et les banques (+2,2 %) ; l'automobile a reculé (−0,6 %).",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+        }
+       ]
+      },
+      {
+       "t": "Wall Street a ensuite accéléré : Nasdaq +4,1 %, Nvidia +11,8 %. Mais Micron perd environ 5 % après la clôture, à cause d'une demande PC et grand public en baisse.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen a reculé vite au début de la séance américaine, sur fond de rumeurs d'intervention de Tokyo ; il avait dépassé 162 cette semaine, une première depuis juillet.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        },
+        {
+         "n": "InvestingCube",
+         "u": "https://www.investingcube.com/forex/usd-jpy-forecast-dollar-tops-162-as-boj-rate-decision-tests-yen/"
+        }
+       ]
+      },
+      {
+       "t": "Le taux US à 10 ans remonte vers 4,97-4,99 %, ce qui garde l'écart de taux défavorable au yen.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "La Banque du Japon monte son taux de 1,25 % à 1,50 % (décision vers 4h), comme l'attendent tous les économistes interrogés par Reuters.",
+       "s": [
+        {
+         "n": "Forex Fundamentals",
+         "u": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
+        }
+       ]
+      },
+      {
+       "t": "Le Nikkei finit en hausse au-dessus de 59 700, mais de moins de 1,5 % : après +2,85 % jeudi, la baisse de Micron après la clôture freine les valeurs de puces.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Les banques (TOPIX-17) font mieux que l'indice, car une hausse de taux améliore leurs marges.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
+        }
+       ]
+      },
+      {
+       "t": "La hausse étant attendue, le yen ne gagne pas plus de 1 % face au dollar après la décision : c'est le ton d'Ueda sur les prochaines hausses qui comptera.",
+       "s": [
+        {
+         "n": "InvestingCube",
+         "u": "https://www.investingcube.com/forex/usd-jpy-forecast-dollar-tops-162-as-boj-rate-decision-tests-yen/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "0h30 : inflation nationale de novembre (2,3 % en octobre) ; 1h : ouverture de Tokyo, pause de 3h30 à 4h30, clôture à 7h30.",
+       "s": [
+        {
+         "n": "Forex Fundamentals",
+         "u": "https://forexfundamentals.com/economic-calendar/jp-cpi/2026-12-17"
+        },
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Vers 4h : décision de la BoJ (taux actuel 1,25 %), puis conférence de presse du gouverneur Ueda dans l'après-midi japonais : indices sur 1,75 % ou 2 % d'ici juin.",
+       "s": [
+        {
+         "n": "Forex Fundamentals",
+         "u": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux du Nikkei : environ 59 700 (clôture jeudi), 58 033 (clôture mercredi) et le seuil psychologique de 60 000.",
+       "s": [
+        {
+         "n": "Flying (marchés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+        }
+       ]
+      },
+      {
+       "t": "Dollar-yen : 162 reste la zone sensible, Tokyo répète qu'il est prêt à agir ; Citi voit le dollar-yen à 145 fin 2027.",
+       "s": [
+        {
+         "n": "InvestingCube",
+         "u": "https://www.investingcube.com/forex/usd-jpy-forecast-dollar-tops-162-as-boj-rate-decision-tests-yen/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-17T21:48:10Z",
+  "at": "2026-12-17T22:49:24Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Journée des banques centrales : la BoE a surpris en gardant son taux à 4 % (la livre a chuté), la BCE a monté son dépôt à 2,75 % comme prévu.",
+      "t": "Le rebond de la tech a fait le tour du monde jeudi : Tokyo +2,85 %, Euro Stoxx 50 +1,7 %, puis S&P 500 +3,2 % et Nasdaq +4,1 % (Nvidia +11,8 %).",
       "s": [
        {
-        "n": "CNBC",
-        "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJzTUlSOVdBSFZTcTZIOEhESFdhUklvbEV0VWRUWWtWZUVQY0dXMkNaRDBLS3BMRDdUNDMxRkZHYkphc0VVS3E0Tk1tTzl0dXJZalhsbEpUQklXSFlMQlVXT3NqaGtVNExFNEx2Vy1FMnFmMFlCc3luWWxoUUZ4Y1J6ZF9xOXBLbWozMjhDSkpLUVNKNU9QMHJHNmdQQ0xYWTZZSV9TclRGQQ?oc=5"
+        "n": "Flying (marchés)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3RJcF84ZE5kX2Qxb0hXNmFSRzdDMUhtOFVySkdQeVNhQXRLTDFLX1JYVWE4SDdMN1dIZ0VPMDVZUGZoTmNmSE1qNVJNWDFfMnlBZ2VnMHhsemxKNnAyako2WDl5ZHQ1U1QtS193X3BublBVV2U4TjAzeFRMc2VHNW1Sc0Y2Y0Z1S3luTXNFVWZQd25sNXBJc0pIUG5JMEVCTENOVEdBeXdudldD?oc=5"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
        }
       ]
      },
      {
-      "t": "Le rebond de la tech a fait le tour du monde : Tokyo +2,85 %, Euro Stoxx 50 +1,7 %, puis S&P 500 +3,2 % et Nasdaq +4,1 % à New York (Nvidia +11,8 %).",
+      "t": "La BoE a surpris en gardant son taux à 4 %, la BCE l'a monté à 2,75 % ; cette nuit vers 4h, la Banque du Japon devrait monter le sien à 1,50 %.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Forex Fundamentals",
+        "u": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027"
        }
       ]
      },
      {
-      "t": "Retour au calme : VIX à 20,4 (−14 %), indice dollar 106,07 (−0,5 %) ; le taux US 10 ans reste haut à 4,97 % et le Brent bondit de 4 %.",
+      "t": "Retour au calme : VIX à 20,4 (−14 %), indice dollar en baisse de 0,5 % ; mais le taux US 10 ans reste vers 4,97 % et le Brent approche 90 $.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
+        "n": "Flying (marchés)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
@@ -5558,11 +5653,11 @@
       ]
      },
      {
-      "t": "Micron, après la clôture : demande data centers en hausse pour 2027-2028 mais demande PC et grand public en baisse ; réaction très faible du contrat S&P 500.",
+      "t": "Micron recule d'environ 5 % après la clôture : la demande grand public baisse, un test pour les puces en Asie cette nuit.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9899583/Micron-Industry-data-center-demand-projection-for-DRAM-has-strengthened-above-prior-estimates-for-both-calendar-2027-and-2028-MU.aspx?xy=rss"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
        },
        {
         "n": "Financial Juice",
@@ -5576,7 +5671,7 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "ASX 200 stable à 8 724,4 (+0,03 %) : le gain du matin s'est effacé ; emploi mitigé (+17 900 emplois, chômage à 4,8 %, perte de 41 800 temps plein).",
+      "t": "Jeudi : ASX 200 stable à 8 724,4 (+0,03 %) malgré un emploi mitigé ; Nikkei +2,85 % vers 59 700, porté par l'électronique.",
       "s": [
        {
         "n": "Flying (marchés)",
@@ -5589,7 +5684,7 @@
       ]
      },
      {
-      "t": "Nikkei +2,85 % à 59 689, porté par l'électronique (+3,8 %) ; automobile en baisse (−0,6 %) ; yen vers 162 pour un dollar.",
+      "t": "Cette nuit, scénario : ASX 200 au-dessus de 8 724,4 avec la tech, l'or et l'énergie en tête ; AUD/USD au-dessus de 0,64.",
       "s": [
        {
         "n": "Flying (marchés)",
@@ -5597,7 +5692,20 @@
        },
        {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+        "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+       }
+      ]
+     },
+     {
+      "t": "Tokyo : hausse attendue de la BoJ à 1,50 % ; Nikkei en hausse limitée (moins de 1,5 %) à cause de Micron, banques devant l'indice.",
+      "s": [
+       {
+        "n": "Forex Fundamentals",
+        "u": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
        }
       ]
      }
@@ -5718,24 +5826,28 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Cette nuit : Sydney et Tokyo devraient suivre Wall Street ; réaction des valeurs de puces à Micron (Tokyo, puis ASML en Europe).",
+      "t": "0h30 : inflation japonaise ; vers 4h : Banque du Japon puis conférence d'Ueda ; le yen près de 162 reste sous surveillance.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Forex Fundamentals",
+        "u": "https://forexfundamentals.com/economic-calendar/jp-cpi/2026-12-17"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9899565/Micron-Q1-2027-Earnings-MU.aspx?xy=rss"
+        "n": "Forex Fundamentals",
+        "u": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+       },
+       {
+        "n": "InvestingCube",
+        "u": "https://www.investingcube.com/forex/usd-jpy-forecast-dollar-tops-162-as-boj-rate-decision-tests-yen/"
        }
       ]
      },
      {
-      "t": "Vendredi vers 4h : Banque du Japon (yen vers 162) ; 8h : ventes au détail britanniques (−0,3 % attendu) pour la livre après la pause de la BoE.",
+      "t": "Vendredi 8h : ventes au détail britanniques (−0,3 % attendu) pour la livre après la pause de la BoE.",
       "s": [
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+        "n": "Flying (marchés)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
@@ -5743,8 +5855,8 @@
       "t": "Vendredi 16h : moral des ménages de l'Université du Michigan et attentes d'inflation (3,5 % le mois dernier).",
       "s": [
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+        "n": "Flying (marchés)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
