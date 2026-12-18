@@ -2,180 +2,6 @@
  "items": [
   {
    "at": "2026-12-14T22:49:16Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Lundi, l'ASX 200 a fini presque stable à 8 865,7 points (−0,1 %) : Woodside a chuté de 4,6 % avec le pétrole, les mineurs et les compagnies aériennes ont monté.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ]
-      },
-      {
-       "t": "Ensuite, Wall Street a reculé d'environ 1 % (S&P 500 −1,15 % à 6 985, Nasdaq −1,18 %) : Meta, Nvidia et les banques ont pesé, le VIX est monté à 24,6.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD est passé sous 0,65 pour la première fois depuis 13 mois (vers 0,646) : la Fed vient de monter ses taux alors que la RBA est restée à 4,85 %, et NAB prévoit désormais des baisses de la RBA en 2027.",
-       "s": [
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0M4NVRHcENna1hyZ3pvNXhPa01zYzdrRDREcXZxdG9pdHJZdVYzSGwwdlpGQ0gyS3A4UHVMTlhnSjNDc05maFlUMllWWDhET2hPalJaX1RmZHh3REYtSGZyWUhhcTVlU3J2aFlFMmZPUW5aQU9nOENGV1FIdy1MR2xDWDJ3SDhkTjhJenNXSGJNZ0Q4TU52UUttM3NkT1B2bDFOSFhTUmljVkN0R0loUW5HUThTZw?oc=5"
-        },
-        {
-         "n": "mpamag.com",
-         "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOby01MlNFNmZRX21RV0F6ZEhkVmFoSW1xUG1CZXZWR25qTk12M0ZrcXpxcHMtYjAzVWszbTNwMTJBQ3RKNm9UanB0QVM1c2V2ZU5JbG50SWZRLVppMmZRbkF2cXoySF9sd1F5dl8tYUp3UTJ6bGFxRGowcWc3ZGRoM3JKbS1LZjJiaDlibUkzWkdPd045?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Juste avant l'ouverture, Christopher Kent (RBA) a parlé des réserves de change : la RBA a vendu environ 36 tonnes d'or, un peu moins de la moitié de son stock.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9893793/Reserve-Bank-of-Australia-assistant-gov-Kent-RBA-has-sold-about-36-tonnes-of-gold--just-below-half-of-its-reserves.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "L'or a perdu 1,5 % et le Brent tient vers 84,5 $ après les propos de Trump sur une « offensive » contre l'Iran.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Scénario central : ouverture en baisse de l'ASX 200 (sillage de Wall Street) et clôture sous 8 865,7 points, la clôture de lundi.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-        }
-       ]
-      },
-      {
-       "t": "Les mineurs d'or (Northern Star, Evolution) font moins bien que l'indice après la baisse de l'or de 1,5 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La tech australienne (WiseTech, Xero, NextDC) limite ses pertes grâce aux bons résultats d'Oracle publiés après la clôture de New York.",
-       "s": [
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9893703/ORCL-Oracle-Q2-Earnings--Q3FY-Guidance.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD reste sous 0,6500 pendant toute la séance de Sydney : écart Fed-RBA et dollar près de ses plus hauts de l'année.",
-       "s": [
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0h30 (Paris) : confiance des consommateurs Westpac (−2,7 % le mois dernier).",
-       "s": [
-        {
-         "n": "ForexFactory",
-         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
-        }
-       ]
-      },
-      {
-       "t": "0h00 (Paris) : ouverture de Sydney ; seuils à suivre : 8 865,7 (clôture de lundi) et 8 800 points.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD autour de 0,6450-0,6500 : un rebond au-dessus de 0,65 montrerait que la vente s'essouffle.",
-       "s": [
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWV1cjNfNmlaU0M2ZWJKMkpPaUMwNVZoQkR5S0w0YlpKZmZCWXI3V05Qbm9LblJNdlgwbHZDU1NveXd1RWFvMnRvX3luMTBpNGdVVFRfbkFYMVcwUFRadi0xYkdSQlRfckJ6TVljUHdpNk01NTBlN2k4S0dlUmVpSXEtZ016YTN6YlNlTmUzdnVuSUtjU3lrdDFjaw?oc=5"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0M4NVRHcENna1hyZ3pvNXhPa01zYzdrRDREcXZxdG9pdHJZdVYzSGwwdlpGQ0gyS3A4UHVMTlhnSjNDc05maFlUMllWWDhET2hPalJaX1RmZHh3REYtSGZyWUhhcTVlU3J2aFlFMmZPUW5aQU9nOENGV1FIdy1MR2xDWDJ3SDhkTjhJenNXSGJNZ0Q4TU52UUttM3NkT1B2bDFOSFhTUmljVkN0R0loUW5HUThTZw?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Pétrole et Moyen-Orient : toute nouvelle attaque près d'Ormuz ferait bouger Woodside et Santos.",
-       "s": [
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-14T22:49:16Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -5530,42 +5356,214 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-18T16:48:11Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Clôture en hausse partout, au plus haut du jour : Euro Stoxx 50 +1,2 % à 6 124,8, DAX +1,2 % à 25 479, CAC 40 +1,1 % à 8 166, FTSE 100 +1,05 % à 10 707, Stoxx 600 +1,2 % à 644,3.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Sur la semaine, l'Euro Stoxx 50 gagne 0,8 % et le DAX 0,65 %, mais le CAC 40 et le FTSE 100 perdent encore environ 0,8 %, malgré le rebond de jeudi et vendredi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "En tête : télécoms (+2 %), pétrole et gaz (+1,8 %), assurance (+1,7 %) et tech (+1,7 %) ; TotalEnergies +2 %, SAP +1,9 %, LVMH +1,5 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "En retrait : Novo Nordisk −2,2 %, seule grande valeur suivie en baisse ; services publics (+0,6 %) et santé (+0,7 %) font moins bien que l'indice.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Ce qui a fait bouger : le rebond de Wall Street (S&P 500 +1,5 % en séance), des ventes au détail britanniques meilleures que prévu (+0,3 % contre −0,3 %) et l'échéance trimestrielle des options.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Côté BCE, plusieurs membres gardent une nouvelle hausse sur la table et les débats sur les prévisions d'inflation ont été vifs, selon Reuters.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Ouverture de l'Euro Stoxx 50 au-dessus de 6 051,3 : démentie. L'indice a ouvert un peu en dessous (vers 6 041) avant de monter toute la journée.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Tech européenne moins bien que l'indice : démentie. Le secteur tech du Stoxx 600 a pris 1,7 % contre 1,2 % pour le Stoxx 600, ASML +1,2 % comme l'Euro Stoxx 50.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Énergie moins bien que l'indice : démentie. Malgré le Brent en baisse de 2,2 %, pétrole et gaz +1,8 % et TotalEnergies +2 %.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Euro Stoxx 50 en baisse sur la semaine : démentie. Clôture à 6 124,8, au-dessus de vendredi dernier (6 075) et du seuil de 6 121.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Livre au-dessus de 1,27 $ toute la séance : confirmée au dernier relevé, GBP/USD vers 1,278 (+0,16 %), aidée par des ventes au détail meilleures que prévu.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Les prévisions du matin étaient trop prudentes : quand Wall Street rebondit fort, l'Europe suit en général, même les secteurs qu'on pensait en retard.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le Brent en baisse n'a pas pesé sur les pétrolières : leur cours suit aussi le marché dans son ensemble, pas seulement le prix du pétrole.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9901002/Edison-QatarEnergy-extends-force-majeure-until-early-May-2027-51-LNG-cargoes-64-bcm-affected-since-April-2026-over-80-replaced-as-of-December-18th.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Semaine contrastée : Allemagne et zone euro en hausse, Paris et Londres encore en baisse ; la BCE et la BoE restent prudentes sur l'inflation.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-18T13:48:23Z",
+  "at": "2026-12-18T16:48:11Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Après le rebond géant de jeudi (S&P 500 +3,2 %, Nasdaq +4,1 %), Wall Street s'annonce prudente : futures du S&P 500 vers −0,1 %, Micron en baisse de 5 à 8 % avant-Bourse.",
+      "t": "L'Europe a fini la semaine en hausse pour la deuxième séance : Euro Stoxx 50 +1,2 % à 6 124,8, DAX +1,2 %, CAC 40 +1,1 %, FTSE 100 +1,05 %.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Wall Street poursuit son rebond malgré Micron : en séance, S&P 500 +1,5 % vers 7 307, Dow Jones +1,7 %, Nasdaq +1,45 %, VIX en baisse de 11 % à 18.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
-       }
-      ]
-     },
-     {
-      "t": "La Banque du Japon a monté son taux à 1,50 %, au plus haut depuis 31 ans, mais Ueda semble attendre les négociations salariales du printemps avant la suite.",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
-       },
-       {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Banques centrales plutôt dures : la BCE garde une hausse en 2027 sur la table, et Williams (Fed) estime que les perspectives impliquent des taux plus hauts.",
+      "t": "Banques centrales plutôt dures : la BoJ à 1,50 %, la BCE garde une hausse en 2027 sur la table, Williams (Fed) parle de taux plus hauts.",
       "s": [
        {
         "n": "investingLive",
@@ -5578,12 +5576,8 @@
       ]
      },
      {
-      "t": "Échéance record d'options aujourd'hui à New York (environ 9 000 milliards $) : volatilité possible jusqu'à la clôture de 22h.",
+      "t": "Échéance record d'options aujourd'hui à New York : volatilité possible jusqu'à la clôture de 22h.",
       "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
-       },
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
@@ -5627,20 +5621,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Clôture en forte hausse : Euro Stoxx 50 +1,7 % à 6 049,9, DAX +1,4 % à 25 168, CAC 40 +0,8 %, FTSE 100 +0,9 % à 10 590 ; ASML +6,3 %, Siemens +3,6 %.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
-       }
-      ]
-     },
-     {
-      "t": "Vendredi à mi-séance : Euro Stoxx 50 +0,4 % à 6 076, DAX +0,5 % à 25 295, CAC 40 +0,4 % à 8 104, FTSE 100 +0,3 % à 10 625.",
+      "t": "Clôture vendredi au plus haut du jour, tous les secteurs en hausse ; télécoms, pétrole et gaz, assurance et tech en tête, Novo Nordisk −2,2 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5649,19 +5630,24 @@
       ]
      },
      {
-      "t": "Ventes au détail britanniques de novembre meilleures que prévu (+0,3 % contre −0,3 %) ; plusieurs membres de la BCE (Wunsch, Zigman) évoquent un nouveau resserrement.",
+      "t": "Sur la semaine : Euro Stoxx 50 +0,8 %, DAX +0,65 %, CAC 40 et FTSE 100 environ −0,8 %.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Ventes au détail britanniques meilleures que prévu (+0,3 %) ; la livre se tient vers 1,278 $.",
       "s": [
        {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        "u": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/"
        },
        {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900635/ECBs-Wunsch-More-tightening-may-be-needed-to-hit-2-goal.aspx?xy=rss"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5680,11 +5666,11 @@
       ]
      },
      {
-      "t": "Avant l'ouverture : futures quasi stables, Micron en baisse, Dell, Super Micro et HPE effacent leurs gains de jeudi ; scénario d'une ouverture sous 7 196,6 et d'un Nasdaq derrière le Dow.",
+      "t": "Vendredi en séance (17h45) : S&P 500 +1,5 % à 7 307, au-dessus de la clôture de jeudi (7 196,6) ; le Dow Jones (+1,7 %) devance le Nasdaq (+1,45 %).",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
         "n": "Financial Juice",
@@ -5727,34 +5713,21 @@
         "u": "https://mullls.github.io/Flying/"
        }
       ]
+     },
+     {
+      "t": "Londres et l'Europe : 1 prévision confirmée sur 5 (livre au-dessus de 1,27 $) ; ouverture, tech, énergie et bilan de la semaine démentis, le marché a été plus fort que prévu.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
      }
     ]
    },
    {
     "title": "Pour la suite",
     "points": [
-     {
-      "t": "15h30 : ouverture de New York ; 16h : moral des ménages du Michigan et attentes d'inflation.",
-      "s": [
-       {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
-       }
-      ]
-     },
-     {
-      "t": "17h30 : clôture de l'Europe, avec le bilan des prévisions du matin (ouverture au-dessus de 6 051, tech et énergie derrière l'indice).",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
-       }
-      ]
-     },
      {
       "t": "22h : clôture de New York et fin de l'échéance d'options ; 22h30 : positions CFTC de la semaine (S&P 500, euro, livre).",
       "s": [
@@ -5765,6 +5738,24 @@
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Lundi : Europe à surveiller au-dessus de 6 125 (Euro Stoxx 50) et 25 479 (DAX), les plus hauts de vendredi, avant une semaine de Noël aux volumes réduits.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Accord attendu entre l'UE et le Royaume-Uni pour reporter de deux ans les règles d'origine sur les voitures électriques (constructeurs européens).",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9900977/The-EU-and-the-UK-expected-to-agree-a-two-year-delay-to-the-post-Brexit-EV-trade-deal-to-avoid-tariffs---Sources.aspx?xy=rss"
        }
       ]
      }
