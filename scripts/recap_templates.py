@@ -314,7 +314,7 @@ def daily(path):
     for name, wm, watch in secs:
         d.band(name, y); y -= 36
         top = y
-        d.watermark(wm.upper(), W / 2, top - 5 - bh / 2, 110, 6, fw * 0.86)
+        d.watermark(wm.upper(), W / 2, top - 5 - bh / 2, 110, 0, fw * 0.86)
         d.lbox('Notes', M, top, nw, bh)
         h2 = (bh - 20) / 2
         yy = d.lbox(watch, sx, top, sw, h2) - 15
