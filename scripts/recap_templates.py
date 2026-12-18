@@ -1,4 +1,5 @@
 """Modèles PDF à remplir (formulaires) pour le Récap perso du Journal Flying.
+Champs sans limite de caractères (maxlen=0 ; reportlab coupe à 100 par défaut).
 Usage : python3 scripts/recap_templates.py  →  models/recap-quotidien.pdf, recap-hebdo.pdf, recap-mensuel.pdf
 """
 from reportlab.lib.pagesizes import A4
@@ -95,13 +96,13 @@ class Doc:
         if self.soft:
             c.setFillColor(white); c.setStrokeColor(self.A); c.setStrokeAlpha(0.35); c.setLineWidth(0.8)
             c.roundRect(x, top - h, w, h, min(8, h / 2.5), stroke=1, fill=1); c.setStrokeAlpha(1)
-            c.acroForm.textfield(name=self.fid(name), x=x + 4, y=top - h + 1, width=w - 8, height=h - 2, borderWidth=0, fillColor=None, borderColor=None, textColor=INK,
+            c.acroForm.textfield(maxlen=0, name=self.fid(name), x=x + 4, y=top - h + 1, width=w - 8, height=h - 2, borderWidth=0, fillColor=None, borderColor=None, textColor=INK,
                                  fontName='Helvetica', fontSize=9 if multi else 10, fieldFlags='multiline' if multi else '', tooltip=label or '')
             if advance:
                 self.y = top - h - 11
             return top - h
         c.setFillColor(self.A); c.rect(x, top - h, 2.5, h, stroke=0, fill=1)
-        c.acroForm.textfield(name=self.fid(name), x=x + 2.5, y=top - h, width=w - 2.5, height=h, borderColor=self.L, fillColor=FILL, textColor=INK,
+        c.acroForm.textfield(maxlen=0, name=self.fid(name), x=x + 2.5, y=top - h, width=w - 2.5, height=h, borderColor=self.L, fillColor=FILL, textColor=INK,
                              fontName='Helvetica', fontSize=9 if multi else 10, borderWidth=0.8, fieldFlags='multiline' if multi else '', forceBorder=True, tooltip=label or '')
         if advance:
             self.y = top - h - 12
@@ -137,10 +138,10 @@ class Doc:
                 if self.soft:
                     if i: c.setStrokeColor(LINE); c.setLineWidth(0.4); c.line(xs[i], top - rh + 2, xs[i], top - 1)
                     if r < rows - 1: c.setStrokeColor(LINE); c.setLineWidth(0.4); c.line(xs[i] + 2, top - rh, xs[i + 1] - 2, top - rh)
-                    c.acroForm.textfield(name=self.fid('t'), x=xs[i] + 2, y=top - rh + 1, width=xs[i + 1] - xs[i] - 4, height=rh - 2, borderWidth=0, fillColor=None, borderColor=None,
+                    c.acroForm.textfield(maxlen=0, name=self.fid('t'), x=xs[i] + 2, y=top - rh + 1, width=xs[i + 1] - xs[i] - 4, height=rh - 2, borderWidth=0, fillColor=None, borderColor=None,
                                          textColor=INK, fontName='Helvetica', fontSize=8)
                     continue
-                c.acroForm.textfield(name=self.fid('t'), x=xs[i], y=top - rh, width=xs[i + 1] - xs[i], height=rh, borderColor=LINE, fillColor=white if r % 2 == 0 else FILL,
+                c.acroForm.textfield(maxlen=0, name=self.fid('t'), x=xs[i], y=top - rh, width=xs[i + 1] - xs[i], height=rh, borderColor=LINE, fillColor=white if r % 2 == 0 else FILL,
                                      textColor=INK, fontName='Helvetica', fontSize=8, borderWidth=0.5, forceBorder=True)
             self.y -= rh
         self.y -= 12
@@ -192,70 +193,133 @@ def cover(d, period_label, extra=()):
         d.field(e, h=50)
 
 
+# Style du récap quotidien : croquis d'Alex du 18 déc. 2026 (bandeau bleu marine, titres dorés, fond gris clair,
+# barres bleu ciel par marché, grands filigranes). Champs multilignes à taille de police automatique :
+# le texte passe à la ligne et rétrécit pour rester entièrement visible dans la case.
+NAVY = HexColor('#2b377e'); GOLD = HexColor('#d9a85a'); PAPER = HexColor('#f1f0ec'); SKY = HexColor('#bfdbe9'); WMK = HexColor('#c9dfec'); BOX = HexColor('#5b66a3')
+DCUR = ['EUR', 'USD', 'GBP', 'CHF', 'AUD', 'NZD', 'CAD']
+
+
+class Daily:
+    def __init__(self, path):
+        self.c = canvas.Canvas(path, pagesize=A4)
+        self.c.setTitle('Récap quotidien'); self.c.setAuthor('Flying'); self.c.setSubject('Récap quotidien')
+        self.page, self.n = 0, 0
+
+    def fid(self, base):
+        self.n += 1
+        return f'p{self.page}_{base}_{self.n}'
+
+    def new(self, title_field=False):
+        c = self.c
+        if self.page:
+            c.showPage()
+        self.page += 1
+        c.setFillColor(PAPER); c.rect(0, 0, W, H, stroke=0, fill=1)
+        # bandeau bleu marine arrondi
+        c.setFillColor(NAVY); c.roundRect(18, H - 92, W - 36, 74, 14, stroke=0, fill=1)
+        # pastille « RÉCAP QUOTIDIEN » cerclée d'or
+        c.setStrokeColor(GOLD); c.setLineWidth(2.4); c.roundRect(M, H - 70, 178, 32, 16, stroke=1, fill=0)
+        c.setFillColor(GOLD); c.setFont('Helvetica-Bold', 15); c.drawCentredString(M + 89, H - 59, 'RÉCAP QUOTIDIEN')
+        if title_field:
+            tx = M + 205; tw = W - M - tx
+            c.setFillColor(HexColor('#c7cdea')); c.setFont('Helvetica', 8); c.drawString(tx + 6, H - 36, 'TITRE')
+            c.setStrokeColor(HexColor('#c7cdea')); c.setLineWidth(1); c.roundRect(tx, H - 74, tw, 32, 16, stroke=1, fill=0)
+            c.acroForm.textfield(maxlen=0, name=self.fid('titre'), x=tx + 12, y=H - 73, width=tw - 24, height=30, borderWidth=0, fillColor=None, borderColor=None,
+                                 textColor=white, fontName='Helvetica-Bold', fontSize=0, tooltip='Titre du jour')
+        c.setFillColor(HexColor('#8a93b8')); c.setFont('Helvetica', 6.5)
+        c.drawString(M, 14, 'Flying · Récap perso · remplis les champs puis importe ce PDF dans le Journal')
+        c.drawRightString(W - M, 14, f'{self.page} / 2')
+
+    def label(self, txt, x, y, size=9):
+        self.c.setFillColor(GOLD); self.c.setFont('Helvetica-Bold', size); self.c.drawString(x, y, txt.upper())
+
+    def box(self, x, top, w, h, tip='', multi=True):
+        """Case arrondie + champ qui couvre toute la case."""
+        c = self.c
+        c.setStrokeColor(BOX); c.setLineWidth(0.9); c.roundRect(x, top - h, w, h, min(10, h / 2.4), stroke=1, fill=0)
+        pad = 5 if h > 26 else 3
+        c.acroForm.textfield(maxlen=0, name=self.fid('f'), x=x + pad, y=top - h + 2, width=w - 2 * pad, height=h - 4, borderWidth=0, fillColor=None, borderColor=None,
+                             textColor=NAVY, fontName='Helvetica', fontSize=0, fieldFlags='multiline' if multi else '', tooltip=tip)
+
+    def lbox(self, txt, x, y, w, h, size=9):
+        """Libellé doré puis case dessous ; renvoie le bas de la case."""
+        self.label(txt, x, y, size)
+        self.box(x, y - 5, w, h, txt)
+        return y - 5 - h
+
+    def band(self, txt, y):
+        c = self.c
+        c.setFillColor(SKY); c.roundRect(M - 6, y - 10, W - 2 * M + 12, 30, 12, stroke=0, fill=1)
+        c.setFillColor(GOLD); c.setFont('Helvetica-Bold', 17); c.drawString(M + 8, y, txt.upper())
+
+    def watermark(self, txt, cx, cy, size, angle=0, maxw=None):
+        c = self.c; c.saveState()
+        if maxw:
+            size = min(size, maxw / c.stringWidth(txt, 'Helvetica-Bold', 1))
+        c.setFillColor(WMK); c.setFillAlpha(0.55); c.translate(cx, cy); c.rotate(angle)
+        c.setFont('Helvetica-Bold', size); c.drawCentredString(0, -size * 0.35, txt)
+        c.restoreState()
+
+    def score(self, txt, x, y):
+        c = self.c
+        c.setFillColor(GOLD); c.setFont('Helvetica-Bold', 8.5); c.drawString(x, y, txt.upper())
+        bx = x + 112
+        c.setStrokeColor(BOX); c.setLineWidth(0.9); c.roundRect(bx, y - 5, 20, 17, 4, stroke=1, fill=0)
+        c.acroForm.textfield(maxlen=1, name=self.fid('n'), x=bx + 1, y=y - 4, width=18, height=15, borderWidth=0, fillColor=None, borderColor=None,
+                             textColor=NAVY, fontName='Helvetica-Bold', fontSize=0, tooltip=txt + ' sur 5')
+        c.setFillColor(BOX); c.setFont('Helvetica', 11); c.drawString(bx + 24, y - 1, '/ 5')
+
+    def save(self):
+        self.c.save()
+
+
 def daily(path):
-    d = Doc(path, 'Récap quotidien', 'Récap quotidien · Forex, actions, crypto et économie', soft=True)
-    half = (W - 2 * M - 12) / 2; x2 = M + half + 12
+    d = Daily(path); c = d.c
+    fw = W - 2 * M; half = (fw - 18) / 2; x2 = M + half + 18
 
-    # Page 1 : vue d'ensemble
-    d.new('Récap du jour', 'Vue d\'ensemble avant la séance')
-    # emplacement pour un titre dans le bandeau
-    c = d.c; tx, tw2 = M + 195, W - 2 * M - 195 - 90
-    c.setFillColor(white); c.setFillAlpha(0.14); c.setStrokeColor(white); c.setStrokeAlpha(0.45); c.setLineWidth(0.8)
-    c.roundRect(tx, H - 52, tw2, 28, 9, stroke=1, fill=1); c.setFillAlpha(1); c.setStrokeAlpha(1)
-    c.setFillColor(HexColor('#bae6fd')); c.setFont('Helvetica-Bold', 6.5); c.drawString(tx + 8, H - 20, 'TITRE DU JOUR')
-    c.acroForm.textfield(name=d.fid('titre'), x=tx + 6, y=H - 51, width=tw2 - 12, height=26, borderWidth=0, fillColor=None, borderColor=None,
-                         textColor=white, fontName='Helvetica-Bold', fontSize=13, tooltip='Titre du jour')
-    d.field('Date et heure', h=20, w=half, multi=False)
-    d.scale('Énergie / concentration', 5, 'faible', 'au top')
-    d.scale('Confiance dans mon analyse', 5, 'faible', 'forte')
-    y0 = d.y
-    d.h('À retenir (3 points)')
-    yl = d.y
-    for i in range(3):
-        d.y = d.field(f'Point {i + 1}', h=20, w=half, multi=False, advance=False) - 10
-    yl_end = d.y
-    d.y = y0
-    # titre « Biais général » dans la colonne de droite
-    c = d.c; tw = c.stringWidth('Biais général', 'Helvetica-Bold', 10.5)
-    d.y -= 8
-    c.setFillColor(d.L); c.roundRect(x2, d.y - 4, tw + 22, 17, 8, stroke=0, fill=1)
-    c.setFillColor(d.A); c.circle(x2 + 8, d.y + 4.5, 3.2, stroke=0, fill=1)
-    c.setFillColor(d.D); c.setFont('Helvetica-Bold', 10.5); c.drawString(x2 + 16, d.y, 'Biais général')
-    d.y = yl
-    q = (half - 8) / 2
-    d.field('Risk-on / risk-off', h=20, x=x2, w=q, multi=False, advance=False); d.y = d.field('Dollar', h=20, x=x2 + q + 8, w=q, multi=False, advance=False) - 10
-    d.field('Actions', h=20, x=x2, w=q, multi=False, advance=False); d.y = d.field('Crypto', h=20, x=x2 + q + 8, w=q, multi=False, advance=False) - 10
-    d.field('En une phrase', h=20, x=x2, w=half, multi=False, advance=False)
-    d.y = yl_end
-    d.h('Contexte', 'eco')
-    d.row(['Ce qui a bougé hier et cette nuit', 'Géopolitique, matières premières'], h=40, multi=True)
-    d.row(['Ce que l\'économie me dit (synthèse)', 'Humeur, ce qui peut me perturber'], h=40, multi=True)
-    d.band('Forex', ZONE['fx'])
-    d.h('Les 7 devises', 'fx')
-    d.table(['Devise', 'Biais', 'Force (1-5)', 'Pourquoi (données, BC, flux)'], 7, [1, 1.2, 1, 6], rh=16, labels=CUR)
-    d.h('Notes Forex', 'fx')
-    d.y += 10
-    d.field('', h=102)
-    d.field('Positionnement (COT, Retail) et sentiment', h=36)
+    # Page 1
+    d.new(title_field=True)
+    y = H - 118
+    d.lbox('Date et heure', M, y, half, 24)
+    d.label('Analyse', x2, y + 2, 15)
+    d.score('Concentration', x2 + 14, y - 20)
+    d.score('Confiance', x2 + 14, y - 42)
+    y -= 66
+    y = d.lbox('Avis général', M, y, fw, 62) - 26
+    d.label('Bilan veille', M, y, 17); y -= 26
+    top = y
+    bottom = d.lbox('Débrief', M, top, half, 190)
+    sh = (190 - 2 * 20) / 3; yy = top
+    for t in ('Ce que j\'ai bien fait', 'Ce que j\'ai mal fait', 'À améliorer'):
+        yy = d.lbox(t, x2, yy, half, sh) - 15
+    y = bottom - 30
+    d.band('Forex', y); y -= 34
+    d.label('Devises', M, y, 12); y -= 10
+    rows_top = y; rh = 22
+    d.watermark('FX', W / 2 + 20, rows_top - 150, 230)
+    for k in DCUR:
+        c.setFillColor(NAVY); c.setFont('Helvetica-Bold', 9); c.drawString(M, y - rh / 2 - 3, k)
+        d.box(M + 36, y, fw - 36, rh - 4, k)
+        y -= rh
+    y -= 14
+    d.lbox('Notes', M, y, fw, y - 5 - 30)
 
-    # Page 2 : actions, crypto, plan et bilan
-    d.new('Actions, crypto et bilan', 'Les autres marchés, puis ce que j\'en retiens')
-    def market(main, side):
-        # partie principale à gauche, sentiment et biais empilés à droite (moitié de hauteur)
-        hh = 180; mw = (W - 2 * M) * 0.64; sx = M + mw + 10; sw = W - M - sx; y0 = d.y
-        d.field(main, h=hh, w=mw, advance=False)
-        sh = (hh - 13) / 2
-        d.y = d.field(side[0], h=sh, x=sx, w=sw, advance=False) - 10
-        d.field(side[1], h=sh, x=sx, w=sw, advance=False)
-        d.y = y0 - 3 - hh - 11
-    d.band('Actions', ZONE['stk'])
-    market('Indices (S&P, Nasdaq, CAC, DAX…), secteurs et valeurs à surveiller', ['Sentiment actions', 'Mon biais actions'])
-    d.band('Crypto', ZONE['cry'])
-    market('Bitcoin, Ether, altcoins : niveaux, tendance, actus', ['Sentiment (peur / avidité, flux ETF)', 'Mon biais crypto'])
-    d.band('Bilan du jour')
-    d.row(['Résultat (R)', 'Résultat (€/$)', 'Note /10'], h=20)
-    d.checks(['J\'ai suivi mon plan', 'J\'ai respecté mes stops', 'Pas de trade impulsif', 'J\'ai rempli mon journal'], cols=4)
-    d.row(['Ce que j\'ai bien fait', 'Ce que je dois améliorer', 'Pour demain'], h=75, multi=True)
+    # Page 2
+    d.new()
+    y = H - 126
+    nw = fw * 0.56; sx = M + nw + 18; sw = W - M - sx
+    secs = [('Equities', 'Equities', 'Valeurs à surveiller'), ('Crypto', 'Crypto', 'Cryptos à surveiller'), ('Matières premières', 'Mat. prem.', 'Matières à surveiller')]
+    avail = y - 24; sec_h = avail / 3; bh = sec_h - 71
+    for name, wm, watch in secs:
+        d.band(name, y); y -= 36
+        top = y
+        d.watermark(wm.upper(), W / 2, top - 5 - bh / 2, 110, 0, fw * 0.86)
+        d.lbox('Notes', M, top, nw, bh)
+        h2 = (bh - 20) / 2
+        yy = d.lbox(watch, sx, top, sw, h2) - 15
+        d.lbox('Biais', sx, yy, sw, h2)
+        y = top - 5 - bh - 30
     d.save()
 
 

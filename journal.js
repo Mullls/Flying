@@ -152,6 +152,11 @@ let rcB={k:'',b:null};
 // Lecteur PDF intégré (iPhone/iPad : les fenêtres et onglets blob y sont peu fiables)
 const PDFJS='https://unpkg.com/pdfjs-dist@4.10.38/legacy/build/';
 const rcTouch=()=>/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
+// Champ de formulaire : la police rétrécit pour que tout le texte reste visible dans la case (comme le PDF enregistré).
+function rvFit(el){const base=parseFloat(getComputedStyle(el).fontSize)||12,ta=el.tagName==='TEXTAREA';
+ const fit=()=>{let f=base;el.style.fontSize=f+'px';const over=()=>ta?el.scrollHeight>el.clientHeight+1:el.scrollWidth>el.clientWidth+1;
+  while(over()&&f>base*.4){f-=.5;el.style.fontSize=f+'px'}if(ta)el.style.lineHeight='1.15'};
+ el.addEventListener('input',fit);fit()}
 async function rcView(k,b){let ov=$('rcview');if(!ov){ov=document.createElement('div');ov.id='rcview';document.body.appendChild(ov)}
  if(!$('pdfjs-css')){const l=document.createElement('link');l.id='pdfjs-css';l.rel='stylesheet';l.href=PDFJS.replace('legacy/build/','web/pdf_viewer.css');document.head.appendChild(l)}
  const n=(rcGet()[k]||{}).n||'récap.pdf';let doc=null,dirty=false;
@@ -176,6 +181,7 @@ async function rcView(k,b){let ov=$('rcview');if(!ov){ov=document.createElement(
    await pg.render({canvasContext:c.getContext('2d'),viewport:v,annotationMode:lib.AnnotationMode.ENABLE_FORMS,annotationStorage:doc.annotationStorage}).promise;
    const layer=new lib.AnnotationLayer({div:al,page:pg,viewport:vc.clone({dontFlip:true}),accessibilityManager:null,annotationCanvasMap:null,annotationEditorUIManager:null,structTreeLayer:null});
    await layer.render({viewport:vc.clone({dontFlip:true}),div:al,annotations:await pg.getAnnotations({intent:'display'}),page:pg,linkService:link,renderForms:true,annotationStorage:doc.annotationStorage,enableScripting:false,hasJSActions:false,fieldObjects:null})}
+  box.querySelectorAll('.annotationLayer :is(textarea,input[type=text],input:not([type]))').forEach(rvFit);
   const sb=ov.querySelector('[data-rv="save"]');doc.annotationStorage.onSetModified=()=>{dirty=true;sb.disabled=false;sb.textContent='💾 Enregistrer'};
  }catch(e){$('rvb').innerHTML='<p class="rvw">Impossible d\'afficher le PDF ici ('+esc(e.message||e)+'). Utilise 📤 pour l\'ouvrir dans une autre appli.</p>'}}
 async function rcOpen(k,w){const o=rcGet();let b=await getImg(k);if(!b&&syncOn()){try{const r=await gh('journal/recap/'+k+'.pdf',{raw:1});if(r.ok){b=await r.blob();await putImg(k,b)}}catch(e){}}
