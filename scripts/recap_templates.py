@@ -289,7 +289,7 @@ def daily(path):
     y = d.lbox('Avis général', M, y, fw, 62) - 26
     d.label('Bilan veille', M, y, 17); y -= 26
     top = y
-    bottom = d.lbox('Brief', M, top, half, 190)
+    bottom = d.lbox('Débrief', M, top, half, 190)
     sh = (190 - 2 * 20) / 3; yy = top
     for t in ('Ce que j\'ai bien fait', 'Ce que j\'ai mal fait', 'À améliorer'):
         yy = d.lbox(t, x2, yy, half, sh) - 15
