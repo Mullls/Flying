@@ -1,218 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-14T21:48:29Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Wall Street finit en nette baisse : S&P 500 −1,15 % à 6 985 (sous 7 000), Nasdaq −1,18 % à 23 309, Dow Jones −1,01 % à 48 500, Russell 2000 −0,97 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Retournement dans la journée : le S&P 500 a ouvert en hausse et touché 7 122 vers 16h30 (Paris), puis a reculé tout l'après-midi, avec une dernière baisse dans la dernière demi-heure.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Eurasia Business News",
-         "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZUV6blNnM1lzenVvN1V4M01QNFk3Q09vMzNTOFpSLWtQcnRkd1lQbUJBaHczWDUyR3BoRllIVDhXaDY0cV9JeGJkTktteVhQOXNrU1dDY0xfbXk2WnFZQXhIVG1GTGtaQjZTNG1QYV9Nb2JGZ3I1MTFfWXVEcUVYOE40MFg0ak5yX0dDbG1aZkxaSXVYREZtTW1LWkU3VEhoekVtM0o0c1ZsTjRja1owcDdya1NDVDhJOWZUdXRDbmJBZnd3cDd6VjUxRm5SOHhtUnR4TFFGcXVIQQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Plus fortes baisses : Meta −4,1 % (panne d'Instagram, Facebook et WhatsApp), Nvidia −3,1 % (le ministre de la Justice parle de plusieurs enquêtes, des sénateurs veulent bloquer ses ventes de puces en Chine), JPMorgan −2,9 %, Microsoft −2,7 % ; Bristol-Myers −8,4 % après l'échec d'un médicament anti-AVC.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9893647/US-AG-Blanche-on-Nvidia-scandal-Multiple-investigations-underway-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "Peu de hausses : Tesla +3,8 %, services publics +0,8 % ; la technologie (−1,9 %) et la communication (−1,9 %) sont les secteurs les plus faibles.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Ce qui a pesé : les doutes sur le financement de l'IA (un analyste baisse ses prévisions pour Nvidia), et Trump qui évoque une « offensive » contre l'Iran ; le VIX monte à 24,6 (+5,9 %).",
-       "s": [
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Après la clôture, Oracle bat les attentes (chiffre d'affaires ajusté 22,1 Md$ contre 21,3 attendus, bénéfice par action 2,04 $ contre 1,89, cloud +80 %) et l'action grimpe hors séance, portée par de nouveaux contrats cloud avec Google et Meta.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9893703/ORCL-Oracle-Q2-Earnings--Q3FY-Guidance.aspx?xy=rss"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : ouverture en hausse du S&P 500 au-dessus de 7 066. Résultat : confirmé, ouverture vers 7 097 et plus haut à 7 122, avant la chute.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : le Nasdaq fait mieux que le Dow à l'ouverture. Résultat : confirmé à l'ouverture (Nasdaq ≈ +0,6 %, Dow stable) ; en clôture les deux baissent d'environ 1 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : le VIX reste au-dessus de 20 toute la séance. Résultat : confirmé, il finit à 24,6 en hausse de 5,9 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : rebond limité, S&P 500 sous 7 150 en clôture. Résultat : en partie, il finit bien sous 7 150, mais il n'y a pas eu de rebond du tout (−1,15 %).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5"
-        }
-       ],
-       "v": "mixte"
-      },
-      {
-       "t": "Prévu : Meta fait moins bien que la tech après la panne. Résultat : confirmé, Meta −4,1 % contre −1,9 % pour le secteur technologique.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-        }
-       ],
-       "v": "ok"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Le marché vend encore les hausses : le rebond du matin a été effacé, signe que la confiance dans la tech et l'IA (Nvidia) reste fragile.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "Oracle peut changer l'ambiance demain : si sa hausse hors séance tient, la tech pourrait rebondir en Asie et à l'ouverture de New York ; Micron publie plus tard dans la semaine.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "Semaine chargée en banques centrales : prix à la production américains demain 14h30 (Paris), puis BCE et BoE jeudi ; le dollar reste près de ses plus hauts de l'année (indice 105,9).",
-       "s": [
-        {
-         "n": "ForexFactory",
-         "u": "https://www.forexfactory.com/calendar?day=dec15.2026"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-14T22:49:16Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5514,33 +5302,244 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-18T13:48:23Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Jeudi, Wall Street a signé un de ses plus gros rebonds de l'année : S&P 500 +3,2 % à 7 196,6, Nasdaq +4,1 % à 24 420, Dow Jones +2,2 % à 48 974 ; Nvidia +11,8 %, tech +5,7 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        }
+       ]
+      },
+      {
+       "t": "Après la clôture, Micron a battu les prévisions (chiffre d'affaires record) mais son patron a signalé des fissures dans la demande de mémoire NAND : l'action recule de 5 à 8 % avant-Bourse, malgré BofA qui relève son objectif à 1 100 $.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900700/BofA-Global-Research-raises-Micron-price-objective-to-1100-from-950.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Les futures du S&P 500 sont quasi stables (−0,1 % vers 7 187) ; Dell, Super Micro et HPE ont effacé leurs gains de jeudi.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "L'Europe monte doucement à mi-séance : Euro Stoxx 50 +0,4 % à 6 076, DAX +0,5 %, CAC 40 +0,4 %, FTSE 100 +0,3 % ; ventes au détail britanniques meilleures que prévu (+0,3 % contre −0,3 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        },
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+        }
+       ]
+      },
+      {
+       "t": "John Williams (Fed de New York) juge que les perspectives « impliquent des taux plus hauts » et que l'incertitude sur l'IA crée de la volatilité ; le taux US à 10 ans est vers 4,98 %.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900790/Feds-Williams-Current-outlook-does-imply-higher-rates.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900792/Feds-Williams-Monetary-policy-needs-to-be-more-restrictive-to-balance-activity---CNBC.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900801/Feds-Williams-Uncertainty-around-AI-is-creating-market-volatility.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le S&P 500 ouvre sous sa clôture de jeudi (7 196,6), car les futures sont légèrement négatifs et Micron pèse sur les puces.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Micron finit la séance en baisse d'au moins 4 %, l'inquiétude sur la demande prenant le pas sur les relèvements d'objectifs des analystes.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900700/BofA-Global-Research-raises-Micron-price-objective-to-1100-from-950.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le Nasdaq fait moins bien que le Dow Jones sur la séance : prises de bénéfices sur la tech après +4,1 % jeudi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Séance agitée à cause de l'échéance record d'options (environ 9 000 milliards $) : écart entre le plus haut et le plus bas du S&P 500 supérieur à 1 %.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le S&P 500 finit quand même la semaine en hausse, au-dessus de 7 046,6 (clôture de vendredi dernier), alors que le Dow Jones reste sous 49 148,6 et finit la semaine en baisse.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "15h30 : ouverture de New York, jour de « quadruple sorcière » (échéance trimestrielle des options et futures) : volumes et mouvements brusques possibles en fin de séance.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+        }
+       ]
+      },
+      {
+       "t": "16h : moral des ménages de l'Université du Michigan (55,8 attendu) et attentes d'inflation (3,5 % le mois dernier) ; un chiffre d'inflation plus haut renforcerait le discours de Williams.",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900790/Feds-Williams-Current-outlook-does-imply-higher-rates.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : S&P 500 7 196,6 et 7 046,6 (bilan de la semaine), Nasdaq 24 420, Dow Jones 48 974 ; VIX vers 20,8.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Valeurs : Micron, Nvidia (demande aux « neoclouds » de signaler les violations des contrôles d'exportation), Morgan Stanley (abaissée par Oppenheimer).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900771/Nvidia-asks-neoclouds-to-report-export-control-violations---CNBC-NVDA.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900772/Oppenheimer-cut-Morgan-Stanley-Rating-to-underperform-from-perform-MS.aspx?xy=rss"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+        }
+       ]
+      },
+      {
+       "t": "Dollar : indice vers 106,2, EUR/USD vers 1,0705 ; l'or recule de 2 % vers 3 650 $, en route pour une deuxième baisse hebdomadaire.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVR"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-18T06:48:58Z",
+  "at": "2026-12-18T13:48:23Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "La Banque du Japon a monté son taux à 1,50 %, au plus haut depuis 31 ans, et prévoit de continuer ; vote 7 contre 2.",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900020/BOJ-board-members-Asada-Sato-opposed-decision-on-rates.aspx?xy=rss"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900030/BoJ-expect-to-continue-hiking-interest-rates-amid-economic-conditions.aspx?xy=rss"
-       }
-      ]
-     },
-     {
-      "t": "Le rebond de jeudi à Wall Street (S&P 500 +3,2 %, Nasdaq +4,1 %) s'est prolongé en Asie, mais plus doucement : Nikkei +1,04 % au-dessus de 60 000, ASX 200 +0,73 %.",
+      "t": "Après le rebond géant de jeudi (S&P 500 +3,2 %, Nasdaq +4,1 %), Wall Street s'annonce prudente : futures du S&P 500 vers −0,1 %, Micron en baisse de 5 à 8 % avant-Bourse.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5548,33 +5547,46 @@
        },
        {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
        }
       ]
      },
      {
-      "t": "Le dollar recule : AUD/USD +1,35 % vers 0,6467, dollar-yen vers 160,8, EUR/USD vers 1,0733.",
+      "t": "La Banque du Japon a monté son taux à 1,50 %, au plus haut depuis 31 ans, mais Ueda semble attendre les négociations salariales du printemps avant la suite.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
        },
        {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900193/Dollaryen-extends-losses-last-down-043-at-160820.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Micron a perdu plus de 6 % après la clôture américaine : les valeurs de puces asiatiques ont moins monté que le reste.",
+      "t": "Banques centrales plutôt dures : la BCE garde une hausse en 2027 sur la table, et Williams (Fed) estime que les perspectives impliquent des taux plus hauts.",
       "s": [
        {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9900790/Feds-Williams-Current-outlook-does-imply-higher-rates.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Échéance record d'options aujourd'hui à New York (environ 9 000 milliards $) : volatilité possible jusqu'à la clôture de 22h.",
+      "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
        }
       ]
      }
@@ -5628,28 +5640,28 @@
       ]
      },
      {
-      "t": "Ce matin, scénario : ouverture au-dessus de 6 051 pour l'Euro Stoxx 50, tech et énergie derrière l'indice, mais semaine qui reste en baisse.",
+      "t": "Vendredi à mi-séance : Euro Stoxx 50 +0,4 % à 6 076, DAX +0,5 % à 25 295, CAC 40 +0,4 % à 8 104, FTSE 100 +0,3 % à 10 625.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
        }
       ]
      },
      {
-      "t": "8h : ventes au détail britanniques (−0,3 % attendu) ; la livre est vers 1,279 face au dollar après la pause surprise de la BoE.",
+      "t": "Ventes au détail britanniques de novembre meilleures que prévu (+0,3 % contre −0,3 %) ; plusieurs membres de la BCE (Wunsch, Zigman) évoquent un nouveau resserrement.",
       "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+       },
        {
         "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9900635/ECBs-Wunsch-More-tightening-may-be-needed-to-hit-2-goal.aspx?xy=rss"
        }
       ]
      }
@@ -5668,19 +5680,24 @@
       ]
      },
      {
-      "t": "Nvidia +11,8 % malgré l'audition de Lutnick sur les puces passées en Chine ; Trump veut prolonger l'accord commercial avec la Chine au-delà du 10 janvier.",
+      "t": "Avant l'ouverture : futures quasi stables, Micron en baisse, Dell, Super Micro et HPE effacent leurs gains de jeudi ; scénario d'une ouverture sous 7 196,6 et d'un Nasdaq derrière le Dow.",
+      "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Le S&P 500 est en hausse d'environ 2,1 % sur la semaine, le Dow Jones encore en légère baisse.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9899494/Trump-on-chips-sent-to-China-We-fight-very-hard-for-advanced-chips-to-remain-in-our-control-NVDA.aspx?xy=rss"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss"
        }
       ]
      }
@@ -5717,7 +5734,7 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "8h : ventes au détail britanniques et GfK allemand ; 9h : ouverture de l'Europe ; 12h15 : sommet européen.",
+      "t": "15h30 : ouverture de New York ; 16h : moral des ménages du Michigan et attentes d'inflation.",
       "s": [
        {
         "n": "ForexFactory",
@@ -5726,24 +5743,28 @@
       ]
      },
      {
-      "t": "15h30 : ouverture de New York, jour de quadruple sorcière ; 16h : moral des ménages du Michigan et attentes d'inflation.",
+      "t": "17h30 : clôture de l'Europe, avec le bilan des prévisions du matin (ouverture au-dessus de 6 051, tech et énergie derrière l'indice).",
       "s": [
        {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
-       }
-      ]
-     },
-     {
-      "t": "Le dollar-yen au-dessus de 160 reste la zone à surveiller pour une éventuelle intervention de Tokyo.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900193/Dollaryen-extends-losses-last-down-043-at-160820.aspx?xy=rss"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+       }
+      ]
+     },
+     {
+      "t": "22h : clôture de New York et fin de l'échéance d'options ; 22h30 : positions CFTC de la semaine (S&P 500, euro, livre).",
+      "s": [
+       {
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec18.2026"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9900798/US-Sentiment-MU-Earnings-Stalls-the-2-Day-Run-Triple-Witching-to-add-Volatility-into-the-Weekend---FJElite.aspx?xy=rss"
        }
       ]
      }
