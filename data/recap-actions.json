@@ -2,335 +2,6 @@
  "items": [
   {
    "at": "2026-12-15T06:49:12Z",
-   "slot": "close-syd",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "L'ASX 200 finit en baisse de 0,31 % à 8 838,3 points (All Ordinaries −0,20 % à 8 961,3), après la chute de Wall Street lundi.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Plus fortes hausses : Silex Systems +6,9 %, Ora Banda Mining +5,8 %, A2 Milk +5,6 % ; Coles +1,9 % grâce à des livraisons supplémentaires.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        }
-       ]
-      },
-      {
-       "t": "Plus fortes baisses : APA Group environ −8 %, Elsight −3,8 %, Barrenjoey −3 %.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        }
-       ]
-      },
-      {
-       "t": "Par secteur : immobilier (+2 %) et consommation de base (+1,9 %) en tête ; services publics (−2,7 %) et finance (−1,5 %) en queue.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        }
-       ]
-      },
-      {
-       "t": "Le moral des ménages (Westpac) a rebondi de 6,7 % à 83,5 après la pause de la RBA, mais reste près de ses plus bas historiques.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        },
-        {
-         "n": "Bloomberg",
-         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXRjTHlfSHhSU0dPeFIwdlE2cmtHRFJ6c3FfYndnWDRpal94NXd0cTVfY2IzcjJiamc5XzRQUVM0WXRHYlgybGpHM0FvODQzMDVpUWZnRTg5Rm1LVU5OODl3emNrTUdnbWlMNnBGUktmQU9FWHJVdkhPNFYzZFpWVkloaDdQWTM0REJiazctOGhmaHBmeUhQNWR3NkRvQlFCQVhDcnZqSjMyajF0RFc2eVJaZ0tHQQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD est tombé vers 0,644, plus bas depuis plus d'un an : dollar fort et Fed plus dure que la RBA ; la RBA a aussi annoncé avoir vendu près de la moitié de son or.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZxblUwQ0NJX3pLbmYzNHN2Uk5UNlV1em5OaFBUSmNOd2x4Y1RPQUR6dXVzTFhJRFR3MDY0eGE2R2d2Zi1mWExMdmxyaVl0bVplbmprMUlGd1RiLWc0YzJuNFF2Y3kxTDUwd2o1Y0l3aWNvZlhvNTVtOUxyWGhvbzJsSXBjbUN3S1VjWkZqZkhLQlBEZ2QtaGVNRjhKR3hkdzN6dXh5VVJnY1FDOHY3OHh5ekt2dEtKc19qVTZRb3BQODZMQjFJ?oc=5"
-        },
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : ouverture en baisse et clôture sous 8 865,7. Résultat : clôture à 8 838,3 (−0,31 %).",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : les mineurs d'or font moins bien que l'indice. Résultat : l'or a un peu remonté (+0,3 %) et Ora Banda a pris 5,8 %.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        }
-       ],
-       "v": "ko"
-      },
-      {
-       "t": "Prévu : la tech limite ses pertes grâce à Oracle. Résultat : l'indice a peu baissé, mais les gains sont venus de l'immobilier et de la consommation de base, pas de la tech.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        }
-       ],
-       "v": "mixte"
-      },
-      {
-       "t": "Prévu : l'AUD/USD reste sous 0,6500 toute la séance. Résultat : il a fini vers 0,644.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZxblUwQ0NJX3pLbmYzNHN2Uk5UNlV1em5OaFBUSmNOd2x4Y1RPQUR6dXVzTFhJRFR3MDY0eGE2R2d2Zi1mWExMdmxyaVl0bVplbmprMUlGd1RiLWc0YzJuNFF2Y3kxTDUwd2o1Y0l3aWNvZlhvNTVtOUxyWGhvbzJsSXBjbUN3S1VjWkZqZkhLQlBEZ2QtaGVNRjhKR3hkdzN6dXh5VVJnY1FDOHY3OHh5ekt2dEtKc19qVTZRb3BQODZMQjFJ?oc=5"
-        }
-       ],
-       "v": "ok"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Sydney a mieux résisté que le reste de l'Asie (Kospi −4 %) : peu de valeurs de puces dans l'indice australien.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD reste la devise faible de la région : sous 0,65, avec les chiffres chinois décevants et l'écart de taux avec la Fed.",
-       "s": [
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZxblUwQ0NJX3pLbmYzNHN2Uk5UNlV1em5OaFBUSmNOd2x4Y1RPQUR6dXVzTFhJRFR3MDY0eGE2R2d2Zi1mWExMdmxyaVl0bVplbmprMUlGd1RiLWc0YzJuNFF2Y3kxTDUwd2o1Y0l3aWNvZlhvNTVtOUxyWGhvbzJsSXBjbUN3S1VjWkZqZkhLQlBEZ2QtaGVNRjhKR3hkdzN6dXh5VVJnY1FDOHY3OHh5ekt2dEtKc19qVTZRb3BQODZMQjFJ?oc=5"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-15T06:49:12Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 finit en baisse de 0,83 % à 58 198 points, après avoir perdu jusqu'à 1,1 % dans la matinée.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        }
-       ]
-      },
-      {
-       "t": "Les valeurs de puces et d'IA ont pesé : Advantest −3,9 % et SoftBank Group −2 % en matinée, dans le sillage de Nvidia.",
-       "s": [
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        },
-        {
-         "n": "WSJ",
-         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Par secteur (ETF TOPIX-17) : banques −2,4 %, pharmacie −2,2 %, énergie −2 % ; électricité et gaz +0,8 %, machines +0,5 %, transport +0,4 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le reste de l'Asie a souffert : Kospi −4 % sous 5 000, Hang Seng −1 %, après des chiffres chinois décevants (production industrielle +4,6 %, ventes au détail +0,5 %).",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen est resté vers 161,7-161,8, près de son plus haut depuis 21 mois.",
-       "s": [
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le Nikkei rend une partie du rebond de lundi sans passer sous 57 500. Résultat : −0,83 % à 58 198.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : les valeurs d'IA font moins bien que l'indice. Résultat : Advantest −3,9 % et SoftBank −2 % en matinée, contre −1,1 % pour l'indice.",
-       "s": [
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : le dollar-yen reste entre 161 et 162,5, sans intervention. Résultat : vers 161,7-161,8, pas d'intervention.",
-       "s": [
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : les banques (MUFG, SMFG) font mieux que l'indice. Résultat : l'ETF des banques a perdu 2,4 %, plus que l'indice.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ],
-       "v": "ko"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Les bons résultats d'Oracle n'ont pas suffi : les doutes sur le financement de l'IA (Nvidia qui laisse Amazon payer plus tard) pèsent encore sur les puces asiatiques.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9894317/Nvidia-tells-Amazon-it-can-postpone-chip-payments-for-up-to-a-year-FT.aspx?xy=rss"
-        },
-        {
-         "n": "WSJ",
-         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Les banques japonaises n'ont pas profité de l'attente d'une hausse de la BoJ vendredi : le marché vend le risque avant les décisions de la semaine.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-15T06:49:12Z",
    "slot": "pre-ldn",
    "blocks": [
     {
@@ -5534,10 +5205,360 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-20T22:49:00Z",
+   "slot": "pre-syd",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Vendredi, l'ASX 200 a fini en hausse de 0,73 % à 8 788,3, porté par les banques, la tech et l'immobilier coté, mais il recule pour la deuxième semaine (plus de 4 % en deux semaines) ; +0,85 % depuis janvier.",
+       "s": [
+        {
+         "n": "CommBank",
+         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+        }
+       ]
+      },
+      {
+       "t": "Wall Street a fini la semaine en forte hausse vendredi soir : S&P 500 +1,46 % à 7 301,3, Nasdaq +1,92 %, après la clôture de Sydney.",
+       "s": [
+        {
+         "n": "Seeking Alpha",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD est remonté à 0,6464 contre 0,6403 jeudi, mais reste environ 8 % sous son niveau de début novembre.",
+       "s": [
+        {
+         "n": "CommBank",
+         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+        }
+       ]
+      },
+      {
+       "t": "Dimanche : la Chine annonce une politique budgétaire plus active pour 2027 et accepte un yuan qui monte doucement, un appui possible pour les minières australiennes.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/"
+        }
+       ]
+      },
+      {
+       "t": "Dimanche aussi : les Houthis disent avoir visé une station de pompage d'oléoduc près de Riyad et le port de Jazan en Arabie saoudite ; Riyad n'a pas confirmé.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902445/Saudiled-coalition-marine-pier-at-Saudi-Arabias-Jazan-port-targeted-by-Yemens-Houthis.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902373/No-Saudi-confirmation-of-Houthi-claim.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "L'ASX 200 ouvre en hausse pour rattraper la fin de semaine de Wall Street et termine au-dessus de 8 788,3.",
+       "s": [
+        {
+         "n": "Seeking Alpha",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
+        },
+        {
+         "n": "CommBank",
+         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+        }
+       ]
+      },
+      {
+       "t": "Banques et tech restent devant l'indice, comme vendredi, avec le soutien de la hausse du Nasdaq.",
+       "s": [
+        {
+         "n": "CommBank",
+         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+        },
+        {
+         "n": "Seeking Alpha",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Minières et énergie soutenues : annonce budgétaire chinoise et risque de hausse du pétrole après les attaques houthies ; à vérifier si le Brent dépasse 87,8 $.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD reste au-dessus de 0,64 pendant toute la séance, avant les minutes de la RBA mardi.",
+       "s": [
+        {
+         "n": "CommBank",
+         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Ouverture de Sydney à 0 h (heure de Paris), clôture à 6 h ; semaine de Noël, volumes réduits attendus.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux ASX 200 : 8 788 (clôture de vendredi) puis 8 838 en haut, 8 724 en bas.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "CommBank",
+         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+        }
+       ]
+      },
+      {
+       "t": "AUD/USD autour de 0,6464 ; seuil de 0,64 en dessous.",
+       "s": [
+        {
+         "n": "CommBank",
+         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+        }
+       ]
+      },
+      {
+       "t": "Mardi 1 h 30 (heure de Paris) : minutes de la réunion de décembre de la RBA, qui avait laissé son taux à 4,85 % après cinq hausses.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/rba-set-to-pause-at-4-85-after-five-hikes-but-february-stays-live/"
+        }
+       ]
+      },
+      {
+       "t": "Pétrole : réaction du Brent (87,8 $ vendredi) aux attaques houthies du week-end.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-20T22:49:00Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Vendredi, le Nikkei 225 a fini en hausse de 1,2 % à 60 482,35, porté par la tech, le jour de la hausse de taux de la Banque du Japon.",
+       "s": [
+        {
+         "n": "Kotak Neo",
+         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
+        }
+       ]
+      },
+      {
+       "t": "La BoJ a monté son taux de 1,25 % à 1,50 % (vote 7 contre 2), plus haut depuis 31 ans ; le nouveau taux s'applique dès ce lundi 21 décembre.",
+       "s": [
+        {
+         "n": "Kotak Neo",
+         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+        }
+       ]
+      },
+      {
+       "t": "Le yen reste faible : le dollar-yen est resté au-dessus de 160 malgré la hausse, Ueda n'ayant donné aucun rythme pour la suite.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        }
+       ]
+      },
+      {
+       "t": "Wall Street a fini en forte hausse vendredi soir (Nasdaq +1,92 %), après la clôture de Tokyo.",
+       "s": [
+        {
+         "n": "Seeking Alpha",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Dimanche : le Sénat américain a voté un paquet de lois pour limiter l'accès de la Chine aux puces d'IA et aux machines qui les fabriquent ; la Chambre vote lundi.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le Nikkei reste au-dessus de 60 000 à la clôture, soutenu par la fin de semaine de Wall Street.",
+       "s": [
+        {
+         "n": "Kotak Neo",
+         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
+        },
+        {
+         "n": "Seeking Alpha",
+         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Les valeurs des machines à puces font moins bien que l'indice, à cause du paquet de lois américain qui vise les ventes vers la Chine.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+        }
+       ]
+      },
+      {
+       "t": "Les banques japonaises restent soutenues par le taux plus haut qui entre en vigueur ce jour.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen reste au-dessus de 160 toute la séance, sans intervention de Tokyo.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Ouverture de Tokyo à 1 h (heure de Paris), pause de 4 h 30 à 5 h 30, clôture à 7 h 30.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux Nikkei : 60 482 (clôture de vendredi), puis le seuil de 60 000 et 59 766 (clôture de jeudi).",
+       "s": [
+        {
+         "n": "Kotak Neo",
+         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
+        }
+       ]
+      },
+      {
+       "t": "Dollar-yen entre 160 et 161 : zone où Tokyo a déjà prévenu qu'il pourrait agir.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        }
+       ]
+      },
+      {
+       "t": "Lundi soir (heure de Paris) : vote de la Chambre américaine sur les lois anti-puces, à suivre pour les valeurs tech d'Asie mardi.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+        }
+       ]
+      },
+      {
+       "t": "Pétrole et Golfe : attaques houthies sur l'Arabie saoudite pendant le week-end.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902445/Saudiled-coalition-marine-pier-at-Saudi-Arabias-Jazan-port-targeted-by-Yemens-Houthis.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-18T21:48:59Z",
+  "at": "2026-12-20T22:49:00Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5552,15 +5573,6 @@
        {
         "n": "Yahoo Finance",
         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5"
-       }
-      ]
-     },
-     {
-      "t": "L'Europe a aussi fini au plus haut du jour : Euro Stoxx 50 +1,2 % à 6 124,8, DAX +1,2 %, CAC 40 +1,1 %, FTSE 100 +1,05 %.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
@@ -5582,15 +5594,32 @@
       ]
      },
      {
-      "t": "Le pétrole gagne plus de 5 % sur la semaine avec les attaques de pétroliers iraniens au-delà d'Ormuz ; l'or recule pour la deuxième semaine.",
+      "t": "Week-end : le Sénat américain vote des limites aux ventes de puces vers la Chine (Chambre lundi) et Pékin annonce plus de dépenses publiques en 2027.",
+      "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/"
+       }
+      ]
+     },
+     {
+      "t": "Pétrole : après +5 % sur la semaine, les Houthis disent avoir visé des installations saoudiennes dimanche, sans confirmation de Riyad.",
       "s": [
        {
         "n": "CNBC",
         "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
        },
        {
-        "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9902373/No-Saudi-confirmation-of-Houthi-claim.aspx?xy=rss"
        }
       ]
      }
@@ -5600,28 +5629,41 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "ASX 200 +0,73 % à 8 788,3 ; Nikkei +1,04 % à 60 384,9, au-dessus de 60 000, avec l'énergie et la finance en tête.",
+      "t": "Vendredi : ASX 200 +0,73 % à 8 788,3 (deuxième semaine de baisse), Nikkei +1,2 % à 60 482,35.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "CommBank",
+        "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Kotak Neo",
+        "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
        }
       ]
      },
      {
-      "t": "Ueda : pas de rythme précis de hausse, mais vigilance sur l'inflation ; le dollar-yen reste au-dessus de 160.",
+      "t": "Avant l'ouverture : on attend Sydney en hausse au-dessus de 8 788 et Tokyo au-dessus de 60 000, avec les valeurs des puces japonaises freinées par les lois américaines.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss"
+        "n": "Seeking Alpha",
+        "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900260/BoJs-Governor-Ueda-Need-to-be-mindful-of-various-upside-price-risks.aspx?xy=rss"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+       }
+      ]
+     },
+     {
+      "t": "Le taux de la BoJ à 1,50 % s'applique ce lundi ; dollar-yen toujours au-dessus de 160.",
+      "s": [
+       {
+        "n": "Kotak Neo",
+        "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
        }
       ]
      }
@@ -5729,41 +5771,45 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Dimanche soir et lundi : ouverture de Sydney et Tokyo après la hausse de Wall Street ; dollar-yen à surveiller au-dessus de 160.",
+      "t": "Cette nuit : ouverture de Sydney à 0 h et de Tokyo à 1 h (heure de Paris) ; AUD/USD au-dessus de 0,64 et dollar-yen au-dessus de 160 à surveiller.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9900193/Dollaryen-extends-losses-last-down-043-at-160820.aspx?xy=rss"
+        "n": "CommBank",
+        "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
        },
        {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
        }
       ]
      },
      {
-      "t": "Lundi : semaine de Noël aux volumes réduits ; niveaux à surveiller : S&P 500 7 301 et 7 315 (plus haut de vendredi), Euro Stoxx 50 6 125, DAX 25 479.",
+      "t": "Lundi : vote de la Chambre américaine sur les puces, réaction du Brent aux attaques houthies ; semaine de Noël aux volumes réduits.",
       "s": [
        {
-        "n": "Seeking Alpha",
-        "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Pétrole et Iran : Trump affirme que l'Iran « n'aura plus de pétrole » d'ici deux semaines ; risque de nouveau bond du Brent.",
+      "t": "Mardi 1 h 30 : minutes de la RBA ; dans la semaine, l'inflation PCE américaine est le grand rendez-vous.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9901313/Trump-In-another-two-weeks-Iran-will-have-no-oil.aspx?xy=rss"
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
        },
        {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
        }
       ]
      }
