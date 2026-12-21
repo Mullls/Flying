@@ -1,92 +1,98 @@
 {
- "updated": "2026-12-20T13:19:50.509Z",
+ "updated": "2026-12-21T17:42:33.285Z",
  "px": {
   "EURGBP": {
-   "d1": 3909,
-   "h1": 17224
+   "d1": 3907,
+   "h1": 17219
   },
   "EURAUD": {
-   "d1": 3909,
-   "h1": 17218
+   "d1": 3907,
+   "h1": 17213
   },
   "EURNZD": {
-   "d1": 3909,
-   "h1": 17221
+   "d1": 3907,
+   "h1": 17216
   },
   "EURUSD": {
-   "d1": 3906,
-   "h1": 17202
+   "d1": 3904,
+   "h1": 17196
   },
   "EURCAD": {
-   "d1": 3909,
-   "h1": 17222
+   "d1": 3907,
+   "h1": 17217
   },
   "EURCHF": {
-   "d1": 3906,
-   "h1": 17210
-  },
-  "GBPAUD": {
-   "d1": 3909,
-   "h1": 17264
-  },
-  "GBPNZD": {
-   "d1": 3909,
-   "h1": 17262
-  },
-  "GBPUSD": {
-   "d1": 3907,
+   "d1": 3905,
    "h1": 17205
   },
+  "GBPAUD": {
+   "d1": 3907,
+   "h1": 17259
+  },
+  "GBPNZD": {
+   "d1": 3907,
+   "h1": 17257
+  },
+  "GBPUSD": {
+   "d1": 3905,
+   "h1": 17199
+  },
   "GBPCAD": {
+   "d1": 3907,
+   "h1": 17261
+  },
+  "GBPCHF": {
+   "d1": 3905,
+   "h1": 17206
+  },
+  "AUDNZD": {
+   "d1": 3908,
+   "h1": 17264
+  },
+  "AUDUSD": {
+   "d1": 3904,
+   "h1": 17267
+  },
+  "AUDCAD": {
    "d1": 3909,
    "h1": 17266
   },
-  "GBPCHF": {
-   "d1": 3907,
-   "h1": 17211
-  },
-  "AUDNZD": {
-   "d1": 3910,
-   "h1": 17269
-  },
-  "AUDUSD": {
-   "d1": 3906,
-   "h1": 17272
-  },
-  "AUDCAD": {
-   "d1": 3911,
-   "h1": 17271
-  },
   "AUDCHF": {
-   "d1": 3909,
-   "h1": 17256
+   "d1": 3907,
+   "h1": 17251
   },
   "NZDUSD": {
-   "d1": 3907,
-   "h1": 17272
+   "d1": 3905,
+   "h1": 17267
   },
   "NZDCAD": {
-   "d1": 3908,
-   "h1": 17268
+   "d1": 3906,
+   "h1": 17263
   },
   "NZDCHF": {
-   "d1": 3905,
-   "h1": 17268
+   "d1": 3903,
+   "h1": 17263
   },
   "USDCAD": {
-   "d1": 3906,
-   "h1": 17275
+   "d1": 3904,
+   "h1": 17270
   },
   "USDCHF": {
-   "d1": 3903,
-   "h1": 17138
+   "d1": 3902,
+   "h1": 17133
   },
   "CADCHF": {
-   "d1": 3907,
-   "h1": 17226
+   "d1": 3905,
+   "h1": 17221
   }
  },
- "eco": [],
+ "eco": [
+  "PAYEMS",
+  "LRHUTTTTEZM156S",
+  "CLVMEURSCAB1GQEA19",
+  "CHECPIALLMINMEI",
+  "CANCPIALLMINMEI"
+ ],
  "decisions": {
   "USD": 0,
   "EUR": 0,
@@ -107,107 +113,87 @@
  "errors": [
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
-  },
-  {
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP0000EZ19M086NEST&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
-  },
-  {
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTEZM156S&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
-  },
-  {
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMEURSCAB1GQEA19&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GBRCPIALLMINMEI&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTGBM156S&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IUDSOIA&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
-  },
-  {
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CHECPIALLMINMEI&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01CHM156N&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AUSCPIALLQINMEI&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTAUM156S&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01AUM156N&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
-  },
-  {
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CANCPIALLMINMEI&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTCAM156S&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01CAM156N&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NZLCPIALLQINMEI&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTNZQ156S&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01NZM156N&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   },
   {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR&cosd=2008-01-01",
-   "err": "The operation was aborted due to timeout"
+   "err": "HTTP 403"
   }
  ]
 }
