@@ -1,184 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-15T22:58:00Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mardi, le Nikkei 225 a reculé de 0,83 % à 58 198 points : puces et IA (Advantest −3,9 % en matinée) et banques (−2,4 %) ont pesé.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        }
-       ]
-      },
-      {
-       "t": "Ensuite, Nvidia a encore chuté de 3,6 % (moitié de son record) et le Nasdaq de 0,87 % ; Trump a déclaré que la « situation Nvidia » avait « clairement abîmé l'économie ».",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895623/Nvidia-drops-50-from-record-erasing-29-trillion-in-value-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895755/Trump-Nvidia-situation-has-definitely-damaged-the-economy.aspx?xy=rss"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La Fed reste le thème : Williams (Fed de New York) voit « quelques » hausses de plus en 2027 ; le 10 ans américain finit à 4,84 %.",
-       "s": [
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La Première ministre Takaichi a parlé environ 35 minutes avec Trump en marge du G20, selon la NHK.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895754/Japan-PM-Takaichi-talks-with-US-President-Trump-for-about-35-minutes-on-sidelines-of-G20-NHK-reports-citing-Japan-government.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Le reste de l'Asie a souffert mardi (Kospi −4 %, Hang Seng −1 %) après des chiffres chinois de novembre tous sous les attentes.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Scénario central : le Nikkei ouvre en baisse et termine sous 58 198 points (clôture de mardi), en testant la zone des 57 500.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "Les valeurs de semi-conducteurs (Advantest, Tokyo Electron, SoftBank Group) font moins bien que l'indice après la nouvelle baisse de Nvidia.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895623/Nvidia-drops-50-from-record-erasing-29-trillion-in-value-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "AP (News4Jax)",
-         "u": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste entre 161 et 162,5, sans intervention de Tokyo, à deux jours de la décision de la BoJ.",
-       "s": [
-        {
-         "n": "TradingNews",
-         "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
-        }
-       ]
-      },
-      {
-       "t": "Le yen se renforce face à l'AUD (AUD/JPY en baisse) après les PMI australiens très faibles, comme l'anticipe Citi.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895685/Australian-Services-PMI-Flash-Actual-424-Forecast---Previous-463.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "1h00 (Paris) : ouverture de Tokyo ; niveaux : 58 198 (clôture de mardi), 57 564 (clôture de vendredi dernier) et 58 683 (clôture de lundi).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "BoJ jeudi et vendredi (17-18 décembre) : les 70 économistes interrogés attendent une hausse à 1,50 % ; toute fuite dans la presse japonaise peut faire bouger le yen et les banques.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
-        }
-       ]
-      },
-      {
-       "t": "Tout compte rendu japonais de l'échange Takaichi-Trump, notamment s'il parle du yen faible.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895754/Japan-PM-Takaichi-talks-with-US-President-Trump-for-about-35-minutes-on-sidelines-of-G20-NHK-reports-citing-Japan-government.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen près de 162 : zone où Tokyo a déjà averti, et où une intervention reste possible.",
-       "s": [
-        {
-         "n": "TradingNews",
-         "u": "https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-16T06:50:50Z",
    "slot": "close-syd",
    "blocks": [
@@ -5434,16 +5256,224 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-21T21:48:45Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Quatrième hausse de suite pour le S&P 500 : +0,66 % à 7 349,2 ; Nasdaq +0,52 % à 25 017,3, Dow Jones +0,45 % à 49 799,8, Russell 2000 +0,32 % à 2 695,7.",
+       "s": [
+        {
+         "n": "AP (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les géants de la tech ont porté la hausse : Alphabet +2,7 % (lancement de nouveaux outils d'IA), Amazon +2,0 %, Microsoft +1,5 %, Meta +1,4 %, Apple +1,3 %. General Motors (+7,4 %) et Ford (+5,3 %) bondissent aussi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
+        }
+       ]
+      },
+      {
+       "t": "Les puces ont freiné : KLA −3,8 %, Applied Materials −3,2 %, Lam Research −3,1 %, Nvidia presque stable (+0,2 %). Anthropic recule de 4,2 % pour son entrée dans le Nasdaq-100, après avoir perdu plus de 10 % en début de séance.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Secteurs : communication et énergie en tête ; la consommation de base est le seul secteur en baisse.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
+        }
+       ]
+      },
+      {
+       "t": "Le vote sur les puces est tombé après la clôture : la Chambre a adopté par 331 voix contre 0 les limites aux ventes vers la Chine, texte envoyé à Trump. L'annonce d'une adoption dès la fin d'après-midi, reprise dans notre récap Général de 17 h 50, était prématurée.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903689/US-House-approves-chips-export-controls-legislation-sends-to-Trump.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903432/House-has-not-yet-passed-AI-chip-export-controls-bill.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Autres marchés : taux à 10 ans à 5,01 %, VIX à 17,0, indice dollar 106,2 (−0,1 %), EUR/USD 1,070, or −1,2 % vers 3 633 $, pétrole WTI vers 81,9 $.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : ouverture du S&P 500 au-dessus de 7 301. Résultat : ouverture en hausse d'environ 0,8 %.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : le Nasdaq fait mieux que le Dow Jones. Résultat : oui, mais de très peu (+0,52 % contre +0,45 %).",
+       "s": [
+        {
+         "n": "AP (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : séance calme, S&P 500 à moins de 1 % de 7 301 et VIX sous 20. Résultat : +0,66 % et VIX à 17,0.",
+       "s": [
+        {
+         "n": "AP (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : Nvidia moins bien que le Nasdaq si la Chambre adopte les limites ce lundi. Résultat : Nvidia +0,16 % contre +0,52 % et texte adopté, mais après la clôture : la réaction au vote lui-même reste à voir mardi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
+        }
+       ],
+       "v": "mixte"
+      },
+      {
+       "t": "Prévu : taux à 10 ans autour de 5 % et dollar stable. Résultat : 5,01 % et indice dollar −0,1 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        }
+       ],
+       "v": "ok"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 5 confirmées, la dernière en partie : la hausse continue, mais elle ralentit (+1,5 % vendredi, +0,7 % lundi) et repose sur quelques géants plutôt que sur les puces.",
+       "s": [
+        {
+         "n": "AP (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le taux à 10 ans repasse au-dessus de 5 % : le marché estime à 85 % la probabilité d'une hausse de la Fed en janvier, d'où l'importance de l'inflation PCE de mercredi.",
+       "s": [
+        {
+         "n": "Invezz",
+         "u": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        }
+       ]
+      },
+      {
+       "t": "Correction : les résultats de Carnival, annoncés « à regarder » cet après-midi, étaient déjà sortis vendredi (BPA de 0,24 $ contre 0,22 $ attendu).",
+       "s": [
+        {
+         "n": "Stocktwits",
+         "u": "https://stocktwits.com/news-articles/markets/equity/carnival-ceo-says-company-is-well-positioned-to-deliver-higher-yields-in-2027-here-s-what-q4-earnings-show/cNddtWoRa5j"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-21T16:50:00Z",
+  "at": "2026-12-21T21:48:45Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Lundi dans le vert partout : Nikkei +1,5 %, ASX 200 +0,99 %, puis l'Europe (DAX +1,26 %, Euro Stoxx 50 +0,66 %) et Wall Street en légère hausse en séance (S&P 500 +0,35 % vers 7 327).",
+      "t": "Lundi dans le vert sur les 4 places : Nikkei +1,5 %, ASX 200 +0,99 %, DAX +1,26 %, FTSE 100 +0,6 %, puis S&P 500 +0,66 %, sa quatrième hausse de suite.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5452,24 +5482,19 @@
        {
         "n": "Business Upturn",
         "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
+       },
+       {
+        "n": "AP (Yahoo Finance)",
+        "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
        }
       ]
      },
      {
-      "t": "Semaine de Noël : peu de chiffres et des volumes faibles ; le grand rendez-vous est l'inflation PCE américaine mercredi, marchés fermés vendredi 25.",
+      "t": "Après la clôture de New York, la Chambre américaine a adopté par 331 voix contre 0 les limites aux ventes de puces d'IA vers la Chine. Le texte part chez Trump et Pékin promet des mesures en retour.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
-       }
-      ]
-     },
-     {
-      "t": "La Chambre américaine a adopté les limites aux ventes de puces d'IA vers la Chine (texte envoyé à Trump) ; Pékin promet des mesures en retour.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
        },
        {
         "n": "BBC",
@@ -5478,15 +5503,32 @@
       ]
      },
      {
-      "t": "Le taux américain à 10 ans reste vers 5 % et l'or recule (3 643 $) ; l'EUR/USD remonte un peu au-dessus de 1,07.",
+      "t": "Le taux américain à 10 ans repasse au-dessus de 5 % (5,01 %) et l'or recule vers 3 633 $ ; l'EUR/USD tient autour de 1,07.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+       },
+       {
+        "n": "Reuters",
+        "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
        },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Semaine courte : l'inflation PCE américaine mercredi est le grand rendez-vous, fermeture avancée à New York jeudi et marché fermé vendredi 25.",
+      "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+       },
+       {
+        "n": "Invezz",
+        "u": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/"
        }
       ]
      }
@@ -5496,28 +5538,28 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "ASX 200 +0,99 % à 8 875,3, troisième hausse de suite, tous secteurs en hausse, tech en tête.",
+      "t": "ASX 200 +0,99 % à 8 875,3, troisième hausse de suite, tous les secteurs en hausse et la tech en tête.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/"
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
        }
       ]
      },
      {
-      "t": "Nikkei +1,5 % vers 61 400, au-dessus de 61 000 malgré la hausse de taux de la BoJ vendredi ; yen toujours faible.",
+      "t": "Nikkei +1,5 % vers 61 400, malgré la hausse de taux de la Banque du Japon vendredi.",
       "s": [
        {
         "n": "Business Upturn",
         "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5527,11 +5569,15 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Troisième séance de hausse : DAX +1,26 % à 25 785, CAC 40 +0,85 %, FTSE 100 +0,53 % ; automobile et pétrole en tête, ASML −1,9 %.",
+      "t": "Troisième séance de hausse : DAX +1,26 % à 25 787, CAC 40 +0,82 % à 8 222, FTSE 100 +0,64 % à 10 753 ; automobile et pétrole en tête, ASML −2,1 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
        }
       ]
      },
@@ -5539,7 +5585,7 @@
       "t": "Confiance des consommateurs de la zone euro à −16,1, un peu mieux que prévu (−17).",
       "s": [
        {
-        "n": "ForexFactory",
+        "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
        }
       ]
@@ -5550,8 +5596,12 @@
     "title": "New York",
     "points": [
      {
-      "t": "Vendredi : S&P 500 +1,46 % à 7 301, Nasdaq +1,92 % ; ce lundi la hausse est plus modeste (S&P +0,35 %, Nasdaq +0,1 %, Dow +0,3 % en séance).",
+      "t": "S&P 500 +0,66 % à 7 349,2, Nasdaq +0,52 %, Dow Jones +0,45 % ; VIX à 17,0.",
       "s": [
+       {
+        "n": "AP (Yahoo Finance)",
+        "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+       },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
@@ -5559,15 +5609,15 @@
       ]
      },
      {
-      "t": "À suivre ce soir : Nvidia et les puces après le vote de la Chambre, Carnival (résultats).",
+      "t": "Alphabet (+2,7 %) et Amazon (+2,0 %) tirent la hausse ; les fabricants de machines à puces perdent 3 à 4 %, Nvidia est presque stable et Anthropic cède 4,2 %.",
       "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
-       },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
        }
       ]
      }
@@ -5577,11 +5627,15 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Lundi matin : Sydney 3 prévisions sur 4 confirmées, Tokyo 1 confirmée et 3 invérifiables ; Londres 3 sur 4, seul le niveau de l'EUR/USD est démenti.",
+      "t": "Lundi : New York 4 sur 5 confirmées et 1 en partie ; Londres 3 sur 4 (l'EUR/USD a démenti) ; Sydney 3 sur 4 et 1 en partie ; Tokyo 1 confirmée, 3 non vérifiables.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "AP (Yahoo Finance)",
+        "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
        },
        {
         "n": "investingLive",
@@ -5595,37 +5649,41 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce soir 22 h : clôture de New York, avec la réaction des valeurs de puces au vote de la Chambre.",
+      "t": "Mardi 1 h 30 (heure de Paris) : minutes de la banque centrale australienne (RBA), pour l'AUD ; 8 h : PIB final britannique.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
-       }
-      ]
-     },
-     {
-      "t": "Mardi 1 h 30 (heure de Paris) : minutes de la RBA pour l'AUD ; 8 h : PIB final britannique du 3e trimestre.",
-      "s": [
-       {
-        "n": "ForexFactory",
+        "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
        },
        {
-        "n": "ForexFactory",
+        "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
        }
       ]
      },
      {
-      "t": "Mardi 16 h : confiance des consommateurs américains ; mercredi : inflation PCE.",
+      "t": "Mardi : réaction des valeurs de puces au vote, à Tokyo, puis en Europe (ASML) et à New York (Nvidia).",
       "s": [
        {
-        "n": "ForexFactory",
-        "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
        },
        {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9903689/US-House-approves-chips-export-controls-legislation-sends-to-Trump.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Mardi 16 h : confiance des consommateurs américains (101,6 attendu) ; mercredi 14 h 30 : inflation PCE et PIB américain.",
+      "s": [
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
+       },
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
        }
       ]
      }
