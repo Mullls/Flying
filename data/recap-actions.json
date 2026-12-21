@@ -1,218 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-15T21:48:31Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Troisième baisse d'affilée : S&P 500 −1,30 % à 6 893, Nasdaq −0,87 % à 23 106, Dow Jones −1,62 % à 47 714, Russell 2000 −1,34 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "Le Dow Jones et le Nasdaq repassent dans le rouge sur l'année 2026 ; le S&P 500 ne garde que +0,7 % depuis janvier et perd 5 % en une semaine.",
-       "s": [
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Plus forte baisse des grandes valeurs : Nvidia −3,6 %, désormais à moitié de son record ; Alphabet, Apple et Microsoft perdent 1,4 à 1,5 %. Tesla (+1 %) fait exception, Oracle a monté après ses résultats.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895623/Nvidia-drops-50-from-record-erasing-29-trillion-in-value-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1RCNVRFd1FuaWJ6UnF0OF91aGhoOW9ZRUhXT3htSlg2aTZPX2JpT1VnRG5Xa3UtMjc5RlpXZXh1cl9FQ1JvUHdaQmliRW9Mdm84WjNRSXhOSmhEbW9JencxbERKTmhLQmI3cUdFRzJrY0J3SjloVVhsYnpGZ01KSXN0Z29ZRExnakZZQkVyazlJRUlNZHd2RzV6UlU?oc=5"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Secteurs : énergie (−2,3 %) et matériaux (−2,2 %) en queue avec le Brent qui chute de 3,5 % à 81,8 $ ; immobilier (−0,1 %) et services publics (−0,6 %) résistent.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
-        }
-       ]
-      },
-      {
-       "t": "Ce qui a pesé : le PPI « cœur » plus chaud que prévu, puis John Williams (Fed de New York) qui juge « quelques » hausses de taux de plus probables en 2027.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWmg3SWhJZzVRM3c5b1JxOHVCTGRfVXBLVEtWai0tTm9mNGxEaG1PX3JxaFlqQ2RpbEc2a1hhalJnWmxtelJIdlNZWFliWXA4c2tWNEF5eXN6czRLdEREenI2eGc4d1pPWTlkTXczS2RGaEtkWC1KamlxU3lMZF91TjNwLVNPTENXcFdTT2RSSzZ4bVhqT1FOUDJlM2JWMkJscEFnZXN1VXp1OS1DQXEyTmJrOXB3V0Q0cldQVW53?oc=5"
-        },
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-        }
-       ]
-      },
-      {
-       "t": "La nervosité monte : VIX à 25,4 (+3 %), et le Nasdaq-100 forme une « croix de la mort » (moyenne 50 jours sous la 200 jours).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Ouverture en hausse fragile, nouvelle baisse si le S&P 500 repasse sous 7 000 : c'est ce qui s'est passé, le rebond du matin n'a pas tenu et l'indice finit à 6 893.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1RCNVRFd1FuaWJ6UnF0OF91aGhoOW9ZRUhXT3htSlg2aTZPX2JpT1VnRG5Xa3UtMjc5RlpXZXh1cl9FQ1JvUHdaQmliRW9Mdm84WjNRSXhOSmhEbW9JencxbERKTmhLQmI3cUdFRzJrY0J3SjloVVhsYnpGZ01KSXN0Z29ZRExnakZZQkVyazlJRUlNZHd2RzV6UlU?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Taux 10 ans au-dessus de 4,85 % et Nasdaq moins bon que le Dow : démenti, le 10 ans finit à 4,84 % et le Nasdaq (−0,87 %) fait mieux que le Dow (−1,62 %).",
-       "v": "ko",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La tech/IA moteur d'un petit rebond : en partie, Oracle a bien monté mais Nvidia (−3,6 %) a entraîné la tech et il n'y a pas eu de rebond.",
-       "v": "mixte",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1RCNVRFd1FuaWJ6UnF0OF91aGhoOW9ZRUhXT3htSlg2aTZPX2JpT1VnRG5Xa3UtMjc5RlpXZXh1cl9FQ1JvUHdaQmliRW9Mdm84WjNRSXhOSmhEbW9JencxbERKTmhLQmI3cUdFRzJrY0J3SjloVVhsYnpGZ01KSXN0Z29ZRExnakZZQkVyazlJRUlNZHd2RzV6UlU?oc=5"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895623/Nvidia-drops-50-from-record-erasing-29-trillion-in-value-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Dollar proche de son plus haut depuis 21 mois : confirmé, EUR/USD à 1,0768 ; le dollar marque toutefois une pause (indice dollar −0,15 %).",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
-        }
-       ]
-      },
-      {
-       "t": "Tesla meilleure que le marché : confirmé, +1 % contre −1,3 % pour le S&P 500.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Le marché craint surtout une Fed qui continue de monter ses taux en 2027 : chaque discours « dur » (Musalem, Williams) fait baisser les actions.",
-       "s": [
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-        }
-       ]
-      },
-      {
-       "t": "Le doute sur l'IA s'installe (Nvidia −50 % depuis son record, Nvidia qui laisse un an à Amazon pour payer ses puces) : Micron cette semaine sera un test.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895623/Nvidia-drops-50-from-record-erasing-29-trillion-in-value-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895613/Nvidia-gives-Amazon-a-full-year-to-pay-for-chips---Semafor-NVDA-AMZN.aspx?xy=rss"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "Seule bonne nouvelle : le pétrole recule, ce qui peut à terme réduire la pression sur l'inflation et donc sur la Fed.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-15T22:58:00Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5472,59 +5260,267 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-21T13:49:14Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Vendredi, Wall Street a fini en hausse pour la deuxième séance : S&P 500 +1,46 % à 7 301,3, Nasdaq +1,92 % à 24 888,2, Dow Jones +1,23 % à 49 574,6 ; le VIX est retombé à 17,4.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Ce lundi, l'Asie a suivi (Nikkei +1,6 %, ASX 200 +0,99 %) et l'Europe monte en séance : DAX +1,2 % vers 25 780, CAC 40 +0,85 %, Euro Stoxx 50 +0,85 %, FTSE 100 +0,3 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les futures du S&P 500 et du Nasdaq montent avant l'ouverture ; le marché pèse les limites aux ventes de puces vers la Chine, le financement des centres de données et le pétrole.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
+        },
+        {
+         "n": "Yahoo Finance UK",
+         "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc05JNFNXa1l6eEpPSGNmQVFWdDd3YV93V2kxV1E1Z1kxbDB5d2FrWU1JMGpIZFNlU1hRUU50cG9iVVhTckg2cFh5Q3ZITXliWWhGUm92dEdmTlpqSzl5cnJYUlFscnFNZVpLUzB0YXctZkxxQWhLbHU0U1JlNDRnR1daQQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "La Fed a relevé ses taux en décembre (deuxième hausse de 2026) et le marché attend environ deux hausses de plus en 2027 ; le taux américain à 10 ans est à 5,0 %.",
+       "s": [
+        {
+         "n": "Kitco (Reuters)",
+         "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Anthropic, en Bourse depuis peu et à plus de 2 000 milliards $ de valorisation, va entrer dans le Nasdaq-100 ; à 14 h 30, l'indice d'activité de la Fed de Chicago est sorti plus faible que prévu (−0,15 contre −0,02).",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903196/Chicago-National-Activity-Index-Actual--015-Forecast--002-Previous--006.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le S&P 500 ouvre au-dessus de 7 301 (clôture de vendredi), dans le sillage des futures et de l'Europe.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le Nasdaq fait mieux que le Dow Jones sur la séance : la tech reste en tête, comme vendredi (+1,9 % contre +1,2 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance UK",
+         "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc05JNFNXa1l6eEpPSGNmQVFWdDd3YV93V2kxV1E1Z1kxbDB5d2FrWU1JMGpIZFNlU1hRUU50cG9iVVhTckg2cFh5Q3ZITXliWWhGUm92dEdmTlpqSzl5cnJYUlFscnFNZVpLUzB0YXctZkxxQWhLbHU0U1JlNDRnR1daQQ?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Séance calme de semaine de Noël : le S&P 500 finit à moins de 1 % de 7 301, et le VIX reste sous 20.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Nvidia fait moins bien que le Nasdaq si la Chambre adopte les limites aux ventes de puces vers la Chine ce lundi.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903039/Commission-to-Assess-Nvidias-Proposed-Hugging-Face-Acquisition-Expects-Notification---Statement.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le taux à 10 ans reste autour de 5 % et le dollar stable : pas de grand chiffre américain avant l'inflation PCE de mercredi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Bloomberg",
+         "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "15 h 30 (heure de Paris) : ouverture de New York ; 16 h : confiance des consommateurs de la zone euro (−17 attendu) ; 17 h 30 : clôture de l'Europe.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : S&P 500 7 301 puis 7 197 (clôture de jeudi) ; Nasdaq 24 888 ; Dow Jones 49 575 ; plus haut d'octobre du S&P vers 7 819, environ 7 % au-dessus.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Kitco (Reuters)",
+         "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+        }
+       ]
+      },
+      {
+       "t": "Dollar : indice dollar 106,2, EUR/USD 1,0703 ; l'or recule (−0,7 % à 3 654 $) sur le ton dur de la Fed.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+        }
+       ]
+      },
+      {
+       "t": "Valeurs : Carnival (résultats au centre de l'attention, BPA attendu vers 0,23 $), Nvidia et les puces (vote de la Chambre), Anthropic (entrée dans le Nasdaq-100).",
+       "s": [
+        {
+         "n": "联合早报",
+         "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSWlBcTlvUjRITlNYS3M0ZkVUZ2ctY3VfX21WM2Y3bUdBNmYtQm5RSWtSei1aTGZFX2pxTEZqbGNscTNOUVdmYmctRWN5MVVUV240R0dOMnRDc2Job0JKajF0SkxiSnZHeFV4LVNON01fRUkwYVAyb3BlQ2JscjRVMzctU2kxQzRuT1pVY1hUcG91TUEyMXVkcFdaSnJYd2JkWU5lTEllbUg0cUpfaHBJYlJSd1c5VHZoS245NVFRVzdudFpOem9NTC1qazE5cUE1TE11Z2NVUTlTRWhoYkd5T2RZeDNjb00?oc=5"
+        },
+        {
+         "n": "Earnings Whispers",
+         "u": "https://finviz.com/news/432797/carnival-faces-a-bar-set-above-its-own-guidance-as-europe-recovery-gets-tested"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+        }
+       ]
+      },
+      {
+       "t": "Semaine courte : mardi 16 h confiance des consommateurs américains (101,6 attendu), mercredi inflation PCE, vendredi 25 marchés fermés pour Noël.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
+        },
+        {
+         "n": "Kitco (Reuters)",
+         "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-21T06:49:32Z",
+  "at": "2026-12-21T13:49:14Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "L'Asie suit la fin de semaine forte de Wall Street (S&P 500 +1,46 % vendredi) : ASX 200 +0,99 % à 8 875,3, Nikkei environ +1,5 % au-dessus de 61 300.",
+      "t": "Le lundi est dans le vert partout : Asie en hausse (Nikkei +1,6 %, ASX 200 +0,99 %), Europe en hausse (DAX +1,2 %) et futures américains en hausse.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Business Upturn",
-        "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
-       },
-       {
-        "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
        }
       ]
      },
      {
-      "t": "Pas de surprise de Pékin : taux de référence chinois inchangés (3 % à 1 an, 3,5 % à 5 ans).",
+      "t": "La Fed reste dure : deux hausses de taux en 2026 et environ deux de plus attendues en 2027, taux américain à 10 ans à 5 %.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9902518/PBoC-Interest-Rate-1-Yr-Actual-300-Forecast-3-Previous-300.aspx?xy=rss"
+        "n": "Kitco (Reuters)",
+        "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Puces : le Sénat américain a voté des limites aux ventes vers la Chine, la Chambre vote ce lundi ; trois sociétés japonaises liées à l'IA ajoutées à la liste d'exportation.",
+      "t": "Puces : après le Sénat, la Chambre américaine vote ce lundi des limites aux ventes vers la Chine.",
       "s": [
        {
         "n": "investingLive",
         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
-       },
-       {
-        "n": "Business Upturn",
-        "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
        }
       ]
      },
      {
-      "t": "Semaine de Noël : peu de rendez-vous, l'inflation PCE américaine reste le grand chiffre de la semaine.",
+      "t": "Semaine de Noël aux volumes faibles : l'inflation PCE de mercredi est le grand chiffre, les mouvements peuvent être amplifiés.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/"
+       },
+       {
+        "n": "Kitco (Reuters)",
+        "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
        }
       ]
      }
@@ -5574,7 +5570,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Vendredi : Euro Stoxx 50 +1,15 %, DAX +1,15 %, CAC 40 +0,99 %, FTSE 100 +0,84 %, mais CAC et FTSE perdent environ 1 % sur la semaine.",
+      "t": "Vendredi : Euro Stoxx 50 +1,15 %, DAX +1,15 %, CAC 40 +0,99 %, FTSE 100 +0,84 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5583,15 +5579,20 @@
       ]
      },
      {
-      "t": "Ce matin : ouverture attendue en hausse, révision du FTSE 100 effective à l'ouverture, EUR/USD vers 1,069.",
+      "t": "Ce lundi en séance : DAX +1,2 % vers 25 780, CAC 40 +0,85 % vers 8 224, Euro Stoxx 50 +0,85 %, FTSE 100 plus en retrait (+0,3 %).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
+       }
+      ]
+     },
+     {
+      "t": "EUR/USD remonte vers 1,070 malgré une neuvième semaine de baisse pour l'euro.",
+      "s": [
        {
-        "n": "Kalkine UK",
-        "u": "https://kalkine.co.uk/news/general-news/why-21-december-is-the-date-ftse-100-index-trackers-have-circled"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5601,7 +5602,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Vendredi : S&P 500 +1,46 % à 7 301,3, Nasdaq +1,92 %, Dow Jones +1,23 % ; sur la semaine Nasdaq +5,5 %.",
+      "t": "Vendredi : S&P 500 +1,46 % à 7 301,3, Nasdaq +1,92 %, Dow Jones +1,23 % ; VIX à 17,4.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5610,11 +5611,32 @@
       ]
      },
      {
-      "t": "VIX à 17,4 (−14,7 %), taux à 10 ans vers 4,98 % : marché plus calme mais taux toujours hauts.",
+      "t": "Avant l'ouverture : futures en hausse ; scénarios du récap : ouverture au-dessus de 7 301, Nasdaq devant le Dow, séance calme.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Yahoo Finance",
+        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
+       },
+       {
+        "n": "Yahoo Finance UK",
+        "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc05JNFNXa1l6eEpPSGNmQVFWdDd3YV93V2kxV1E1Z1kxbDB5d2FrWU1JMGpIZFNlU1hRUU50cG9iVVhTckg2cFh5Q3ZITXliWWhGUm92dEdmTlpqSzl5cnJYUlFscnFNZVpLUzB0YXctZkxxQWhLbHU0U1JlNDRnR1daQQ?oc=5"
+       }
+      ]
+     },
+     {
+      "t": "À suivre : Nvidia et les puces (vote de la Chambre), Carnival (résultats), Anthropic (entrée dans le Nasdaq-100).",
+      "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+       },
+       {
+        "n": "联合早报",
+        "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSWlBcTlvUjRITlNYS3M0ZkVUZ2ctY3VfX21WM2Y3bUdBNmYtQm5RSWtSei1aTGZFX2pxTEZqbGNscTNOUVdmYmctRWN5MVVUV240R0dOMnRDc2Job0JKajF0SkxiSnZHeFV4LVNON01fRUkwYVAyb3BlQ2JscjRVMzctU2kxQzRuT1pVY1hUcG91TUEyMXVkcFdaSnJYd2JkWU5lTEllbUg0cUpfaHBJYlJSd1c5VHZoS245NVFRVzdudFpOem9NTC1qazE5cUE1TE11Z2NVUTlTRWhoYkd5T2RZeDNjb00?oc=5"
+       },
+       {
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
        }
       ]
      }
@@ -5642,16 +5664,7 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "9 h : ouverture de l'Europe ; 16 h : confiance des consommateurs de la zone euro.",
-      "s": [
-       {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
-       }
-      ]
-     },
-     {
-      "t": "Ce soir : vote de la Chambre américaine sur les puces, à suivre pour la tech d'Asie mardi.",
+      "t": "Ce soir 22 h : clôture de New York et vote de la Chambre sur les puces, à suivre pour l'Asie mardi.",
       "s": [
        {
         "n": "investingLive",
@@ -5660,7 +5673,7 @@
       ]
      },
      {
-      "t": "Mardi 1 h 30 : minutes de la RBA ; 8 h : PIB britannique final ; 16 h : confiance des consommateurs américains (Conference Board, 101,6 attendu).",
+      "t": "Mardi 1 h 30 : minutes de la RBA ; 8 h : PIB britannique final ; 16 h : confiance des consommateurs américains (101,6 attendu).",
       "s": [
        {
         "n": "Forex Factory",
@@ -5669,6 +5682,19 @@
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
+       }
+      ]
+     },
+     {
+      "t": "Mercredi : inflation PCE américaine, le chiffre qui peut faire bouger les taux et le dollar avant Noël.",
+      "s": [
+       {
+        "n": "Kitco (Reuters)",
+        "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+       },
+       {
+        "n": "Bloomberg",
+        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5"
        }
       ]
      }
