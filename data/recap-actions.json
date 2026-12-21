@@ -2,365 +2,6 @@
  "items": [
   {
    "at": "2026-12-16T06:50:50Z",
-   "slot": "close-syd",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "L'ASX 200 a chuté de 1,32 % à 8 721,8 points, sa 7e baisse en 8 séances : il revient à son niveau de début 2026 (clôture 2025 : 8 714).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        }
-       ]
-      },
-      {
-       "t": "10 secteurs sur 11 ont reculé : banques −2,5 % (CBA environ −3 %), consommation discrétionnaire −2,3 %, énergie −2,1 % ; la technologie est restée stable et l'or a légèrement monté (+0,2 %).",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        },
-        {
-         "n": "Mitrade",
-         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
-        }
-       ]
-      },
-      {
-       "t": "Plus forte baisse : Viva Energy (−13 %) après une perte de raffinage au 4e trimestre ; Centaurus Metals perd environ 20 %. En hausse : a2 Milk et Treasury Wine (+2,2 %), WiseTech (+1,6 %).",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        }
-       ]
-      },
-      {
-       "t": "Ce qui a pesé : Wall Street (−1,3 % mardi), les PMI australiens au plus bas depuis mai 2020 (composite 42,4) et Westpac qui prévoit plus de créances douteuses.",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        },
-        {
-         "n": "Mitrade",
-         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
-        }
-       ]
-      },
-      {
-       "t": "AMP prévoit une « récession légère » en Australie en 2027 et quatre baisses de taux de la RBA, ce qui a pesé sur les banques.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD est resté sous 0,6450, vers 0,6425 ; supports cités à 0,6400 puis 0,6350.",
-       "s": [
-        {
-         "n": "Mitrade",
-         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSFo5RWw2eTl4TnNXYWtPSUs2OGJGSnhrWl94UFk5bVJQTlkxSTNsbnVlR0tmd3hIdUk2eUV5TThya2UzVElSeEdVdGtzTWdqdFZ5S3NkQkg4UnJoVk9zM3NkMkxHdUJOdDdfdHl0cDQwZVRDYWpmYktKQkd5UG5UR2VqZnZVN3k0VjlaeE5jQno0T0hHNFkySUdvNmhTc3JoaEVxaGRMT1FOM1huVENJQ29IVHExMVBsTXJ1d1F1emFJM1hieGc?oc=5"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "ASX 200 sous 8 838 en clôture sans casser 8 700 : confirmé, clôture à 8 721,8 (plus bas cité vers 8 713).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Mitrade",
-         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "L'énergie fait moins bien que l'indice : confirmé, secteur −2,1 % contre −1,3 % pour l'ASX, avec Viva Energy −13 %.",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Les mineurs d'or font mieux que l'indice : confirmé, indice des valeurs aurifères +0,2 % dans un marché en baisse.",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        },
-        {
-         "n": "Mitrade",
-         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "L'AUD/USD reste sous 0,6500 toute la séance : confirmé (vers 0,6425) ; le passage sous 0,6400 n'a pas eu lieu.",
-       "s": [
-        {
-         "n": "Mitrade",
-         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSFo5RWw2eTl4TnNXYWtPSUs2OGJGSnhrWl94UFk5bVJQTlkxSTNsbnVlR0tmd3hIdUk2eUV5TThya2UzVElSeEdVdGtzTWdqdFZ5S3NkQkg4UnJoVk9zM3NkMkxHdUJOdDdfdHl0cDQwZVRDYWpmYktKQkd5UG5UR2VqZnZVN3k0VjlaeE5jQno0T0hHNFkySUdvNmhTc3JoaEVxaGRMT1FOM1huVENJQ29IVHExMVBsTXJ1d1F1emFJM1hieGc?oc=5"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Banques sous pression : confirmé, −2,5 %, avec Westpac et la prévision de baisses de taux d'AMP.",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/"
-        }
-       ],
-       "v": "ok"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "5 prévisions sur 5 confirmées : la séance a suivi Wall Street et les PMI faibles, sans surprise.",
-       "s": [
-        {
-         "n": "Market Index",
-         "u": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prochain test pour l'AUD et l'ASX : l'emploi australien jeudi à 1h30 (Paris), +23 000 attendus après −43 500, chômage vu à 4,9 %.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/australia-jobs-preview-employment-seen-rebounding-unemployment-tipped-at-4-9/"
-        },
-        {
-         "n": "Flying (calendrier)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-16T06:50:50Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 a limité la casse : −0,28 % à 58 033 points, après avoir perdu jusqu'à 1,9 % à l'ouverture (57 296 vers 10h heure de Tokyo).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        }
-       ]
-      },
-      {
-       "t": "Le Topix a fait moins bien (environ −1,4 % à la mi-séance). Par secteur (TOPIX-17), automobile −3,1 %, pharmacie −2,8 %, immobilier −2,6 % ; acier et métaux (+0,2 %) et informatique (−0,15 %) ont résisté.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le rebond en cours de séance est venu des puces : Trump et Xi ont convenu de « poursuivre la coopération sur les puces », et Pékin dit les États-Unis ouverts à plus de ventes ; Taïwan a fini par gagner plus de 2 %.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9896107/Taiwan-stocks-gain-over-2.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Chiffres japonais : exportations +11,5 % sur un an en novembre (sous les attentes), importations +27,5 %, déficit de 1 220 milliards de yens ; PMI flash au plus haut de 4 mois (53,0) mais confiance au plus bas depuis 2020.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/japan-flash-pmi-rises-to-four-month-high-of-53-0-but-confidence-is-weakest-since-2020/"
-        }
-       ]
-      },
-      {
-       "t": "Le prix du pétrole importé en yens atteint un record en novembre avec la guerre en Iran, ce qui pèse sur la balance commerciale.",
-       "s": [
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Nikkei sous 58 198 en clôture en testant 57 500 : confirmé, clôture à 58 033 après un plus bas vers 57 296.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Les semi-conducteurs font moins bien que l'indice : en partie, le secteur électronique (−0,77 %) a fait moins bien que le Nikkei, mais l'annonce Trump-Xi sur les puces a soutenu le secteur en séance.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss"
-        }
-       ],
-       "v": "mixte"
-      },
-      {
-       "t": "Dollar-yen entre 161 et 162,5 sans intervention : confirmé, autour de 162 et aucune intervention signalée.",
-       "s": [
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Le yen se renforce face à l'AUD : confirmé en tendance, l'AUD a reculé (vers 0,6425 $) pendant que le dollar-yen restait stable, donc l'AUD/JPY a baissé légèrement.",
-       "s": [
-        {
-         "n": "Mitrade",
-         "u": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026"
-        },
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        }
-       ],
-       "v": "ok"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Tokyo a mieux résisté que Sydney grâce à la détente Chine-États-Unis sur les puces, mais la baisse du Topix montre que le marché reste fragile.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/"
-        }
-       ]
-      },
-      {
-       "t": "Tout se joue maintenant à la BoJ jeudi et vendredi : une hausse à 1,50 % est attendue, du jamais vu depuis près de 40 ans.",
-       "s": [
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://ph.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-2755199"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-16T06:50:50Z",
    "slot": "pre-ldn",
    "blocks": [
     {
@@ -5464,24 +5105,412 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-21T22:49:49Z",
+   "slot": "pre-syd",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Lundi, l'ASX 200 a fini en hausse de 0,99 % à 8 875,3, sa troisième hausse de suite : tech en tête, banques recherchées, Rio Tinto +1,5 %, mais l'or a pesé sur Northern Star (−3,3 %).",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Wall Street a ensuite monté pour la quatrième séance : S&P 500 +0,66 % à 7 349,2, Nasdaq +0,52 %, Dow Jones +0,45 %.",
+       "s": [
+        {
+         "n": "AP (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+        }
+       ]
+      },
+      {
+       "t": "Après la clôture de New York, la Chambre américaine a adopté par 331 voix contre 0 les limites aux ventes de puces avancées vers la Chine ; le texte attend la décision de Trump.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        }
+       ]
+      },
+      {
+       "t": "Matières premières partagées : Brent +0,7 % à 90,61 $, or −1,2 % vers 3 613 $ l'once.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903583/Brent-crude-futures-settle-at-9061bbl-up-59-cents-066.aspx?xy=rss"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD monte de 0,4 % vers 0,649, avec un dollar américain un peu plus faible.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "L'ASX 200 ouvre en légère hausse (moins de 0,5 %) : ses futures ne prennent que 0,1 % à 8 887, bien moins que lundi.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      },
+      {
+       "t": "Il finit au-dessus de 8 875,3, pour une quatrième hausse de suite, mais avec un gain plus petit que les 0,99 % de lundi.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les valeurs pétrolières font mieux que les mines d'or : le Brent a monté, l'or a baissé.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903583/Brent-crude-futures-settle-at-9061bbl-up-59-cents-066.aspx?xy=rss"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      },
+      {
+       "t": "Les minutes de la RBA ne changent pas la donne : le vote de décembre pour garder le taux à 4,85 % était unanime. L'AUD/USD reste entre 0,645 et 0,653 pendant la séance.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Risque contraire : des minutes qui insistent sur l'emploi qui faiblit feraient reculer l'AUD ; si elles insistent sur l'inflation, encore élevée, elles le soutiendraient.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/australian-unemployment-jumps-to-4-9-as-jobs-fall-43-500-taking-rba-hikes-off-the-table/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "0 h (heure de Paris) : ouverture de Sydney ; 6 h : clôture. Séances écourtées jeudi 24 et jeudi 31 ; Bourse fermée le 25, le 28 et le 1er janvier.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      },
+      {
+       "t": "1 h 30 (heure de Paris) : minutes de la réunion de décembre de la RBA. À chercher : les indices sur les taux en 2027.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      },
+      {
+       "t": "Indice Westpac du moral dans l'immobilier, attendu faible, aussi ce mardi.",
+       "s": [
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux ASX 200 : 8 875 (clôture de lundi) et 8 887 (futures) ; en bas, 8 788 (clôture de vendredi).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      },
+      {
+       "t": "AUD/USD vers 0,649 : seuil de 0,65 juste au-dessus, 0,6464 (niveau de vendredi) en dessous.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "ABC News",
+         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T22:49:49Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Lundi, le Nikkei 225 a fini en hausse de 1,58 % à 61 438,76, entre 60 859 et 61 632 en séance ; valeurs liées à l'IA et défense en tête (SoftBank, Mitsubishi Heavy, IHI).",
+       "s": [
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        }
+       ]
+      },
+      {
+       "t": "Les fabricants de machines à puces étaient partagés : Kokusai Electric −4,7 %, Screen −3,2 %, Tokyo Electron −0,7 %, mais Lasertec +5,3 % et Advantest +2,4 %.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        }
+       ]
+      },
+      {
+       "t": "Depuis, la Chambre américaine a adopté les limites aux ventes de puces (331 à 0). Le texte pousse les pays alliés à limiter aussi leurs machines à puces ; la Chine a pesé 36,4 % des ventes de Tokyo Electron au trimestre juillet-septembre.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        }
+       ]
+      },
+      {
+       "t": "À New York, l'indice des puces SOX a perdu 0,67 % et Applied Materials 3,2 %, avant même le vote final, alors que le S&P 500 gagnait 0,66 %.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        },
+        {
+         "n": "AP (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+        }
+       ]
+      },
+      {
+       "t": "Le yen reste faible : dollar-yen dans la zone des 161, malgré le taux de la Banque du Japon à 1,50 % depuis lundi.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/387771"
+        },
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le Nikkei ouvre proche de sa clôture de lundi (moins de 0,5 % d'écart) : les futures de Chicago étaient vers 61 490 en fin de séance américaine.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/387771"
+        },
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        }
+       ]
+      },
+      {
+       "t": "Tokyo Electron, Screen et Kokusai Electric font moins bien que le Nikkei : c'est la première séance de Tokyo après le vote de la Chambre.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        }
+       ]
+      },
+      {
+       "t": "Le Nikkei finit entre 60 800 et 62 000 : la baisse des machines à puces freine l'indice, le yen faible aide les exportateurs. Monex voit une semaine entre 59 000 et 62 000.",
+       "s": [
+        {
+         "n": "Monex",
+         "u": "https://media.monex.co.jp/articles/-/30741"
+        },
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen reste au-dessus de 160 toute la séance, sans intervention de Tokyo.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        },
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        }
+       ]
+      },
+      {
+       "t": "Risque contraire : une riposte de Pékin, qui a promis des « mesures résolues », pèserait sur toutes les valeurs de puces. Avec peu d'échanges avant Noël, les mouvements peuvent être plus forts.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        },
+        {
+         "n": "Monex",
+         "u": "https://media.monex.co.jp/articles/-/30741"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "1 h (heure de Paris) : ouverture de Tokyo ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30.",
+       "s": [
+        {
+         "n": "Japan Exchange Group",
+         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux Nikkei : 61 439 (clôture de lundi), 61 632 (plus haut de lundi) et 62 800 (moyenne à 75 jours) en haut ; 60 859 puis 60 000 en bas.",
+       "s": [
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        },
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        }
+       ]
+      },
+      {
+       "t": "Dollar-yen : 162, dépassé le 16 décembre, est le niveau sensible. Tokyo a déjà acheté du yen deux fois cette année pour le soutenir.",
+       "s": [
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
+        }
+       ]
+      },
+      {
+       "t": "Décision de Trump sur la loi sur les puces : il a 10 jours, hors dimanches, après avoir reçu le texte.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+        }
+       ]
+      },
+      {
+       "t": "Mercredi 0 h 50 (heure de Paris) : compte rendu d'une réunion de la Banque du Japon ; jeudi : discours du gouverneur Ueda.",
+       "s": [
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-21T21:48:45Z",
+  "at": "2026-12-21T22:49:49Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Lundi dans le vert sur les 4 places : Nikkei +1,5 %, ASX 200 +0,99 %, DAX +1,26 %, FTSE 100 +0,6 %, puis S&P 500 +0,66 %, sa quatrième hausse de suite.",
+      "t": "Lundi, les 4 places ont fini en hausse : Nikkei +1,58 %, ASX 200 +0,99 %, DAX +1,26 %, FTSE 100 +0,64 %, puis S&P 500 +0,66 %.",
       "s": [
+       {
+        "n": "Admiral Markets",
+        "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+       },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Business Upturn",
-        "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
        },
        {
         "n": "AP (Yahoo Finance)",
@@ -5490,45 +5519,41 @@
       ]
      },
      {
-      "t": "Après la clôture de New York, la Chambre américaine a adopté par 331 voix contre 0 les limites aux ventes de puces d'IA vers la Chine. Le texte part chez Trump et Pékin promet des mesures en retour.",
+      "t": "Fait marquant de la nuit : la Chambre américaine a adopté par 331 voix contre 0 les limites aux ventes de puces vers la Chine. Trump doit encore se prononcer, et Pékin promet des mesures en retour.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
-       },
-       {
-        "n": "BBC",
-        "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        "n": "OANDA Japon",
+        "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
        }
       ]
      },
      {
-      "t": "Le taux américain à 10 ans repasse au-dessus de 5 % (5,01 %) et l'or recule vers 3 633 $ ; l'EUR/USD tient autour de 1,07.",
+      "t": "Pour ce mardi, Sydney et Tokyo s'annoncent calmes à l'ouverture : futures de l'ASX 200 à +0,1 %, futures du Nikkei proches de la clôture de lundi.",
+      "s": [
+       {
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+       },
+       {
+        "n": "Minkabu",
+        "u": "https://fx.minkabu.jp/news/387771"
+       }
+      ]
+     },
+     {
+      "t": "Le taux américain à 10 ans est repassé au-dessus de 5 %, l'or perd 1,2 % et le Brent finit à 90,61 $.",
       "s": [
        {
         "n": "CNBC",
         "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
        },
        {
-        "n": "Reuters",
-        "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Semaine courte : l'inflation PCE américaine mercredi est le grand rendez-vous, fermeture avancée à New York jeudi et marché fermé vendredi 25.",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
-       },
-       {
-        "n": "Invezz",
-        "u": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9903583/Brent-crude-futures-settle-at-9061bbl-up-59-cents-066.aspx?xy=rss"
        }
       ]
      }
@@ -5538,28 +5563,45 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "ASX 200 +0,99 % à 8 875,3, troisième hausse de suite, tous les secteurs en hausse et la tech en tête.",
+      "t": "Sydney : l'ASX 200 part de 8 875,3 après trois hausses de suite. Le rendez-vous est à 1 h 30 (heure de Paris) avec les minutes de la RBA ; AUD/USD vers 0,649.",
       "s": [
+       {
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+       },
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+       },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
        }
       ]
      },
      {
-      "t": "Nikkei +1,5 % vers 61 400, malgré la hausse de taux de la Banque du Japon vendredi.",
+      "t": "Tokyo : le Nikkei part de 61 438,76. À surveiller : Tokyo Electron, Screen et Kokusai Electric, exposés à la loi américaine sur les puces.",
       "s": [
        {
-        "n": "Business Upturn",
-        "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
+        "n": "Admiral Markets",
+        "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "OANDA Japon",
+        "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar-yen reste dans la zone des 161, où Tokyo a déjà mis en garde contre un yen trop faible.",
+      "s": [
+       {
+        "n": "Minkabu",
+        "u": "https://fx.minkabu.jp/news/387771"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
        }
       ]
      }
@@ -5569,7 +5611,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Troisième séance de hausse : DAX +1,26 % à 25 787, CAC 40 +0,82 % à 8 222, FTSE 100 +0,64 % à 10 753 ; automobile et pétrole en tête, ASML −2,1 %.",
+      "t": "Troisième séance de hausse lundi : DAX +1,26 % à 25 787, CAC 40 +0,82 % à 8 222, FTSE 100 +0,64 % à 10 753.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5582,11 +5624,15 @@
       ]
      },
      {
-      "t": "Confiance des consommateurs de la zone euro à −16,1, un peu mieux que prévu (−17).",
+      "t": "ASML a perdu 2,1 % lundi, avant le vote de la Chambre : la réaction européenne se verra mardi dès 9 h.",
       "s": [
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "OANDA Japon",
+        "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
        }
       ]
      }
@@ -5596,7 +5642,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "S&P 500 +0,66 % à 7 349,2, Nasdaq +0,52 %, Dow Jones +0,45 % ; VIX à 17,0.",
+      "t": "Quatrième hausse de suite : S&P 500 +0,66 % à 7 349,2, Nasdaq +0,52 %, Dow Jones +0,45 % ; VIX à 17,0.",
       "s": [
        {
         "n": "AP (Yahoo Finance)",
@@ -5609,7 +5655,7 @@
       ]
      },
      {
-      "t": "Alphabet (+2,7 %) et Amazon (+2,0 %) tirent la hausse ; les fabricants de machines à puces perdent 3 à 4 %, Nvidia est presque stable et Anthropic cède 4,2 %.",
+      "t": "Alphabet (+2,7 %) et Amazon (+2,0 %) ont tiré la hausse ; les machines à puces ont perdu 3 à 4 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5627,12 +5673,8 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Lundi : New York 4 sur 5 confirmées et 1 en partie ; Londres 3 sur 4 (l'EUR/USD a démenti) ; Sydney 3 sur 4 et 1 en partie ; Tokyo 1 confirmée, 3 non vérifiables.",
+      "t": "Lundi : New York 4 confirmées sur 5, Londres 3 sur 4, Sydney 3 sur 4.",
       "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
        {
         "n": "AP (Yahoo Finance)",
         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
@@ -5640,6 +5682,23 @@
        {
         "n": "investingLive",
         "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
+       },
+       {
+        "n": "ABC News",
+        "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+       }
+      ]
+     },
+     {
+      "t": "Tokyo, complété depuis ce matin : 2 confirmées sur 4 (Nikkei au-dessus de 60 000 ; dollar-yen au-dessus de 160, à 161,70 en séance), 1 en partie (machines à puces : trois baisses, mais Lasertec en forte hausse) et 1 non vérifiée (banques).",
+      "s": [
+       {
+        "n": "Admiral Markets",
+        "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
+       },
+       {
+        "n": "OANDA Japon",
+        "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
        }
       ]
      }
@@ -5649,7 +5708,7 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Mardi 1 h 30 (heure de Paris) : minutes de la banque centrale australienne (RBA), pour l'AUD ; 8 h : PIB final britannique.",
+      "t": "Mardi 1 h 30 (heure de Paris) : minutes de la RBA, pour l'AUD ; 8 h : PIB final britannique (0,7 % attendu), pour la GBP.",
       "s": [
        {
         "n": "Forex Factory",
@@ -5662,20 +5721,16 @@
       ]
      },
      {
-      "t": "Mardi : réaction des valeurs de puces au vote, à Tokyo, puis en Europe (ASML) et à New York (Nvidia).",
+      "t": "Mardi : valeurs de puces à Tokyo, puis ASML en Europe et Nvidia à New York, après le vote de la Chambre.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9903689/US-House-approves-chips-export-controls-legislation-sends-to-Trump.aspx?xy=rss"
+        "n": "OANDA Japon",
+        "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
        }
       ]
      },
      {
-      "t": "Mardi 16 h : confiance des consommateurs américains (101,6 attendu) ; mercredi 14 h 30 : inflation PCE et PIB américain.",
+      "t": "Mardi 16 h : confiance des consommateurs américains (101,6 attendu) ; mercredi 14 h 30 : inflation PCE et PIB américains.",
       "s": [
        {
         "n": "Forex Factory",
