@@ -1,7 +1,7 @@
 {
- "at": "2026-12-19T06:41:16Z",
+ "at": "2026-12-21T06:40:25Z",
  "slot": "auto",
- "we": "sat",
+ "we": "mon",
  "wb": true,
  "since": "2026-12-16T15:51:27.701Z",
  "blocks": [
@@ -9,50 +9,57 @@
    "title": "À retenir",
    "points": [
     {
-     "t": "Le dollar termine sa 8e semaine de hausse d'affilée (indice DXY vers 106,4, plus haut depuis 21 mois) : la Fed a monté ses taux et prévoit au moins deux hausses de plus en 2027, alors que la BoE a fait une pause. L'EUR finit vers 1,0665 et le GBP vers 1,2770, chacun en baisse d'environ 1 % sur la semaine.",
+     "t": "Le dollar recule un peu ce lundi matin en Asie (indice DXY vers 106,3 après un plus haut de 21 mois la semaine dernière) : l'EUR, le GBP, l'AUD et le NZD reprennent quelques points. Le fond reste favorable au dollar tant que le marché parie sur une hausse de la Fed en janvier.",
      "c": [
       "USD",
       "EUR",
-      "GBP"
+      "GBP",
+      "AUD",
+      "NZD"
      ],
      "s": [
+      {
+       "n": "FXStreet",
+       "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSl9aWUh0eEFvT21lWjY0OWxvYXRZdkI3RnAwaHk1MldRdGxKRE9MVmphcVVNNUZubEFFQnpGZHNzZE94eG9LV0tUOHA4aWFqYmFISzFIUFJ3eDJWVGJ1SVNHdXd2VE1RZm5QVVF1M29IYzN4ODI2eHRvV1JNckRqeXV3aW55RFN0WmRsN2dMOVdPRnlhOUJpbUhFWVZnNW5PSUZEY25ZRmxLRU5wNDhEaXF1VzRoZmVUV3RaMw?oc=5"
+      },
       {
        "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-      },
-      {
-       "n": "investingLive",
-       "u": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+       "u": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459"
       }
      ]
     },
     {
-     "t": "Week-end à risque géopolitique : Trump dit que dans deux semaines l'Iran « n'aura plus de pétrole » (blocus américain des exportations iraniennes, objectif fin décembre) et l'Ukraine a de nouveau frappé le pont de Crimée. Une escalade ce week-end pourrait faire bondir le pétrole et provoquer un écart (gap) dimanche soir, surtout sur le CAD et le dollar.",
+     "t": "Week-end tendu autour de l'Iran : deux pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz, une explosion près de Téhéran a tué deux personnes (assassinat présumé d'un expert nucléaire) et Rubio dit que les États-Unis ne sont « pas plus proches » d'une solution. Le pétrole remonte, ce qui aide le CAD.",
      "c": [
       "CAD",
-      "USD"
+      "USD",
+      "CHF"
      ],
      "s": [
       {
-       "n": "Financial Juice",
-       "u": "https://www.financialjuice.com/News/9901313/Trump-In-another-two-weeks-Iran-will-have-no-oil.aspx?xy=rss"
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
       },
       {
-       "n": "Fox News",
-       "u": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat.amp"
+       "n": "Reuters",
+       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5"
       },
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+       "n": "CNBC",
+       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5"
       }
      ]
     },
     {
-     "t": "Semaine prochaine courte (Noël vendredi) : le rendez-vous clé est l'inflation PCE américaine mercredi 23 déc. à 14 h 30. Avec peu de volume avant les fêtes, un chiffre surprise peut faire bouger le dollar plus fort que d'habitude.",
+     "t": "Semaine courte (Noël vendredi) : le rendez-vous clé est l'inflation PCE américaine mercredi 23 déc. à 14 h 30. Un chiffre sur un an à 3,4 % conforterait les hausses de la Fed et le dollar ; 3,2 % ferait penser que l'inflation est proche de son pic.",
      "c": [
       "USD"
      ],
      "s": [
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+      },
       {
        "n": "Forex Factory",
        "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
@@ -65,7 +72,7 @@
    "title": "Pendant ton absence",
    "points": [
     {
-     "t": "Mer. 16 déc. soir : le dollar monte au plus haut depuis 21 mois sur les paris d'une hausse de la Fed en janvier ; le NZD tombe vers 0,5311 (plus bas depuis 2009) après une croissance néo-zélandaise décevante (+0,3 % au 3e trimestre).",
+     "t": "Mer. 16 déc. soir : le dollar monte au plus haut depuis 21 mois ; le NZD tombe vers 0,5311 (plus bas depuis 2009) après une croissance néo-zélandaise décevante (+0,3 % au 3e trimestre).",
      "c": [
       "USD",
       "NZD"
@@ -78,7 +85,7 @@
      ]
     },
     {
-     "t": "Jeu. 17 déc., 13 h : surprise de la Banque d'Angleterre, qui laisse son taux à 4,00 % (vote 5 contre 4) au lieu de le monter. 14 h 15 : la BCE monte ses taux d'un quart de point (dépôt 2,75 %), sa 3e hausse de l'année. Le GBP est la devise du G10 la plus faible de la semaine.",
+     "t": "Jeu. 17 déc. : la Banque d'Angleterre laisse son taux à 4,00 % (vote 5 contre 4) au lieu de le monter, le GBP plonge ; la BCE monte ses taux d'un quart de point (dépôt 2,75 %).",
      "c": [
       "GBP",
       "EUR"
@@ -95,7 +102,7 @@
      ]
     },
     {
-     "t": "Ven. 18 déc., nuit : la Banque du Japon monte son taux à 1,50 % (plus haut depuis 1995), mais Ueda déçoit ceux qui attendaient un ton plus dur : le yen rechute (USD/JPY vers 161,8), dans une zone où Tokyo est déjà intervenu cette année.",
+     "t": "Ven. 18 déc., nuit : la Banque du Japon monte son taux à 1,50 % mais déçoit par son ton ; le yen rechute (USD/JPY vers 161,8), zone où Tokyo est déjà intervenu cette année.",
      "c": [
       "USD"
      ],
@@ -111,9 +118,11 @@
      ]
     },
     {
-     "t": "Ven. 18 déc., 8 h : ventes au détail britanniques bien meilleures que prévu (+0,3 % contre −0,2 %), gonflées par le Black Friday. Le même jour, Catherine Mann (BoE) plaide pour des hausses de taux rapides : un léger soutien pour le GBP après la pause de la veille.",
+     "t": "Ven. 18 déc. : ventes au détail britanniques meilleures que prévu (+0,3 %), ventes canadiennes moins mauvaises que prévu (−1,0 %), et John Williams (Fed de New York) juge que d'autres hausses de taux seront « probablement appropriées » l'an prochain. Le dollar finit sa 8e semaine de hausse d'affilée.",
      "c": [
-      "GBP"
+      "GBP",
+      "CAD",
+      "USD"
      ],
      "s": [
       {
@@ -121,52 +130,8 @@
        "u": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/"
       },
       {
-       "n": "Reuters",
-       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEtRdjZMd0M2SERoSkIzLXczbzMzVWluVVBMYWFUWkdGSmYxT2pjVWMwTTJTZll5ZzBsRWQ0Z2RCU1J3RlFNNzRZcExGcDl3UWwyeVBMam03UEZsUmt3Z1NGYmpQQklwRFVoc3ZpdEYxLUdWVEFLRnVNWHBTaXB1b1ZDM3VLMldjZ2FHRnNFUk5PaVNPMFFyWW1yU3NKaTlha3ZzU2t4M1RvdS1ZY3ZGOXZ3?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "Ven. 18 déc. : les membres de la BCE gardent une autre hausse « sur la table » pour 2027, mais se sont disputés sur les prévisions d'inflation. Le moral des ménages allemands recule encore (GfK −31,2). Signal mitigé pour l'EUR.",
-     "c": [
-      "EUR"
-     ],
-     "s": [
-      {
-       "n": "investingLive",
-       "u": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/"
-      },
-      {
-       "n": "Reuters",
-       "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "Ven. 18 déc., 14 h 30 : ventes au détail canadiennes moins mauvaises que prévu (−1,0 % contre −1,5 %). Le CAD rebondit dans la journée mais finit la semaine en baisse, pénalisé par l'écart de taux avec la Fed.",
-     "c": [
-      "CAD"
-     ],
-     "s": [
-      {
-       "n": "investingLive",
-       "u": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/"
-      },
-      {
-       "n": "Reuters",
-       "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWliVmlpVkViY2drOThzcUswX01qSmgtVk9rQ09ibHNoYU9ZYWNITjJ2WEl6WU1WWVdYa3BYSUJVQW9pWGR3aTkyNkpZNGRBUjRGd21feElMMEk4YTdTVUd4SnIzcWtTQXpoYk1DWERjTzZHeEw2RUtLMVZ6eFFoNk5JeHV3NC1ra0t3M3lMU29pejZUSTBfdW9wUGpwaVRabk5INlI5aFlhQ0VQY3Z1dkdaRGVRZw?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "Ven. 18 déc., 16 h : moral des consommateurs américains en hausse (56,4 contre 55,7), anticipations d'inflation stables (3,5 % à 1 an). John Williams (Fed de New York) estime que la politique doit être « plus restrictive » : le dollar monte et Wall Street aussi (S&P 500 +1,4 %).",
-     "c": [
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "investingLive",
-       "u": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/"
+       "n": "WSJ",
+       "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTEwY3FWNkRkWmNMbkFYTlppSVNQbjc4WmVlc05KQl9acHhZTElnMGcydzUyaVBfdlNhem9KYmJlbTZUVl9xcXNKVXFxTXFGSGRaeTdZT3g5eTlnOWJEc0w5N0ZKRU44QWJFOWZWOUJTUVJVckFySDNxeG9fOXBZWjlBdXM2cG1GNDFJWVVkRWlIX1JuY3JyTHRtNDN0SmpSWDBMWHctMFpDa3c1cGdZU3hUdWx1czlXMldBNDhVbUh2Uk95Zkl5UlZNYw?oc=5"
       },
       {
        "n": "investingLive",
@@ -175,35 +140,93 @@
      ]
     },
     {
-     "t": "Ven. 18 déc. soir : Trump répète qu'il veut écarter Lisa Cook de la Fed et attend « bientôt » un rapport de Kevin Hassett. Une attaque contre l'indépendance de la Fed est un risque de baisse pour le dollar s'il passe à l'acte.",
+     "t": "Ven. 18 déc. : le CAD finit sa 2e semaine de baisse, USD/CAD au-dessus de 1,44, après une inflation canadienne plus faible et l'écart de taux avec la Fed.",
      "c": [
-      "USD"
+      "CAD"
      ],
      "s": [
       {
-       "n": "Reuters",
-       "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5"
-      },
-      {
-       "n": "Bloomberg",
-       "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5"
+       "n": "VT Markets",
+       "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNi11UExfdDc3RjdqTEFWaUpFdEdmZFppbmEtVktYakVkQ25UQUhJSDRsd0dnNXVuQ212ZV9IZUM2b0FxaGVhOHZpdm5yY1NtQUhCZ0c2emdoNFVydHNoUnplR0ZhUjY0QlZwVkh0ay0tVmlRcTJ1UTVjWklpMFBoT0ZJLTQxdFpVQkxGVG5laHdYbjNlMi1xMkhONlM0SURybW8tcGNrWmk5UkpCMDMzRWtiYk53S1hSRTByOVJRZFB4SmNQR1FqbHhmelJqUQ?oc=5"
       }
      ]
     },
     {
-     "t": "Nuit du 18 au 19 déc. : séisme de magnitude 7 au large d'Hokkaido ; le Japon émet une alerte d'une semaine à un « méga-séisme ». Pas d'effet direct sur tes devises, mais un vrai séisme majeur ferait bouger le yen et l'appétit pour le risque (AUD, NZD).",
+     "t": "Sam. 20 déc. : un drone houthi touche une installation gazière à Djeddah (Arabie saoudite) ; les États-Unis élargissent leurs sanctions sur le pétrole iranien, et l'Iran ferme ses administrations mardi pour économiser l'énergie. Signe que le blocus pèse : risque de hausse du pétrole.",
      "c": [
-      "AUD",
-      "NZD"
+      "CAD"
      ],
      "s": [
       {
-       "n": "South China Morning Post",
-       "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDdJX2diR3VwRzJKNlNLNEtrZTNHXzNsNUJZT01QTjhMN0dSczhXMVlEbEd4NUNiajN3Z1BtdHRlUDl5dVRJRF90RzNKRUd1WEVnejNfcFA4emlvYm9PWHRPNk1hN21IN3JwOGlJTTdSNGdjQ1B3b0FWTXJxQ1ZBLWtpTEszZ1NRVDRJSk9HaE1kUkE1dW5kQVBQRlNoWURDdmlMS25pZWdYcGtvQ09xejd2T1EzSVFmX1FPWDh1QmhDUdIBwgFBVV95cUxPUUxSMXJtU0lsbGd6TlFlZHhFNjJfRFFVZTRfWkM2WmZHY21TX1VEQ09JX3o2MFZEM1JkWnVSY05jVnZTYzRKRFluVGFLNU1sS3laZ0hQMVA0UVV6NEVvaUNOc2pFSkd6X3ZVYkFfdGJZQk5fN0otaWRwdmpkN2N2TjZXMTZldU1SVmdPTWNrVzMyNDE4N2FhNl8wVV9qRlJhVGhyZUM3LXFhMW9iR1RGTGwyM3hNMTdZQWVycUJBT01PQQ?oc=5"
+       "n": "Al Jazeera",
+       "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5"
       },
       {
+       "n": "CBS News",
+       "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "Dim. 20 déc. : explosion d'une voiture près de Téhéran, deux morts, un expert nucléaire visé selon la presse ; Israël est soupçonné. Dans la nuit, l'Iran diffuse une vidéo de pose de mines à Ormuz et deux pétroliers heurtent des mines.",
+     "c": [
+      "CAD",
+      "USD",
+      "CHF"
+     ],
+     "s": [
+      {
        "n": "Reuters",
-       "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5"
+       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
+      },
+      {
+       "n": "Fox News",
+       "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "Nuit du 20 au 21 déc. : le Sénat américain confirme plus de 100 nominations de Trump avant que les républicains perdent la majorité en janvier ; nouvelles frappes ukrainiennes sur le pont de Crimée (trafic ferroviaire arrêté).",
+     "c": [
+      "USD",
+      "EUR"
+     ],
+     "s": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
+      },
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "t": "Lun. 21 déc., Asie : le dollar se replie (DXY vers 106,3), le NZD monte pour la 3e séance depuis ses plus bas de 2009, l'AUD teste 0,6480, USD/CHF vers 0,8670 ; le CAD profite de la hausse du pétrole.",
+     "c": [
+      "USD",
+      "NZD",
+      "AUD",
+      "CHF",
+      "CAD"
+     ],
+     "s": [
+      {
+       "n": "FXStreet",
+       "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTlraXBrQXR1UXE2TVNiYzBueDAtekFUbXpUTkU3X3h4MDkzNGVFZnB2SDJzbENhc1NoRjd6TmlIUUxwQmszZnNCb21OSFBTclNyWl9xeUh0ZWo2MDFIWWlwaXpjdGlvUlBIaE9wWE9Jbmk1OTVfaGpvdk1MdTl5SEsweURmVmh0VVFyMEtfdGpKcWNCa0Y4RjI1QS1oZnFJWmNCRnpfV21VdDZidGlBWkVvVUJDREg5SkdkYndJNTVrYkhLRDNj?oc=5"
+      },
+      {
+       "n": "FXStreet",
+       "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3U4U2w5ZTVaWTUwejFMSHZVQXZrOWxNcGJ6VmoyYTZRN1RmR3pWcHZQZUNKa2d4ekdTWkJzLVpMSWhVZ05ST2lsSUx6bEdQei1xZmdMSWpnQUktNG5NcUs1N3dFaGVVbFpySVA0RC1yT2tsQXNOWm9wRzRxbzRUX2tpZG9xMXdlZk5lME8yR2hXeGxHdnFKMGhTX3dFSXZ5SlRaTWFoX2J4WVk?oc=5"
+      },
+      {
+       "n": "FXStreet",
+       "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDdOcUJHYVJnUnVsSTdPbW9SMVR2cHZ0SjhrRkJxMlZ6MG14d3prZGp6a3E0dnl0N1I4MHV1c2pJekNiQWRuV1EyQjkwN3NGQnVYYjJ1ZWFUUGZ0MnhKYXFqYnFzQ1lFSXB1QnE2cElvRDRVd20xMy12QjhEQ0lTVll4NEtXU20wb2xoZG9senVkZTQ1RWhaX05OZ21TbDhWckdqR05ZUGE3UklMYVc0NFpwTHhOY2JFRlF0SW5hWGxnLWM?oc=5"
       }
      ]
     }
@@ -229,78 +252,7 @@
      ]
     },
     {
-     "t": "Le NZD reste tout près de ses plus bas depuis 2009 : le dollar fort pèse plus que les chiffres locaux.",
-     "c": [
-      "NZD"
-     ],
-     "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDBteG94YlRMWVhSbXkxVzVtd0Y0ZGllNFZvQUEyOUdGYmlnRk4yaC0zTUdzOTVnWDJxLUFMNnluczQzdGtTaXM4OUI5cGRHRElmZUtOVGlwTmNhRGJsN2paOTc0blF5aEpUSmpmRDNDMThJUnVYN3c0U0Mxc0lBSTBIV3ppc2FCRVE1MDZMM3dKbUgxdEJZWNIBngFBVV95cUxOSVpIaUY1b0ZqS3NKVXZRdFNLZGxCb19tVFhQdmsyN0VjTVlIMExabHg0RXFzaVk2b0w3b2RqSkNnVS1OVnF4WW5pNC1EeXlQWGg4YzB5VmtFRFNMRGhJN3ZzOUoxb2xwZXdHMWJncnpVUVB2VV9jQlVROXp3eVlscmRKUzlhZ3g5TXFRVUw3TTVFMnBLRGUwSlJmZzc3UQ?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "Les attaques de pétroliers au Moyen-Orient continuent, mais le pétrole reste proche de ses plus bas de quatre mois car l'offre reste abondante. Chaque attaque peut quand même le faire rebondir, ce qui aiderait le CAD.",
-     "c": [
-      "CAD"
-     ],
-     "s": [
-      {
-       "n": "Ship & Bunker",
-       "u": "https://shipandbunker.com/news/world/646608-fresh-hormuz-attacks-shrugged-off-as-glut-wary-traders-keep-oil-near-4-month-lows"
-      },
-      {
-       "n": "OilPrice",
-       "u": "https://oilprice.com/Energy/Crude-Oil/Tankers-Are-Being-Hit-Daily-So-Why-Is-Oil-Falling.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Pendant le week-end",
-   "points": [
-    {
-     "t": "Samedi et dimanche : Iran. Les États-Unis veulent priver l'Iran de tous ses revenus pétroliers d'ici fin décembre et Trump dit vouloir « en finir ». Une frappe ou une attaque majeure dans le Golfe ferait monter le pétrole (CAD en hausse) et pousserait vers les valeurs refuges (USD, CHF).",
-     "c": [
-      "CAD",
-      "USD",
-      "CHF"
-     ],
-     "s": [
-      {
-       "n": "Financial Juice",
-       "u": "https://www.financialjuice.com/News/9901314/Trump-on-Iran-We-want-to-finish-off-and-well-have-no-trouble.aspx?xy=rss"
-      },
-      {
-       "n": "Fox News",
-       "u": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat.amp"
-      }
-     ]
-    },
-    {
-     "t": "Ukraine-Russie : nouvelles frappes ukrainiennes sur le pont de Crimée, alors que les trêves de Noël (24-26 déc.), du Nouvel An (31 déc.-2 janv.) et du Noël orthodoxe (6-8 janv.) approchent. Zelensky y voit une « bonne chance » de cessez-le-feu plus long : une annonce de paix aiderait plutôt l'EUR.",
-     "c": [
-      "EUR"
-     ],
-     "s": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "n": "The Guardian",
-       "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
-      }
-     ]
-    },
-    {
-     "t": "Fed : le rapport de Kevin Hassett sur le renvoi de Lisa Cook peut tomber à tout moment. Un renvoi annoncé pendant le week-end pourrait faire baisser le dollar à l'ouverture.",
+     "t": "Trump veut toujours écarter Lisa Cook de la Fed. Un renvoi effectif serait vu comme une attaque contre l'indépendance de la Fed : risque de baisse pour le dollar.",
      "c": [
       "USD"
      ],
@@ -310,54 +262,66 @@
        "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5"
       },
       {
-       "n": "Politico",
-       "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1yZEx1M05kX0ZkcGtFWHQ2c2dsVWx0RXRBS1BNbk1RYVlnLXRIUzY0dDMwT3A2eFVNelphMmZ2NE9wX3VUMDg1b2M1ZW1SNU9iaktEeUxNT243TXZQZEdiSDctenRRVkZGbV9lTFVDazNaTVpRTURMQ0o0ZV9ndGFITjRjeFZFZ0txUQ?oc=5"
+       "n": "Bloomberg",
+       "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5"
       }
      ]
     },
     {
-     "t": "Commerce : Trump a pressé la Corée du Sud sur son déficit commercial et le coût des troupes américaines (« il faut un accord équitable »). De nouvelles menaces de droits de douane, contre la Corée ou d'autres pays, peuvent tomber à tout moment, comme souvent le week-end.",
+     "t": "USD/JPY reste près de 162, zone où Tokyo est déjà intervenu : une intervention ferait reculer le dollar face à toutes les devises, souvent en pleine séance asiatique.",
      "c": [
       "USD"
      ],
      "s": [
       {
-       "n": "Reuters",
-       "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
       },
       {
-       "n": "Financial Juice",
-       "u": "https://www.financialjuice.com/News/9901339/Trump-We-want-to-help-South-Korea-but-it-has-to-be-a-fair-deal.aspx?xy=rss"
+       "n": "The Japan Times",
+       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzRaRHJTX19Wb2NJbmFEdVI4Nzl3Vnh2SEZRdnF4MVhQbFhwU3JHZHdKR1RjSTB1QjVxLTdQRTdoZ2lQUGxjRVJ4ZXFzMHBBalpUMFIzR1JzWmNrWlJiblhwcEpvRUFDT04zSmRtbWI3aEVXUFB0VXVTNUNDWDB1S0VsUDAzNWs?oc=5"
       }
      ]
     },
     {
-     "t": "Japon : l'alerte au « méga-séisme » court toute la semaine. En cas de nouveau grand séisme, le yen et les bourses asiatiques réagiraient dès l'ouverture de dimanche soir.",
+     "t": "Trêves en Ukraine prévues du 24 au 26 déc., du 31 déc. au 2 janv. et du 6 au 8 janv. ; une paix plus durable aiderait plutôt l'EUR.",
      "c": [
-      "AUD",
-      "NZD"
+      "EUR"
      ],
      "s": [
       {
-       "n": "The Japan Times",
-       "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWlqeDVGUmJXSkUzLXBJUjAzZ2VuQmV6RmxuZUEzZl8xV2haZjg2WTRaNHRKWEhNcXB1RHBwTmhLSHppWnFFS3RKN0JUaEtvaUJVeWhRODFiVVh4Mzdkamo5eGk0NERsdGV2RndjaHdRUWpPM3JwSkhOY2lTRVBCWA?oc=5"
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
       },
       {
-       "n": "South China Morning Post",
-       "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDdJX2diR3VwRzJKNlNLNEtrZTNHXzNsNUJZT01QTjhMN0dSczhXMVlEbEd4NUNiajN3Z1BtdHRlUDl5dVRJRF90RzNKRUd1WEVnejNfcFA4emlvYm9PWHRPNk1hN21IN3JwOGlJTTdSNGdjQ1B3b0FWTXJxQ1ZBLWtpTEszZ1NRVDRJSk9HaE1kUkE1dW5kQVBQRlNoWURDdmlMS25pZWdYcGtvQ09xejd2T1EzSVFmX1FPWDh1QmhDUdIBwgFBVV95cUxPUUxSMXJtU0lsbGd6TlFlZHhFNjJfRFFVZTRfWkM2WmZHY21TX1VEQ09JX3o2MFZEM1JkWnVSY05jVnZTYzRKRFluVGFLNU1sS3laZ0hQMVA0UVV6NEVvaUNOc2pFSkd6X3ZVYkFfdGJZQk5fN0otaWRwdmpkN2N2TjZXMTZldU1SVmdPTWNrVzMyNDE4N2FhNl8wVV9qRlJhVGhyZUM3LXFhMW9iR1RGTGwyM3hNMTdZQWVycUJBT01PQQ?oc=5"
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
    ]
   },
   {
-   "title": "La semaine prochaine",
+   "title": "Aujourd'hui au programme",
    "points": [
     {
-     "t": "Lun. 21 déc., 16 h : confiance des consommateurs de la zone euro (−17 attendu). Mar. 22 déc., 1 h 30 : compte rendu de la dernière réunion de la RBA, pour savoir si une hausse de taux en février se prépare.",
+     "t": "Ce matin : la banque centrale chinoise a publié ses taux de référence (LPR). Peu de réaction de l'AUD et du NZD, sensibles à la Chine.",
+     "c": [
+      "AUD",
+      "NZD"
+     ],
+     "s": [
+      {
+       "n": "FXStreet",
+       "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYW1nZ2UwTmplVk5FVGlkT1E1eHlFREtReDlJLXBCR19jMlluODBrNzd1TGhteXVEdnlpOEd6R3BYX0ZMZ3czTFk1YTlpTW1NZ1J5Q0UxV3JCQms4dW8wU2FFa1FDOTVKaW05VE5mZlpnc3ZpVG5oQ0p1OTlrT3dHT2hNSTZqY2FCblNVdWVFZHdrV2dPRkZvQ25zRzVFRVU?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "12 h : rapport mensuel de la Bundesbank et ventes CBI au Royaume-Uni (8 attendu après 9). Faible impact.",
      "c": [
       "EUR",
-      "AUD"
+      "GBP"
      ],
      "s": [
       {
@@ -367,9 +331,102 @@
      ]
     },
     {
-     "t": "Mar. 22 déc., 8 h : PIB britannique du 3e trimestre, version finale (+0,7 % attendu). Une révision à la baisse confirmerait la prudence de la BoE et pèserait sur le GBP.",
+     "t": "16 h : confiance des consommateurs de la zone euro (−17 attendu, comme le mois dernier). Un chiffre plus mauvais pèserait un peu sur l'EUR.",
      "c": [
-      "GBP"
+      "EUR"
+     ],
+     "s": [
+      {
+       "n": "Forex Factory",
+       "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+      }
+     ]
+    },
+    {
+     "t": "Nuit de lundi à mardi, 1 h 30 : compte rendu de la dernière réunion de la RBA. Le débat glisse des hausses vers de futures baisses de taux ; un ton prudent ferait baisser l'AUD, un ton dur le soutiendrait (le crédit australien progresse de 8 %).",
+     "c": [
+      "AUD"
+     ],
+     "s": [
+      {
+       "n": "investingLive",
+       "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTVhV1N6STEwVWV5R1BfelNxeGpDcF9yaU4tVFllOXIxeHVLbm9GSFd1TERESUtqWUROY2R3eUs3MXVJdTZHMVF1Q3FCb2R5NDByby1nWHJQSDRjay1sRkRTcDBBT1R6M194eWpkbm1wRXdTdVg0WXBCWmVBMlBRclEwVzZvSDhJX0RLMkVkYXM3SVBsOGRjbWRWRkZDdU9lY2hoaEE0VUdxbG82SlZqTFhrUzBIVU15?oc=5"
+      },
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "À regarder",
+   "points": [
+    {
+     "t": "Le pétrole et Ormuz : de nouvelles mines ou attaques de pétroliers peuvent faire bondir le brut. Hausse du pétrole = CAD plus fort ; une forte escalade pousserait aussi vers le CHF et le dollar (valeurs refuges).",
+     "c": [
+      "CAD",
+      "CHF",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
+      },
+      {
+       "n": "CNBC",
+       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "EUR/USD près de 1,07, ses plus bas depuis mars 2025 : sous 1,07 la baisse peut reprendre ; un rebond durable demanderait un dollar plus faible après le PCE.",
+     "c": [
+      "EUR",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "FXStreet",
+       "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclV5Y3hDYXBOU2dwV0lFcFNZYXBqTWloQzdvamJRRGQzN0JUdTROeFlJbmMwQ3VIRF9BSzVRYWFpS0Y0TVJYYzFUMW1VeUstblh4cXg5eEhOT2RBendCRkRDV1V6OW44Rk1ZQU1oMHFlcER0N3NicUlOTDFkazVVQ2thWXpaTlNGcXVqMWpUXzRIY1JMcVR3a2liUE5yNE5HT05QSjFVeWNuY3poVmJFTVlpc1gzaGUyYloyMA?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "GBP/USD vers 1,2750 : en zone de survente après la pause surprise de la BoE. Le rebond reste fragile tant que la Fed monte ses taux et que la BoE hésite.",
+     "c": [
+      "GBP",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "FXStreet",
+       "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZkY3ZjM0LUtwelJRaDltVG8zbDQxN3BUM0pUUmMxMkROUUJTWGxRYURTV0tVVjNQel9ZT0Y3WDFZUGRWbXUyMVNOZnZhQ0taSWZrV2d1eWQ3M1ozNUR2MFFfWFhmem15SFloSFM5U3lLSTczZUZCQUVGZ0dRTXNBVzNzck8xQm9nU1dIbENaT2pVQUs0MXhlZTFTaVVjQUNpNnpyOS1PdkFaNFdsVkFmLUVDRE9aaHlvTU1MV2FvOF82MHNOeEJCNVFaT21iQllYZ2c?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "Volumes faibles avant Noël : un petit chiffre ou une nouvelle géopolitique peut provoquer des mouvements plus brusques que d'habitude, surtout en fin de journée.",
+     "c": [],
+     "s": [
+      {
+       "n": "Forex Factory",
+       "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cette semaine",
+   "points": [
+    {
+     "t": "Mar. 22 déc., 8 h : PIB britannique du 3e trimestre, version finale (+0,7 % attendu). 16 h : confiance des consommateurs américains (Conference Board, 101,6 attendu après 103,3).",
+     "c": [
+      "GBP",
+      "USD"
      ],
      "s": [
       {
@@ -379,7 +436,7 @@
      ]
     },
     {
-     "t": "Mer. 23 déc., 14 h 30 : grosse salve américaine avec l'inflation PCE sous-jacente (+0,2 % sur le mois attendu, 3,3 % sur un an), le PIB, les commandes de biens durables et les inscriptions au chômage. C'est le chiffre d'inflation préféré de la Fed : une surprise à la hausse renforcerait le pari d'une hausse en janvier.",
+     "t": "Mer. 23 déc., 14 h 30 : grosse salve américaine avec l'inflation PCE sous-jacente (+0,2 % sur le mois attendu), le PIB final (4,3 %) et les commandes de biens durables. Le chiffre clé de la semaine pour le dollar.",
      "c": [
       "USD"
      ],
@@ -387,11 +444,15 @@
       {
        "n": "Forex Factory",
        "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
+      },
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
       }
      ]
     },
     {
-     "t": "Mer. 23 déc. : PIB canadien d'octobre à 14 h 30 (+0,2 % attendu après −0,3 %), puis résumé des délibérations de la Banque du Canada à 19 h 30. De quoi faire bouger le CAD.",
+     "t": "Mer. 23 déc. : PIB canadien d'octobre à 14 h 30 (+0,2 % attendu après −0,3 %), puis résumé des délibérations de la Banque du Canada à 19 h 30.",
      "c": [
       "CAD"
      ],
@@ -403,78 +464,16 @@
      ]
     },
     {
-     "t": "Jeu. 24 et ven. 25 déc. : veille de Noël et Noël, la plupart des marchés sont fermés ou en séance courte. Le volume sera très faible, avec un risque de mouvements brusques sur peu de nouvelles. Trêve de Noël en Ukraine du 24 au 26 déc.",
+     "t": "Jeu. 24 déc. : inscriptions au chômage américaines à 14 h 30, puis séances courtes ; ven. 25 déc. : Noël, marchés fermés (Australie, NZ, Europe, Royaume-Uni, États-Unis, Canada).",
      "c": [],
      "s": [
       {
        "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "À regarder à l'ouverture de dimanche soir",
-   "points": [
-    {
-     "t": "Le pétrole dès l'ouverture : un bond après une nouvelle du Golfe ferait monter le CAD et pourrait créer un écart (gap) sur USD/CAD.",
-     "c": [
-      "CAD"
-     ],
-     "s": [
-      {
-       "n": "Ship & Bunker",
-       "u": "https://shipandbunker.com/news/world/646608-fresh-hormuz-attacks-shrugged-off-as-glut-wary-traders-keep-oil-near-4-month-lows"
-      }
-     ]
-    },
-    {
-     "t": "Le dollar près de ses plus hauts depuis 21 mois : après 8 semaines de hausse, l'achat de dollars est une position très chargée. Une mauvaise nouvelle pour le dollar (Fed, Cook) peut provoquer un repli rapide.",
-     "c": [
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-      }
-     ]
-    },
-    {
-     "t": "USD/JPY vers 161,8 : risque d'intervention de Tokyo, qui ferait reculer le dollar face à toutes les devises en Asie, juste à l'ouverture.",
-     "c": [
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-      },
-      {
-       "n": "The Japan Times",
-       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzRaRHJTX19Wb2NJbmFEdVI4Nzl3Vnh2SEZRdnF4MVhQbFhwU3JHZHdKR1RjSTB1QjVxLTdQRTdoZ2lQUGxjRVJ4ZXFzMHBBalpUMFIzR1JzWmNrWlJiblhwcEpvRUFDT04zSmRtbWI3aEVXUFB0VXVTNUNDWDB1S0VsUDAzNWs?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "AUD et NZD en Asie : ils réagissent les premiers à l'humeur générale et restent proches de leurs plus bas (NZD/USD vers 0,53). À surveiller avant le compte rendu de la RBA mardi.",
-     "c": [
-      "AUD",
-      "NZD"
-     ],
-     "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDBteG94YlRMWVhSbXkxVzVtd0Y0ZGllNFZvQUEyOUdGYmlnRk4yaC0zTUdzOTVnWDJxLUFMNnluczQzdGtTaXM4OUI5cGRHRElmZUtOVGlwTmNhRGJsN2paOTc0blF5aEpUSmpmRDNDMThJUnVYN3c0U0Mxc0lBSTBIV3ppc2FCRVE1MDZMM3dKbUgxdEJZWNIBngFBVV95cUxOSVpIaUY1b0ZqS3NKVXZRdFNLZGxCb19tVFhQdmsyN0VjTVlIMExabHg0RXFzaVk2b0w3b2RqSkNnVS1OVnF4WW5pNC1EeXlQWGg4YzB5VmtFRFNMRGhJN3ZzOUoxb2xwZXdHMWJncnpVUVB2VV9jQlVROXp3eVlscmRKUzlhZ3g5TXFRVUw3TTVFMnBLRGUwSlJmZzc3UQ?oc=5"
+       "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
       },
       {
        "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+       "u": "https://www.forexfactory.com/calendar?day=dec25.2026"
       }
      ]
     }
