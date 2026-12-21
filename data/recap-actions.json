@@ -2,205 +2,6 @@
  "items": [
   {
    "at": "2026-12-15T22:58:00Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mardi, l'ASX 200 a fini en baisse de 0,31 % à 8 838,3 points : services publics (−2,7 %) et finance (−1,5 %) ont pesé, immobilier et consommation de base ont monté.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Ensuite, Wall Street a enchaîné une troisième baisse (S&P 500 −1,30 % à 6 893, Dow −1,62 %) : PPI « cœur » trop chaud et John Williams (Fed) qui voit d'autres hausses de taux en 2027.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
-        },
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Les matières premières reculent : Brent −3,4 % à 81,9 $, ce qui pèse sur Woodside et Santos ; l'or remonte de 1 % vers 3 725 $.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD a perdu 1,3 % à 0,644, plus bas depuis 13 mois : écart de taux Fed-RBA, chiffres chinois décevants, et la RBA a vendu près de la moitié de son or.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUzQ0eW14QlZfclhnUFFHT0RxZzJlT3pyTjI1U2J2UmZLTndBWnBHaDdpSElpRjllcE82X1A1VDhUaUwzUGtheGFZWncwQlNSZFN5TFpFcmlSWXFQZmZLM215Zl9BZUhqMFg1WnBLYmJTdEFhUFQ3WnFSMWNDT3F5N1AtR2tYbWtFM3lsRWJyaHVIa0dmQVBfc2xicWRLeFkyRm9tYUhYRUF6WFBwbldKMGdYdDFiOWY0ZlZPUU5wWTVlWkk?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94WkdIbVBhbkVEOWsxMmdOMmtTdEVmMEdSa1lzUGdwRWMxV0FhWTM1NDZtX2lMTWdXRnR2M0p6MHA0WGxrV1RhanVmNzJfQXJvRUdLbWlZS2Z0VXVfUmYxb25aS1BMM29yU192SnUyODBsTWhaRGRMTtIBfkFVX3lxTE9mTUdFUnljODNBTlR5VkhmS24xT3BzenBjdU9vRlZTZXlLclM3UkNZSzNXYzNZbzFfT0hmTXR2bUlkQ1NiWDNiajQtdUg2Z3JUS2dCbGJxTXF0YW1GNGp2bGNwbktsZkxnZnRreWdFODNyYzhPRjAwMktpbWF4Zw?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "À 23h (Paris), les PMI flash australiens de décembre ont plongé : services 42,4 (46,3 avant), industrie 45,7 (49,1 avant), signe d'une économie qui ralentit nettement.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895685/Australian-Services-PMI-Flash-Actual-424-Forecast---Previous-463.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895683/Australian-Manufacturing-PMI-Flash-Actual-457-Forecast---Previous-491.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Scénario central : l'ASX 200 ouvre en baisse dans le sillage de Wall Street et finit sous 8 838 points, sa clôture de mardi, sans casser 8 700.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "L'énergie (Woodside, Santos) fait moins bien que l'indice après la chute du pétrole de plus de 3 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Les mineurs d'or (Northern Star, Evolution) font mieux que l'indice grâce au rebond de l'or (+1 %).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD reste sous 0,6500 toute la séance de Sydney : PMI très faibles et dollar fort ; un passage sous 0,6400 est possible.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "StoneX",
-         "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa183bGJmei1UelFZa0FTUERhaEZRY2FFZ0JTd2dmMG5sMVN1bjREbHRmeEQ5SDJHU0wtSWdBVnFQZG91aUFiTW5IRV9MbkRqMVE4ZEo1OWp1UmdzVVFVTnpfQ211MF90ZXZIczJaRWgxMlVKb2ZWNlV0UDhORVJrak51NktSTUxrZ0lqRXl2SHFtRkdQNS1ZeVhZVGZCVXVwLUE?oc=5"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895685/Australian-Services-PMI-Flash-Actual-424-Forecast---Previous-463.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Les banques australiennes restent sous pression (finance déjà −1,5 % mardi) si le marché commence à parier sur des baisses de taux de la RBA en 2027.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUzQ0eW14QlZfclhnUFFHT0RxZzJlT3pyTjI1U2J2UmZLTndBWnBHaDdpSElpRjllcE82X1A1VDhUaUwzUGtheGFZWncwQlNSZFN5TFpFcmlSWXFQZmZLM215Zl9BZUhqMFg1WnBLYmJTdEFhUFQ3WnFSMWNDT3F5N1AtR2tYbWtFM3lsRWJyaHVIa0dmQVBfc2xicWRLeFkyRm9tYUhYRUF6WFBwbldKMGdYdDFiOWY0ZlZPUU5wWTVlWkk?oc=5"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0h00 (Paris) : ouverture de Sydney ; niveaux : 8 838 (clôture de mardi), 8 800 puis 8 700 points.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "0h30 (Paris) : indice avancé Westpac-Melbourne Institute (0,0 % le mois dernier) ; le calendrier asiatique est léger cette nuit.",
-       "s": [
-        {
-         "n": "ForexFactory",
-         "u": "https://www.forexfactory.com/calendar?day=dec16.2026"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/economic-and-event-calendar-in-asia-wednesday-december-16-2026/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD autour de 0,6400-0,6450 : StoneX le juge déjà en « survente », un rebond technique n'est pas exclu.",
-       "s": [
-        {
-         "n": "StoneX",
-         "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa183bGJmei1UelFZa0FTUERhaEZRY2FFZ0JTd2dmMG5sMVN1bjREbHRmeEQ5SDJHU0wtSWdBVnFQZG91aUFiTW5IRV9MbkRqMVE4ZEo1OWp1UmdzVVFVTnpfQ211MF90ZXZIczJaRWgxMlVKb2ZWNlV0UDhORVJrak51NktSTUxrZ0lqRXl2SHFtRkdQNS1ZeVhZVGZCVXVwLUE?oc=5"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Les valeurs liées à l'IA et aux centres de données (NextDC, Goodman) après la nouvelle chute de Nvidia (−3,6 %, moitié de son record).",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9895623/Nvidia-drops-50-from-record-erasing-29-trillion-in-value-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-15T22:58:00Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -5468,59 +5269,224 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-21T16:50:00Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'Europe finit en hausse pour la troisième séance : DAX +1,26 % à 25 785, FTSE MIB +1,19 %, CAC 40 +0,85 % à 8 223, Euro Stoxx 50 +0,66 % à 6 161, FTSE 100 +0,53 % à 10 742 ; le SMI suisse est stable (−0,01 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Secteurs européens tous en hausse : automobile +3,6 %, pétrole et gaz +3,1 %, industrie +2,5 %, assurance +2,4 %, banques +2,1 % ; en retrait : immobilier et alimentation (+0,3 %), services publics (+0,3 %).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Valeurs : Airbus +3,9 %, TotalEnergies +1,8 %, SAP +1,5 % ; en baisse : ASML −1,9 % le jour où les limites américaines aux ventes de puces vers la Chine avancent, Novo Nordisk −1,2 %, Nestlé −0,2 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Ce qui a fait bouger : l'élan de la fin de semaine à Wall Street, des futures américains en hausse (+0,6 % le matin) et l'espoir d'un « rallye de Noël », dans des volumes faibles.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Chiffres : confiance des consommateurs de la zone euro à −16,1, mieux que les −17 attendus ; à Londres, la révision trimestrielle du FTSE 100 entrait en vigueur à l'ouverture.",
+       "s": [
+        {
+         "n": "ForexFactory",
+         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
+        },
+        {
+         "n": "Kalkine",
+         "u": "https://kalkine.co.uk/news/general-news/why-21-december-is-the-date-ftse-100-index-trackers-have-circled"
+        }
+       ]
+      },
+      {
+       "t": "Devises : l'EUR/USD est repassé au-dessus de 1,07 (1,0701 en fin de séance, contre 1,0687 le matin) ; GBP/USD vers 1,2775, EUR/GBP 0,8375.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : Euro Stoxx 50 ouvrant au-dessus de 6 120,6. Résultat : ouverture vers 6 150 et clôture à 6 161.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : séance calme, écart plus haut / plus bas de l'Euro Stoxx 50 sous 1 %. Résultat : environ 0,56 % (de 6 142 à 6 176).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : FTSE 100 moins bien que le DAX. Résultat : FTSE +0,53 % contre DAX +1,26 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ok"
+      },
+      {
+       "t": "Prévu : EUR/USD sous 1,07 toute la séance. Résultat : démenti, l'euro a mené et l'EUR/USD est repassé au-dessus de 1,07 en cours de journée.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ],
+       "v": "ko"
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "3 prévisions sur 4 confirmées : la direction et le calme de la semaine de Noël étaient bien vus, le dollar a été plus faible que prévu.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
+        }
+       ]
+      },
+      {
+       "t": "Le DAX et l'automobile mènent, le FTSE 100 reste à la traîne ; ASML est la seule grande valeur tech en baisse, à suivre après le vote de la Chambre américaine sur les puces et la promesse de riposte de la Chine.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
+        },
+        {
+         "n": "BBC",
+         "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-21T13:49:14Z",
+  "at": "2026-12-21T16:50:00Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Le lundi est dans le vert partout : Asie en hausse (Nikkei +1,6 %, ASX 200 +0,99 %), Europe en hausse (DAX +1,2 %) et futures américains en hausse.",
+      "t": "Lundi dans le vert partout : Nikkei +1,5 %, ASX 200 +0,99 %, puis l'Europe (DAX +1,26 %, Euro Stoxx 50 +0,66 %) et Wall Street en légère hausse en séance (S&P 500 +0,35 % vers 7 327).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
+        "n": "Business Upturn",
+        "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
        }
       ]
      },
      {
-      "t": "La Fed reste dure : deux hausses de taux en 2026 et environ deux de plus attendues en 2027, taux américain à 10 ans à 5 %.",
+      "t": "Semaine de Noël : peu de chiffres et des volumes faibles ; le grand rendez-vous est l'inflation PCE américaine mercredi, marchés fermés vendredi 25.",
       "s": [
        {
-        "n": "Kitco (Reuters)",
-        "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "La Chambre américaine a adopté les limites aux ventes de puces d'IA vers la Chine (texte envoyé à Trump) ; Pékin promet des mesures en retour.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
+       },
+       {
+        "n": "BBC",
+        "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+       }
+      ]
+     },
+     {
+      "t": "Le taux américain à 10 ans reste vers 5 % et l'or recule (3 643 $) ; l'EUR/USD remonte un peu au-dessus de 1,07.",
+      "s": [
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
        },
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Puces : après le Sénat, la Chambre américaine vote ce lundi des limites aux ventes vers la Chine.",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
-       }
-      ]
-     },
-     {
-      "t": "Semaine de Noël aux volumes faibles : l'inflation PCE de mercredi est le grand chiffre, les mouvements peuvent être amplifiés.",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/"
-       },
-       {
-        "n": "Kitco (Reuters)",
-        "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
        }
       ]
      }
@@ -5530,37 +5496,28 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Sydney : troisième séance de hausse, tous secteurs en hausse, tech en tête ; Pro Medicus +12 % sur un contrat américain, valeurs de défense en forte hausse.",
+      "t": "ASX 200 +0,99 % à 8 875,3, troisième hausse de suite, tous secteurs en hausse, tech en tête.",
       "s": [
        {
-        "n": "Kalkine Media",
-        "u": "https://kalkinemedia.com/au/news/market-updates/top-asx-gainers-today-21-dec-2026-eos-pme-dro-lead-monday-rally"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/"
        }
       ]
      },
      {
-      "t": "Tokyo : le Nikkei finit près de ses plus hauts (61 632 en séance), sans repasser sous 60 000.",
+      "t": "Nikkei +1,5 % vers 61 400, au-dessus de 61 000 malgré la hausse de taux de la BoJ vendredi ; yen toujours faible.",
       "s": [
        {
         "n": "Business Upturn",
         "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
-       }
-      ]
-     },
-     {
-      "t": "Bilan prévisions : Sydney 3 confirmées et 1 en partie ; Tokyo 1 confirmée, 3 non vérifiées faute de chiffres.",
-      "s": [
-       {
-        "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
        },
        {
-        "n": "Business Upturn",
-        "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
        }
       ]
      }
@@ -5570,7 +5527,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Vendredi : Euro Stoxx 50 +1,15 %, DAX +1,15 %, CAC 40 +0,99 %, FTSE 100 +0,84 %.",
+      "t": "Troisième séance de hausse : DAX +1,26 % à 25 785, CAC 40 +0,85 %, FTSE 100 +0,53 % ; automobile et pétrole en tête, ASML −1,9 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5579,20 +5536,11 @@
       ]
      },
      {
-      "t": "Ce lundi en séance : DAX +1,2 % vers 25 780, CAC 40 +0,85 % vers 8 224, Euro Stoxx 50 +0,85 %, FTSE 100 plus en retrait (+0,3 %).",
+      "t": "Confiance des consommateurs de la zone euro à −16,1, un peu mieux que prévu (−17).",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "EUR/USD remonte vers 1,070 malgré une neuvième semaine de baisse pour l'euro.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
        }
       ]
      }
@@ -5602,7 +5550,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Vendredi : S&P 500 +1,46 % à 7 301,3, Nasdaq +1,92 %, Dow Jones +1,23 % ; VIX à 17,4.",
+      "t": "Vendredi : S&P 500 +1,46 % à 7 301, Nasdaq +1,92 % ; ce lundi la hausse est plus modeste (S&P +0,35 %, Nasdaq +0,1 %, Dow +0,3 % en séance).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5611,32 +5559,15 @@
       ]
      },
      {
-      "t": "Avant l'ouverture : futures en hausse ; scénarios du récap : ouverture au-dessus de 7 301, Nasdaq devant le Dow, séance calme.",
+      "t": "À suivre ce soir : Nvidia et les puces après le vote de la Chambre, Carnival (résultats).",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
        },
        {
-        "n": "Yahoo Finance UK",
-        "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc05JNFNXa1l6eEpPSGNmQVFWdDd3YV93V2kxV1E1Z1kxbDB5d2FrWU1JMGpIZFNlU1hRUU50cG9iVVhTckg2cFh5Q3ZITXliWWhGUm92dEdmTlpqSzl5cnJYUlFscnFNZVpLUzB0YXctZkxxQWhLbHU0U1JlNDRnR1daQQ?oc=5"
-       }
-      ]
-     },
-     {
-      "t": "À suivre : Nvidia et les puces (vote de la Chambre), Carnival (résultats), Anthropic (entrée dans le Nasdaq-100).",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
-       },
-       {
-        "n": "联合早报",
-        "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSWlBcTlvUjRITlNYS3M0ZkVUZ2ctY3VfX21WM2Y3bUdBNmYtQm5RSWtSei1aTGZFX2pxTEZqbGNscTNOUVdmYmctRWN5MVVUV240R0dOMnRDc2Job0JKajF0SkxiSnZHeFV4LVNON01fRUkwYVAyb3BlQ2JscjRVMzctU2kxQzRuT1pVY1hUcG91TUEyMXVkcFdaSnJYd2JkWU5lTEllbUg0cUpfaHBJYlJSd1c5VHZoS245NVFRVzdudFpOem9NTC1qazE5cUE1TE11Z2NVUTlTRWhoYkd5T2RZeDNjb00?oc=5"
-       },
-       {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5646,15 +5577,15 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Les prévisions de direction (hausse après Wall Street) ont été justes à Sydney et Tokyo ; celles sur les secteurs japonais et le yen n'ont pas pu être vérifiées.",
+      "t": "Lundi matin : Sydney 3 prévisions sur 4 confirmées, Tokyo 1 confirmée et 3 invérifiables ; Londres 3 sur 4, seul le niveau de l'EUR/USD est démenti.",
       "s": [
        {
-        "n": "ABC News",
-        "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Business Upturn",
-        "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-1-45-to-close-above-61-350-in-monday-session/"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
        }
       ]
      }
@@ -5664,37 +5595,37 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce soir 22 h : clôture de New York et vote de la Chambre sur les puces, à suivre pour l'Asie mardi.",
+      "t": "Ce soir 22 h : clôture de New York, avec la réaction des valeurs de puces au vote de la Chambre.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9903432/House-passes-AI-chip-export-controls-bill-sending-it-to-Trump.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Mardi 1 h 30 : minutes de la RBA ; 8 h : PIB britannique final ; 16 h : confiance des consommateurs américains (101,6 attendu).",
+      "t": "Mardi 1 h 30 (heure de Paris) : minutes de la RBA pour l'AUD ; 8 h : PIB final britannique du 3e trimestre.",
       "s": [
        {
-        "n": "Forex Factory",
+        "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
        },
        {
-        "n": "Forex Factory",
+        "n": "ForexFactory",
         "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
        }
       ]
      },
      {
-      "t": "Mercredi : inflation PCE américaine, le chiffre qui peut faire bouger les taux et le dollar avant Noël.",
+      "t": "Mardi 16 h : confiance des consommateurs américains ; mercredi : inflation PCE.",
       "s": [
        {
-        "n": "Kitco (Reuters)",
-        "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+        "n": "ForexFactory",
+        "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
        },
        {
-        "n": "Bloomberg",
-        "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
        }
       ]
      }
