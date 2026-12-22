@@ -1,175 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-16T22:49:10Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mercredi, le Nikkei 225 a fini à 58 033 points (−0,28 %) après avoir perdu jusqu'à 1,9 % à l'ouverture ; automobile (−3,1 %), pharmacie et immobilier ont pesé, l'acier a résisté.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        }
-       ]
-      },
-      {
-       "t": "Ensuite, Wall Street a rebondi grâce aux puces : Nasdaq +1,48 %, Nvidia +3,4 % ; Apollo et Goldman monteraient un financement pour un projet de puces Nvidia de 500 milliards $.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9897677/Apollo-Goldman-devise-innovative-structure-to-back-500-billion-Nvidia-chip-project-the-information.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Trump se dit prêt à coopérer avec la Chine sur les puces « non haut de gamme », après son dîner avec Xi : un soutien pour Advantest et Tokyo Electron.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9897550/Trump-US-willing-to-cooperate-with-China-on-the-non-elite-chips.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar au plus haut depuis 21 mois maintient le yen faible, autour de 161-162 pour un dollar, une zone où Tokyo a déjà multiplié les avertissements.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        },
-        {
-         "n": "TradingNews",
-         "u": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei finit en hausse, au-dessus de 58 033, porté par les valeurs de puces après le rebond du Nasdaq.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9897550/Trump-US-willing-to-cooperate-with-China-on-the-non-elite-chips.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Le secteur électronique (TOPIX-17) fait mieux que l'automobile et l'immobilier, comme la tendance de mercredi le laisse attendre.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste au-dessus de 160 toute la séance : avant la décision de la BoJ vendredi, le marché attend plutôt qu'il n'agit, sauf intervention de Tokyo.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        }
-       ]
-      },
-      {
-       "t": "Le Nikkei reste entre 57 300 (plus bas de mercredi) et 59 000 : séance d'attente avant BoJ, BoE et BCE.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "1h : ouverture de Tokyo ; pause de 3h30 à 4h30 ; clôture à 7h30. Niveaux : 58 033 (clôture mercredi), 57 296 (plus bas de mercredi), 58 198 (clôture mardi).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "IBTimes",
-         "u": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
-        }
-       ]
-      },
-      {
-       "t": "Début de la réunion de la Banque du Japon (2 jours) : décision vendredi, les 70 économistes interrogés par Reuters attendent une hausse à 1,50 %.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen autour de 161-162 : toute déclaration du ministère des Finances (Katayama, Mimura) peut faire bondir le yen et peser sur les exportateurs.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        },
-        {
-         "n": "TradingNews",
-         "u": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach"
-        }
-       ]
-      },
-      {
-       "t": "Jeudi soir (après la clôture de Tokyo) : résultats de Micron, qui influenceront les puces japonaises vendredi.",
-       "s": [
-        {
-         "n": "Finviz",
-         "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-17T06:49:15Z",
    "slot": "close-syd",
    "blocks": [
@@ -5438,16 +5269,263 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-22T21:49:09Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Fin de la série de quatre hausses : S&P 500 −0,42 % à 7 318,1, Nasdaq −1,08 % à 24 746, Russell 2000 −0,70 % à 2 676,9. Le Dow Jones est presque stable (−0,04 % à 49 781,2).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (The Standard)",
+         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        }
+       ]
+      },
+      {
+       "t": "Les puces chutent après le vote du Congrès sur les ventes à la Chine : Nvidia −4,6 %, AMD plus de −5 %, Intel près de −4 %, Micron environ −3 %, Broadcom plus de −2 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Invezz",
+         "u": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+        }
+       ]
+      },
+      {
+       "t": "Deuxième coup pour Nvidia : l'agence S&P abaisse sa note de crédit de AA à AA-, avec une perspective négative. Elle cite de possibles violations des règles d'exportation et les enquêtes en cours.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/"
+        }
+       ]
+      },
+      {
+       "t": "Anthropic perd environ 7 %, deuxième baisse de suite depuis son entrée dans le Nasdaq-100. Caterpillar recule aussi et pèse sur le Dow Jones.",
+       "s": [
+        {
+         "n": "MLQ",
+         "u": "https://mlq.ai/news/sp-500-falls-04-as-chip-stocks-slide-and-anthropic-drops-7/"
+        },
+        {
+         "n": "Motley Fool",
+         "u": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/"
+        },
+        {
+         "n": "Reuters (The Standard)",
+         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        }
+       ]
+      },
+      {
+       "t": "Le reste du marché tient : 9 secteurs sur 11 montent, avec l'énergie en tête (+1,5 %). La technologie perd 2,3 %, l'industrie 0,2 %. Meta gagne 1,3 % et Amazon 1,2 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (The Standard)",
+         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        }
+       ]
+      },
+      {
+       "t": "Autres marchés : Brent +3,6 % à 93,90 $ avec les attaques de pétroliers, VIX à 17,35, taux à 10 ans à 5,01 %, EUR/USD vers 1,070. Le dollar a peu réagi à la confiance des consommateurs, tombée à 92,2 (101,6 attendu).",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : Nasdaq en baisse d'au moins 0,5 % à l'ouverture et S&P 500 sous 7 349. Résultat : dans les premiers échanges, Nasdaq vers 24 716 (−1,2 %) et S&P 500 vers 7 305.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le Dow Jones finit mieux que le Nasdaq. Résultat : −0,04 % contre −1,08 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (The Standard)",
+         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : Nvidia en baisse d'au moins 2 %. Résultat : −4,6 %, avec en plus la note de crédit abaissée, que nous n'avions pas prévue.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : fin des quatre hausses du S&P 500, mais baisse de moins de 1 % et VIX sous 20. Résultat : −0,42 % et VIX à 17,35.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'énergie fait mieux que le S&P 500. Résultat : +1,5 % contre −0,42 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "5 prévisions sur 5 confirmées. La baisse est restée concentrée sur les puces et l'IA : ce n'est pas une vente générale.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (The Standard)",
+         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        }
+       ]
+      },
+      {
+       "t": "Le S&P 500 a touché environ 7 279 en séance, puis a refait une partie du chemin pour finir au-dessus de 7 301, sa clôture de vendredi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prochain test mercredi à 14 h 30 (heure de Paris) : l'inflation PCE. Beaucoup d'investisseurs s'attendent déjà à une hausse de taux de la Fed en janvier.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
+        },
+        {
+         "n": "Invezz",
+         "u": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-22T16:55:37Z",
+  "at": "2026-12-22T21:49:09Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "L'Europe finit en hausse malgré les puces : DAX +0,59 %, CAC 40 +0,55 %, FTSE 100 +0,45 %, Euro Stoxx 50 +0,21 %.",
+      "t": "Wall Street met fin à quatre hausses de suite : S&P 500 −0,42 %, Nasdaq −1,08 %, Dow Jones presque stable (−0,04 %).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Reuters (The Standard)",
+        "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+       }
+      ]
+     },
+     {
+      "t": "Les puces sont la cause principale, partout : Nvidia −4,6 % à New York, ASML −3,2 % en Europe, et Tokyo Electron parmi les plus gros freins du Nikkei. La loi américaine qui limite les ventes à la Chine attend la décision de Trump.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Zaikei",
+        "u": "https://www.zaikei.co.jp/article/20261222/883729.html"
+       },
+       {
+        "n": "Tech Times",
+        "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+       }
+      ]
+     },
+     {
+      "t": "S&P abaisse la note de crédit de Nvidia de AA à AA-, avec une perspective négative.",
+      "s": [
+       {
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/"
+       }
+      ]
+     },
+     {
+      "t": "L'Europe a mieux résisté : DAX +0,59 %, CAC 40 +0,55 %, FTSE 100 +0,45 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5460,46 +5538,11 @@
       ]
      },
      {
-      "t": "Wall Street recule vers 17 h 50 (heure de Paris) : Nasdaq −1,4 %, S&P 500 −0,66 %, Dow Jones −0,18 %. Nvidia perd 4,2 %.",
+      "t": "Le pétrole bondit : Brent +3,6 % à 93,90 $, avec les attaques de pétroliers au Moyen-Orient.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "La cause principale est la loi américaine qui limite les ventes de puces vers la Chine. Votée par le Congrès, elle attend la décision de Trump, et Pékin menace de contre-mesures.",
-      "s": [
-       {
-        "n": "BBC",
-        "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-       },
-       {
-        "n": "Tech Times",
-        "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
-       }
-      ]
-     },
-     {
-      "t": "Mauvaise surprise aux États-Unis : la confiance des consommateurs tombe à 92,2, contre 101,6 attendu et 103,3 avant.",
-      "s": [
-       {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
-       },
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/"
-       }
-      ]
-     },
-     {
-      "t": "Le pétrole reste élevé : le Brent est vers 91 $, avec les attaques de pétroliers au Moyen-Orient.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
        },
        {
         "n": "Quartz",
@@ -5513,7 +5556,7 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Sydney : quatrième hausse de suite pour l'ASX 200, à 8 890,6, mais l'élan faiblit. La RBA n'exclut ni hausse ni baisse de taux en 2027 ; AUD/USD vers 0,649.",
+      "t": "Sydney : quatrième hausse de suite pour l'ASX 200, +0,17 % à 8 890,6, mais l'élan faiblit. La RBA n'exclut ni hausse ni baisse de taux en 2027.",
       "s": [
        {
         "n": "Investing.com",
@@ -5522,15 +5565,11 @@
        {
         "n": "ABC News Australie",
         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-       },
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Tokyo : le Nikkei recule à 61 013,60. Advantest et Tokyo Electron ont pesé, Toyota a soutenu l'indice.",
+      "t": "Tokyo : le Nikkei a reculé de 0,69 % à 61 013,60 à cause des puces, alors que le Topix, plus large, gagnait 0,30 %.",
       "s": [
        {
         "n": "OANDA Japon (Kyodo)",
@@ -5548,7 +5587,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Séance coupée en deux : l'automobile monte, les puces baissent (ASML −3,2 %, Infineon −2,3 %). Le DAX signe sa quatrième hausse de suite.",
+      "t": "L'automobile a tiré le DAX vers une quatrième hausse de suite, malgré les puces (ASML −3,2 %, Infineon −2,3 %).",
       "s": [
        {
         "n": "finanzen.ch (dpa-AFX)",
@@ -5561,24 +5600,11 @@
       ]
      },
      {
-      "t": "À Londres, Reckitt chutait d'environ 8 % en séance après une nouvelle baisse de sa prévision de ventes.",
+      "t": "À Londres, l'énergie et les banques ont soutenu le FTSE 100, mais Reckitt chutait d'environ 8 % en séance.",
       "s": [
        {
         "n": "Global Banking & Finance",
         "u": "https://www.globalbankingandfinance.com/ftse-100-gains-financial-energy-stocks-advance-reckitt-falls/"
-       }
-      ]
-     },
-     {
-      "t": "Le PIB britannique du 3e trimestre est révisé à +0,6 % (+0,7 % attendu), sans faire baisser la livre : GBP/USD vers 1,278.",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/"
-       },
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5588,7 +5614,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "La séance est en cours : la baisse touche surtout la technologie (−2,7 % pour le secteur vers 17 h 45), tandis que l'énergie gagne environ 1,6 %.",
+      "t": "Baisse concentrée sur la technologie (−2,3 %) : 9 secteurs sur 11 finissent en hausse, avec l'énergie en tête (+1,5 %).",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5597,20 +5623,24 @@
       ]
      },
      {
-      "t": "Le VIX, l'indice de la peur, monte vers 17,7 mais reste sous 20 : pas de panique à ce stade.",
+      "t": "Le VIX, l'indice de la peur, reste bas à 17,35, et le taux à 10 ans se maintient au-dessus de 5 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Le taux américain à 10 ans reste au-dessus de 5 %, avant l'inflation PCE de mercredi.",
-      "s": [
+       },
        {
         "n": "CNBC",
         "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+       }
+      ]
+     },
+     {
+      "t": "La confiance des consommateurs américains tombe à 92,2, contre 101,6 attendu, sans gros effet sur le dollar.",
+      "s": [
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
        },
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5624,7 +5654,20 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Londres et l'Europe, mardi : 4 prévisions sur 5 confirmées. Seule erreur : le FTSE 100 n'a pas fait mieux que le DAX.",
+      "t": "New York, mardi : 5 prévisions sur 5 confirmées.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Reuters (The Standard)",
+        "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+       }
+      ]
+     },
+     {
+      "t": "Londres et l'Europe : 4 sur 5. Seule erreur : le FTSE 100 n'a pas fait mieux que le DAX.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5637,7 +5680,7 @@
       ]
      },
      {
-      "t": "Cette nuit, aucune prévision démentie. Sydney : 2 confirmées sur 4, les autres en partie. Tokyo : 2 confirmées sur 5, les autres en partie.",
+      "t": "Sydney : 2 confirmées sur 4. Tokyo : 2 sur 5. Les autres l'étaient en partie, aucune n'a été démentie.",
       "s": [
        {
         "n": "Investing.com",
@@ -5655,16 +5698,20 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "22 h (heure de Paris) : clôture de New York. S&P 500 à surveiller autour de 7 300, proche de sa clôture de vendredi (7 301).",
+      "t": "Cette nuit : Sydney ouvre à 0 h et Tokyo à 1 h (heure de Paris). À suivre : les valeurs de puces à Tokyo après la chute de Nvidia, et les pétrolières à Sydney après la hausse du Brent.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Mercredi à 14 h 30 : inflation PCE sous-jacente (+0,2 % attendu) et PIB final américains (4,3 % attendu), le grand rendez-vous de la semaine pour le dollar.",
+      "t": "Mercredi à 14 h 30 : inflation PCE sous-jacente (+0,2 % attendu, +0,3 % avant) et PIB final américain (4,3 % attendu). C'est le grand rendez-vous de la semaine pour le dollar.",
       "s": [
        {
         "n": "Forex Factory",
@@ -5673,15 +5720,15 @@
       ]
      },
      {
-      "t": "Jeudi 24 : séance écourtée à Londres. La décision de Trump sur les puces ou une riposte de Pékin peuvent tomber à tout moment.",
+      "t": "La décision de Trump sur les puces peut tomber à tout moment. Jeudi, New York ferme dès 19 h (heure de Paris) ; vendredi, la Bourse est fermée.",
       "s": [
-       {
-        "n": "London Stock Exchange",
-        "u": "https://www.londonstockexchange.com/equities-trading/business-days"
-       },
        {
         "n": "Tech Times",
         "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+       },
+       {
+        "n": "NYSE",
+        "u": "https://www.nyse.com/trade/hours-calendars"
        }
       ]
      }
