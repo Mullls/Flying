@@ -1,173 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-17T21:48:10Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Très forte hausse : S&P 500 +3,2 % à 7 196,6, Nasdaq +4,1 % à 24 420, Dow Jones +2,2 % à 48 974, Russell 2000 +2,3 %. Deuxième séance de hausse d'affilée.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La tech mène tout (secteur +5,7 %) : Nvidia +11,8 %, Alphabet +5,2 %, Microsoft +4 %, Meta +3,8 %, Amazon +3,7 %. Apple traîne (+0,7 %).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Les secteurs défensifs montent à peine : consommation de base +0,3 %, santé +0,8 %, immobilier +1 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le VIX (peur) chute de 14 % à 20,4 ; le taux US 10 ans remonte à 4,97 % ; l'indice dollar recule de 0,5 % à 106,07 ; le Brent prend 4 % à 89,66 $.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9899480/Brent-crude-futures-settle-at-8966bbl-up-348-404.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Dans la soirée, Trump défend Lutnick sur les puces envoyées en Chine, se dit prêt à prolonger l'accord commercial avec la Chine après le 10 janvier, et « déçu » du président de la Fed Warsh.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9899494/Trump-on-chips-sent-to-China-We-fight-very-hard-for-advanced-chips-to-remain-in-our-control-NVDA.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Après la clôture, Micron publie : la demande en mémoire pour les data centers est revue en hausse pour 2027-2028, mais la demande PC et grand public recule ; le contrat S&P 500 bouge à peine (−0,1 %).",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9899565/Micron-Q1-2027-Earnings-MU.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9899583/Micron-Industry-data-center-demand-projection-for-DRAM-has-strengthened-above-prior-estimates-for-both-calendar-2027-and-2028-MU.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "S&P 500 au-dessus de 6 974 en clôture, deuxième hausse d'affilée : clôture à 7 196,6 (+3,2 %).",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Nasdaq meilleur que le Dow Jones : +4,1 % contre +2,2 %, tiré par les puces.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Taux 10 ans au-dessus de 4,90 % : il finit à 4,97 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "VIX sous 22 : il termine à 20,4.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Indice dollar sous 106,6 : il finit à 106,07 (−0,5 %) ; le plus haut de la séance n'est pas vérifié minute par minute.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "5 prévisions sur 5 confirmées : le rebond de la tech, amorcé mercredi, s'est transformé en très forte séance avec un retour au calme (VIX en baisse).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Ces hausses restent fragiles : le S&P 500 est encore 2 % sous son niveau d'il y a un mois, et Micron signale une demande grand public en recul.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-17T22:49:24Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5561,34 +5394,276 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-23T13:48:46Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Mardi, Wall Street a mis fin à quatre hausses de suite : S&P 500 −0,42 % à 7 318,1, Nasdaq −1,08 % à 24 746, Dow Jones −0,04 % à 49 781,2. Nvidia a perdu 4,6 %.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (The Standard)",
+         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        }
+       ]
+      },
+      {
+       "t": "Inflation PCE de novembre, publiée à 14 h 30 (heure de Paris) : +3,8 % sur un an, un peu plus que prévu (3,7 %). Hors énergie et alimentation : +0,2 % sur un mois, comme prévu, et +3,4 % sur un an, contre 3,3 % en octobre.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        },
+        {
+         "n": "Global-View",
+         "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
+        }
+       ]
+      },
+      {
+       "t": "Autres chiffres : le PIB reste à +4,3 % et les inscriptions au chômage à 181 000, mais les commandes de biens durables baissent de 1,6 % (−0,7 % attendu). Le marché a peu réagi et mise toujours sur une hausse de taux de la Fed en janvier.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
+        },
+        {
+         "n": "Global-View",
+         "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9906127/US-short-term-interest-rate-futures-little-changed-after-economic-data-traders-keep-bets-on-January-Fed-rate-hike.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Trump dit au Wall Street Journal que la loi sur les puces provoquerait sans doute « une guerre commerciale à grande échelle ». De son côté, la Chine étudie des limites sur ses exportations de terres rares.",
+       "s": [
+        {
+         "n": "Financial Juice (WSJ)",
+         "u": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/"
+        }
+       ]
+      },
+      {
+       "t": "Vers 14 h, avant l'inflation, les futures montaient un peu : Dow Jones +0,4 %, S&P 500 +0,2 %, Nasdaq 100 +0,1 %. L'Europe monte plus nettement en séance : DAX +1,4 %, CAC 40 +1,1 %, FTSE 100 +1 %.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le S&P 500 ouvre entre 0 et +0,5 % au-dessus de 7 318 : les futures montaient un peu et l'inflation n'a pas créé de choc.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        },
+        {
+         "n": "Global-View",
+         "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
+        }
+       ]
+      },
+      {
+       "t": "Le Dow Jones finit mieux que le Nasdaq, comme mardi : ses futures étaient les plus solides, et il dépend moins des puces.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        },
+        {
+         "n": "Reuters (104.9 The Wolf)",
+         "u": "https://www.1049thewolf.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+        }
+       ]
+      },
+      {
+       "t": "Nvidia finit entre −2 % et +2 %, après sa chute de mardi. Les doutes de Trump sur la loi et une grosse commande de SpaceX évoquée par la presse la soutiennent ; la menace chinoise pèse dans l'autre sens.",
+       "s": [
+        {
+         "n": "Reuters (104.9 The Wolf)",
+         "u": "https://www.1049thewolf.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/"
+        }
+       ]
+      },
+      {
+       "t": "Le secteur de l'énergie fait moins bien que le S&P 500, à l'inverse de mardi : le pétrole perd environ 3 %. Une nouvelle attaque de pétroliers pourrait changer la donne.",
+       "s": [
+        {
+         "n": "The Company Chronicle",
+         "u": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9906101/Two-oil-tankers-attacked-off-Basra-port---Iraqs-State-News-Agency-citing-Security-Information-Service.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le S&P 500 finit entre 7 279 (son plus bas de mardi) et 7 375, avec un VIX sous 20 : le grand chiffre du jour est passé et les échanges sont réduits avant Noël.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Global-View",
+         "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "15 h 30 (heure de Paris) : ouverture de New York. 16 h : ventes de logements neufs (655 000 attendues, 701 000 avant). 16 h 30 : stocks de pétrole. 22 h : clôture.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : S&P 500 à 7 318 (clôture de mardi), 7 349 au-dessus (clôture de lundi) et 7 279 en dessous ; Nasdaq à 24 746 ; Dow Jones à 49 781, juste sous 50 000.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Dollar et taux : indice dollar vers 106,3, EUR/USD vers 1,068 (plus bas du jour près de 1,066), taux à 10 ans à 5,02 %. Si les taux montent encore, les valeurs technologiques pourraient en souffrir.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Global-View",
+         "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
+        }
+       ]
+      },
+      {
+       "t": "Valeurs qui bougent avant l'ouverture : les terres rares montent (MP Materials environ +6 %, USA Rare Earth +7 %). KB Home perd 2 à 3 % après des résultats sous les attentes.",
+       "s": [
+        {
+         "n": "The Company Chronicle",
+         "u": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"
+        },
+        {
+         "n": "Reuters (104.9 The Wolf)",
+         "u": "https://www.1049thewolf.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+        },
+        {
+         "n": "Benzinga",
+         "u": "https://www.benzinga.com/markets/equities/26/12/64398307/stock-market-today-dow-sp-500-futures-rise-ahead-of-pce-inflation-data-spcx-ant-kodk-in-focus"
+        }
+       ]
+      },
+      {
+       "t": "Les titres sur les puces : signature ou veto de Trump, et réponse de la Chine. Jeudi, New York ferme dès 19 h (heure de Paris) ; vendredi, tout est fermé.",
+       "s": [
+        {
+         "n": "Financial Juice (WSJ)",
+         "u": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/"
+        },
+        {
+         "n": "NYSE",
+         "u": "https://www.nyse.com/trade/hours-calendars"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-23T06:49:42Z",
+  "at": "2026-12-23T13:48:46Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Les puces restent le point faible : après le Nasdaq mardi (−1,08 %), le Nikkei perd 1,34 % ce matin.",
+      "t": "L'inflation PCE américaine ressort à +3,8 % sur un an, un peu au-dessus des 3,7 % attendus. Hors énergie et alimentation, elle est à +3,4 %.",
       "s": [
        {
-        "n": "Reuters (The Standard)",
-        "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
        },
        {
-        "n": "OANDA Japon (Kyodo)",
-        "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122301001049/"
+        "n": "Global-View",
+        "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
        }
       ]
      },
      {
-      "t": "Le reste du marché résiste : Sydney signe sa cinquième hausse de suite (+0,88 %) et l'Europe a fini en hausse mardi.",
+      "t": "Peu de réaction des marchés : le dollar garde ses gains, et une hausse de taux de la Fed en janvier reste le scénario principal (environ 83 % de chances avant le chiffre).",
       "s": [
        {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955"
+        "n": "Global-View",
+        "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
        },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9906127/US-short-term-interest-rate-futures-little-changed-after-economic-data-traders-keep-bets-on-January-Fed-rate-hike.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Les puces restent au centre : Trump critique la loi qui limite les ventes à la Chine, et Pékin étudie une riposte sur les terres rares.",
+      "s": [
+       {
+        "n": "Financial Juice (WSJ)",
+        "u": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/"
+       }
+      ]
+     },
+     {
+      "t": "L'Europe accélère en séance (DAX +1,4 %, au-dessus de 26 000), après une Asie partagée : Nikkei −1,34 %, ASX 200 +0,88 %.",
+      "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
@@ -5596,41 +5671,15 @@
       ]
      },
      {
-      "t": "La loi américaine sur les ventes de puces à la Chine attend toujours la décision de Trump.",
+      "t": "Le pétrole recule d'environ 3 %, malgré deux pétroliers attaqués au large de Bassora, en Irak.",
       "s": [
        {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        "n": "The Company Chronicle",
+        "u": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"
        },
        {
-        "n": "Investing.com Japon (Fisco)",
-        "u": "https://jp.investing.com/news/stock-market-news/article-1797689"
-       }
-      ]
-     },
-     {
-      "t": "Le pétrole souffle un peu : Brent à environ −0,9 % ce matin, après +3,6 % mardi. Trump dit n'avoir « aucun plan immédiat » contre l'Iran.",
-      "s": [
-       {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955"
-       },
-       {
-        "n": "BBC",
-        "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-       }
-      ]
-     },
-     {
-      "t": "Le grand rendez-vous du jour est l'inflation PCE américaine, à 14 h 30 (heure de Paris).",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/"
-       },
-       {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9906101/Two-oil-tankers-attacked-off-Basra-port---Iraqs-State-News-Agency-citing-Security-Information-Service.aspx?xy=rss"
        }
       ]
      }
@@ -5684,28 +5733,28 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Mardi : DAX +0,59 %, CAC 40 +0,55 %, FTSE 100 +0,45 %. L'automobile a compensé la baisse d'ASML (−3,2 %).",
+      "t": "En séance, vers 14 h 40 (heure de Paris) : DAX +1,4 % vers 26 304, CAC 40 +1,1 % vers 8 355, Euro Stoxx 50 +1,1 % vers 6 241, FTSE 100 +1 % vers 10 905.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Côté devises, l'EUR/USD recule vers 1,068 : le dollar reste ferme avant et après l'inflation américaine.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "finanzen.ch (dpa-AFX)",
-        "u": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-1036850788"
-       }
-      ]
-     },
-     {
-      "t": "Une ouverture en hausse est attendue ce matin. Le DAX vise de nouveau 26 000, pour sa dernière séance avant Noël.",
-      "s": [
-       {
-        "n": "Reuters (onvista)",
-        "u": "https://www.onvista.de/news/2026/12-23-dax-hoeher-erwartet-us-inflation-im-blick-0-20-26596253"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/"
        },
        {
-        "n": "Dow Jones (finanzen.at)",
-        "u": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036851091"
+        "n": "Global-View",
+        "u": "https://global-view.com/market-desk/november-pce-inflation-core-3-4/"
        }
       ]
      }
@@ -5715,7 +5764,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Mardi, fin de quatre hausses de suite : S&P 500 −0,42 %, Nasdaq −1,08 %, Dow Jones presque stable.",
+      "t": "Mardi : S&P 500 −0,42 %, Nasdaq −1,08 %, Dow Jones presque stable. La baisse venait surtout des puces, avec Nvidia à −4,6 %.",
       "s": [
        {
         "n": "Reuters (The Standard)",
@@ -5728,19 +5777,24 @@
       ]
      },
      {
-      "t": "La baisse vient surtout de la technologie : Nvidia perd 4,6 %, mais 9 secteurs sur 11 finissent en hausse.",
+      "t": "Une ouverture en légère hausse est probable à 15 h 30 : vers 14 h, les futures gagnaient 0,4 % pour le Dow Jones, 0,2 % pour le S&P 500 et 0,1 % pour le Nasdaq 100.",
       "s": [
        {
-        "n": "Reuters (The Standard)",
-        "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+       }
+      ]
+     },
+     {
+      "t": "Avant l'ouverture, Nvidia se stabilisait (environ +0,5 %) et les terres rares montaient nettement.",
+      "s": [
+       {
+        "n": "Reuters (104.9 The Wolf)",
+        "u": "https://www.1049thewolf.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
        },
        {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-       },
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "The Company Chronicle",
+        "u": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"
        }
       ]
      }
@@ -5802,37 +5856,41 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "9 h : ouverture de l'Europe. À suivre : ASML après la chute des puces, et le DAX autour de 26 000.",
+      "t": "Ce soir à New York : ventes de logements neufs à 16 h, S&P 500 entre 7 279 et 7 349, et toute annonce de Trump sur la loi sur les puces.",
       "s": [
-       {
-        "n": "Reuters (onvista)",
-        "u": "https://www.onvista.de/news/2026/12-23-dax-hoeher-erwartet-us-inflation-im-blick-0-20-26596253"
-       },
-       {
-        "n": "finanzen.ch (dpa-AFX)",
-        "u": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-1036850788"
-       }
-      ]
-     },
-     {
-      "t": "14 h 30 : PCE hors énergie et alimentation, +0,2 % attendu sur un mois. Le marché voit déjà environ 83 % de chances d'une hausse de taux de la Fed en janvier.",
-      "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/"
-       },
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Financial Juice (WSJ)",
+        "u": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Échanges réduits et horaires de Noël : Francfort est fermé jeudi ; Londres et New York écourtent leur séance.",
+      "t": "À 17 h 30, clôture de l'Europe : à voir si le DAX garde les 26 000. C'est la dernière séance de Francfort avant Noël.",
       "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
        {
         "n": "Dow Jones (finanzen.at)",
         "u": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036851091"
+       }
+      ]
+     },
+     {
+      "t": "Jeudi, séances écourtées à Londres et à New York (fermeture à 19 h, heure de Paris). Vendredi, New York est fermé.",
+      "s": [
+       {
+        "n": "NYSE",
+        "u": "https://www.nyse.com/trade/hours-calendars"
        },
        {
         "n": "London Stock Exchange",
