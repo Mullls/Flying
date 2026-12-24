@@ -1,173 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-20T22:49:00Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Vendredi, le Nikkei 225 a fini en hausse de 1,2 % à 60 482,35, porté par la tech, le jour de la hausse de taux de la Banque du Japon.",
-       "s": [
-        {
-         "n": "Kotak Neo",
-         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
-        }
-       ]
-      },
-      {
-       "t": "La BoJ a monté son taux de 1,25 % à 1,50 % (vote 7 contre 2), plus haut depuis 31 ans ; le nouveau taux s'applique dès ce lundi 21 décembre.",
-       "s": [
-        {
-         "n": "Kotak Neo",
-         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
-        }
-       ]
-      },
-      {
-       "t": "Le yen reste faible : le dollar-yen est resté au-dessus de 160 malgré la hausse, Ueda n'ayant donné aucun rythme pour la suite.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        }
-       ]
-      },
-      {
-       "t": "Wall Street a fini en forte hausse vendredi soir (Nasdaq +1,92 %), après la clôture de Tokyo.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Dimanche : le Sénat américain a voté un paquet de lois pour limiter l'accès de la Chine aux puces d'IA et aux machines qui les fabriquent ; la Chambre vote lundi.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei reste au-dessus de 60 000 à la clôture, soutenu par la fin de semaine de Wall Street.",
-       "s": [
-        {
-         "n": "Kotak Neo",
-         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
-        },
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Les valeurs des machines à puces font moins bien que l'indice, à cause du paquet de lois américain qui vise les ventes vers la Chine.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
-        }
-       ]
-      },
-      {
-       "t": "Les banques japonaises restent soutenues par le taux plus haut qui entre en vigueur ce jour.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste au-dessus de 160 toute la séance, sans intervention de Tokyo.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "Ouverture de Tokyo à 1 h (heure de Paris), pause de 4 h 30 à 5 h 30, clôture à 7 h 30.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux Nikkei : 60 482 (clôture de vendredi), puis le seuil de 60 000 et 59 766 (clôture de jeudi).",
-       "s": [
-        {
-         "n": "Kotak Neo",
-         "u": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen entre 160 et 161 : zone où Tokyo a déjà prévenu qu'il pourrait agir.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        }
-       ]
-      },
-      {
-       "t": "Lundi soir (heure de Paris) : vote de la Chambre américaine sur les lois anti-puces, à suivre pour les valeurs tech d'Asie mardi.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
-        }
-       ]
-      },
-      {
-       "t": "Pétrole et Golfe : attaques houthies sur l'Arabie saoudite pendant le week-end.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902445/Saudiled-coalition-marine-pier-at-Saudi-Arabias-Jazan-port-targeted-by-Yemens-Houthis.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-21T06:49:32Z",
    "slot": "close-syd",
    "blocks": [
@@ -5792,14 +5625,227 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-24T21:49:13Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Wall Street finit sa demi-séance en hausse : S&P 500 +0,71 % à 7 430,9, sa plus haute clôture depuis la mi-novembre. Dow Jones +0,86 % à 50 539,2, Nasdaq +0,63 % à 25 187,2, Russell 2000 +0,47 % à 2 701,4.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le moteur du jour est la trêve commerciale avec la Chine, prolongée de six mois. Sur la semaine, le S&P 500 gagne 1,78 %, le Dow Jones 1,95 % et le Nasdaq 1,2 %.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        }
+       ]
+      },
+      {
+       "t": "Vers 18 h 40 (heure de Paris), Trump annonce à NBC qu'il signera la loi qui limite les ventes de puces d'IA à la Chine. Le S&P 500 passe d'environ 7 431 à 7 422, puis remonte avant la clôture.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/"
+        },
+        {
+         "n": "StockTitan",
+         "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les puces souffrent : leur indice, le SOX, perd 0,9 % et Marvell 2,4 %. Les terres rares se retournent à la hausse, car Pékin pourrait limiter ses exportations en réponse : USA Rare Earth +4,7 %, MP Materials +3,7 %.",
+       "s": [
+        {
+         "n": "StockTitan",
+         "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        },
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
+        }
+       ]
+      },
+      {
+       "t": "La hausse est large : les 11 secteurs montent, avec la communication en tête (+1,2 %). Microsoft gagne 1,4 %, Alphabet 1,2 %, Anthropic 2,7 %. À l'inverse, WhiteFiber chute de 11,2 % après avoir abaissé ses prévisions de revenus.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "StockTitan",
+         "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        }
+       ]
+      },
+      {
+       "t": "Autres marchés : VIX à 14,82 (−5,5 %), taux à 10 ans stable à 5,03 %, Brent +0,2 % à 90,80 $, EUR/USD vers 1,071.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907655/ICE-Brent-crude-futures-settle-at-9080bbl-up-15-cents-017.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le S&P 500 ouvre en hausse de 0,1 à 0,5 %. Résultat : environ +0,3 %, à 7 402 sur notre premier relevé après l'ouverture.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit au-dessus de 7 378,4, sa clôture de mercredi. Résultat : 7 430,9.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : Nvidia fait moins bien que le S&P 500. Résultat : quasi-égalité, +0,72 % contre +0,71 %. La prévision est donc ratée d'un cheveu.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : MP Materials finit en baisse. Résultat : +3,7 %, après avoir perdu jusqu'à 8 % en séance. L'annonce de Trump sur les puces a retourné l'action dans les 20 dernières minutes environ.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
+        },
+        {
+         "n": "StockTitan",
+         "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : moins de 0,8 % d'écart entre le plus haut et le plus bas du S&P 500. Résultat : environ 0,5 % dans nos relevés, pris toutes les 5 minutes environ (de 7 402 à 7 436).",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Bilan : 3 prévisions confirmées sur 5. Le scénario général était bon. L'annonce de Trump, que nous avions citée comme principal risque, a surtout touché les puces et les terres rares.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
+        }
+       ]
+      },
+      {
+       "t": "Le S&P 500 repasse au-dessus de sa moyenne des 200 derniers jours, vers 7 391 (notre calcul). C'est un signe positif, mais avec 10,4 milliards d'actions échangées contre 18,6 en moyenne, il reste à confirmer lundi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        }
+       ]
+      },
+      {
+       "t": "La trêve ne couvre pas les puces. La loi n'est pas encore signée, et la Chine menace de répondre, peut-être par de nouvelles limites sur ses terres rares.",
+       "s": [
+        {
+         "n": "Reuters (Yahoo)",
+         "u": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-24T16:49:30Z",
+  "at": "2026-12-24T21:49:13Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
+     {
+      "t": "New York finit en hausse avant Noël : S&P 500 +0,71 % à 7 430,9, Dow Jones +0,86 % et Nasdaq +0,63 %. C'est la plus haute clôture du S&P 500 depuis la mi-novembre.",
+      "s": [
+       {
+        "n": "Reuters (Kitco)",
+        "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
      {
       "t": "L'Europe a fini sa demi-séance en hausse : FTSE 100 +0,36 % à 10 946,3 et CAC 40 +0,32 % à 8 382,2. C'est la sixième hausse de suite pour les deux.",
       "s": [
@@ -5814,32 +5860,15 @@
       ]
      },
      {
-      "t": "New York monte aussi : S&P 500 +0,6 % vers 7 426 à 17 h 48 (heure de Paris). La séance n'est pas finie, clôture à 19 h.",
+      "t": "Trump annonce qu'il signera la loi qui limite les ventes de puces d'IA à la Chine. Pékin menace de répondre : c'est le principal risque des prochains jours, malgré la trêve commerciale prolongée jusqu'au 10 juillet 2027.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Reuters (Yahoo)",
+        "u": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
        },
        {
-        "n": "ZeroHedge",
-        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-       }
-      ]
-     },
-     {
-      "t": "La trêve commerciale entre les États-Unis et la Chine, prolongée jusqu'au 10 juillet 2027, soutient les Bourses. Elle fait baisser les terres rares, en Australie comme aux États-Unis.",
-      "s": [
-       {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-       },
-       {
-        "n": "MT Newswires (Yahoo Finance)",
-        "u": "https://au.finance.yahoo.com/news/australian-shares-close-higher-fortescue-042400441.html"
-       },
-       {
-        "n": "Reuters (WHTC)",
-        "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+        "n": "StockTitan",
+        "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
        }
       ]
      },
@@ -5857,11 +5886,15 @@
       ]
      },
      {
-      "t": "Les taux restent le frein possible : 10 ans américain vers 5,02 %, et environ 85 % de chances d'une hausse de la Fed en janvier selon le marché.",
+      "t": "Les taux restent un frein possible : 10 ans américain à 5,03 %, et le marché s'attend en grande partie à une hausse de la Fed en janvier.",
       "s": [
        {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Reuters (Kitco)",
+        "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
        }
       ]
      }
@@ -5954,24 +5987,41 @@
     "title": "New York",
     "points": [
      {
-      "t": "En cours de séance, le S&P 500 est au-dessus de 7 388, sa moyenne des 200 derniers jours (notre calcul). C'était le niveau clé du jour.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Nvidia gagne environ 1,1 % à 17 h 48, alors qu'elle reculait un peu avant l'ouverture.",
+      "t": "Les 11 secteurs montent, mais les puces reculent (indice SOX −0,9 %). Nvidia garde un gain de 0,7 %.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "ZeroHedge",
-        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        "n": "StockTitan",
+        "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+       }
+      ]
+     },
+     {
+      "t": "Les terres rares, en forte baisse en début de séance, finissent en hausse après l'annonce de Trump : MP Materials +3,7 %, USA Rare Earth +4,7 %.",
+      "s": [
+       {
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
+       }
+      ]
+     },
+     {
+      "t": "Le S&P 500 finit au-dessus de sa moyenne des 200 derniers jours, vers 7 391 (notre calcul), avec peu d'échanges. New York est fermée vendredi et rouvre lundi 28.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Reuters (Kitco)",
+        "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+       },
+       {
+        "n": "StockTitan",
+        "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
        }
       ]
      }
@@ -5981,12 +6031,21 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Europe jeudi : 5 confirmées sur 5, dans une séance calme et donc facile à prévoir.",
+      "t": "New York jeudi : 3 confirmées sur 5. Nvidia est ratée d'un cheveu, MP Materials nettement.",
       "s": [
        {
-        "n": "Alliance News (LSE.co.uk)",
-        "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
+       {
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
+       }
+      ]
+     },
+     {
+      "t": "Europe jeudi : 5 confirmées sur 5, dans une séance calme et donc facile à prévoir.",
+      "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
@@ -5994,32 +6053,15 @@
       ]
      },
      {
-      "t": "Sydney jeudi : 4 confirmées sur 5, 1 en partie (la clôture d'Iluka manque).",
-      "s": [
-       {
-        "n": "MT Newswires (Yahoo Finance)",
-        "u": "https://au.finance.yahoo.com/news/australian-shares-close-higher-fortescue-042400441.html"
-       },
-       {
-        "n": "Regional Media News",
-        "u": "https://www.regionalmedianews.com/news/national/business/us-china-trade-truce-lends-christmas-lift-to-stocks/"
-       },
-       {
-        "n": "IBTimes Australie",
-        "u": "https://www.ibtimes.com.au/iluka-resources-shares-fall-asx-200-rises-1881701"
-       }
-      ]
-     },
-     {
-      "t": "Tokyo jeudi : 5 sur 5, dont deux de justesse.",
+      "t": "Asie jeudi : Tokyo 5 sur 5, dont deux de justesse. Sydney 4 sur 5, et 1 en partie.",
       "s": [
        {
         "n": "Zaikei",
         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
        },
        {
-        "n": "JKN",
-        "u": "https://news.jkn.co.kr/editions/japanese/post/1192335"
+        "n": "MT Newswires (Yahoo Finance)",
+        "u": "https://au.finance.yahoo.com/news/australian-shares-close-higher-fortescue-042400441.html"
        }
       ]
      }
@@ -6028,19 +6070,6 @@
    {
     "title": "Pour la suite",
     "points": [
-     {
-      "t": "Ce soir à 19 h : le S&P 500 garde-t-il les 7 388 points à la clôture ?",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "ZeroHedge",
-        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-       }
-      ]
-     },
      {
       "t": "Vendredi 25 : Tokyo est ouverte, presque seule, avec l'inflation de Tokyo attendue à 3,2 % sur un an, après 2,9 %.",
       "s": [
@@ -6055,15 +6084,28 @@
       ]
      },
      {
-      "t": "Lundi 28 et ensuite : les ventes d'obligations américaines à 2 et 5 ans lundi, et la décision de Trump sur les ventes de puces à la Chine, attendue d'ici au 1er janvier.",
+      "t": "À tout moment : la signature de la loi sur les puces et la réponse de Pékin, surtout sur les terres rares. Les puces à Tokyo peuvent y réagir dès cette nuit.",
       "s": [
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
+        "n": "Reuters (Yahoo)",
+        "u": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
        },
        {
         "n": "investingLive",
-        "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+        "u": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/"
+       }
+      ]
+     },
+     {
+      "t": "Lundi 28 : réouverture de New York, où le S&P 500 devra tenir 7 391. Ventes d'obligations américaines à 2 et 5 ans à 19 h (heure de Paris).",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
        }
       ]
      }
