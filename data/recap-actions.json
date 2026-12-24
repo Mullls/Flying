@@ -2,189 +2,6 @@
  "items": [
   {
    "at": "2026-12-20T22:49:00Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Vendredi, l'ASX 200 a fini en hausse de 0,73 % à 8 788,3, porté par les banques, la tech et l'immobilier coté, mais il recule pour la deuxième semaine (plus de 4 % en deux semaines) ; +0,85 % depuis janvier.",
-       "s": [
-        {
-         "n": "CommBank",
-         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
-        }
-       ]
-      },
-      {
-       "t": "Wall Street a fini la semaine en forte hausse vendredi soir : S&P 500 +1,46 % à 7 301,3, Nasdaq +1,92 %, après la clôture de Sydney.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD est remonté à 0,6464 contre 0,6403 jeudi, mais reste environ 8 % sous son niveau de début novembre.",
-       "s": [
-        {
-         "n": "CommBank",
-         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
-        }
-       ]
-      },
-      {
-       "t": "Dimanche : la Chine annonce une politique budgétaire plus active pour 2027 et accepte un yuan qui monte doucement, un appui possible pour les minières australiennes.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/"
-        }
-       ]
-      },
-      {
-       "t": "Dimanche aussi : les Houthis disent avoir visé une station de pompage d'oléoduc près de Riyad et le port de Jazan en Arabie saoudite ; Riyad n'a pas confirmé.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902445/Saudiled-coalition-marine-pier-at-Saudi-Arabias-Jazan-port-targeted-by-Yemens-Houthis.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902373/No-Saudi-confirmation-of-Houthi-claim.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "L'ASX 200 ouvre en hausse pour rattraper la fin de semaine de Wall Street et termine au-dessus de 8 788,3.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        },
-        {
-         "n": "CommBank",
-         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
-        }
-       ]
-      },
-      {
-       "t": "Banques et tech restent devant l'indice, comme vendredi, avec le soutien de la hausse du Nasdaq.",
-       "s": [
-        {
-         "n": "CommBank",
-         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
-        },
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Minières et énergie soutenues : annonce budgétaire chinoise et risque de hausse du pétrole après les attaques houthies ; à vérifier si le Brent dépasse 87,8 $.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD reste au-dessus de 0,64 pendant toute la séance, avant les minutes de la RBA mardi.",
-       "s": [
-        {
-         "n": "CommBank",
-         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
-        },
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "Ouverture de Sydney à 0 h (heure de Paris), clôture à 6 h ; semaine de Noël, volumes réduits attendus.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux ASX 200 : 8 788 (clôture de vendredi) puis 8 838 en haut, 8 724 en bas.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "CommBank",
-         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
-        }
-       ]
-      },
-      {
-       "t": "AUD/USD autour de 0,6464 ; seuil de 0,64 en dessous.",
-       "s": [
-        {
-         "n": "CommBank",
-         "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
-        }
-       ]
-      },
-      {
-       "t": "Mardi 1 h 30 (heure de Paris) : minutes de la réunion de décembre de la RBA, qui avait laissé son taux à 4,85 % après cinq hausses.",
-       "s": [
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/rba-set-to-pause-at-4-85-after-five-hikes-but-february-stays-live/"
-        }
-       ]
-      },
-      {
-       "t": "Pétrole : réaction du Brent (87,8 $ vendredi) aux attaques houthies du week-end.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-20T22:49:00Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -5783,24 +5600,229 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-24T16:49:30Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Sixième hausse de suite pour Londres et Paris : FTSE 100 +0,36 % à 10 946,3 et CAC 40 +0,32 % à 8 382,2. Sur la semaine, le CAC 40 gagne 2,79 %.",
+       "s": [
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+         "n": "AFP (Bourse Direct)",
+         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Séance courte et très calme : clôture à 13 h 30 à Londres et 14 h 05 à Paris (heure de Paris), avec moins de 700 millions d'euros échangés à Paris. Francfort, Zurich et Milan étaient fermées : le DAX (26 305,6) et l'Euro Stoxx 50 (6 241,5) affichent encore leurs niveaux de mercredi.",
+       "s": [
+        {
+         "n": "AFP (Bourse Direct)",
+         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
+        },
+        {
+         "n": "Reuters (WKZO)",
+         "u": "https://wkzo.com/2026/12/24/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Deux soutiens : la trêve commerciale entre Washington et Pékin, prolongée jusqu'au 10 juillet 2027, et un pétrole un peu plus bas.",
+       "s": [
+        {
+         "n": "Reuters (WKZO)",
+         "u": "https://wkzo.com/2026/12/24/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil/"
+        },
+        {
+         "n": "BFM Bourse (Shango)",
+         "u": "https://www.shango.media/bfm-bourse-cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-lextension-de-la-treve-commerciale-entre-pekin-et-washington-12178091"
+        }
+       ]
+      },
+      {
+       "t": "À Londres, Imperial Brands finit en tête (+4,9 % à 3 835 pence). Son conseil se dit prêt à recommander l'offre d'Altria et Japan Tobacco, à 4 000 pence par action. Suivent Barratt Redrow (+2,6 %) et Endeavour Mining (+1,8 %).",
+       "s": [
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        }
+       ]
+      },
+      {
+       "t": "À Paris, Renault gagne 2,1 %, dans le sillage du bond de Nissan à Tokyo, puis Stellantis 1,5 % et Accor 1,4 %. 34 valeurs du CAC 40 sur 40 montent.",
+       "s": [
+        {
+         "n": "AFP (Bourse Direct)",
+         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
+        },
+        {
+         "n": "Idéal Investisseur",
+         "u": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-stable-a-la-cloture-anticipee-de-noel-34336.html"
+        }
+       ]
+      },
+      {
+       "t": "Les baisses sont petites : British American Tobacco −1,0 %, BT −0,9 % et Experian −0,9 % à Londres, TotalEnergies −0,2 % à Paris.",
+       "s": [
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+         "n": "Idéal Investisseur",
+         "u": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-stable-a-la-cloture-anticipee-de-noel-34336.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le CAC 40 ouvre entre −0,1 et +0,5 %. Résultat : environ +0,2 %, à 8 371,6 sur notre premier relevé après l'ouverture.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le FTSE 100 finit au-dessus de 10 907,4, pour une sixième hausse de suite. Résultat : 10 946,3.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : moins de 0,8 % d'écart entre le plus haut et le plus bas du CAC 40. Résultat : environ 0,25 % dans nos relevés, pris toutes les 5 minutes environ (de 8 369 à 8 389).",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : British American Tobacco fait moins bien que le FTSE 100, car son dividende est détaché. Résultat : −1,0 % contre +0,36 %, plus forte baisse de l'indice.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+         "n": "Alliance News (Yahoo Finance)",
+         "u": "https://uk.finance.yahoo.com/news/festive-run-continues-altria-ups-171849856.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : EUR/USD entre 1,064 et 1,073. Résultat : entre 1,068 et 1,072 environ depuis 9 h.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "5 prévisions sur 5 confirmées, mais c'était une journée facile à prévoir : peu d'échanges et aucun grand chiffre. Une hausse avec si peu de volume prouve peu de choses, à confirmer lundi.",
+       "s": [
+        {
+         "n": "AFP (Bourse Direct)",
+         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le CAC 40 dépasse sa plus haute clôture de décembre (8 376). Le FTSE 100 reste à environ 30 points de sa plus haute clôture en un an (10 978).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'échéance d'Imperial Brands, fixée à ce soir, est repoussée au 15 janvier à 18 h (heure de Paris). L'action reste environ 4 % sous l'offre : le marché garde un doute.",
+       "s": [
+        {
+         "n": "Stock Analysis",
+         "u": "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
+        },
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-24T13:49:00Z",
+  "at": "2026-12-24T16:49:30Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "New York ouvre à 15 h 30 pour une séance courte, jusqu'à 19 h (heure de Paris). Les futures du S&P 500 gagnent environ 0,3 %.",
+      "t": "L'Europe a fini sa demi-séance en hausse : FTSE 100 +0,36 % à 10 946,3 et CAC 40 +0,32 % à 8 382,2. C'est la sixième hausse de suite pour les deux.",
       "s": [
+       {
+        "n": "Alliance News (LSE.co.uk)",
+        "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+       },
+       {
+        "n": "AFP (Bourse Direct)",
+        "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
+       }
+      ]
+     },
+     {
+      "t": "New York monte aussi : S&P 500 +0,6 % vers 7 426 à 17 h 48 (heure de Paris). La séance n'est pas finie, clôture à 19 h.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
        {
         "n": "ZeroHedge",
         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-       },
-       {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
        }
       ]
      },
@@ -5818,19 +5840,6 @@
        {
         "n": "Reuters (WHTC)",
         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
-       }
-      ]
-     },
-     {
-      "t": "L'Europe a déjà fini : FTSE 100 +0,36 % à 10 946,3, sixième hausse de suite, et CAC 40 +0,32 % à 8 382,2.",
-      "s": [
-       {
-        "n": "Alliance News (LSE.co.uk)",
-        "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-       },
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
@@ -5897,33 +5906,45 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "À Londres, Imperial Brands gagne environ 5 % : son conseil se dit prêt à recommander l'offre d'Altria et Japan Tobacco, à 4 000 pence par action. British American Tobacco perd environ 1 %.",
+      "t": "Imperial Brands finit en tête à Londres (+4,9 %). Altria et Japan Tobacco ont maintenant jusqu'au 15 janvier pour déposer une offre ferme.",
       "s": [
        {
         "n": "Alliance News (LSE.co.uk)",
         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+       },
+       {
+        "n": "Stock Analysis",
+        "u": "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
        }
       ]
      },
      {
-      "t": "Francfort, Zurich et Milan étaient fermées. Paris rouvre lundi 28, Londres mardi 29.",
+      "t": "À Paris, Renault gagne 2,1 %. Les échanges sont très faibles, sous 700 millions d'euros : la hausse reste à confirmer. Paris rouvre lundi 28, Londres mardi 29.",
       "s": [
        {
-        "n": "dpa-AFX (finanznachrichten)",
-        "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70460888-tagesvorschau-termine-am-24-und-25-dezember-2026-016.htm"
+        "n": "AFP (Bourse Direct)",
+        "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
        },
        {
         "n": "Edubourse",
         "u": "https://edubourse.com/bourse-paris-horaires-noel-nouvel-an-2026/"
+       },
+       {
+        "n": "London Stock Exchange",
+        "u": "https://www.londonstockexchange.com/equities-trading/business-days"
        }
       ]
      },
      {
-      "t": "Yannis Stournaras, de la BCE, juge probable une pause dans les hausses de taux à la prochaine réunion.",
+      "t": "Yannis Stournaras, de la BCE, juge probable une pause dans les hausses de taux à la prochaine réunion. L'EUR/USD est vers 1,071.",
       "s": [
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9907241/ECBs-Stournaras-ECB-likely-to-pause-rate-hikes-at-its-next-meeting.aspx?xy=rss"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5933,20 +5954,16 @@
     "title": "New York",
     "points": [
      {
-      "t": "Mercredi, le S&P 500 a gagné 0,82 % à 7 378,4 et Nvidia 4,4 %. Avant l'ouverture, Nvidia recule un peu (−0,2 %).",
+      "t": "En cours de séance, le S&P 500 est au-dessus de 7 388, sa moyenne des 200 derniers jours (notre calcul). C'était le niveau clé du jour.",
       "s": [
        {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-       },
-       {
-        "n": "ZeroHedge",
-        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Niveau clé du jour : 7 388 sur le S&P 500, sa moyenne des 200 derniers jours (notre calcul).",
+      "t": "Nvidia gagne environ 1,1 % à 17 h 48, alors qu'elle reculait un peu avant l'ouverture.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5963,6 +5980,19 @@
    {
     "title": "Prévisions : bilan",
     "points": [
+     {
+      "t": "Europe jeudi : 5 confirmées sur 5, dans une séance calme et donc facile à prévoir.",
+      "s": [
+       {
+        "n": "Alliance News (LSE.co.uk)",
+        "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
      {
       "t": "Sydney jeudi : 4 confirmées sur 5, 1 en partie (la clôture d'Iluka manque).",
       "s": [
@@ -5992,19 +6022,6 @@
         "u": "https://news.jkn.co.kr/editions/japanese/post/1192335"
        }
       ]
-     },
-     {
-      "t": "Séances de mercredi : 5 sur 5 pour l'Europe, mais 1 seule sur 5 pour New York, où nous étions trop prudents sur les puces.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-       }
-      ]
      }
     ]
    },
@@ -6012,15 +6029,15 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce soir : le S&P 500 finit-il au-dessus de 7 388 ? Ce serait un signe de force, même si une séance courte compte moins qu'une séance normale.",
+      "t": "Ce soir à 19 h : le S&P 500 garde-t-il les 7 388 points à la clôture ?",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Reuters (WHTC)",
-        "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+        "n": "ZeroHedge",
+        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
        }
       ]
      },
@@ -6038,15 +6055,15 @@
       ]
      },
      {
-      "t": "Ensuite : la décision de Trump sur la loi qui limite les ventes de puces à la Chine, attendue d'ici au 1er janvier, et les ventes d'obligations américaines à 2 et 5 ans lundi 28.",
+      "t": "Lundi 28 et ensuite : les ventes d'obligations américaines à 2 et 5 ans lundi, et la décision de Trump sur les ventes de puces à la Chine, attendue d'ici au 1er janvier.",
       "s": [
-       {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
-       },
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
        }
       ]
      }
