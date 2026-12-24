@@ -1,190 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-18T21:48:59Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Clôture en hausse pour la deuxième séance : S&P 500 +1,46 % à 7 301,3, Nasdaq +1,92 % à 24 888,2, Dow Jones +1,23 % à 49 574,6, Russell 2000 +0,72 %.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Sur la semaine : Nasdaq +5,5 %, S&P 500 +3,3 %, Dow Jones +1,2 %, malgré trois séances de baisse avant le rebond de jeudi ; le VIX recule de 14,7 % à 17,4.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "En tête : communication (+2,6 %), énergie (+2,3 %), consommation discrétionnaire (+2 %) ; Tesla +4,6 %, Microsoft +3 %, Apple +2,8 %, Nvidia +2,5 %, Anthropic +12 % et plus de 2 000 milliards $ de valorisation.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "En retrait : santé (+0,1 %), immobilier (+0,2 %) et services publics (+0,6 %) ; un fonds cannabis perd 25 % après l'avis d'un juge contre le reclassement du cannabis récréatif.",
-       "s": [
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories"
-        }
-       ]
-      },
-      {
-       "t": "Ce qui a fait bouger : moral des ménages du Michigan meilleur que prévu (56,4 contre 55,7) avec des attentes d'inflation stables (3,5 % à 1 an), et l'échéance trimestrielle record des options.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/"
-        }
-       ]
-      },
-      {
-       "t": "Autres marchés : dollar en hausse (indice 106,4, EUR/USD 1,067), taux à 10 ans vers 4,98 %, or −1,7 % vers 3 670 $ ; le Brent cède 1,7 % à 88 $ mais gagne plus de 5 % sur la semaine avec les attaques de pétroliers iraniens.",
-       "s": [
-        {
-         "n": "FXEmpire",
-         "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVBUlQ3UnhBVmFaM1dQQUtzeWlURUtSaFg0Wm9YVVduZU1ZelFLS2VoT195QjUzcERuS1FjZGsySEVmWFMxTWdKME5vWFJ3RzRULTQzN21MUXBRaEF1VHFvMTZlTnR6QnlNZUY2ckxZNHpFd0N3RmpBVGFWWFYydmFyZWNPWUxGb0YwMFdtbTJQQi0za3RHam1VSGRoR1hpOEVWYTRUZElRSlh2SloxZ0RVVERIWjhXdWJDQ0NhbG0xTUdhLTk1ZmZSaldNUHhFMDg0Z2l4OEhvUQ?oc=5"
-        },
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : ouverture du S&P 500 sous 7 196,6. Résultat : premier relevé vers 7 191, juste en dessous, puis hausse toute la journée.",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYm5FOEM1NWMyeGdET1hxNFVVSUY4RUxfVTB4eGtxdzdhMTdieWtGSHNYMm5SYmdhLXNWaDFzTFQ2aGlRLWRlSXBvVVlHM0haTS1PMjFYWWtsMWY3RnBfU2NERzhkbWZtNHctZkJ2RWUzNVY5SDIzRC1Id083VjhKVHVOaXZNa0FtZ0tSd0JpOHZpWWE2NEE?oc=5"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : Micron en baisse d'au moins 4 %. Résultat : l'action reculait bien avant-Bourse, mais Flying n'a pas son cours de clôture ; CNBC parle d'un message « rassurant » de fin d'année, avec du scepticisme.",
-       "s": [
-        {
-         "n": "Nasdaq",
-         "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkVzQ2NMbFlkNmp2UVZRc3BCRDVPOEVtMW1hVmdzQUxvcWVfdS00eHU2Tm83Z3Rla0tFQzJIRmxzM24zZEl5YzY3aV9qRl9LVlY3ZV9RSVM0WlNMeWl0NXkyTTRXVzR2cjU1TVlvUnJvOG9jZDVYbjI0T3YtS0x2MGRHSVdMRGMxNmtBRUZBaDF6WnBvUnJHN3dWRklKZ2U1OXl4MVJHVGpZbmgxUXc?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
-        }
-       ],
-       "v": "mixte"
-      },
-      {
-       "t": "Prévu : Nasdaq moins bien que le Dow Jones. Résultat : démenti, Nasdaq +1,92 % contre +1,23 % pour le Dow.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ],
-       "v": "ko"
-      },
-      {
-       "t": "Prévu : écart plus haut / plus bas du S&P 500 supérieur à 1 %. Résultat : environ 1,7 % (de 7 191 à 7 315).",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYm5FOEM1NWMyeGdET1hxNFVVSUY4RUxfVTB4eGtxdzdhMTdieWtGSHNYMm5SYmdhLXNWaDFzTFQ2aGlRLWRlSXBvVVlHM0haTS1PMjFYWWtsMWY3RnBfU2NERzhkbWZtNHctZkJ2RWUzNVY5SDIzRC1Id083VjhKVHVOaXZNa0FtZ0tSd0JpOHZpWWE2NEE?oc=5"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : S&P 500 en hausse sur la semaine et Dow Jones en baisse. Résultat : S&P 500 +3,3 % confirmé, mais le Dow finit à 49 574,6, au-dessus de 49 148,6, et gagne 1,2 % sur la semaine.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ],
-       "v": "mixte"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Le rebond de jeudi a tenu : la mauvaise nouvelle Micron n'a pas arrêté les achats sur la tech, et la semaine finit nettement positive.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
-        }
-       ]
-      },
-      {
-       "t": "Le contexte reste tendu : Williams (Fed) parle de taux plus hauts, le dollar et le taux à 10 ans proche de 5 % restent fermes.",
-       "s": [
-        {
-         "n": "Bloomberg",
-         "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNsRWtDNENQdjhOWXNHUzF1UGEwMEtaR01hQm5Pa29SU2Zvd3B3Q0lXWm1KUlM2cVk1UlI1OXhnUDNMb0tYcXA1Um4yWXRZWXBURzhYcFM4dVp2dGNHdE9hUXFGdURCclBXclQ2ZUZuX2JqRXlwY2VmT0VYZDJvOTNpWTktWEYyMm9oTjNXbzFreUlqM2lGMHdKSGt3cTVpaExXMDRRSkVEMVg0dkNnbEln?oc=5"
-        },
-        {
-         "n": "FXEmpire",
-         "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVBUlQ3UnhBVmFaM1dQQUtzeWlURUtSaFg0Wm9YVVduZU1ZelFLS2VoT195QjUzcERuS1FjZGsySEVmWFMxTWdKME5vWFJ3RzRULTQzN21MUXBRaEF1VHFvMTZlTnR6QnlNZUY2ckxZNHpFd0N3RmpBVGFWWFYydmFyZWNPWUxGb0YwMFdtbTJQQi0za3RHam1VSGRoR1hpOEVWYTRUZElRSlh2SloxZ0RVVERIWjhXdWJDQ0NhbG0xTUdhLTk1ZmZSaldNUHhFMDg0Z2l4OEhvUQ?oc=5"
-        }
-       ]
-      },
-      {
-       "t": "Les prévisions de prudence ont encore été trop pessimistes, comme en Europe : quand le marché a de l'élan, les prises de bénéfices attendues ne viennent pas forcément.",
-       "s": [
-        {
-         "n": "Seeking Alpha",
-         "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-20T22:49:00Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5751,16 +5567,275 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-24T13:49:00Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Mercredi, Wall Street a rebondi : S&P 500 +0,82 % à 7 378,4, Nasdaq +1,14 % à 25 029, Dow Jones +0,65 % à 50 106,5. Nvidia a repris 4,4 %.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois. L'annonce est tombée juste avant la clôture de mercredi : New York n'a eu que quelques minutes pour y réagir.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+         "n": "BBC",
+         "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        }
+       ]
+      },
+      {
+       "t": "Les futures montent un peu. Vers 14 h 10 (heure de Paris) : S&P 500 +0,3 %, Dow Jones +0,3 %, Nasdaq +0,2 %.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        },
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        }
+       ]
+      },
+      {
+       "t": "Avant l'ouverture, Microsoft gagne 0,8 % et Tesla 0,5 %, mais Nvidia perd 0,2 %. Les terres rares chutent, car la trêve réduit la crainte d'une pénurie : MP Materials environ −5 %, USA Rare Earth environ −9 %.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        },
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+        }
+       ]
+      },
+      {
+       "t": "L'Europe a fini sa demi-séance en hausse : FTSE 100 +0,36 % à 10 946,3 et CAC 40 +0,32 % à 8 382,2. L'Asie avait aussi monté, avec le Nikkei à +0,70 %.",
+       "s": [
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Zaikei",
+         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le S&P 500 ouvre en hausse de 0,1 à 0,5 % : ses futures gagnent environ 0,3 % et aucun chiffre américain ne tombe avant l'ouverture.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
+        }
+       ]
+      },
+      {
+       "t": "Il finit au-dessus de 7 378,4, sa clôture de mercredi, avec l'aide de la trêve et d'une période de l'année souvent favorable.",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+        },
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        }
+       ]
+      },
+      {
+       "t": "Nvidia fait moins bien que le S&P 500 : elle recule avant l'ouverture après son bond de mercredi, et la loi sur les puces reste en suspens.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+        }
+       ]
+      },
+      {
+       "t": "MP Materials finit en baisse, comme avant l'ouverture : la trêve enlève une raison d'acheter les terres rares américaines.",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+        },
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        }
+       ]
+      },
+      {
+       "t": "L'écart entre le plus haut et le plus bas du S&P 500 reste sous 0,8 % : la séance est courte, sans chiffre ni discours de la Fed. Une annonce de Trump sur les puces serait le principal risque.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        },
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Horaires (heure de Paris) : ouverture à 15 h 30, clôture dès 19 h. Les obligations s'arrêtent à 20 h. New York est fermée vendredi 25 et rouvre lundi 28.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        },
+        {
+         "n": "NYSE",
+         "u": "https://www.nyse.com/trade/hours-calendars"
+        }
+       ]
+      },
+      {
+       "t": "S&P 500 : 7 388 est le niveau clé, sa moyenne des 200 derniers jours (notre calcul), à 10 points seulement. Au-dessus, 7 406 (clôture du 2 décembre). En bas, 7 317 (plus bas de mercredi).",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+        }
+       ]
+      },
+      {
+       "t": "Taux à 10 ans vers 5,02 %. Le marché estime à environ 85 % la probabilité d'une hausse de la Fed en janvier : une nouvelle montée des taux pèserait sur la technologie.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
+        }
+       ]
+      },
+      {
+       "t": "Dollar : EUR/USD vers 1,070 et GBP/USD vers 1,2775. Le dollar-yen est tout près de 162, niveau où une intervention de Tokyo est redoutée. Avec peu d'échanges, un mouvement peut être brusque.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
+        }
+       ]
+      },
+      {
+       "t": "Le « rallye de Noël » commence aujourd'hui : ce sont les cinq dernières séances de l'année et les deux premières de janvier. C'est une tendance statistique, pas une garantie.",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-24T06:50:21Z",
+  "at": "2026-12-24T13:49:00Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "L'Asie finit la semaine de Noël en hausse : ASX 200 +0,65 % à 9 026,9 et Nikkei +0,70 % à 60 615,4.",
+      "t": "New York ouvre à 15 h 30 pour une séance courte, jusqu'à 19 h (heure de Paris). Les futures du S&P 500 gagnent environ 0,3 %.",
+      "s": [
+       {
+        "n": "ZeroHedge",
+        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+       },
+       {
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+       }
+      ]
+     },
+     {
+      "t": "La trêve commerciale entre les États-Unis et la Chine, prolongée jusqu'au 10 juillet 2027, soutient les Bourses. Elle fait baisser les terres rares, en Australie comme aux États-Unis.",
+      "s": [
+       {
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+       },
+       {
+        "n": "MT Newswires (Yahoo Finance)",
+        "u": "https://au.finance.yahoo.com/news/australian-shares-close-higher-fortescue-042400441.html"
+       },
+       {
+        "n": "Reuters (WHTC)",
+        "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
+       }
+      ]
+     },
+     {
+      "t": "L'Europe a déjà fini : FTSE 100 +0,36 % à 10 946,3, sixième hausse de suite, et CAC 40 +0,32 % à 8 382,2.",
+      "s": [
+       {
+        "n": "Alliance News (LSE.co.uk)",
+        "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+       },
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "L'Asie a monté aussi : ASX 200 +0,65 % à 9 026,9 et Nikkei +0,70 % à 60 615,4.",
       "s": [
        {
         "n": "MT Newswires (Yahoo Finance)",
@@ -5773,54 +5848,11 @@
       ]
      },
      {
-      "t": "La trêve commerciale entre les États-Unis et la Chine, prolongée jusqu'au 10 juillet 2027, soutient les Bourses, le yuan et l'AUD. Elle fait baisser les terres rares, dont Lynas (−3,4 %).",
+      "t": "Les taux restent le frein possible : 10 ans américain vers 5,02 %, et environ 85 % de chances d'une hausse de la Fed en janvier selon le marché.",
       "s": [
        {
         "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
-       },
-       {
-        "n": "Regional Media News",
-        "u": "https://www.regionalmedianews.com/news/national/business/us-china-trade-truce-lends-christmas-lift-to-stocks/"
-       }
-      ]
-     },
-     {
-      "t": "L'Europe ouvre à 9 h pour une demi-séance. Une légère hausse est attendue, avec les futures du CAC 40 à environ +0,1 %.",
-      "s": [
-       {
-        "n": "RTTNews (finanzen.ch)",
-        "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
-       },
-       {
-        "n": "Boursorama",
-        "u": "https://www.boursorama.com/bourse/actualites/la-treve-commerciale-entre-les-etats-unis-et-la-chine-donne-un-coup-de-pouce-aux-actions-a-l-approche-de-noel-0de5cf9c64cbcb9cbea8ba4824969e15"
-       }
-      ]
-     },
-     {
-      "t": "Wall Street a rebondi mercredi : S&P 500 +0,82 % à 7 378,4 et Nasdaq +1,14 %, portés par Nvidia (+4,4 %).",
-      "s": [
-       {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-       },
-       {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Le Brent recule vers 89,8 $, malgré de nouvelles attaques revendiquées contre des sites pétroliers saoudiens.",
-      "s": [
-       {
-        "n": "RTTNews (finanzen.ch)",
-        "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
-       },
-       {
-        "n": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+        "u": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
        }
       ]
      }
@@ -5830,7 +5862,7 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Sydney : sixième hausse de suite. Fortescue bondit de 6,5 % après un accord avec l'acheteur public chinois de minerai de fer. L'AUD/USD est vers 0,652.",
+      "t": "Sydney : sixième hausse de suite, avec Fortescue à +6,5 % après un accord avec l'acheteur public chinois de minerai de fer. La Bourse est fermée jusqu'au mardi 29 décembre.",
       "s": [
        {
         "n": "ABC News Australie",
@@ -5839,40 +5871,23 @@
        {
         "n": "MT Newswires (Yahoo Finance)",
         "u": "https://au.finance.yahoo.com/news/australian-shares-close-higher-fortescue-042400441.html"
-       },
-       {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
        }
       ]
      },
      {
-      "t": "Tokyo : Tokyo Electron gagne 2,5 % et Nissan bondissait d'environ 13 % en matinée, sur des discussions avec Toyota. Le Nikkei a toutefois rendu une partie de son gain de l'ouverture.",
+      "t": "Tokyo : le Nikkei rebondit après deux baisses, aidé par les puces (Tokyo Electron +2,5 %). Le dollar-yen est tout près de 162, niveau où une intervention est redoutée.",
       "s": [
+       {
+        "n": "Zaikei",
+        "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
+       },
        {
         "n": "JKN",
         "u": "https://news.jkn.co.kr/editions/japanese/post/1192335"
        },
        {
-        "n": "Investing.com Japon (Fisco)",
-        "u": "https://jp.investing.com/news/stock-market-news/article-1798452"
-       },
-       {
-        "n": "Blog miken",
-        "u": "https://miken.muragon.com/entry/3367.html"
-       }
-      ]
-     },
-     {
-      "t": "Le gouverneur Ueda n'a pas donné de date pour la prochaine hausse de taux. Le dollar-yen reste vers 161,8, près du seuil sensible de 162.",
-      "s": [
-       {
-        "n": "ZAi FX",
-        "u": "https://zai.diamond.jp/articles/-/501359"
-       },
-       {
-        "n": "Investing.com Japon (Fisco)",
-        "u": "https://jp.investing.com/news/forex-news/article-1798527"
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
        }
       ]
      }
@@ -5882,20 +5897,16 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Mercredi : DAX +1,41 %, Euro Stoxx 50 +1,11 %, CAC 40 +1,07 %, FTSE 100 +0,97 %, cinquième hausse de suite.",
+      "t": "À Londres, Imperial Brands gagne environ 5 % : son conseil se dit prêt à recommander l'offre d'Altria et Japan Tobacco, à 4 000 pence par action. British American Tobacco perd environ 1 %.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "RTTNews (finanzen.ch)",
-        "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
+        "n": "Alliance News (LSE.co.uk)",
+        "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
        }
       ]
      },
      {
-      "t": "Aujourd'hui, Londres ferme vers 13 h 30 et Paris vers 14 h 05 (heure de Paris). Francfort, Zurich et Milan sont fermées.",
+      "t": "Francfort, Zurich et Milan étaient fermées. Paris rouvre lundi 28, Londres mardi 29.",
       "s": [
        {
         "n": "dpa-AFX (finanznachrichten)",
@@ -5908,11 +5919,11 @@
       ]
      },
      {
-      "t": "À Londres, Imperial Brands est la valeur du jour : ses acheteurs ont jusqu'à 18 h (heure de Paris) pour faire une offre ferme.",
+      "t": "Yannis Stournaras, de la BCE, juge probable une pause dans les hausses de taux à la prochaine réunion.",
       "s": [
        {
-        "n": "Alliance News (Yahoo Finance)",
-        "u": "https://uk.finance.yahoo.com/news/festive-run-continues-altria-ups-171849856.html"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9907241/ECBs-Stournaras-ECB-likely-to-pause-rate-hikes-at-its-next-meeting.aspx?xy=rss"
        }
       ]
      }
@@ -5922,28 +5933,28 @@
     "title": "New York",
     "points": [
      {
-      "t": "Le S&P 500 a signé mercredi sa plus haute clôture depuis le 3 décembre. Les 11 secteurs ont monté et le VIX est tombé à 15,68.",
+      "t": "Mercredi, le S&P 500 a gagné 0,82 % à 7 378,4 et Nvidia 4,4 %. Avant l'ouverture, Nvidia recule un peu (−0,2 %).",
       "s": [
        {
         "n": "TheStreet Pro",
         "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "ZeroHedge",
+        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
        }
       ]
      },
      {
-      "t": "Le marché estime à environ 83 % la probabilité d'une hausse de taux de la Fed en janvier. Aujourd'hui, New York ferme dès 19 h (heure de Paris).",
+      "t": "Niveau clé du jour : 7 388 sur le S&P 500, sa moyenne des 200 derniers jours (notre calcul).",
       "s": [
        {
-        "n": "RTTNews (finanzen.ch)",
-        "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "wallstreetONLINE",
-        "u": "https://www.wallstreet-online.de/nachricht/21792707-handelszeiten-24-dezember-heiligabend-2026-anleger-handeln"
+        "n": "ZeroHedge",
+        "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
        }
       ]
      }
@@ -6001,45 +6012,41 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce matin : le FTSE 100 peut-il enchaîner une sixième hausse et s'approcher de 10 978, sa plus haute clôture en un an ?",
+      "t": "Ce soir : le S&P 500 finit-il au-dessus de 7 388 ? Ce serait un signe de force, même si une séance courte compte moins qu'une séance normale.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Alliance News (Yahoo Finance)",
-        "u": "https://uk.finance.yahoo.com/news/festive-run-continues-altria-ups-171849856.html"
+        "n": "Reuters (WHTC)",
+        "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
        }
       ]
      },
      {
-      "t": "Vendredi 25, Sydney, Londres, Paris et New York sont fermées, mais Tokyo est ouverte, avec le chiffre d'inflation de Tokyo. Sydney rouvre mardi 29.",
+      "t": "Vendredi 25 : Tokyo est ouverte, presque seule, avec l'inflation de Tokyo attendue à 3,2 % sur un an, après 2,9 %.",
       "s": [
        {
         "n": "investingLive",
         "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/"
        },
        {
-        "n": "NYSE",
-        "u": "https://www.nyse.com/trade/hours-calendars"
-       },
-       {
-        "n": "Finance Calendar",
-        "u": "https://www.financecalendar.com/event/asx-christmas-eve-2026-early-close/"
+        "n": "dpa-AFX (finanznachrichten)",
+        "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70460888-tagesvorschau-termine-am-24-und-25-dezember-2026-016.htm"
        }
       ]
      },
      {
-      "t": "À surveiller jusqu'au 1er janvier : la décision de Trump sur la loi qui limite les ventes de puces à la Chine. Pékin promet de répliquer.",
+      "t": "Ensuite : la décision de Trump sur la loi qui limite les ventes de puces à la Chine, attendue d'ici au 1er janvier, et les ventes d'obligations américaines à 2 et 5 ans lundi 28.",
       "s": [
        {
         "n": "investingLive",
         "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/"
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
        }
       ]
      }
