@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T06:41:24Z",
+ "at": "2026-12-25T06:40:21Z",
  "slot": "auto",
  "wb": true,
  "since": "2026-12-16T15:51:27.701Z",
@@ -8,23 +8,7 @@
    "title": "À retenir",
    "points": [
     {
-     "t": "L'inflation PCE américaine reste élevée : 3,4 % sur un an hors énergie et alimentation (comme attendu, après 3,3 %) et 3,8 % au total (3,7 % attendu). Le marché voit environ 85 % de chances d'une hausse de la Fed le 27 janvier : le fond reste favorable au dollar.",
-     "c": [
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "investingLive",
-       "u": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/"
-      },
-      {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
-      }
-     ]
-    },
-    {
-     "t": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois, jusqu'au 10 juillet 2027. C'est plutôt bon pour l'AUD (vers 0,6520) et le NZD (vers 0,5385), très liés à la Chine.",
+     "t": "Trump dit qu'il signera la loi qui limite les ventes de puces d'IA à la Chine, dès qu'il la recevra. Pékin promet des « contre-mesures résolues ». Une vraie riposte pèserait surtout sur l'AUD et le NZD, très liés à la Chine.",
      "c": [
       "AUD",
       "NZD",
@@ -32,30 +16,38 @@
      ],
      "s": [
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-      },
-      {
        "n": "investingLive",
-       "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+       "u": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/"
       },
       {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
       }
      ]
     },
     {
-     "t": "Journée très calme : aucun chiffre important au calendrier, l'Allemagne est fermée, Londres et New York ferment plus tôt. Peu d'échanges veut dire écarts de prix plus larges et mouvements parfois brusques.",
+     "t": "Le dollar souffle un peu (indice vers 106,1) mais garde environ 8 % de hausse sur l'année, sa meilleure depuis 2022. Le marché voit toujours 85 % de chances d'une hausse de la Fed le 27 janvier.",
+     "c": [
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "Reuters (WHTC)",
+       "u": "https://whtc.com/2026/12/24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce/"
+      }
+     ]
+    },
+    {
+     "t": "Noël : presque toutes les Bourses sont fermées et aucun chiffre important n'est prévu pour tes sept devises. Avec très peu d'échanges, les écarts de prix sont plus larges et un mouvement brusque ne veut pas forcément dire grand-chose.",
      "c": [],
      "s": [
       {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/"
       },
       {
-       "n": "NYSE",
-       "u": "https://www.nyse.com/trade/hours-calendars?os=v0"
+       "n": "Forex Factory",
+       "u": "https://www.forexfactory.com/calendar?day=dec25.2026"
       }
      ]
     }
@@ -107,26 +99,6 @@
       {
        "n": "WSJ",
        "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTEwY3FWNkRkWmNMbkFYTlppSVNQbjc4WmVlc05KQl9acHhZTElnMGcydzUyaVBfdlNhem9KYmJlbTZUVl9xcXNKVXFxTXFGSGRaeTdZT3g5eTlnOWJEc0w5N0ZKRU44QWJFOWZWOUJTUVJVckFySDNxeG9fOXBZWjlBdXM2cG1GNDFJWVVkRWlIX1JuY3JyTHRtNDN0SmpSWDBMWHctMFpDa3c1cGdZU3hUdWx1czlXMldBNDhVbUh2Uk95Zkl5UlZNYw?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "Lun. 21 déc. : Anna Breman (RBNZ) juge qu'une hausse graduelle des taux reste appropriée, ce qui aide le NZD à se redresser.",
-     "c": [
-      "NZD"
-     ],
-     "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlc5dkJsc3VETmM1Qm9EcXE1Z2ZtakJIcWVmNnEtT1dXb2FZaTYxVE51VW5TN0c1c1ItZ3NJRHV6aUlsdzVJdEVzSVdkRFd6cnpGTEIwN252SEkxUDl0RUtFd3lzMkg2OHNkcDVNWHM5eWU5Ny13MS1Zc21Cb3YwMloyV19yUjJlVmxGRk5Wd0RhbW9KQzFUYmxaWlVkRVNqbHVB0gGoAUFVX3lxTE1OSWhwTk9ianF4TUJFa3Z6MlB3QnBiR2VNbzUtSXdLbzJERGo5RDRhXzZlc0lEbjJqaFdYNW5ESURzZmhjN3pJSXJvSVNXSlU4ZklsVC1LaVlWaXl4djZ6UTNOdFBZdnNSalJGNk9LMllDcElJR19WenpQdy1jcEY3clNQUk9xcl9hMHpOQ0lDeVl1NFJSTUtuX0lXS0tXbmFRTm5kd2cyUA?oc=5"
-      },
-      {
-       "n": "FXStreet",
-       "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQi1OVUIzZFJmSkdzTTlrVExYNXpRNVRUUW0tNjZiZHRoaGlfWG95dk9wNTBZdkdmeEhsQUR3WFdxbWEzY01RenVCV3VFUkUyX0RKaHBZT1hnVTZidGU4QnpDMUt0aVlvMTUwNzhDblBZUmJnSjR3OXRCTlRuZG03SmpSc1VlMDBqdkN2TTZZZG1SaS13Q0VuRWl1UEdwamxZU2lBYng2TXdBQWxudXAwYkQ0Um8tQQ?oc=5"
-      },
-      {
-       "n": "FXStreet",
-       "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG0zR2FBaVB6TmlrVUdCV2hTbGVuN0xkcnBXcWNib1pTV3NrUmJlN2JHVXJweE4yZGpET3JZWXY4NTdlOTd1dWJjMkVXU2NpTnFZRVhlaExhYkhWandDUFdYYmFhaE5faWFXeC1BbnpqWXFvSjRXWU84UzVWd2toVjZXdmt6REVkeW9yMnhpcTJPdHQ2b0tHR09DdW1xa3JUZ2Yxa09vSG1YaUdxc3NuNzFEZU9ucGF5bFlCWFNsT3JjMVE?oc=5"
       }
      ]
     },
@@ -192,38 +164,16 @@
      ]
     },
     {
-     "t": "Mer. 23 déc. : le Brent perd 3,5 % à 90,65 $. Trump n'est pas pressé de frapper l'Iran et les stocks américains de brut montent de 0,8 million de barils, alors qu'une baisse était attendue. Cela retire un soutien au CAD.",
+     "t": "Jeu. 24 déc. : Washington et Pékin prolongent leur trêve commerciale jusqu'au 10 juillet 2027. Le yuan monte et le dollar recule un peu, ce qui aide l'AUD et le NZD.",
      "c": [
-      "CAD"
-     ],
-     "s": [
-      {
-       "n": "Financial Juice",
-       "u": "https://www.financialjuice.com/News/9906538/Brent-crude-futures-settle-at-9065bbl-down-325-346.aspx?xy=rss"
-      },
-      {
-       "n": "BOE Report",
-       "u": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
-      },
-      {
-       "n": "Axios",
-       "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "Cette nuit : la trêve commerciale entre Washington et Pékin est prolongée jusqu'au 10 juillet. Le dollar recule un peu (indice vers 106,25), l'EUR revient vers 1,0685 et le GBP vers 1,2770.",
-     "c": [
-      "USD",
-      "EUR",
-      "GBP",
       "AUD",
-      "NZD"
+      "NZD",
+      "USD"
      ],
      "s": [
       {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
+       "n": "Reuters (WHTC)",
+       "u": "https://whtc.com/2026/12/24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce/"
       },
       {
        "n": "investingLive",
@@ -232,18 +182,43 @@
      ]
     },
     {
-     "t": "Cette nuit : la trêve de Noël de deux jours commence en Ukraine, après des frappes russes qui ont fait au moins 17 morts. Elle semble tenir ce matin, un point plutôt positif pour l'EUR.",
+     "t": "Jeu. 24 déc. : Yannis Stournaras (BCE) juge très probable une pause des hausses de taux à la prochaine réunion, le 4 février. C'est un frein possible pour l'EUR, qui remonte quand même vers 1,07 avec la baisse du dollar.",
      "c": [
       "EUR"
      ],
      "s": [
       {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+       "n": "Reuters",
+       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5"
       },
       {
-       "n": "CBS News",
-       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5"
+       "n": "Reuters (WHTC)",
+       "u": "https://whtc.com/2026/12/24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce/"
+      }
+     ]
+    },
+    {
+     "t": "Jeu. 24 déc. : le CAD touche son plus haut depuis deux semaines face au dollar, dans un marché peu actif.",
+     "c": [
+      "CAD",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "The Globe and Mail (Reuters)",
+       "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWQyeC11MW9HTEdOOUZQMjY2SURLdjF5X2tha3hBVFoyUHJDcENJSkpJNm01NFNlZHBsZzVqQWdvVndqSGh3M0FDbTdEYTZ5RGpqRmZwbWVZclR6emVXT0lIMFlSblZlTThJTWlYN2xGVnVyb0ZzRkR0dzUxbWgwalRFRmpLc0dsSW81ODVsZ1kza3lPTE9jR1dzX3FSeFZkbXVMUm5qUzJGcWNYd2IwN3hzVWxXWEhRM1Fv?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "Cette nuit : l'inflation à Tokyo hors produits frais monte à 3,1 % (3,2 % attendu, 2,9 % avant), au-dessus de 3 % pour la première fois depuis juin 2025. La Banque du Japon garde une raison de monter ses taux, mais le chiffre un peu sous l'attente limite le soutien au yen.",
+     "c": [
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
       }
      ]
     }
@@ -253,7 +228,7 @@
    "title": "Toujours d'actualité",
    "points": [
     {
-     "t": "Trump menace de porter à 50 % les droits de douane sur les véhicules canadiens le 1er janvier. Rien n'est encore confirmé officiellement et un court report reste possible si les discussions avancent. C'est le principal risque pour le CAD la semaine prochaine.",
+     "t": "Trump menace toujours de porter à 50 % les droits de douane sur les véhicules canadiens le 1er janvier. Un report est évoqué, mais je n'ai trouvé aucune confirmation officielle ce matin. C'est le principal risque pour le CAD la semaine prochaine.",
      "c": [
       "CAD"
      ],
@@ -269,18 +244,18 @@
      ]
     },
     {
-     "t": "USD/JPY remonte vers 161,80, dans la zone où Tokyo est déjà intervenu cette année. Une intervention ferait reculer le dollar face à toutes les devises, encore plus dans un marché vide.",
+     "t": "USD/JPY reste vers 161,90, dans une zone où le marché craint une intervention de Tokyo. Le gouverneur Ueda n'a donné hier aucune date pour la prochaine hausse. Une intervention ferait reculer le dollar face à toutes les devises.",
      "c": [
       "USD"
      ],
      "s": [
       {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
+       "n": "ActionForex",
+       "u": "https://www.actionforex.com/contributors/technical-analysis/665146-usdjpy-rises-from-161-00-as-ueda-gives-no-hike-timing/"
       },
       {
-       "n": "The Japan Times",
-       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzRaRHJTX19Wb2NJbmFEdVI4Nzl3Vnh2SEZRdnF4MVhQbFhwU3JHZHdKR1RjSTB1QjVxLTdQRTdoZ2lQUGxjRVJ4ZXFzMHBBalpUMFIzR1JzWmNrWlJiblhwcEpvRUFDT04zSmRtbWI3aEVXUFB0VXVTNUNDWDB1S0VsUDAzNWs?oc=5"
+       "n": "Reuters (WHTC)",
+       "u": "https://whtc.com/2026/12/24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce/"
       }
      ]
     },
@@ -301,16 +276,24 @@
      ]
     },
     {
-     "t": "Golfe : les attaques continuent malgré la baisse du pétrole. Trois pétroliers ont été visés près de Bassora et l'Irak a suspendu ses exportations. Une nouvelle escalade ferait remonter le brut, et avec lui le CAD et la crainte d'inflation.",
+     "t": "Golfe : l'Iran affirme que 14 pétroliers ont touché des mines près d'Ormuz en deux jours, les États-Unis disent que c'est faux. Le Brent n'a presque pas bougé hier (90,80 $, +0,2 %). Une confirmation ferait monter le brut, le CAD et sans doute le CHF, valeur refuge.",
      "c": [
       "CAD",
-      "USD",
-      "CHF"
+      "CHF",
+      "USD"
      ],
      "s": [
       {
        "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+      },
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9907681/US-Treasury-Secretary-Bessent-Iran-is-lying-about-tankers-hitting-mines-in-Hormuz.aspx?xy=rss"
+      },
+      {
+       "n": "Financial Juice",
+       "u": "https://www.financialjuice.com/News/9907655/ICE-Brent-crude-futures-settle-at-9080bbl-up-15-cents-017.aspx?xy=rss"
       }
      ]
     }
@@ -320,53 +303,9 @@
    "title": "Aujourd'hui au programme",
    "points": [
     {
-     "t": "Toute la journée : l'Allemagne est fermée. Aucun chiffre à fort impact n'est prévu pour tes sept devises.",
-     "c": [
-      "EUR"
-     ],
+     "t": "Toute la journée : jour férié en zone euro, au Royaume-Uni, en Suisse, aux États-Unis, au Canada, en Australie et en Nouvelle-Zélande. Aucun chiffre économique prévu pour ces devises.",
+     "c": [],
      "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
-      }
-     ]
-    },
-    {
-     "t": "13 h 30 : la Bourse de Londres ferme plus tôt. Les échanges sur le GBP et l'EUR devraient se vider dès le début d'après-midi.",
-     "c": [
-      "GBP",
-      "EUR"
-     ],
-     "s": [
-      {
-       "n": "FourWeekMBA",
-       "u": "https://fourweekmba.com/ai-london-toronto-frankfurt-stock-market-christmas-hours-2026/"
-      }
-     ]
-    },
-    {
-     "t": "19 h : Wall Street ferme plus tôt (13 h à New York), puis reste fermée demain.",
-     "c": [
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "NYSE",
-       "u": "https://www.nyse.com/trade/hours-calendars?os=v0"
-      }
-     ]
-    },
-    {
-     "t": "À partir de 21 h, la Nouvelle-Zélande puis l'Australie passent en jour férié. Demain, vendredi 25, presque toutes les places sont fermées.",
-     "c": [
-      "NZD",
-      "AUD"
-     ],
-     "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
-      },
       {
        "n": "Forex Factory",
        "u": "https://www.forexfactory.com/calendar?day=dec25.2026"
@@ -374,14 +313,46 @@
      ]
     },
     {
-     "t": "0 h 30 cette nuit : inflation à Tokyo, 3,2 % attendu hors produits frais (après 2,9 %). Un chiffre plus fort soutiendrait le yen et pourrait faire baisser USD/JPY.",
+     "t": "Seules grandes Bourses ouvertes : le Japon et la Chine. L'Europe et Wall Street restent fermées toute la journée.",
+     "c": [],
+     "s": [
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/"
+      }
+     ]
+    },
+    {
+     "t": "À tout moment : signature possible par Trump de la loi sur les puces. Aucune heure n'est annoncée.",
      "c": [
+      "AUD",
+      "NZD",
       "USD"
      ],
      "s": [
       {
        "n": "investingLive",
-       "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/"
+       "u": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "t": "Ukraine : la trêve de Noël de 48 heures doit durer jusqu'au 26 décembre. Elle tient dans l'ensemble, même si les deux camps s'accusent de violations.",
+     "c": [
+      "EUR"
+     ],
+     "s": [
+      {
+       "n": "BBC",
+       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "n": "Reuters",
+       "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
       }
      ]
     }
@@ -391,28 +362,50 @@
    "title": "À regarder",
    "points": [
     {
-     "t": "EUR/USD : le support proche est vers 1,0660. Passer dessous dans un marché vide peut accélérer la baisse, sans que ce soit forcément un vrai signal.",
+     "t": "Puces et Chine : si Pékin répond (terres rares, par exemple), l'AUD (vers 0,6515) et le NZD (vers 0,5390) seraient les premiers touchés. Sans riposte, l'effet de la trêve commerciale peut continuer.",
      "c": [
-      "EUR",
-      "USD"
+      "AUD",
+      "NZD"
      ],
      "s": [
       {
-       "n": "FXStreet",
-       "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRXhoSDdrUHhXMDVCQ0pPLWkxcjhRMndWemVBXzhNM2JqTXkwQkRhZk9vcmw4eW5mTGJaa1ZuNkc0SGcxb21CZWFCTFZYTE1jTDZOU1BVaHh2MUFQNDNfeFBLa0JDZUpzN2o3Y3djSWlaSW5OTTAySE5qMk8tMlA5SThsR3lJREZ5U0o4YVFlRWthQTZpakVNeThPSGRwaTJGR3BYa05Wb0UzUlZ1bjRHa1A5cXBMSUxHWFJ5RklOTnE?oc=5"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
       }
      ]
     },
     {
-     "t": "USD/CAD vers 1,4350, après un échec au-dessus de 1,4400 hier. Une annonce sur les droits de douane automobiles ou un rebond du pétrole peut le faire bouger vite.",
+     "t": "EUR/USD vers 1,0710 et GBP/USD vers 1,2780 : le dollar recule, mais dans un marché presque vide. Il faudra voir si ces niveaux tiennent au retour des échanges.",
+     "c": [
+      "EUR",
+      "GBP",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "Flying (cours Yahoo Finance)",
+       "u": "https://mullls.github.io/Flying/"
+      },
+      {
+       "n": "Reuters (WHTC)",
+       "u": "https://whtc.com/2026/12/24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce/"
+      }
+     ]
+    },
+    {
+     "t": "USD/CAD vers 1,4335 : une annonce sur les droits de douane automobiles ou une surprise dans le Golfe peut le faire bouger d'un coup.",
      "c": [
       "CAD",
       "USD"
      ],
      "s": [
       {
-       "n": "FXStreet",
-       "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOGFIelJkeEVzdzgya3JIcWItQzZSbzVFSVBDMjlTbGJLSFZFME5ycV9XSmpxX0tQV2hJMTJfcVFCczRkYXNNZnBwYnh3bTh1MmpBdVhqN1phX1BIUldlM3JtWWJtb1dtSWJBWGU3R0pQMTVDanlZOXJSSlNHZXJZajFoanNvUlpJSy1xcTU0UElFekpYZVdvb3BhTHNfbDZJeEYwaWJiUDJCU3JoWm1sYW1FWTQ3cjIwdlBqaTNPSVZUR2VxWW9IVk55WWc?oc=5"
+       "n": "Flying (cours Yahoo Finance)",
+       "u": "https://mullls.github.io/Flying/"
       },
       {
        "n": "CPA Practice Advisor",
@@ -421,52 +414,41 @@
      ]
     },
     {
-     "t": "Pétrole : le Brent est vers 88 $ sur la nouvelle échéance. Les Houthis disent avoir touché des raffineries saoudiennes à Yanbu et Riyad, sans preuve de dégâts pour l'instant. Une confirmation ferait monter le brut, le CAD et sans doute le CHF, valeur refuge.",
-     "c": [
-      "CAD",
-      "CHF"
-     ],
+     "t": "Risque d'écart d'ouverture dimanche soir : puces, Ormuz et fin de la trêve en Ukraine peuvent faire l'actualité pendant que le marché est fermé. Lundi 28 sera encore calme : Londres, Sydney, Wellington et Toronto restent fermées.",
+     "c": [],
      "s": [
       {
        "n": "investingLive",
-       "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/"
+       "u": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/"
       },
       {
        "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+       "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
       }
      ]
     },
     {
-     "t": "AUD et NZD : Trump a jusqu'au 1er janvier pour se prononcer sur la loi qui limite les puces d'IA vers la Chine. Il prévient qu'elle provoquerait sans doute une guerre commerciale. Une signature, suivie d'une riposte chinoise, effacerait une partie du soulagement lié à la trêve.",
+     "t": "Semaine prochaine : inflation espagnole mercredi 30 à 9 h (3,9 % attendu, 4,1 % avant), puis compte rendu de la Fed le même jour à 20 h. Un ton ferme sur les taux redonnerait de la force au dollar.",
      "c": [
-      "AUD",
-      "NZD"
+      "EUR",
+      "USD"
      ],
      "s": [
       {
-       "n": "investingLive",
-       "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+       "n": "Forex Factory",
+       "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
       },
       {
-       "n": "WSJ",
-       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5"
-      }
-     ]
-    },
-    {
-     "t": "Ukraine : la trêve de Noël court jusqu'au 26 décembre, et d'autres sont prévues du 31 décembre au 2 janvier puis du 6 au 8 janvier. Une rupture pèserait plutôt sur l'EUR.",
-     "c": [
-      "EUR"
-     ],
-     "s": [
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+       "n": "Continuum Economics",
+       "u": "https://continuumeconomics.com/a/06ff2204/fx-weekly-strategy-asia-dec-28-jan-8"
       },
       {
-       "n": "Al Jazeera",
-       "u": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+       "n": "Regards of Wall Street",
+       "u": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
       }
      ]
     }
