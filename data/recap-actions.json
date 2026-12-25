@@ -1,214 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-21T21:48:45Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Quatrième hausse de suite pour le S&P 500 : +0,66 % à 7 349,2 ; Nasdaq +0,52 % à 25 017,3, Dow Jones +0,45 % à 49 799,8, Russell 2000 +0,32 % à 2 695,7.",
-       "s": [
-        {
-         "n": "AP (Yahoo Finance)",
-         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Les géants de la tech ont porté la hausse : Alphabet +2,7 % (lancement de nouveaux outils d'IA), Amazon +2,0 %, Microsoft +1,5 %, Meta +1,4 %, Apple +1,3 %. General Motors (+7,4 %) et Ford (+5,3 %) bondissent aussi.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "MarketWatch",
-         "u": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
-        }
-       ]
-      },
-      {
-       "t": "Les puces ont freiné : KLA −3,8 %, Applied Materials −3,2 %, Lam Research −3,1 %, Nvidia presque stable (+0,2 %). Anthropic recule de 4,2 % pour son entrée dans le Nasdaq-100, après avoir perdu plus de 10 % en début de séance.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Secteurs : communication et énergie en tête ; la consommation de base est le seul secteur en baisse.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/"
-        }
-       ]
-      },
-      {
-       "t": "Le vote sur les puces est tombé après la clôture : la Chambre a adopté par 331 voix contre 0 les limites aux ventes vers la Chine, texte envoyé à Trump. L'annonce d'une adoption dès la fin d'après-midi, reprise dans notre récap Général de 17 h 50, était prématurée.",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9903689/US-House-approves-chips-export-controls-legislation-sends-to-Trump.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9903432/House-has-not-yet-passed-AI-chip-export-controls-bill.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Autres marchés : taux à 10 ans à 5,01 %, VIX à 17,0, indice dollar 106,2 (−0,1 %), EUR/USD 1,070, or −1,2 % vers 3 633 $, pétrole WTI vers 81,9 $.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
-        },
-        {
-         "n": "Reuters",
-         "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : ouverture du S&P 500 au-dessus de 7 301. Résultat : ouverture en hausse d'environ 0,8 %.",
-       "s": [
-        {
-         "n": "Yahoo Finance",
-         "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : le Nasdaq fait mieux que le Dow Jones. Résultat : oui, mais de très peu (+0,52 % contre +0,45 %).",
-       "s": [
-        {
-         "n": "AP (Yahoo Finance)",
-         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : séance calme, S&P 500 à moins de 1 % de 7 301 et VIX sous 20. Résultat : +0,66 % et VIX à 17,0.",
-       "s": [
-        {
-         "n": "AP (Yahoo Finance)",
-         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ],
-       "v": "ok"
-      },
-      {
-       "t": "Prévu : Nvidia moins bien que le Nasdaq si la Chambre adopte les limites ce lundi. Résultat : Nvidia +0,16 % contre +0,52 % et texte adopté, mais après la clôture : la réaction au vote lui-même reste à voir mardi.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
-        }
-       ],
-       "v": "mixte"
-      },
-      {
-       "t": "Prévu : taux à 10 ans autour de 5 % et dollar stable. Résultat : 5,01 % et indice dollar −0,1 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
-        }
-       ],
-       "v": "ok"
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "4 prévisions sur 5 confirmées, la dernière en partie : la hausse continue, mais elle ralentit (+1,5 % vendredi, +0,7 % lundi) et repose sur quelques géants plutôt que sur les puces.",
-       "s": [
-        {
-         "n": "AP (Yahoo Finance)",
-         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le taux à 10 ans repasse au-dessus de 5 % : le marché estime à 85 % la probabilité d'une hausse de la Fed en janvier, d'où l'importance de l'inflation PCE de mercredi.",
-       "s": [
-        {
-         "n": "Invezz",
-         "u": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
-        }
-       ]
-      },
-      {
-       "t": "Correction : les résultats de Carnival, annoncés « à regarder » cet après-midi, étaient déjà sortis vendredi (BPA de 0,24 $ contre 0,22 $ attendu).",
-       "s": [
-        {
-         "n": "Stocktwits",
-         "u": "https://stocktwits.com/news-articles/markets/equity/carnival-ceo-says-company-is-well-positioned-to-deliver-higher-yields-in-2027-here-s-what-q4-earnings-show/cNddtWoRa5j"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-21T22:49:49Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5833,10 +5625,226 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-25T13:48:53Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Pas de séance aujourd'hui : New York est fermée pour Noël et rouvre lundi 28 décembre à 15 h 30 (heure de Paris). Ce récap prépare donc lundi.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Kalkine",
+         "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+        }
+       ]
+      },
+      {
+       "t": "Jeudi, le S&P 500 a fini à 7 430,9 (+0,71 %), le Dow Jones à 50 539,2 (+0,86 %) et le Nasdaq à 25 187,2 (+0,63 %). Le S&P 500 a repris 7,8 % depuis sa clôture du 15 décembre.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Pékin durcit le ton. Vers 12 h 50 (heure de Paris), son ministère du Commerce a promis des contre-mesures « décisives » contre la loi américaine sur les puces, qui perturberait selon lui les chaînes d'approvisionnement mondiales.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907990/China-commerce-ministry-US-law-would-trigger-major-disruptions-and-turmoil-in-global-supply-chains.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Trump a dit qu'il signerait cette loi, mais nous n'avons trouvé aucune confirmation de la signature à cette heure. Le texte limite les ventes à la Chine de puces d'IA et de machines pour les fabriquer.",
+       "s": [
+        {
+         "n": "The Korea Times",
+         "u": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation"
+        },
+        {
+         "n": "Chip Dispatch",
+         "u": "https://chipdispatch.com/articles/trump-to-sign-chip-export-bill-as-beijing-threatens-countermeasures"
+        }
+       ]
+      },
+      {
+       "t": "L'Asie a réagi avec prudence : Nikkei −0,61 %, Shanghai en baisse aussi, et un yuan un peu plus faible (−0,1 % face au dollar ce matin).",
+       "s": [
+        {
+         "n": "Zaikei",
+         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
+        },
+        {
+         "n": "AP (ClickOnDetroit)",
+         "u": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Lundi, le S&P 500 ouvre entre −0,5 % et +0,4 % : l'élan de jeudi aide, la menace de Pékin freine. Prévision à ajuster lundi vers 14 h 45, quand les futures auront repris.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Lundi, il finit au-dessus de 7 391, sa moyenne des 200 derniers jours (notre calcul). Il a une marge de 40 points, soit 0,5 %. Une riposte concrète de Pékin ce week-end changerait ce scénario.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Lundi, Applied Materials et Lam Research font moins bien que le S&P 500 : elles vendent des machines à fabriquer des puces, visées par la loi. Elles ont déjà baissé jeudi.",
+       "s": [
+        {
+         "n": "Investing.com Japon",
+         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
+        },
+        {
+         "n": "The Korea Times",
+         "u": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation"
+        }
+       ]
+      },
+      {
+       "t": "Si la Chine limite ses terres rares, MP Materials monte et les puces baissent, comme jeudi après l'annonce de Trump. C'est un scénario de risque, pas le plus probable.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-sank-china-truce-094658548.html"
+        },
+        {
+         "n": "Chip Dispatch (d'après Reuters)",
+         "u": "https://chipdispatch.com/articles/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
+        }
+       ]
+      },
+      {
+       "t": "Lundi, les échanges restent sous la moyenne de 18,6 milliards d'actions par jour, car beaucoup d'investisseurs sont en congé jusqu'au Nouvel An.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Ce week-end : la signature de la loi et la réponse de Pékin. Selon Reuters, la Chine étudie des limites sur ses terres rares, jusqu'à une interdiction totale.",
+       "s": [
+        {
+         "n": "Chip Dispatch (d'après Reuters)",
+         "u": "https://chipdispatch.com/articles/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
+        },
+        {
+         "n": "Chip Dispatch",
+         "u": "https://chipdispatch.com/articles/trump-to-sign-chip-export-bill-as-beijing-threatens-countermeasures"
+        }
+       ]
+      },
+      {
+       "t": "Lundi (heure de Paris) : commerce extérieur de biens à 14 h 30, indice manufacturier de la Fed de Dallas à 16 h 30, puis ventes d'obligations à 2 et 5 ans à 19 h (69 et 70 milliards de dollars).",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
+        },
+        {
+         "n": "Kalkine",
+         "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+        }
+       ]
+      },
+      {
+       "t": "Mercredi à 20 h (heure de Paris) : compte rendu de la réunion de la Fed des 8 et 9 décembre, le grand rendez-vous de la semaine. Le marché attend au moins deux hausses de taux en 2027, dont une fin janvier.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+        },
+        {
+         "n": "Kalkine",
+         "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux du S&P 500 : 7 500 (seuil rond) en haut ; 7 391 (moyenne 200 jours), puis 7 318 (clôture de mardi) en bas.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Dollar : EUR/USD vers 1,071 et taux à 10 ans vers 5,03 %. Des ventes d'obligations mal accueillies lundi feraient monter les taux, ce qui soutiendrait plutôt le dollar et gênerait la technologie.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Kalkine",
+         "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-25T06:50:32Z",
+  "at": "2026-12-25T13:48:53Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5885,11 +5893,15 @@
       ]
      },
      {
-      "t": "Le principal risque reste la loi américaine sur les puces. Trump dit qu'il la signera, et Pékin promet des contre-mesures « résolues ».",
+      "t": "Le principal risque reste la loi américaine sur les puces. Trump dit qu'il la signera, et le ministère chinois du Commerce promet maintenant des contre-mesures « décisives ».",
       "s": [
        {
-        "n": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+       },
+       {
+        "n": "The Korea Times",
+        "u": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation"
        }
       ]
      },
@@ -5983,7 +5995,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Fermée ce vendredi, réouverture lundi 28. Jeudi, le S&P 500 a signé sa plus haute clôture depuis la mi-novembre, avec peu d'échanges.",
+      "t": "Fermée ce vendredi, réouverture lundi 28 à 15 h 30 (heure de Paris). Jeudi, le S&P 500 a signé sa plus haute clôture depuis la mi-novembre, avec peu d'échanges.",
       "s": [
        {
         "n": "Reuters (Kitco)",
@@ -6004,7 +6016,20 @@
        },
        {
         "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
+        "u": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-sank-china-truce-094658548.html"
+       }
+      ]
+     },
+     {
+      "t": "Pour lundi, nous prévoyons une ouverture du S&P 500 entre −0,5 % et +0,4 %, et une clôture au-dessus de 7 391. À ajuster selon les nouvelles du week-end.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
        }
       ]
      }
@@ -6044,25 +6069,29 @@
       "t": "Ce week-end : la signature de la loi sur les puces et la réponse de Pékin, qui pourrait viser les terres rares.",
       "s": [
        {
-        "n": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
        },
        {
-        "n": "AP (ClickOnDetroit)",
-        "u": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        "n": "Chip Dispatch (d'après Reuters)",
+        "u": "https://chipdispatch.com/articles/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
        }
       ]
      },
      {
-      "t": "Lundi 28 : Tokyo, Paris, Francfort et New York sont ouvertes. À 19 h (heure de Paris), ventes d'obligations américaines à 2 et 5 ans.",
+      "t": "Lundi 28 : Tokyo, Paris, Francfort et New York sont ouvertes ; Londres et Sydney restent fermées jusqu'à mardi. Mercredi à 20 h (heure de Paris) : compte rendu de la Fed.",
       "s": [
        {
         "n": "Newsquawk",
         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
        },
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
+        "n": "Reuters (Kitco)",
+        "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+       },
+       {
+        "n": "Kalkine",
+        "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
        }
       ]
      },
