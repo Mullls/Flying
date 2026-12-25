@@ -2,202 +2,6 @@
  "items": [
   {
    "at": "2026-12-21T22:49:49Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Lundi, l'ASX 200 a fini en hausse de 0,99 % à 8 875,3, sa troisième hausse de suite : tech en tête, banques recherchées, Rio Tinto +1,5 %, mais l'or a pesé sur Northern Star (−3,3 %).",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Wall Street a ensuite monté pour la quatrième séance : S&P 500 +0,66 % à 7 349,2, Nasdaq +0,52 %, Dow Jones +0,45 %.",
-       "s": [
-        {
-         "n": "AP (Yahoo Finance)",
-         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
-        }
-       ]
-      },
-      {
-       "t": "Après la clôture de New York, la Chambre américaine a adopté par 331 voix contre 0 les limites aux ventes de puces avancées vers la Chine ; le texte attend la décision de Trump.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        }
-       ]
-      },
-      {
-       "t": "Matières premières partagées : Brent +0,7 % à 90,61 $, or −1,2 % vers 3 613 $ l'once.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9903583/Brent-crude-futures-settle-at-9061bbl-up-59-cents-066.aspx?xy=rss"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD monte de 0,4 % vers 0,649, avec un dollar américain un peu plus faible.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "L'ASX 200 ouvre en légère hausse (moins de 0,5 %) : ses futures ne prennent que 0,1 % à 8 887, bien moins que lundi.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 8 875,3, pour une quatrième hausse de suite, mais avec un gain plus petit que les 0,99 % de lundi.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Les valeurs pétrolières font mieux que les mines d'or : le Brent a monté, l'or a baissé.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9903583/Brent-crude-futures-settle-at-9061bbl-up-59-cents-066.aspx?xy=rss"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "Les minutes de la RBA ne changent pas la donne : le vote de décembre pour garder le taux à 4,85 % était unanime. L'AUD/USD reste entre 0,645 et 0,653 pendant la séance.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Risque contraire : des minutes qui insistent sur l'emploi qui faiblit feraient reculer l'AUD ; si elles insistent sur l'inflation, encore élevée, elles le soutiendraient.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/australian-unemployment-jumps-to-4-9-as-jobs-fall-43-500-taking-rba-hikes-off-the-table/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0 h (heure de Paris) : ouverture de Sydney ; 6 h : clôture. Séances écourtées jeudi 24 et jeudi 31 ; Bourse fermée le 25, le 28 et le 1er janvier.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "1 h 30 (heure de Paris) : minutes de la réunion de décembre de la RBA. À chercher : les indices sur les taux en 2027.",
-       "s": [
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec21.2026"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "Indice Westpac du moral dans l'immobilier, attendu faible, aussi ce mardi.",
-       "s": [
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux ASX 200 : 8 875 (clôture de lundi) et 8 887 (futures) ; en bas, 8 788 (clôture de vendredi).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "AUD/USD vers 0,649 : seuil de 0,65 juste au-dessus, 0,6464 (niveau de vendredi) en dessous.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "ABC News",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-21T22:49:49Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -5841,10 +5645,160 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-25T16:48:25Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Pas de séance ce vendredi : Londres, Paris et Francfort sont fermées pour Noël. Paris et Francfort rouvrent lundi 28 décembre, Londres mardi 29.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Mediaterranee",
+         "u": "https://www.mediaterranee.com/2332026-la-bourse-de-paris-ecourte-les-24-et-31-decembre-francfort-ferme.html"
+        }
+       ]
+      },
+      {
+       "t": "Les niveaux restent donc ceux des dernières clôtures : FTSE 100 à 10 946,3, CAC 40 à 8 382,2 et DAX à 26 305,6 (mercredi pour le DAX, jeudi pour les deux autres).",
+       "s": [
+        {
+         "n": "Alliance News (LSE.co.uk)",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+         "n": "AFP (Bourse Direct)",
+         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les devises bougent à peine : l'EUR/USD est vers 1,071 et le GBP/USD vers 1,279, contre 1,278 ce matin.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La loi américaine sur les puces touche aussi l'Europe : elle demanderait à des fabricants étrangers de machines, dont le néerlandais ASML, de suivre les règles américaines. Le ministre néerlandais du Commerce juge cette partie « inutile et malavisée ».",
+       "s": [
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+        }
+       ]
+      },
+      {
+       "t": "Dans le Golfe, un pétrolier a été touché par un projectile au large de l'Arabie saoudite. L'incendie est éteint et l'équipage est sain et sauf. L'effet sur le pétrole se verra à la reprise des échanges.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908034/UKMTO-third-party-reports-tanker-hit-by-unidentified-projectile-fire-extinguished.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908039/UKMTO-reports-incident-66-nm-northeast-of-Al-Jubail-Saudi-Arabia-adds-distance-and-direction-Co.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : l'EUR/USD reste entre 1,067 et 1,075. Résultat : entre 1,0711 et 1,0716 dans nos relevés, peu actualisés un jour férié.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le GBP/USD reste entre 1,273 et 1,283. Résultat : entre 1,2780 et 1,2792 dans nos relevés, avec la même réserve.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les deux autres prévisions portent sur lundi : une ouverture du CAC 40 entre −0,4 % et +0,5 %, et ASML moins bien que l'indice. Elles seront vérifiées lundi soir.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "2 prévisions vérifiables sur 2 confirmées, mais c'était facile : aucun chiffre important n'était prévu et les marchés étaient presque à l'arrêt.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec25.2026"
+        }
+       ]
+      },
+      {
+       "t": "Lundi, Paris et Francfort réagiront d'un coup aux nouvelles du week-end. À surveiller : la loi sur les puces, que Trump doit signer ou bloquer avant le 1er janvier, et la réponse de Pékin.",
+       "s": [
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Correction du récap de jeudi : l'Euro Stoxx 50 a bien été mis à jour ce jour-là. Il a fini à 6 257,2 (+0,25 %), et non à 6 241,5, son niveau de mercredi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-25T13:48:53Z",
+  "at": "2026-12-25T16:48:25Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5893,20 +5847,20 @@
       ]
      },
      {
-      "t": "Le principal risque reste la loi américaine sur les puces. Trump dit qu'il la signera, et le ministère chinois du Commerce promet maintenant des contre-mesures « décisives ».",
+      "t": "Le principal risque reste la loi américaine sur les puces. Trump dit qu'il la signera et a jusqu'au 1er janvier. Le ministère chinois du Commerce promet des contre-mesures « décisives ».",
       "s": [
+       {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+       },
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
-       },
-       {
-        "n": "The Korea Times",
-        "u": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation"
        }
       ]
      },
      {
-      "t": "Les devises sont presque immobiles : EUR/USD vers 1,071, AUD/USD vers 0,652, dollar-yen vers 161,9.",
+      "t": "Les devises sont presque immobiles : EUR/USD vers 1,071, GBP/USD vers 1,279, AUD/USD vers 0,653. Le dollar-yen était vers 161,9 ce matin.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5977,6 +5931,15 @@
        {
         "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "ASML sera à suivre lundi à Amsterdam : la loi américaine vise aussi ses ventes de machines à la Chine. Le ministre néerlandais du Commerce critique le texte.",
+      "s": [
+       {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
        }
       ]
      },
@@ -6052,6 +6015,15 @@
       ]
      },
      {
+      "t": "Europe fermée : 2 sur 2 pour l'EUR/USD et le GBP/USD. Les prévisions sur le CAC 40 et ASML seront vérifiées lundi soir.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
       "t": "Rappel de jeudi : New York 3 sur 5, Europe 5 sur 5.",
       "s": [
        {
@@ -6066,7 +6038,7 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce week-end : la signature de la loi sur les puces et la réponse de Pékin, qui pourrait viser les terres rares.",
+      "t": "Ce week-end : la signature de la loi sur les puces et la réponse de Pékin, qui pourrait viser les terres rares. À suivre aussi : le pétrole, après l'attaque d'un pétrolier dans le Golfe.",
       "s": [
        {
         "n": "Financial Juice",
@@ -6075,6 +6047,10 @@
        {
         "n": "Chip Dispatch (d'après Reuters)",
         "u": "https://chipdispatch.com/articles/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9908034/UKMTO-third-party-reports-tanker-hit-by-unidentified-projectile-fire-extinguished.aspx?xy=rss"
        }
       ]
      },
