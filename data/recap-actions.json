@@ -1,198 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-21T22:49:49Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Lundi, le Nikkei 225 a fini en hausse de 1,58 % à 61 438,76, entre 60 859 et 61 632 en séance ; valeurs liées à l'IA et défense en tête (SoftBank, Mitsubishi Heavy, IHI).",
-       "s": [
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        }
-       ]
-      },
-      {
-       "t": "Les fabricants de machines à puces étaient partagés : Kokusai Electric −4,7 %, Screen −3,2 %, Tokyo Electron −0,7 %, mais Lasertec +5,3 % et Advantest +2,4 %.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        }
-       ]
-      },
-      {
-       "t": "Depuis, la Chambre américaine a adopté les limites aux ventes de puces (331 à 0). Le texte pousse les pays alliés à limiter aussi leurs machines à puces ; la Chine a pesé 36,4 % des ventes de Tokyo Electron au trimestre juillet-septembre.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        }
-       ]
-      },
-      {
-       "t": "À New York, l'indice des puces SOX a perdu 0,67 % et Applied Materials 3,2 %, avant même le vote final, alors que le S&P 500 gagnait 0,66 %.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        },
-        {
-         "n": "AP (Yahoo Finance)",
-         "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
-        }
-       ]
-      },
-      {
-       "t": "Le yen reste faible : dollar-yen dans la zone des 161, malgré le taux de la Banque du Japon à 1,50 % depuis lundi.",
-       "s": [
-        {
-         "n": "Minkabu",
-         "u": "https://fx.minkabu.jp/news/387771"
-        },
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei ouvre proche de sa clôture de lundi (moins de 0,5 % d'écart) : les futures de Chicago étaient vers 61 490 en fin de séance américaine.",
-       "s": [
-        {
-         "n": "Minkabu",
-         "u": "https://fx.minkabu.jp/news/387771"
-        },
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        }
-       ]
-      },
-      {
-       "t": "Tokyo Electron, Screen et Kokusai Electric font moins bien que le Nikkei : c'est la première séance de Tokyo après le vote de la Chambre.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        }
-       ]
-      },
-      {
-       "t": "Le Nikkei finit entre 60 800 et 62 000 : la baisse des machines à puces freine l'indice, le yen faible aide les exportateurs. Monex voit une semaine entre 59 000 et 62 000.",
-       "s": [
-        {
-         "n": "Monex",
-         "u": "https://media.monex.co.jp/articles/-/30741"
-        },
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste au-dessus de 160 toute la séance, sans intervention de Tokyo.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        },
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        }
-       ]
-      },
-      {
-       "t": "Risque contraire : une riposte de Pékin, qui a promis des « mesures résolues », pèserait sur toutes les valeurs de puces. Avec peu d'échanges avant Noël, les mouvements peuvent être plus forts.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        },
-        {
-         "n": "Monex",
-         "u": "https://media.monex.co.jp/articles/-/30741"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "1 h (heure de Paris) : ouverture de Tokyo ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30.",
-       "s": [
-        {
-         "n": "Japan Exchange Group",
-         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux Nikkei : 61 439 (clôture de lundi), 61 632 (plus haut de lundi) et 62 800 (moyenne à 75 jours) en haut ; 60 859 puis 60 000 en bas.",
-       "s": [
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        },
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen : 162, dépassé le 16 décembre, est le niveau sensible. Tokyo a déjà acheté du yen deux fois cette année pour le soutenir.",
-       "s": [
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/"
-        }
-       ]
-      },
-      {
-       "t": "Décision de Trump sur la loi sur les puces : il a 10 jours, hors dimanches, après avoir reçu le texte.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
-        }
-       ]
-      },
-      {
-       "t": "Mercredi 0 h 50 (heure de Paris) : compte rendu d'une réunion de la Banque du Japon ; jeudi : discours du gouverneur Ueda.",
-       "s": [
-        {
-         "n": "Admiral Markets",
-         "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-nikkei-rising-japan-225-61000"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-22T06:49:45Z",
    "slot": "close-syd",
    "blocks": [
@@ -5795,10 +5603,174 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-25T21:48:22Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Pas de séance ce vendredi : New York est fermée pour Noël. Elle rouvre lundi 28 décembre à 15 h 30 (heure de Paris).",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Kalkine",
+         "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+        }
+       ]
+      },
+      {
+       "t": "Les niveaux restent ceux de jeudi : S&P 500 à 7 430,9, Nasdaq à 25 187,2, Dow Jones à 50 539,2, et VIX (l'indice de la peur) à 14,82.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Bilan de la semaine de quatre séances : S&P 500 +1,78 %, Dow Jones +1,95 %, Nasdaq +1,2 %. Depuis janvier, le S&P 500 gagne environ 8,5 %, mais il reste plus de 5 % sous son record du 6 octobre.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Loi sur les puces : nous n'avons toujours pas trouvé de confirmation de la signature de Trump. Pékin avertit que le texte risque de créer le chaos dans les chaînes d'approvisionnement mondiales.",
+       "s": [
+        {
+         "n": "NPR",
+         "u": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+        }
+       ]
+      },
+      {
+       "t": "Moyen-Orient : une milice irakienne dit avoir frappé jeudi une base américaine au Koweït, et un pétrolier a été touché vendredi au large de l'Arabie saoudite. Le pétrole pourra y réagir à la reprise des échanges.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908078/Iraqs-Kataib-Hezbollah-says-it-struck-US-base-in-Kuwait-Thursday---groups-Telegram-page.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908034/UKMTO-third-party-reports-tanker-hit-by-unidentified-projectile-fire-extinguished.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le bitcoin, lui, s'échange même à Noël. Il a dépassé 50 000 $ dans la matinée (jusqu'à environ 50 440 $ dans nos relevés), puis est revenu vers 49 900 $.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Cointelegraph",
+         "u": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Rien à vérifier ce soir : les prévisions de cet après-midi portent toutes sur lundi, car New York était fermée.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        }
+       ]
+      },
+      {
+       "t": "À vérifier lundi soir : une ouverture du S&P 500 entre −0,5 % et +0,4 %, puis une clôture au-dessus de 7 391. Ces chiffres pourront être ajustés lundi vers 14 h 45.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Également en attente : Applied Materials et Lam Research moins bien que le S&P 500, des échanges sous 18,6 milliards d'actions, et MP Materials en hausse si Pékin limite ses terres rares.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Chip Dispatch (d'après Reuters)",
+         "u": "https://chipdispatch.com/articles/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Le week-end est long et l'actualité continue. Un écart à l'ouverture lundi est possible si Trump signe la loi ou si Pékin riposte.",
+       "s": [
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Mercredi 30 à 20 h (heure de Paris), le compte rendu de la Fed montrera à quel point ses membres sont divisés sur les hausses de taux de 2027. Le marché en attend au moins deux.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+        },
+        {
+         "n": "Réserve fédérale",
+         "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-25T16:48:25Z",
+  "at": "2026-12-25T21:48:22Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5847,11 +5819,15 @@
       ]
      },
      {
-      "t": "Le principal risque reste la loi américaine sur les puces. Trump dit qu'il la signera et a jusqu'au 1er janvier. Le ministère chinois du Commerce promet des contre-mesures « décisives ».",
+      "t": "Le principal risque reste la loi américaine sur les puces. Trump dit qu'il la signera, sans signature confirmée ce soir. Le ministère chinois du Commerce promet des contre-mesures « décisives ».",
       "s": [
        {
         "n": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+       },
+       {
+        "n": "NPR",
+        "u": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
        },
        {
         "n": "Financial Juice",
@@ -5958,7 +5934,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Fermée ce vendredi, réouverture lundi 28 à 15 h 30 (heure de Paris). Jeudi, le S&P 500 a signé sa plus haute clôture depuis la mi-novembre, avec peu d'échanges.",
+      "t": "Fermée ce vendredi, réouverture lundi 28 à 15 h 30 (heure de Paris). Le S&P 500 reste à 7 430,9, sa plus haute clôture depuis la mi-novembre.",
       "s": [
        {
         "n": "Reuters (Kitco)",
@@ -5971,15 +5947,11 @@
       ]
      },
      {
-      "t": "Les puces ont reculé (SOX −0,9 %) et les terres rares ont monté (MP Materials +3,7 %) après l'annonce de Trump.",
+      "t": "Sur la semaine : S&P 500 +1,78 %, Dow Jones +1,95 %, Nasdaq +1,2 %. Jeudi, les échanges étaient très faibles : 10,4 milliards d'actions contre 18,6 en moyenne.",
       "s": [
        {
-        "n": "StockTitan",
-        "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-       },
-       {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-sank-china-truce-094658548.html"
+        "n": "Reuters (Kitco)",
+        "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
        }
       ]
      },
@@ -6015,7 +5987,7 @@
       ]
      },
      {
-      "t": "Europe fermée : 2 sur 2 pour l'EUR/USD et le GBP/USD. Les prévisions sur le CAC 40 et ASML seront vérifiées lundi soir.",
+      "t": "Europe fermée : 2 sur 2 pour l'EUR/USD et le GBP/USD. New York fermée : rien à vérifier. Les prévisions sur le CAC 40, ASML et le S&P 500 seront jugées lundi soir.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -6038,12 +6010,8 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce week-end : la signature de la loi sur les puces et la réponse de Pékin, qui pourrait viser les terres rares. À suivre aussi : le pétrole, après l'attaque d'un pétrolier dans le Golfe.",
+      "t": "Ce week-end : la signature de la loi sur les puces et la réponse de Pékin, qui pourrait viser les terres rares. À suivre aussi : le pétrole, après l'attaque d'un pétrolier dans le Golfe et une frappe revendiquée au Koweït.",
       "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
-       },
        {
         "n": "Chip Dispatch (d'après Reuters)",
         "u": "https://chipdispatch.com/articles/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
@@ -6051,6 +6019,10 @@
        {
         "n": "Financial Juice",
         "u": "https://www.financialjuice.com/News/9908034/UKMTO-third-party-reports-tanker-hit-by-unidentified-projectile-fire-extinguished.aspx?xy=rss"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9908078/Iraqs-Kataib-Hezbollah-says-it-struck-US-base-in-Kuwait-Thursday---groups-Telegram-page.aspx?xy=rss"
        }
       ]
      },
