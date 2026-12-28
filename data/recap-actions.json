@@ -2,202 +2,6 @@
  "items": [
   {
    "at": "2026-12-22T22:49:22Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mardi, l'ASX 200 a fini en petite hausse de 0,17 % à 8 890,6, sa quatrième hausse de suite. L'élan faiblit : l'indice avait touché 8 921 en matinée.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507"
-        },
-        {
-         "n": "finanzen.at",
-         "u": "https://www.finanzen.at/nachrichten/aktien/australian-market-modestly-higher-1036849769"
-        }
-       ]
-      },
-      {
-       "t": "Wall Street a ensuite reculé : S&P 500 −0,42 %, Nasdaq −1,08 %, Dow Jones −0,04 %. Les puces chutent, mais 9 secteurs américains sur 11 ont monté.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (The Standard)",
-         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-        }
-       ]
-      },
-      {
-       "t": "Le Brent a bondi de 3,6 % à 93,90 $, après des attaques de pétroliers et de sites saoudiens.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
-        },
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        }
-       ]
-      },
-      {
-       "t": "Les métaux reculent : or −0,8 % à 3 589 $ l'once, minerai de fer −0,4 % à 84,80 $ la tonne.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        }
-       ]
-      },
-      {
-       "t": "Coles relève ses attentes : environ 360 millions de dollars australiens de ventes en plus en deux semaines, grâce au piratage d'un concurrent. Ses coûts montent aussi.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "L'ASX 200 ouvre en légère hausse (moins de 0,5 %) : ses futures gagnent 0,3 % à 8 900, malgré la baisse de Wall Street.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 8 890,6, pour une cinquième hausse de suite : la Bourse australienne compte peu de valeurs de puces, et l'énergie peut l'aider.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        },
-        {
-         "n": "Reuters (The Standard)",
-         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-        }
-       ]
-      },
-      {
-       "t": "Woodside et Santos font mieux que l'indice, car le pétrole a nettement monté.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
-        },
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        }
-       ]
-      },
-      {
-       "t": "Northern Star, une mine d'or, fait moins bien que l'indice, car l'or a baissé.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD reste entre 0,646 et 0,654 pendant la séance : l'inflation américaine n'arrive qu'à 14 h 30, bien après la clôture de Sydney.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0 h (heure de Paris) : ouverture de Sydney ; 6 h : clôture. Jeudi 24, séance écourtée, puis Bourse fermée le 25 et le 28.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      },
-      {
-       "t": "Coles dès l'ouverture, après sa mise à jour sur ses ventes.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux ASX 200 : 8 900 (futures) et 8 921 (plus haut de mardi) en haut ; 8 875 (clôture de lundi) en bas.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        },
-        {
-         "n": "finanzen.at",
-         "u": "https://www.finanzen.at/nachrichten/aktien/australian-market-modestly-higher-1036849769"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "AUD/USD vers 0,650, pile sur un seuil rond. Un maintien au-dessus prolongerait la hausse de mardi.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "BHP et Rio Tinto : ils reculaient déjà mardi à la mi-séance, et le minerai de fer a encore baissé.",
-       "s": [
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
-        },
-        {
-         "n": "ABC News Australie",
-         "u": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-22T22:49:22Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -5785,68 +5589,252 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-28T16:56:32Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Londres était fermée (jour férié) : le FTSE 100 reste à 10 946,3, sa clôture de jeudi. Il rouvre mardi à 9 h.",
+       "s": [
+        {
+         "n": "London South East",
+         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
+        },
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        }
+       ]
+      },
+      {
+       "t": "Paris et Francfort montent malgré la frappe américaine sur Cuba : CAC 40 +0,23 % à 8 401,2, DAX +0,57 % à 26 454,6 et Euro Stoxx 50 +0,53 % à 6 290,6.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "ASML s'est retournée : environ −2,5 % vers 9 h 15, puis +2,1 % à 1 298 € en clôture. Le titre avait beaucoup baissé avant Noël, et Trump laisse passer la loi sur les puces sans la soutenir. Investing.com y voit un rebond de soulagement.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826"
+        }
+       ]
+      },
+      {
+       "t": "À Francfort, Rheinmetall (défense) menait le DAX avec +3,3 % vers 14 h 50. Les constructeurs automobiles étaient derniers, à environ −1 %.",
+       "s": [
+        {
+         "n": "Finanzen.at (dpa-AFX)",
+         "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-moderate-gewinne-us-angriff-auf-kuba-dampft-die-kauflaune-1036854254"
+        }
+       ]
+      },
+      {
+       "t": "À Paris, vers 16 h 50, Thales gagnait 1,1 %, TotalEnergies et les banques environ 0,9 %. Stellantis perdait 2,2 %, STMicroelectronics et Renault un peu plus de 1 %.",
+       "s": [
+        {
+         "n": "Idéal Investisseur",
+         "u": "https://www.ideal-investisseur.fr/bourse-cryptos/cac-40-les-banques-et-le-petrole-maintiennent-paris-a-flot-en-fin-d-apres-midi-l-auto-decroche-34346.html"
+        }
+       ]
+      },
+      {
+       "t": "Les échanges étaient maigres, environ 30 % sous la moyenne d'un an à Francfort à la mi-journée. Le mouvement est donc à prendre avec prudence.",
+       "s": [
+        {
+         "n": "Finanzen.ch (dpa-AFX)",
+         "u": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-dax-gibt-moderate-gewinne-grossteils-ab-kuba-im-blick-1036854153"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le CAC 40 ouvre entre −0,4 % et +0,5 %. Résultat : −0,11 % à 9 h.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "BFM Bourse",
+         "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-les-attaques-americaines-des-etats-unis-contre-cuba-n-effraient-pas-le-cac-40-wall-street-est-attendu-en-legere-baisse-1176297.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le DAX ouvre entre −0,2 % et +0,6 %. Résultat : environ +0,3 % dans notre premier relevé, vers 9 h 15.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Cash.ch",
+         "u": "https://www.cash.ch/news/aktien-frankfurt-eroffnung-jahresendspurt-des-dax-geht-weiter-995101"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le DAX finit au-dessus de 26 069. Résultat : 26 454,6, soit 385 points au-dessus.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : ASML fait moins bien que le CAC 40. Résultat : +2,1 % contre +0,23 %. C'était vrai toute la matinée, puis le titre s'est retourné après 15 h 30.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'EUR/USD reste entre 1,065 et 1,074. Résultat : entre 1,067 et 1,070 dans nos relevés.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 5 confirmées. L'erreur sur ASML est utile : la mauvaise nouvelle était connue depuis plusieurs jours, donc déjà en partie dans le cours.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826"
+        }
+       ]
+      },
+      {
+       "t": "Les marchés européens ont peu réagi à Cuba, un pays assez isolé du commerce mondial. Le risque serait une escalade : Trump juge une autre frappe inutile, mais dit ne pas avoir « fini » si Cuba ne le satisfait pas.",
+       "s": [
+        {
+         "n": "Onvista (Reuters)",
+         "u": "https://www.onvista.de/news/2026/12-28-chip-sorgen-und-us-angriff-in-kuba-belasten-boersen-dollar-gefragt-0-20-26597608"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9909388/Trump-on-Cuba-Dont-think-more-action-would-be-necessary.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9909426/Trump-If-Cuba-doesnt-satisfy-us-were-not-finished.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le CAC 40 finit tout juste au-dessus de 8 400 et le DAX dépasse 26 420, son sommet de mercredi. Ces deux niveaux sont à surveiller mardi.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Finanzen.ch (dpa-AFX)",
+         "u": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-dax-gibt-moderate-gewinne-grossteils-ab-kuba-im-blick-1036854153"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-28T13:49:19Z",
+  "at": "2026-12-28T16:56:32Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Les États-Unis ont frappé des sites militaires à La Havane ce matin. Trump s'exprime à 15 h 30 (heure de Paris), à l'ouverture de New York.",
+      "t": "L'Europe résiste à la frappe américaine sur Cuba : CAC 40 +0,23 % à 8 401,2 et DAX +0,57 % à 26 454,6. Londres était fermée.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-       },
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss"
-       }
-      ]
-     },
-     {
-      "t": "Wall Street est attendue en baisse : futures du S&P 500 à −0,6 % et du Nasdaq à −0,9 % vers 14 h 20.",
-      "s": [
-       {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-       },
-       {
-        "n": "ZeroHedge",
-        "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
-       }
-      ]
-     },
-     {
-      "t": "L'autre frein est la loi américaine sur les puces, qui entre en vigueur début janvier sans la signature de Trump. Nvidia perd environ 2,6 % avant l'ouverture.",
-      "s": [
-       {
-        "n": "Investing.com",
-        "u": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
-       },
-       {
-        "n": "TECHi",
-        "u": "https://www.techi.com/nvidia-china-chip-export-bill-law-january-2-unsigned/"
-       }
-      ]
-     },
-     {
-      "t": "L'Europe résiste : vers 14 h 45, le CAC 40 gagne 0,15 % et le DAX 0,26 %. Londres est fermée aujourd'hui.",
-      "s": [
-       {
-        "n": "Flying",
+        "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Le dollar monte et le yen est au plus bas depuis juillet, vers 162,8 pour un dollar. Le risque d'intervention de Tokyo augmente.",
+      "t": "Wall Street recule, mais moins qu'à l'ouverture : vers 17 h 50, le S&P 500 perd 0,4 % vers 7 404 et le Nasdaq 0,7 %.",
       "s": [
        {
-        "n": "Bloomberg (Swissinfo)",
-        "u": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "La loi américaine sur les puces pèse sur la technologie, mais ASML a rebondi de 2,1 %. Pékin menace de répondre.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826"
+       },
+       {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss"
+       }
+      ]
+     },
+     {
+      "t": "Trump ne pense pas qu'une autre frappe sur Cuba soit nécessaire, mais il ne l'exclut pas.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9909388/Trump-on-Cuba-Dont-think-more-action-would-be-necessary.aspx?xy=rss"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9909426/Trump-If-Cuba-doesnt-satisfy-us-were-not-finished.aspx?xy=rss"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar reste ferme : EUR/USD vers 1,067 et indice dollar vers 106,4.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5856,7 +5844,7 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Sydney : Bourse fermée, ASX 200 à 9 026,9. L'AUD/USD recule de 0,5 % vers 0,6492.",
+      "t": "Sydney : Bourse fermée ce lundi, ASX 200 à 9 026,9. Elle rouvre à minuit (heure de Paris).",
       "s": [
        {
         "n": "ASX",
@@ -5869,17 +5857,12 @@
       ]
      },
      {
-      "t": "Tokyo : le Nikkei a fini sous 60 000, à 59 947 (−0,49 %), alors que le Topix, plus large, a gagné 0,14 %.",
+      "t": "Tokyo : le Nikkei a fini sous 60 000, à 59 947 (−0,49 %), alors que le Topix, plus large, a gagné 0,14 %. Dernière séance de l'année mercredi.",
       "s": [
        {
         "n": "Kyodo (OANDA Japon)",
         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-       }
-      ]
-     },
-     {
-      "t": "Dernière séance de l'année à Tokyo mercredi 30 décembre.",
-      "s": [
+       },
        {
         "n": "Zaikei (Fisco)",
         "u": "https://zaikei.co.jp/article/20261226/884543.html"
@@ -5892,24 +5875,37 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Paris et Francfort montent un peu malgré Cuba : CAC 40 vers 8 395 et DAX vers 26 374 à 14 h 45. Londres rouvre mardi.",
+      "t": "La défense (Rheinmetall, Thales), les banques et TotalEnergies ont soutenu les indices. L'automobile a reculé, avec Stellantis à environ −2,2 % vers 16 h 50.",
       "s": [
        {
-        "n": "Flying",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Finanzen.at (dpa-AFX)",
+        "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-moderate-gewinne-us-angriff-auf-kuba-dampft-die-kauflaune-1036854254"
+       },
+       {
+        "n": "Idéal Investisseur",
+        "u": "https://www.ideal-investisseur.fr/bourse-cryptos/cac-40-les-banques-et-le-petrole-maintiennent-paris-a-flot-en-fin-d-apres-midi-l-auto-decroche-34346.html"
        }
       ]
      },
      {
-      "t": "ASML perd environ 1,2 % vers 1 257 € : la loi vise aussi les machines à fabriquer des puces.",
+      "t": "Les échanges étaient très faibles, ce qui rend ces hausses moins solides qu'un jour normal.",
       "s": [
        {
-        "n": "Flying",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Finanzen.ch (dpa-AFX)",
+        "u": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-dax-gibt-moderate-gewinne-grossteils-ab-kuba-im-blick-1036854153"
+       }
+      ]
+     },
+     {
+      "t": "Londres rouvre mardi et devra rattraper Cuba, la loi sur les puces et la hausse du continent. Point de départ : 10 946,3.",
+      "s": [
+       {
+        "n": "London South East",
+        "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
        },
        {
-        "n": "TECHi",
-        "u": "https://www.techi.com/nvidia-china-chip-export-bill-law-january-2-unsigned/"
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
        }
       ]
      }
@@ -5919,41 +5915,37 @@
     "title": "New York",
     "points": [
      {
-      "t": "Nous prévoyons une ouverture du S&P 500 entre −0,9 % et −0,3 %, puis une clôture en baisse mais au-dessus de 7 318.",
+      "t": "Nvidia limite sa baisse à environ 0,8 %, contre −2,6 % avant l'ouverture. Tesla recule plus, de près de 3 %.",
       "s": [
        {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-       },
-       {
-        "n": "Flying",
+        "n": "Flying (cours Yahoo Finance)",
         "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Les puces, les compagnies aériennes et les croisiéristes reculent avant l'ouverture. Les producteurs de terres rares montent.",
+      "t": "L'industrie du Texas déçoit : l'indice de la Fed de Dallas tombe à −1,9, contre 5 attendu et 6,8 en novembre.",
       "s": [
        {
-        "n": "Investing.com",
-        "u": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss"
        },
        {
-        "n": "Chip Dispatch",
-        "u": "https://chipdispatch.com/articles/chip-export-bill-and-cuba-strike-knock-nasdaq-futures-1-lower"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/"
        }
       ]
      },
      {
-      "t": "Trump a encore attaqué la Fed, qu'il appelle l'ennemi « le plus dangereux » du pays, et réclame des taux plus bas. Les marchés attendent au contraire des hausses.",
+      "t": "La vente d'obligations à 2 ans a attiré un peu moins de demande que la précédente (2,47 fois le montant offert, contre 2,65), à un taux de 4,864 %.",
       "s": [
        {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        "n": "Financial Juice (demande)",
+        "u": "https://www.financialjuice.com/News/9909498/US-2-Year-Note-Bid-to-Cover-Actual-247-Forecast---Previous-2650.aspx?xy=rss"
        },
        {
-        "n": "Reuters (Yahoo Finance)",
-        "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+        "n": "Financial Juice (taux)",
+        "u": "https://www.financialjuice.com/News/9909495/US-2-Year-Note-High-Yield-Actual-4864-Forecast---Previous-4700.aspx?xy=rss"
        }
       ]
      }
@@ -5963,7 +5955,16 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "AUD/USD : 3 confirmées sur 3. Tokyo : 2 confirmées, 1 en partie et 2 démenties sur 5.",
+      "t": "Europe : 4 confirmées sur 5. L'erreur est ASML, que nous attendions derrière le CAC 40.",
+      "s": [
+       {
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "AUD/USD : 3 sur 3. Tokyo : 2 confirmées, 1 en partie et 2 démenties sur 5. New York sera jugée ce soir.",
       "s": [
        {
         "n": "Flying (cours Yahoo Finance)",
@@ -5974,15 +5975,6 @@
         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
        }
       ]
-     },
-     {
-      "t": "Le CAC 40, le DAX et ASML seront jugés vers 17 h 45, New York ce soir. Les prévisions de vendredi sur le S&P 500 ont été révisées après la frappe sur Cuba.",
-      "s": [
-       {
-        "n": "Flying",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
      }
     ]
    },
@@ -5990,15 +5982,15 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Cet après-midi (heure de Paris) : Trump à 15 h 30, indice de la Fed de Dallas à 16 h 30, ventes d'obligations à 17 h 30 et 19 h.",
+      "t": "Ce soir (heure de Paris) : vente d'obligations américaines à 5 ans à 19 h, puis clôture de New York à 22 h. Niveaux du S&P 500 : 7 391 et 7 318 en bas, 7 431 en haut.",
       "s": [
        {
         "n": "ZeroHedge",
         "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss"
+        "n": "Flying (cours Yahoo Finance)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
@@ -6016,15 +6008,15 @@
       ]
      },
      {
-      "t": "Mercredi 30 à 20 h (heure de Paris) : compte rendu de la Fed, le grand rendez-vous de la semaine pour le dollar.",
+      "t": "Mercredi 30 : Francfort ferme à 14 h et le compte rendu de la Fed sort à 20 h. C'est le grand rendez-vous de la semaine pour le dollar.",
       "s": [
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
        },
        {
-        "n": "ZeroHedge",
-        "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+        "n": "Aktiencheck",
+        "u": "https://aktiencheck.de/artikel/dax-am-montag-5-dinge-vor-xetra-start-28-12-2026"
        }
       ]
      }
