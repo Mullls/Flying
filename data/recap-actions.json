@@ -1,210 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-22T21:49:09Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Fin de la série de quatre hausses : S&P 500 −0,42 % à 7 318,1, Nasdaq −1,08 % à 24 746, Russell 2000 −0,70 % à 2 676,9. Le Dow Jones est presque stable (−0,04 % à 49 781,2).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (The Standard)",
-         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-        }
-       ]
-      },
-      {
-       "t": "Les puces chutent après le vote du Congrès sur les ventes à la Chine : Nvidia −4,6 %, AMD plus de −5 %, Intel près de −4 %, Micron environ −3 %, Broadcom plus de −2 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Invezz",
-         "u": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
-        }
-       ]
-      },
-      {
-       "t": "Deuxième coup pour Nvidia : l'agence S&P abaisse sa note de crédit de AA à AA-, avec une perspective négative. Elle cite de possibles violations des règles d'exportation et les enquêtes en cours.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/"
-        }
-       ]
-      },
-      {
-       "t": "Anthropic perd environ 7 %, deuxième baisse de suite depuis son entrée dans le Nasdaq-100. Caterpillar recule aussi et pèse sur le Dow Jones.",
-       "s": [
-        {
-         "n": "MLQ",
-         "u": "https://mlq.ai/news/sp-500-falls-04-as-chip-stocks-slide-and-anthropic-drops-7/"
-        },
-        {
-         "n": "Motley Fool",
-         "u": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/"
-        },
-        {
-         "n": "Reuters (The Standard)",
-         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-        }
-       ]
-      },
-      {
-       "t": "Le reste du marché tient : 9 secteurs sur 11 montent, avec l'énergie en tête (+1,5 %). La technologie perd 2,3 %, l'industrie 0,2 %. Meta gagne 1,3 % et Amazon 1,2 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (The Standard)",
-         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-        }
-       ]
-      },
-      {
-       "t": "Autres marchés : Brent +3,6 % à 93,90 $ avec les attaques de pétroliers, VIX à 17,35, taux à 10 ans à 5,01 %, EUR/USD vers 1,070. Le dollar a peu réagi à la confiance des consommateurs, tombée à 92,2 (101,6 attendu).",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec22.2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : Nasdaq en baisse d'au moins 0,5 % à l'ouverture et S&P 500 sous 7 349. Résultat : dans les premiers échanges, Nasdaq vers 24 716 (−1,2 %) et S&P 500 vers 7 305.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le Dow Jones finit mieux que le Nasdaq. Résultat : −0,04 % contre −1,08 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (The Standard)",
-         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Nvidia en baisse d'au moins 2 %. Résultat : −4,6 %, avec en plus la note de crédit abaissée, que nous n'avions pas prévue.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : fin des quatre hausses du S&P 500, mais baisse de moins de 1 % et VIX sous 20. Résultat : −0,42 % et VIX à 17,35.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : l'énergie fait mieux que le S&P 500. Résultat : +1,5 % contre −0,42 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9905107/Brent-crude-futures-settle-at-9390bbl-up-329-363.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "5 prévisions sur 5 confirmées. La baisse est restée concentrée sur les puces et l'IA : ce n'est pas une vente générale.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (The Standard)",
-         "u": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-        }
-       ]
-      },
-      {
-       "t": "Le S&P 500 a touché environ 7 279 en séance, puis a refait une partie du chemin pour finir au-dessus de 7 301, sa clôture de vendredi.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prochain test mercredi à 14 h 30 (heure de Paris) : l'inflation PCE. Beaucoup d'investisseurs s'attendent déjà à une hausse de taux de la Fed en janvier.",
-       "s": [
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec23.2026"
-        },
-        {
-         "n": "Invezz",
-         "u": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-22T22:49:22Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5781,80 +5577,276 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-28T13:49:19Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Les États-Unis ont frappé Cuba ce matin : une installation militaire et un chantier naval à La Havane. Trump dit ne pas prévoir d'autre frappe, sauf si Cuba riposte. Cuba promet de répondre avec force à toute nouvelle attaque.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss"
+        }
+       ]
+      },
+      {
+       "t": "Wall Street est attendue en baisse. Vers 14 h 20 (heure de Paris), les futures du S&P 500 perdaient 0,6 %, ceux du Nasdaq 0,9 % et ceux du Dow Jones 0,4 %. Jeudi, le S&P 500 avait fini à 7 430,9 (+0,71 %).",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+        },
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        }
+       ]
+      },
+      {
+       "t": "Les puces reculent avant l'ouverture : Micron −3,3 %, Nvidia et AMD −2,6 %. Trump laisse la loi qui limite leurs ventes à la Chine entrer en vigueur sans la signer, le 1er ou le 2 janvier selon les médias.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+        },
+        {
+         "n": "Stock Analysis",
+         "u": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+        },
+        {
+         "n": "TECHi",
+         "u": "https://www.techi.com/nvidia-china-chip-export-bill-law-january-2-unsigned/"
+        }
+       ]
+      },
+      {
+       "t": "Les compagnies aériennes et les croisiéristes baissent aussi, par crainte de perturbations dans les Caraïbes : American Airlines −2 %, Royal Caribbean et Carnival −3,1 %.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+        }
+       ]
+      },
+      {
+       "t": "Le déficit commercial américain sur les biens s'est creusé à 162,7 milliards de dollars en novembre, contre environ 146 attendus. C'est plutôt un frein pour la croissance de fin d'année.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9909275/US-Advance-Goods-Trade-Balance-Actual--1627B-Forecast--1464B-Previous--14968B.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le S&P 500 ouvre entre −0,9 % et −0,3 %, soit entre 7 364 et 7 409. Les futures pointent vers −0,6 %. Cette fourchette remplace celle de vendredi (−0,5 % à +0,4 %), fixée avant la frappe sur Cuba.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+        },
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+        }
+       ]
+      },
+      {
+       "t": "Il finit en baisse, mais au-dessus de 7 318, sa clôture de mardi. Nous abandonnons la prévision de vendredi (une clôture au-dessus de 7 391) : les futures le placent déjà à ce niveau, donc c'est du pile ou face.",
+       "s": [
+        {
+         "n": "Flying",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+        }
+       ]
+      },
+      {
+       "t": "Le Nasdaq fait moins bien que le S&P 500, et le Dow Jones fait mieux : la loi touche surtout la technologie, qui pèse moins dans le Dow Jones.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+        },
+        {
+         "n": "Reuters (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+        }
+       ]
+      },
+      {
+       "t": "Applied Materials et Lam Research font moins bien que le S&P 500 (−1,9 % et −2,2 % avant l'ouverture), et MP Materials fait mieux (+3,2 %) : le marché craint que Pékin limite ses terres rares.",
+       "s": [
+        {
+         "n": "Stock Analysis",
+         "u": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+        },
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+        },
+        {
+         "n": "Chip Dispatch",
+         "u": "https://chipdispatch.com/articles/chip-export-bill-and-cuba-strike-knock-nasdaq-futures-1-lower"
+        }
+       ]
+      },
+      {
+       "t": "Les échanges restent sous 18,6 milliards d'actions, la moyenne récente : la semaine est courte et beaucoup d'investisseurs sont en congé.",
+       "s": [
+        {
+         "n": "Reuters (Kitco)",
+         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        },
+        {
+         "n": "Reuters (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "15 h 30 (heure de Paris) : conférence de presse de Trump sur Cuba, à la minute où New York ouvre. Les premiers mouvements peuvent être brusques.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss"
+        },
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+        }
+       ]
+      },
+      {
+       "t": "16 h 30 : indice manufacturier de la Fed de Dallas, attendu entre 4,5 et 5 selon les sources, contre 6,8 le mois dernier.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+        }
+       ]
+      },
+      {
+       "t": "Ventes d'obligations américaines : 2 ans à 17 h 30 (69 milliards de dollars) et 5 ans à 19 h (70 milliards). Une demande faible ferait monter les taux, ce qui gênerait la technologie et aiderait plutôt le dollar.",
+       "s": [
+        {
+         "n": "ZeroHedge",
+         "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux du S&P 500 : 7 391 est la moyenne des 200 derniers jours (notre calcul), un repère très suivi. En dessous, 7 318 ; au-dessus, 7 431, la clôture de jeudi.",
+       "s": [
+        {
+         "n": "Flying",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Dollar : il monte, avec l'EUR/USD vers 1,067 et le dollar-yen vers 162,8, au plus haut depuis juillet. Une intervention de Tokyo pour soutenir le yen reste un risque.",
+       "s": [
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
+        },
+        {
+         "n": "Flying",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-28T06:50:50Z",
+  "at": "2026-12-28T13:49:19Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "La loi américaine sur les puces entre en vigueur le 1er janvier, sans la signature de Trump. Elle pèse ce matin sur l'Asie et sur l'AUD.",
+      "t": "Les États-Unis ont frappé des sites militaires à La Havane ce matin. Trump s'exprime à 15 h 30 (heure de Paris), à l'ouverture de New York.",
       "s": [
        {
-        "n": "Crypto Times Japon",
-        "u": "https://crypto-times.jp/news-trump-wont-sign-chip-export-bill-1228/"
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
        },
        {
-        "n": "Reuters (Yahoo)",
-        "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-       },
-       {
-        "n": "AP (WSLS)",
-        "u": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss"
        }
       ]
      },
      {
-      "t": "Le Nikkei finit sous 60 000, à 59 947 (−0,49 %). Séoul perd 2 % et Hong Kong 1,2 %.",
+      "t": "Wall Street est attendue en baisse : futures du S&P 500 à −0,6 % et du Nasdaq à −0,9 % vers 14 h 20.",
       "s": [
        {
-        "n": "Kyodo (OANDA Japon)",
-        "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
        },
        {
-        "n": "Flying (cours Yahoo Finance)",
+        "n": "ZeroHedge",
+        "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+       }
+      ]
+     },
+     {
+      "t": "L'autre frein est la loi américaine sur les puces, qui entre en vigueur début janvier sans la signature de Trump. Nvidia perd environ 2,6 % avant l'ouverture.",
+      "s": [
+       {
+        "n": "Investing.com",
+        "u": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+       },
+       {
+        "n": "TECHi",
+        "u": "https://www.techi.com/nvidia-china-chip-export-bill-law-january-2-unsigned/"
+       }
+      ]
+     },
+     {
+      "t": "L'Europe résiste : vers 14 h 45, le CAC 40 gagne 0,15 % et le DAX 0,26 %. Londres est fermée aujourd'hui.",
+      "s": [
+       {
+        "n": "Flying",
         "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Le yen est au plus bas depuis juillet, vers 162,5 pour un dollar. Le risque d'intervention de Tokyo augmente.",
+      "t": "Le dollar monte et le yen est au plus bas depuis juillet, vers 162,8 pour un dollar. Le risque d'intervention de Tokyo augmente.",
       "s": [
        {
-        "n": "NHK",
-        "u": "https://news.web.nhk/newsweb/na/nd-20261228de98910"
-       },
-       {
-        "n": "Fisco (Investing.com)",
-        "u": "https://jp.investing.com/news/forex-news/article-1799251"
-       }
-      ]
-     },
-     {
-      "t": "Paris et Francfort rouvrent à 9 h, sans grande direction attendue. Londres et Sydney restent fermées jusqu'à mardi.",
-      "s": [
-       {
-        "n": "RTTNews",
-        "u": "https://www.rttnews.com/3725555/european-shares-set-for-cautious-open.aspx"
-       },
-       {
-        "n": "ASX",
-        "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-       }
-      ]
-     },
-     {
-      "t": "Pékin n'a pas encore annoncé de riposte concrète. C'est le principal risque de la semaine.",
-      "s": [
-       {
-        "n": "Crypto Times Japon",
-        "u": "https://crypto-times.jp/news-trump-wont-sign-chip-export-bill-1228/"
-       },
-       {
-        "n": "FXStreet",
-        "u": "https://www.fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
+        "n": "Bloomberg (Swissinfo)",
+        "u": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
        }
       ]
      }
@@ -5877,15 +5869,11 @@
       ]
      },
      {
-      "t": "Tokyo : le Nikkei baisse, mais le Topix monte de 0,14 %. Quelques grosses valeurs font la différence, dont Fast Retailing et Advantest.",
+      "t": "Tokyo : le Nikkei a fini sous 60 000, à 59 947 (−0,49 %), alors que le Topix, plus large, a gagné 0,14 %.",
       "s": [
        {
         "n": "Kyodo (OANDA Japon)",
         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-       },
-       {
-        "n": "Zaikei (Fisco, mi-séance)",
-        "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
        }
       ]
      },
@@ -5904,41 +5892,24 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Nous prévoyons une ouverture du CAC 40 entre −0,4 % et +0,5 %, et du DAX entre −0,2 % et +0,6 %.",
+      "t": "Paris et Francfort montent un peu malgré Cuba : CAC 40 vers 8 395 et DAX vers 26 374 à 14 h 45. Londres rouvre mardi.",
       "s": [
        {
-        "n": "RTTNews",
-        "u": "https://www.rttnews.com/3725555/european-shares-set-for-cautious-open.aspx"
-       },
-       {
-        "n": "IT-Boltwise (dpa-AFX)",
-        "u": "https://www.it-boltwise.de/dax-flash-ruhiger-start-nach-weihnachts-rally-anleger-blicken-auf-volumen.html"
+        "n": "Flying",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "ASML est la valeur à suivre : la loi demande aux alliés des États-Unis de limiter les ventes de machines à puces à la Chine.",
+      "t": "ASML perd environ 1,2 % vers 1 257 € : la loi vise aussi les machines à fabriquer des puces.",
       "s": [
        {
-        "n": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-       },
-       {
-        "n": "Crypto Times Japon",
-        "u": "https://crypto-times.jp/news-trump-wont-sign-chip-export-bill-1228/"
-       }
-      ]
-     },
-     {
-      "t": "L'EUR/USD est vers 1,07, sans chiffre européen important aujourd'hui.",
-      "s": [
-       {
-        "n": "Flying (cours Yahoo Finance)",
+        "n": "Flying",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Aktiencheck (agenda)",
-        "u": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-28"
+        "n": "TECHi",
+        "u": "https://www.techi.com/nvidia-china-chip-export-bill-law-january-2-unsigned/"
        }
       ]
      }
@@ -5948,24 +5919,41 @@
     "title": "New York",
     "points": [
      {
-      "t": "Réouverture à 15 h 30 (heure de Paris). Le S&P 500 repart de 7 430,9 ; ses futures perdaient environ 0,3 % cette nuit.",
+      "t": "Nous prévoyons une ouverture du S&P 500 entre −0,9 % et −0,3 %, puis une clôture en baisse mais au-dessus de 7 318.",
       "s": [
        {
-        "n": "Aktiencheck",
-        "u": "https://aktiencheck.de/artikel/dax-am-montag-5-dinge-vor-xetra-start-28-12-2026"
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
        },
        {
-        "n": "AP (WSLS)",
-        "u": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        "n": "Flying",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Les marchés voient 85 % de chances que la Fed monte ses taux en janvier. Cela soutient le dollar.",
+      "t": "Les puces, les compagnies aériennes et les croisiéristes reculent avant l'ouverture. Les producteurs de terres rares montent.",
       "s": [
        {
-        "n": "Reuters (Yahoo)",
-        "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+        "n": "Investing.com",
+        "u": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+       },
+       {
+        "n": "Chip Dispatch",
+        "u": "https://chipdispatch.com/articles/chip-export-bill-and-cuba-strike-knock-nasdaq-futures-1-lower"
+       }
+      ]
+     },
+     {
+      "t": "Trump a encore attaqué la Fed, qu'il appelle l'ennemi « le plus dangereux » du pays, et réclame des taux plus bas. Les marchés attendent au contraire des hausses.",
+      "s": [
+       {
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+       },
+       {
+        "n": "Reuters (Yahoo Finance)",
+        "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
        }
       ]
      }
@@ -5988,10 +5976,10 @@
       ]
      },
      {
-      "t": "Le CAC 40, le DAX et ASML seront jugés vers 17 h 45, le S&P 500 ce soir.",
+      "t": "Le CAC 40, le DAX et ASML seront jugés vers 17 h 45, New York ce soir. Les prévisions de vendredi sur le S&P 500 ont été révisées après la frappe sur Cuba.",
       "s": [
        {
-        "n": "Flying (cours Yahoo Finance)",
+        "n": "Flying",
         "u": "https://mullls.github.io/Flying/"
        }
       ]
@@ -6002,15 +5990,15 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Aujourd'hui : l'ouverture de l'Europe à 9 h, puis les ventes d'obligations américaines à 17 h 30 et 19 h (heure de Paris).",
+      "t": "Cet après-midi (heure de Paris) : Trump à 15 h 30, indice de la Fed de Dallas à 16 h 30, ventes d'obligations à 17 h 30 et 19 h.",
       "s": [
        {
-        "n": "Aktiencheck (agenda)",
-        "u": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-28"
+        "n": "ZeroHedge",
+        "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
        },
        {
-        "n": "RTTNews",
-        "u": "https://www.rttnews.com/3725555/european-shares-set-for-cautious-open.aspx"
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss"
        }
       ]
      },
@@ -6035,8 +6023,8 @@
         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
        },
        {
-        "n": "RTTNews",
-        "u": "https://www.rttnews.com/3725555/european-shares-set-for-cautious-open.aspx"
+        "n": "ZeroHedge",
+        "u": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
        }
       ]
      }
