@@ -1,7 +1,6 @@
 {
- "at": "2026-12-28T06:41:26Z",
+ "at": "2026-12-29T06:41:02Z",
  "slot": "auto",
- "we": "mon",
  "wb": true,
  "since": "2026-12-16T15:51:27.701Z",
  "blocks": [
@@ -9,38 +8,37 @@
    "title": "À retenir",
    "points": [
     {
-     "t": "Loi américaine sur les puces : Trump annonce dimanche soir qu'il ne la signera pas, mais la laisse entrer en vigueur vers le 1er janvier. Il dit aussi que les achats agricoles chinois sont « morts ». Pékin a promis de riposter : c'est surtout un risque pour l'AUD et le NZD.",
+     "t": "Les États-Unis ont frappé Cuba lundi matin. Trump parle d'un succès complet mais n'exclut pas d'autres frappes, et La Havane a rompu ses relations avec Washington. La réaction des marchés reste limitée : le dollar en profite un peu, les Bourses asiatiques montent.",
      "c": [
-      "AUD",
-      "NZD",
       "USD"
      ],
      "s": [
       {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+       "n": "Express Gazette (AP)",
+       "u": "https://www.express-gazette.com/business-markets/asian-shares-rise-as-u-s-strikes-on-cuba-rattle-technology-stocks-337166"
       },
       {
-       "n": "Storm Media",
-       "u": "https://world.storm.mg/articles/1194894"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/"
+      },
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/"
       }
      ]
     },
     {
-     "t": "L'AUD et le NZD baissent d'environ 0,5 % depuis vendredi, le GBP et le CHF d'environ 0,25 %. L'EUR et le CAD bougent peu. L'indice dollar monte à 106,3.",
+     "t": "Le dollar est au plus haut depuis mars 2025 : son indice est à 106,46. L'EUR/USD est vers 1,067, l'AUD/USD vers 0,651 et le NZD/USD vers 0,537.",
      "c": [
-      "AUD",
-      "NZD",
-      "GBP",
-      "CHF",
+      "USD",
       "EUR",
-      "CAD",
-      "USD"
+      "AUD",
+      "NZD"
      ],
      "s": [
       {
-       "n": "Reuters (Yahoo)",
-       "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+       "n": "Reuters (Investing.com)",
+       "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
       },
       {
        "n": "Flying (cours Yahoo Finance)",
@@ -49,12 +47,14 @@
      ]
     },
     {
-     "t": "Londres, Toronto, Sydney et Wellington sont fermées aujourd'hui : peu d'échanges, donc des mouvements parfois exagérés. Le grand rendez-vous de la semaine est le compte rendu de la Fed, mercredi à 20 h.",
-     "c": [],
+     "t": "Peu de chiffres aujourd'hui. Le vrai test est mercredi à 20 h, avec le compte rendu de la Fed. Les échanges sont maigres en fin d'année : une nouvelle peut provoquer un mouvement exagéré.",
+     "c": [
+      "USD"
+     ],
      "s": [
       {
-       "n": "Newsquawk",
-       "u": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+       "n": "Reuters (Investing.com)",
+       "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
       },
       {
        "n": "Forex Factory",
@@ -97,23 +97,6 @@
      ]
     },
     {
-     "t": "Mer. 23 déc. : la Finlande abat un missile, très probablement russe, entré dans son espace aérien. L'OTAN affiche sa solidarité, sans aller plus loin. Une escalade pèserait sur l'EUR et aiderait le CHF.",
-     "c": [
-      "EUR",
-      "CHF"
-     ],
-     "s": [
-      {
-       "n": "Open Magazine",
-       "u": "https://openthemagazine.com/world/finland-shoots-down-a-suspected-russian-cruise-missile-when-does-natos-article-5-kick-in"
-      },
-      {
-       "n": "The Hill",
-       "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmxSLU1OMHQ3dUl4cGItVnZIRVJOR1poVTlrdHF6SElXUHk1b1lFS21rb19ldWpBbHczVGN4dkdidXdKMEd3c0lhcUpWS0JIaVV1cHl0bW52b0tmZWpUNjZLRVB1Q2ZWQ1o5bURteWhNUFR1WDhSeEw3SkYyQ0l5dHBya1AtbHhUN1J0QVBn0gGTAUFVX3lxTE9vaEN1WUNBaHcweDN2RW9nczViYzVFRDJhbF9fNDZISmstUEdOYkhwNlJVdl9nVnhfYklMSUhsaU55dnRxM256WkxSRW9pNmxlRHdKZ3VoU2ZHUTBFRUEzRmJpTTcwRm9Rd181cDA5WmpfdVU4T0tEYU5KaVVLNE9IcVBqRnFmc2FBTzdCcy1lOFdQYw?oc=5"
-      }
-     ]
-    },
-    {
      "t": "Jeu. 24 déc. : Washington et Pékin prolongent leur trêve commerciale jusqu'au 10 juillet 2027, ce qui aide alors l'AUD et le NZD. La loi sur les puces la met déjà à l'épreuve.",
      "c": [
       "AUD",
@@ -148,63 +131,6 @@
      ]
     },
     {
-     "t": "Sam. 26 déc. : les débris d'un missile houthi tuent deux femmes à Riyad, et Israël tue un haut commandant du Hezbollah près de Beyrouth. La tension au Moyen-Orient soutient le pétrole.",
-     "c": [
-      "CAD",
-      "CHF",
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5"
-      },
-      {
-       "n": "BBC",
-       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "t": "Dim. 27 déc. : les bénéfices de l'industrie chinoise ralentissent nettement, +4,9 % sur un an en novembre après +20,1 % en octobre. C'est un petit poids pour l'AUD et le NZD.",
-     "c": [
-      "AUD",
-      "NZD"
-     ],
-     "s": [
-      {
-       "n": "CGTN",
-       "u": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
-      },
-      {
-       "n": "PiQ Markets",
-       "u": "https://piqmarkets.com/story/china-industrial-profit-growth-slows-to-4-9-in-november"
-      }
-     ]
-    },
-    {
-     "t": "Dim. 27 déc. : un pétrolier est touché dans le détroit d'Ormuz. En parallèle, un responsable iranien dit à Reuters que Washington a proposé des discussions directes. Téhéran n'a pas encore répondu.",
-     "c": [
-      "CAD",
-      "CHF",
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "Financial Juice",
-       "u": "https://www.financialjuice.com/News/9908626/Ukmto-tanker-hit-by-unidentified-projectile-while-passing-through-Strait-of-Hormuz-inbound.aspx?xy=rss"
-      },
-      {
-       "n": "Reuters (Investing.com)",
-       "u": "https://www.investing.com/news/commodities-news/us-asked-iran-for-direct-talks-says-senior-iranian-official-5104236"
-      },
-      {
-       "n": "HDFC Sky",
-       "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
-      }
-     ]
-    },
-    {
      "t": "Dim. 27 déc. au soir : Trump laisse passer la loi sur les puces sans la signer, après avoir dit jeudi qu'il la signerait. Il affirme qu'elle abîme la relation avec la Chine.",
      "c": [
       "AUD",
@@ -223,25 +149,71 @@
      ]
     },
     {
-     "t": "Cette nuit : les devises sensibles au risque reculent en Asie. Singapour poursuit aussi la société Megaspeed dans une affaire de puces Nvidia, ce qui ajoute à l'inquiétude. L'indice dollar a rouvert sans gros écart (106,1), puis a monté.",
+     "t": "Lun. 28 déc., vers 8 h (Paris) : frappe américaine sur des installations militaires du port de La Havane, soupçonnées d'abriter des drones et des missiles. Le dollar sert de refuge, l'AUD et le NZD reculent.",
      "c": [
+      "USD",
       "AUD",
-      "NZD",
-      "GBP",
+      "NZD"
+     ],
+     "s": [
+      {
+       "n": "CBS News (Yahoo)",
+       "u": "https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html"
+      },
+      {
+       "n": "Express Gazette (AP)",
+       "u": "https://www.express-gazette.com/business-markets/asian-shares-rise-as-u-s-strikes-on-cuba-rattle-technology-stocks-337166"
+      },
+      {
+       "n": "Reuters (Investing.com)",
+       "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
+      }
+     ]
+    },
+    {
+     "t": "Lun. 28 déc. : le déficit commercial américain de biens se creuse à 162,7 milliards de dollars, contre 147,2 attendus. L'indice industriel de la Fed de Dallas tombe à −1,9 (5,0 attendu). C'est plutôt négatif pour le dollar, qui a quand même monté.",
+     "c": [
       "USD"
      ],
      "s": [
       {
-       "n": "Reuters (Yahoo)",
-       "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/"
       },
       {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/"
+      }
+     ]
+    },
+    {
+     "t": "Lun. 28 déc. : Poutine reconnaît qu'un missile russe est entré en Finlande la semaine dernière et parle d'une panne technique. Cela réduit un peu le risque d'escalade avec l'OTAN, donc la pression sur l'EUR.",
+     "c": [
+      "EUR",
+      "CHF"
+     ],
+     "s": [
+      {
+       "n": "Reuters",
+       "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5"
+      }
+     ]
+    },
+    {
+     "t": "Cette nuit : l'Iran refuse de négocier tant que les sanctions et le blocus naval américains continuent. Deux pétroliers ont été touchés près d'Oman. Le Brent remonte d'environ 1,2 %, vers 89 $, ce qui aide en général le CAD.",
+     "c": [
+      "CAD",
+      "USD",
+      "CHF"
+     ],
+     "s": [
+      {
+       "n": "Reuters",
+       "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5"
       },
       {
-       "n": "Flying (cours Yahoo Finance)",
-       "u": "https://mullls.github.io/Flying/"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/"
       }
      ]
     }
@@ -251,51 +223,61 @@
    "title": "Toujours d'actualité",
    "points": [
     {
-     "t": "Fed : le marché voit toujours 85 % de chances d'une hausse de taux le 27 janvier. Trump réclame des taux plus bas et qualifie la Fed d'ennemi « le plus dangereux » du pays : de nouvelles attaques pourraient peser sur le dollar.",
+     "t": "Fed : le marché voit 83 % de chances d'une hausse de taux le 27 janvier, ce qui soutient le dollar. Trump réclame l'inverse et a traité la Fed d'ennemi « le plus dangereux » du pays.",
      "c": [
       "USD"
      ],
      "s": [
       {
-       "n": "Reuters (Yahoo)",
-       "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+       "n": "Reuters (Investing.com)",
+       "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
       },
       {
-       "n": "Al Jazeera",
-       "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5"
+       "n": "ABC News",
+       "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5"
       }
      ]
     },
     {
-     "t": "Canada : les droits de douane américains sur les véhicules, pièces et acier doivent passer à 50 % le 1er janvier. Je n'ai trouvé ni décret signé ni report. Un accord ou un délai reste possible, et c'est le principal risque pour le CAD.",
+     "t": "Canada : les droits de douane américains sur les véhicules et les pièces doivent passer de 25 % à 50 % le 1er janvier. Aucun décret n'était publié lundi, et l'ambassadeur américain a évoqué un court report possible. C'est le principal risque pour le CAD.",
      "c": [
       "CAD",
       "USD"
      ],
      "s": [
       {
-       "n": "The Hans India",
-       "u": "https://www.thehansindia.com/news/international/trump-faces-new-year-deadline-on-canada-tariffs-1155949"
-      },
-      {
-       "n": "Global News",
-       "u": "https://globalnews.ca/news/12198682/donald-trump-tariffs-jan-1/"
+       "n": "MLQ",
+       "u": "https://mlq.ai/news/trumps-50-tariff-threat-on-canadian-cars-nears-jan-1-with-no-order-yet/"
       }
      ]
     },
     {
-     "t": "USD/JPY est à environ 162,2, tout près du niveau où Tokyo est déjà intervenu cette année. Une intervention ferait sans doute reculer le dollar face aux autres devises aussi.",
+     "t": "Chine : la loi américaine sur les puces entre en vigueur vers le 1er janvier. Pékin promet de répondre, sans dire comment. Une limite sur les terres rares est évoquée : c'est un risque pour l'AUD et le NZD.",
+     "c": [
+      "AUD",
+      "NZD",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/"
+      },
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733"
+      }
+     ]
+    },
+    {
+     "t": "Le dollar vaut environ 162,7 yens, après 162,91 lundi, au plus haut depuis fin juillet. Si Tokyo intervient pour soutenir le yen, le dollar pourrait reculer face aux autres devises aussi.",
      "c": [
       "USD"
      ],
      "s": [
       {
-       "n": "Reuters (Yahoo)",
-       "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-      },
-      {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233"
+       "n": "Reuters (Investing.com)",
+       "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
       }
      ]
     },
@@ -322,38 +304,52 @@
    "title": "Aujourd'hui au programme",
    "points": [
     {
-     "t": "Toute la journée : marchés fermés au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande. Paris et Francfort ouvrent à 9 h, New York à 15 h 30.",
+     "t": "9 h : Londres rouvre après quatre jours de fermeture. Toronto rouvre à 15 h 30. Le GBP et le CAD peuvent rattraper les nouvelles du week-end et de lundi.",
      "c": [
       "GBP",
-      "CAD",
-      "AUD",
-      "NZD"
+      "CAD"
      ],
      "s": [
       {
        "n": "Newsquawk",
        "u": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
-      },
-      {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
       }
      ]
     },
     {
-     "t": "14 h 30 : commerce extérieur de biens américain (déficit de 145,7 milliards de dollars attendu, 149,5 avant). Un déficit plus petit aiderait un peu le dollar.",
+     "t": "15 h : prix des logements américains en octobre. L'indice FHFA est attendu à −0,1 % sur un mois, l'indice Case-Shiller à +2,4 % sur un an (2,6 % avant). L'effet sur le dollar est en général faible.",
      "c": [
       "USD"
      ],
      "s": [
       {
        "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec28.2026"
+       "u": "https://www.forexfactory.com/calendar?day=dec29.2026"
+      },
+      {
+       "n": "NDFX",
+       "u": "https://www.ndfxbonus.com/case-shiller-dallas-fed-daily-market-update-dec-29-2026/"
       }
      ]
     },
     {
-     "t": "16 h 30 : enquête de la Fed de Dallas sur l'industrie (6,8 le mois dernier). L'effet sur le dollar est en général faible.",
+     "t": "16 h 30 : enquête de la Fed de Dallas sur les services (−1,0 attendu, −2,1 avant). Après la mauvaise surprise de l'industrie lundi, un nouveau recul freinerait un peu le dollar.",
+     "c": [
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "NDFX",
+       "u": "https://www.ndfxbonus.com/case-shiller-dallas-fed-daily-market-update-dec-29-2026/"
+      },
+      {
+       "n": "Newsquawk",
+       "u": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+      }
+     ]
+    },
+    {
+     "t": "19 h : l'État américain emprunte 44 milliards de dollars à 7 ans. Une demande faible ferait monter les taux américains, ce qui soutiendrait plutôt le dollar.",
      "c": [
       "USD"
      ],
@@ -361,22 +357,22 @@
       {
        "n": "Kalkine",
        "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+      },
+      {
+       "n": "Forex Factory",
+       "u": "https://www.forexfactory.com/calendar?day=dec29.2026"
       }
      ]
     },
     {
-     "t": "17 h 30 puis 19 h : l'État américain emprunte 69 milliards de dollars à 2 ans, puis 70 milliards à 5 ans. Une demande faible ferait monter les taux, ce qui soutiendrait plutôt le dollar.",
+     "t": "Attention au calendrier : la confiance des consommateurs américains y figure à 16 h, mais elle a déjà été publiée le 22 décembre (92,2).",
      "c": [
       "USD"
      ],
      "s": [
       {
-       "n": "QUE.com",
-       "u": "https://que.com/183-billion-in-treasury-notes-and-the-fed-minutes-the-final-finance-test-of-2026-starts-monday/"
-      },
-      {
-       "n": "Kalkine",
-       "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+       "n": "NDFX",
+       "u": "https://www.ndfxbonus.com/case-shiller-dallas-fed-daily-market-update-dec-29-2026/"
       }
      ]
     }
@@ -386,180 +382,84 @@
    "title": "À regarder",
    "points": [
     {
-     "t": "AUD/USD, vers 0,649 : il est repassé sous 0,65. Si Pékin annonce une riposte (terres rares, achats agricoles), la baisse peut continuer. Si Pékin reste mesuré, il peut remonter au-dessus de 0,65.",
+     "t": "Cuba : une riposte de La Havane ou une nouvelle frappe renforcerait sans doute le dollar et pèserait sur l'AUD et le NZD. Si le calme revient, ce soutien peut s'effacer.",
      "c": [
+      "USD",
       "AUD",
-      "USD"
+      "NZD"
      ],
      "s": [
       {
-       "n": "Storm Media",
-       "u": "https://world.storm.mg/articles/1194894"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/"
       },
       {
-       "n": "Flying (cours Yahoo Finance)",
-       "u": "https://mullls.github.io/Flying/"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/"
       }
      ]
     },
     {
-     "t": "NZD/USD, vers 0,5375 : il a touché environ 0,537 cette nuit. C'est le premier niveau à surveiller si les nouvelles de Chine se dégradent.",
-     "c": [
-      "NZD",
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "Reuters (Yahoo)",
-       "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-      },
-      {
-       "n": "Flying (cours Yahoo Finance)",
-       "u": "https://mullls.github.io/Flying/"
-      }
-     ]
-    },
-    {
-     "t": "EUR/USD, vers 1,070 : il est descendu à environ 1,068 cette nuit. L'EUR se dirige vers sa pire année depuis 2015, autour de −9 %.",
+     "t": "EUR/USD, vers 1,067 : il est proche du creux de lundi. Sans chiffre européen important aujourd'hui, c'est surtout le dollar qui décide. L'inflation espagnole arrive mercredi à 9 h.",
      "c": [
       "EUR",
       "USD"
      ],
      "s": [
       {
-       "n": "Reuters (Yahoo)",
-       "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-      },
-      {
-       "n": "Flying (cours Yahoo Finance)",
-       "u": "https://mullls.github.io/Flying/"
-      }
-     ]
-    },
-    {
-     "t": "Pétrole : le Brent est à environ 91 $ (+0,3 %). Une réponse positive de Téhéran le ferait sans doute baisser, ce qui gênerait le CAD ; une nouvelle attaque à Ormuz aurait l'effet inverse.",
-     "c": [
-      "CAD",
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "HDFC Sky",
-       "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
-      },
-      {
        "n": "Reuters (Investing.com)",
-       "u": "https://www.investing.com/news/commodities-news/us-asked-iran-for-direct-talks-says-senior-iranian-official-5104236"
+       "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
+      },
+      {
+       "n": "Forex Factory",
+       "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
       }
      ]
     },
     {
-     "t": "USD/CAD, vers 1,435 : une annonce sur les droits de douane peut tomber à tout moment. Avec Toronto fermée, la réaction complète pourrait attendre mardi.",
+     "t": "GBP/USD, vers 1,278 : il évolue depuis deux semaines entre environ 1,27 et 1,28. Le retour de Londres peut l'en faire sortir ; un passage sous 1,27 relancerait la baisse.",
+     "c": [
+      "GBP",
+      "USD"
+     ],
+     "s": [
+      {
+       "n": "FXStreet",
+       "u": "https://www.fxstreet.com/news/british-pound-extends-the-range-play-around-12800-vs-usd-amid-hawkish-fed-boe-bets-202612290113"
+      }
+     ]
+    },
+    {
+     "t": "USD/CAD, vers 1,436 : une annonce sur les droits de douane peut tomber à tout moment. Un report aiderait le CAD, une confirmation le ferait baisser.",
      "c": [
       "CAD",
       "USD"
      ],
      "s": [
       {
-       "n": "The Hans India",
-       "u": "https://www.thehansindia.com/news/international/trump-faces-new-year-deadline-on-canada-tariffs-1155949"
+       "n": "MLQ",
+       "u": "https://mlq.ai/news/trumps-50-tariff-threat-on-canadian-cars-nears-jan-1-with-no-order-yet/"
       },
       {
        "n": "Flying (cours Yahoo Finance)",
        "u": "https://mullls.github.io/Flying/"
       }
      ]
-    }
-   ]
-  },
-  {
-   "title": "Cette semaine",
-   "points": [
-    {
-     "t": "Mardi 29 : Londres, Toronto et Sydney rouvrent. Prix des logements américains à 15 h, puis emprunt américain à 7 ans à 19 h.",
-     "c": [
-      "USD",
-      "GBP",
-      "CAD",
-      "AUD"
-     ],
-     "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec29.2026"
-      },
-      {
-       "n": "QUE.com",
-       "u": "https://que.com/183-billion-in-treasury-notes-and-the-fed-minutes-the-final-finance-test-of-2026-starts-monday/"
-      }
-     ]
     },
     {
-     "t": "Mercredi 30, 9 h : inflation espagnole (3,7 % attendu, 4,1 % avant). Un chiffre plus fort que prévu aiderait l'EUR.",
-     "c": [
-      "EUR"
-     ],
-     "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
-      }
-     ]
-    },
-    {
-     "t": "Mercredi 30, 20 h : compte rendu de la réunion de la Fed des 8 et 9 décembre. Un ton ferme sur les taux soutiendrait le dollar, un ton prudent le ferait reculer.",
-     "c": [
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
-      },
-      {
-       "n": "Kalkine",
-       "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
-      }
-     ]
-    },
-    {
-     "t": "Jeudi 31 : indices d'activité (PMI) chinois à 2 h 30 (industrie 49,4 attendu ; sous 50, l'activité recule), importants pour l'AUD et le NZD. Demandes d'allocations chômage américaines à 14 h 30.",
-     "c": [
-      "AUD",
-      "NZD",
-      "USD"
-     ],
-     "s": [
-      {
-       "n": "NBS (Chine)",
-       "u": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-      },
-      {
-       "n": "Forex Factory",
-       "u": "https://www.forexfactory.com/calendar?day=dec31.2026"
-      }
-     ]
-    },
-    {
-     "t": "Vendredi 1er janvier : marchés fermés, mais deux échéances : l'entrée en vigueur attendue de la loi sur les puces et les droits de douane contre le Canada. Risque d'écart d'ouverture (gap) dimanche 3 au soir.",
+     "t": "Pétrole et Ormuz : Trump affirme avoir le « contrôle total » du détroit, alors que des navires y sont encore touchés. Une nouvelle attaque ferait monter le Brent et aiderait plutôt le CAD.",
      "c": [
       "CAD",
-      "AUD",
-      "NZD",
       "USD"
      ],
      "s": [
       {
-       "n": "Newsquawk",
-       "u": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+       "n": "CNBC",
+       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5"
       },
       {
-       "n": "Storm Media",
-       "u": "https://world.storm.mg/articles/1194894"
-      },
-      {
-       "n": "The Hans India",
-       "u": "https://www.thehansindia.com/news/international/trump-faces-new-year-deadline-on-canada-tariffs-1155949"
+       "n": "investingLive",
+       "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/"
       }
      ]
     }
