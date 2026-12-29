@@ -1,202 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-23T22:49:41Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mercredi, le Nikkei 225 a perdu 1,34 % à 60 196,63, deuxième baisse de suite. Le Topix, plus large, a mieux résisté (−0,56 %).",
-       "s": [
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122301001049/"
-        }
-       ]
-      },
-      {
-       "t": "Les puces ont pesé le plus, avec Tokyo Electron à environ −2,5 % et Lasertec à −3,1 %.",
-       "s": [
-        {
-         "n": "Investing.com Japon (Fisco)",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1797689"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/24/034558"
-        }
-       ]
-      },
-      {
-       "t": "À New York, les puces se sont reprises : leur indice gagne 1,7 % après sa chute de mardi, et Nvidia 4,4 %.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-        }
-       ]
-      },
-      {
-       "t": "Les futures du Nikkei ont fini la nuit en hausse de 820 points, à 61 050.",
-       "s": [
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612240060"
-        }
-       ]
-      },
-      {
-       "t": "La trêve entre Washington et Pékin est prolongée de six mois. Mais la loi qui limite les ventes de puces à la Chine attend toujours Trump, qui parle d'exporter « à un niveau un peu plus bas ».",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9906586/US-Treasurys-Bessent-US-and-China-have-agreed-to-a-six-month-extension-of-the-Busan-agreement-to-July-10th-2027.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9906633/Trump-Well-be-exporting-chips-at-a-little-lower-level.aspx?xy=rss"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei ouvre en hausse de 0,7 à 1,8 % : les futures à 61 050 sont 1,4 % au-dessus de la clôture de mercredi.",
-       "s": [
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612240060"
-        },
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122301001049/"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 60 579, sa moyenne des 5 derniers jours, et efface ainsi une partie de ses deux baisses.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/24/034558"
-        },
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612240060"
-        }
-       ]
-      },
-      {
-       "t": "Tokyo Electron monte et fait mieux que le Nikkei, dans le sillage des puces américaines.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-        },
-        {
-         "n": "Investing.com Japon (Fisco)",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1797689"
-        }
-       ]
-      },
-      {
-       "t": "Le Nikkei fait mieux que le Topix, à l'inverse de mardi et mercredi, car il dépend davantage des puces.",
-       "s": [
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122301001049/"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste entre 160,8 et 162,2, sans intervention de Tokyo. Le risque principal est un ton plus ferme que prévu du gouverneur Ueda.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/24/061912"
-        },
-        {
-         "n": "Banque du Japon",
-         "u": "https://www.boj.or.jp/en/about/calendar/index.htm"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "1 h (heure de Paris) : ouverture de Tokyo ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30. La séance est normale.",
-       "s": [
-        {
-         "n": "Bourse de Tokyo (JPX)",
-         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-        }
-       ]
-      },
-      {
-       "t": "Discours du gouverneur Ueda devant le patronat japonais (Keidanren), dans la journée. L'heure n'était pas publiée. Tout indice sur la prochaine hausse de taux ferait bouger le yen.",
-       "s": [
-        {
-         "n": "Banque du Japon",
-         "u": "https://www.boj.or.jp/en/about/calendar/index.htm"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/24/061912"
-        }
-       ]
-      },
-      {
-       "t": "0 h 50 (heure de Paris) : prix des services aux entreprises de novembre, un indicateur d'inflation secondaire.",
-       "s": [
-        {
-         "n": "Banque du Japon",
-         "u": "https://www.boj.or.jp/en/about/calendar/index.htm"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux Nikkei : 61 050 (futures) en haut ; 60 579 (moyenne 5 jours), puis 60 000 en bas. Sous 60 000, des ventes en chaîne sont redoutées.",
-       "s": [
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612240060"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/24/034558"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen vers 161,6. Il a touché environ 161,95 mercredi : plus il approche de 162, plus le risque d'intervention augmente.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/24/061912"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-24T06:50:21Z",
    "slot": "close-syd",
    "blocks": [
@@ -5737,39 +5541,258 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-29T21:49:06Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "New York recule, surtout la technologie : S&P 500 −0,34 % à 7 393,4, Nasdaq −0,61 % à 24 936,3 et Dow Jones −0,05 % à 50 455,9. Environ 58 % des valeurs du S&P 500 finissent en baisse.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "AP (WPTF)",
+         "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+        }
+       ]
+      },
+      {
+       "t": "Alphabet perd 1,6 % : Google a révélé qu'un pirate a volé du code de deux de ses modèles d'IA Gemini. Meta cède 1 %, et la communication est le secteur le plus faible.",
+       "s": [
+        {
+         "n": "CNBC",
+         "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les puces baissent : leur indice (Philadelphia Semiconductor) perd 1,9 %, Nvidia 1,2 % et Micron environ 4,5 %. Le cabinet TrendForce prévoit une hausse plus lente des prix des mémoires : +3 à +8 % au premier trimestre.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "GuruFocus (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
+        }
+       ]
+      },
+      {
+       "t": "Hausses : l'énergie est le meilleur secteur (+1,3 %), grâce aux raffineurs comme Valero (environ +3 %), alors que le pétrole WTI baisse de 1,2 % à 78,93 $. Moderna gagne près de 7 %, et Okta (cybersécurité) environ 5 %.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La vente d'obligations à 7 ans s'est mal passée : taux de 4,985 %, plus haut que prévu, avec une demande en baisse, surtout des acheteurs étrangers. Le taux à 10 ans finit vers 5,06 %.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9910737/US-7-Year-High-Yield-Actual-4985-Forecast---Previous-4708.aspx?xy=rss"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar monte au plus haut depuis 22 mois face à l'euro : EUR/USD vers 1,063 (environ −0,4 %). L'or perd 1,4 %, vers 3 555 $. Le VIX, l'indice de la peur, reste calme à 15,55.",
+       "s": [
+        {
+         "n": "Reuters (Investing.com)",
+         "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le S&P 500 ouvre entre −0,4 % et +0,2 % (7 389 à 7 434). Résultat : 7 416 dans notre premier relevé, vers 15 h 32, soit −0,04 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit entre 7 374 et 7 449. Résultat : 7 393,4. Il est descendu à 7 379 vers 19 h 40, dans nos relevés, sans sortir de la zone.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le Nasdaq fait moins bien que le Dow Jones. Résultat : −0,61 % contre −0,05 %. L'écart est net.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le taux à 10 ans finit au-dessus de 5,04 %. Résultat : environ 5,06 %. La demande faible à la vente de 19 h allait dans ce sens.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : moins de 18,75 milliards d'actions échangées. Résultat : pas de verdict, car le volume du jour n'était pas encore publié dans nos sources à 22 h 50.",
+       "s": [
+        {
+         "n": "AP (WPTF)",
+         "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 5 confirmées, 1 sans verdict. Le scénario était bon : des taux élevés et des doutes sur l'IA pèsent sur la technologie, pendant que le Dow Jones résiste.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        }
+       ]
+      },
+      {
+       "t": "Signal suivi par les traders : la moyenne des 50 derniers jours du S&P 500 (7 394) passe sous celle des 200 derniers jours (7 399). Cette « croix de la mort » est une première depuis avril 2025, mais elle arrive souvent en retard sur le marché.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "MarketWatch",
+         "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+        }
+       ]
+      },
+      {
+       "t": "Le S&P 500 finit juste sous ces deux moyennes. L'écart est de quelques points : la séance de mercredi dira si la cassure se confirme.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-29T16:58:55Z",
+  "at": "2026-12-29T21:49:06Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "L'Europe finit presque inchangée : FTSE 100 −0,01 %, CAC 40 −0,06 %, DAX +0,15 %. Le rallye de fin d'année marque une pause.",
+      "t": "New York finit en baisse : S&P 500 −0,34 %, Nasdaq −0,61 %, Dow Jones −0,05 %. La technologie pèse, le reste du marché bouge peu.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "dpa-AFX (Ariva)",
-        "u": "https://www.ariva.de/news/aktien-frankfurt-jahresendally-stockt-dax-nur-knapp-ueber-12253647"
+        "n": "AP (WPTF)",
+        "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
        }
       ]
      },
      {
-      "t": "L'euro passe sous 1,065 dollar, au plus bas de l'année. Le dollar sert de refuge et les échanges sont très faibles.",
+      "t": "Deux causes propres à la technologie : le vol de code chez Google (Alphabet −1,6 %) et la baisse des puces (Micron environ −4,5 %).",
       "s": [
        {
-        "n": "FXStreet",
-        "u": "https://www.fxstreet.com/news/breaking-euro-dives-to-a-fresh-2026-ytd-low-below-10650-202612291637"
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+       },
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
        }
       ]
      },
      {
-      "t": "New York recule un peu en cours de séance : vers 18 h, le S&P 500 perdait 0,3 %, à environ 7 398.",
+      "t": "Les taux américains restent hauts, vers 5,06 % à 10 ans, après une vente d'obligations à 7 ans peu demandée.",
       "s": [
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+       },
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
@@ -5777,28 +5800,20 @@
       ]
      },
      {
-      "t": "Les taux américains restent élevés : le 10 ans est vers 5,06 %, après un passage à 5,10 % ce matin. Une vente d'obligations à 7 ans suit à 19 h.",
+      "t": "L'euro tombe vers 1,063 dollar, au plus bas depuis 22 mois. Le dollar profite de son rôle de refuge et de l'attente de hausses de taux de la Fed.",
       "s": [
        {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Daily Letter",
-        "u": "https://dailyletter.us/story/ten-year-yield-climbs-5-10-percent-futures-slip-before-44-billion-dollar-note-sale"
+        "n": "Reuters (Investing.com)",
+        "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
        }
       ]
      },
      {
-      "t": "L'Asie avait monté : Nikkei +1,35 % et ASX 200 +0,57 %, malgré la frappe américaine sur Cuba.",
+      "t": "Avant New York, l'Europe avait fini presque inchangée (CAC 40 −0,06 %, DAX +0,15 %) et l'Asie avait monté (Nikkei +1,35 %, ASX 200 +0,57 %).",
       "s": [
        {
-        "n": "Zaikei (Fisco)",
-        "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
-       },
-       {
-        "n": "Investing.com",
-        "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5896,24 +5911,41 @@
     "title": "New York",
     "points": [
      {
-      "t": "La séance est en cours. Nous attendons le S&P 500 entre 7 374 et 7 449 en clôture, avec un Nasdaq plus faible que le Dow Jones et peu d'échanges.",
+      "t": "S&P 500 à 7 393,4, juste sous ses moyennes des 50 et 200 derniers jours (7 394 et 7 399). La première est passée sous la seconde, un signal de prudence suivi par les traders.",
       "s": [
        {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
        },
        {
-        "n": "Yahoo Finance (direct)",
-        "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        "n": "MarketWatch",
+        "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
        }
       ]
      },
      {
-      "t": "Lundi : S&P 500 −0,16 % à 7 418,97, Nasdaq −0,38 % et Dow Jones −0,11 %, loin des plus bas du matin.",
+      "t": "Meilleur secteur : l'énergie (+1,3 %). Le plus faible : la communication, avec Alphabet et Meta.",
       "s": [
        {
-        "n": "Reuters (Devdiscourse)",
-        "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+       },
+       {
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Moderna gagne près de 7 %. Les compagnies aériennes et les croisiéristes reculent encore après la frappe sur Cuba : American Airlines −1,3 %, Norwegian −2,7 %.",
+      "s": [
+       {
+        "n": "AP (WPTF)",
+        "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+       },
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
        }
       ]
      }
@@ -5923,7 +5955,7 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Sur les derniers récaps de clôture des 4 places : 15 prévisions sur 20 confirmées, 3 en partie, 1 démentie (le FTSE 100 en hausse, manqué de moins d'un point) et 1 sans verdict (BAE Systems).",
+      "t": "Sur les derniers récaps de clôture des 4 places : 15 prévisions sur 20 confirmées, 2 en partie, 1 démentie (le FTSE 100, manqué de moins d'un point) et 2 sans verdict (BAE Systems et le volume à New York).",
       "s": [
        {
         "n": "Flying (relevés)",
@@ -5937,20 +5969,20 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce soir : vente d'obligations américaines à 7 ans à 19 h, puis clôture de New York à 22 h.",
+      "t": "Cette nuit : Sydney ouvre, puis Tokyo pour sa dernière séance de l'année. La baisse des puces à New York peut peser sur le Nikkei. À suivre aussi : le dollar-yen vers 162,7, avec le risque que Tokyo soutienne le yen.",
       "s": [
        {
-        "n": "Daily Letter",
-        "u": "https://dailyletter.us/story/ten-year-yield-climbs-5-10-percent-futures-slip-before-44-billion-dollar-note-sale"
+        "n": "Reuters (Investing.com)",
+        "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
        },
        {
-        "n": "Yahoo Finance (direct)",
-        "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
        }
       ]
      },
      {
-      "t": "Mercredi : Francfort ferme plus tôt, vers 14 h, pour sa dernière séance de l'année. Indice d'activité de Chicago à 15 h 45, puis compte rendu de la Fed à 20 h, le rendez-vous de la semaine pour le dollar.",
+      "t": "Mercredi : Francfort ferme vers 14 h. Indice d'activité de Chicago à 15 h 45 (attendu 56,2 après 57,4), puis compte rendu de la Fed à 20 h, le rendez-vous de la semaine pour le dollar.",
       "s": [
        {
         "n": "Newsquawk",
@@ -5963,15 +5995,15 @@
       ]
      },
      {
-      "t": "Niveaux : 7 395 pour le S&P 500 (moyenne des 200 derniers jours), 8 400 pour le CAC 40 et 1,065 pour l'EUR/USD, à reprendre pour calmer la baisse.",
+      "t": "Niveaux : 7 399 pour le S&P 500 (moyenne des 200 derniers jours), 7 379 en dessous (plus bas de lundi et de mardi), et 1,063 pour l'EUR/USD.",
       "s": [
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+       },
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "FXStreet",
-        "u": "https://www.fxstreet.com/news/breaking-euro-dives-to-a-fresh-2026-ytd-low-below-10650-202612291637"
        }
       ]
      }
