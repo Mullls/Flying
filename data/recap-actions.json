@@ -1,618 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-24T06:50:21Z",
-   "slot": "pre-ldn",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mercredi, l'Europe a signé sa cinquième hausse de suite : DAX +1,41 % à 26 305,6, Euro Stoxx 50 +1,11 % à 6 241,5, CAC 40 +1,07 % à 8 355,7, FTSE 100 +0,97 % à 10 907,4.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "RTTNews (finanzen.ch)",
-         "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
-        }
-       ]
-      },
-      {
-       "t": "Wall Street a suivi : S&P 500 +0,82 %, Nasdaq +1,14 %, Nvidia +4,4 %.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Après la clôture européenne, Washington a annoncé la prolongation de la trêve commerciale avec la Chine jusqu'au 10 juillet 2027. Pékin l'a confirmée cette nuit.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9907048/China-extends-trade-truce-with-US-until-July-10-China-commerce-ministry.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "L'Asie monte ce matin : Nikkei +0,70 %, ASX 200 +0,65 %, Kospi +0,75 %, Hang Seng +0,46 %.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Zaikei",
-         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
-        }
-       ]
-      },
-      {
-       "t": "Le Brent recule encore, vers 89,8 $ après 90,65 $ mercredi, malgré les attaques de sites pétroliers saoudiens revendiquées par les Houthis.",
-       "s": [
-        {
-         "n": "RTTNews (finanzen.ch)",
-         "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
-        },
-        {
-         "n": "Al Jazeera",
-         "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le CAC 40 ouvre entre −0,1 et +0,5 % : ses futures montent d'environ 0,1 % et l'Asie est en hausse.",
-       "s": [
-        {
-         "n": "Boursorama",
-         "u": "https://www.boursorama.com/bourse/actualites/la-treve-commerciale-entre-les-etats-unis-et-la-chine-donne-un-coup-de-pouce-aux-actions-a-l-approche-de-noel-0de5cf9c64cbcb9cbea8ba4824969e15"
-        },
-        {
-         "n": "RTTNews (finanzen.ch)",
-         "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
-        }
-       ]
-      },
-      {
-       "t": "Le FTSE 100 finit au-dessus de 10 907,4, pour une sixième hausse de suite, avec l'aide de la trêve et du rebond de Wall Street.",
-       "s": [
-        {
-         "n": "RTTNews (finanzen.ch)",
-         "u": "https://finanzen.ch/nachrichten/aktien/european-shares-seen-higher-in-thin-holiday-trade-1036852256"
-        },
-        {
-         "n": "Alliance News (Yahoo Finance)",
-         "u": "https://uk.finance.yahoo.com/news/festive-run-continues-altria-ups-171849856.html"
-        }
-       ]
-      },
-      {
-       "t": "L'écart entre le plus haut et le plus bas du CAC 40 reste sous 0,8 % : la séance est courte et aucun grand chiffre n'est prévu.",
-       "s": [
-        {
-         "n": "dpa-AFX (finanznachrichten)",
-         "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70460888-tagesvorschau-termine-am-24-und-25-dezember-2026-016.htm"
-        },
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
-        }
-       ]
-      },
-      {
-       "t": "British American Tobacco fait moins bien que le FTSE 100 : son dividende est détaché aujourd'hui, ce qui fait baisser mécaniquement le cours.",
-       "s": [
-        {
-         "n": "Alliance News (Yahoo Finance)",
-         "u": "https://uk.finance.yahoo.com/news/festive-run-continues-altria-ups-171849856.html"
-        }
-       ]
-      },
-      {
-       "t": "L'EUR/USD reste entre 1,064 et 1,073 : il part de 1,069 et n'a varié que de 1,067 à 1,069 cette nuit.",
-       "s": [
-        {
-         "n": "Investing.com Japon (Fisco)",
-         "u": "https://jp.investing.com/news/forex-news/article-1798527"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "Horaires (heure de Paris) : ouverture à 9 h, clôture vers 13 h 30 à Londres et 14 h 05 à Paris. Francfort, Zurich et Milan sont fermées.",
-       "s": [
-        {
-         "n": "dpa-AFX (finanznachrichten)",
-         "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70460888-tagesvorschau-termine-am-24-und-25-dezember-2026-016.htm"
-        },
-        {
-         "n": "Edubourse",
-         "u": "https://edubourse.com/bourse-paris-horaires-noel-nouvel-an-2026/"
-        }
-       ]
-      },
-      {
-       "t": "Imperial Brands (+6,7 % mercredi) : Altria et Japan Tobacco proposent 4 000 pence par action et ont jusqu'à 18 h (heure de Paris) pour déposer une offre ferme ou renoncer, sauf délai accordé.",
-       "s": [
-        {
-         "n": "Alliance News (Yahoo Finance)",
-         "u": "https://uk.finance.yahoo.com/news/festive-run-continues-altria-ups-171849856.html"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux : FTSE 100 à 10 907, avec sa plus haute clôture en un an à 10 978. CAC 40 à 8 356, avec 8 376 comme plus haute clôture de décembre.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Devises : EUR/USD vers 1,069, GBP/USD vers 1,277, EUR/GBP vers 0,837. Avec peu d'échanges, les écarts de prix s'élargissent.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
-        }
-       ]
-      },
-      {
-       "t": "Paris et Londres sont fermées vendredi 25. Paris rouvre lundi 28, Londres seulement mardi 29.",
-       "s": [
-        {
-         "n": "Edubourse",
-         "u": "https://edubourse.com/bourse-paris-horaires-noel-nouvel-an-2026/"
-        },
-        {
-         "n": "London Stock Exchange",
-         "u": "https://www.londonstockexchange.com/equities-trading/business-days"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-24T13:49:00Z",
-   "slot": "pre-ny",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mercredi, Wall Street a rebondi : S&P 500 +0,82 % à 7 378,4, Nasdaq +1,14 % à 25 029, Dow Jones +0,65 % à 50 106,5. Nvidia a repris 4,4 %.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois. L'annonce est tombée juste avant la clôture de mercredi : New York n'a eu que quelques minutes pour y réagir.",
-       "s": [
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-        },
-        {
-         "n": "BBC",
-         "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        }
-       ]
-      },
-      {
-       "t": "Les futures montent un peu. Vers 14 h 10 (heure de Paris) : S&P 500 +0,3 %, Dow Jones +0,3 %, Nasdaq +0,2 %.",
-       "s": [
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        },
-        {
-         "n": "CNBC",
-         "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
-        }
-       ]
-      },
-      {
-       "t": "Avant l'ouverture, Microsoft gagne 0,8 % et Tesla 0,5 %, mais Nvidia perd 0,2 %. Les terres rares chutent, car la trêve réduit la crainte d'une pénurie : MP Materials environ −5 %, USA Rare Earth environ −9 %.",
-       "s": [
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        },
-        {
-         "n": "Reuters (WHTC)",
-         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
-        }
-       ]
-      },
-      {
-       "t": "L'Europe a fini sa demi-séance en hausse : FTSE 100 +0,36 % à 10 946,3 et CAC 40 +0,32 % à 8 382,2. L'Asie avait aussi monté, avec le Nikkei à +0,70 %.",
-       "s": [
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Zaikei",
-         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le S&P 500 ouvre en hausse de 0,1 à 0,5 % : ses futures gagnent environ 0,3 % et aucun chiffre américain ne tombe avant l'ouverture.",
-       "s": [
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        },
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec24.2026"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 7 378,4, sa clôture de mercredi, avec l'aide de la trêve et d'une période de l'année souvent favorable.",
-       "s": [
-        {
-         "n": "Reuters (WHTC)",
-         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
-        },
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        }
-       ]
-      },
-      {
-       "t": "Nvidia fait moins bien que le S&P 500 : elle recule avant l'ouverture après son bond de mercredi, et la loi sur les puces reste en suspens.",
-       "s": [
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
-        }
-       ]
-      },
-      {
-       "t": "MP Materials finit en baisse, comme avant l'ouverture : la trêve enlève une raison d'acheter les terres rares américaines.",
-       "s": [
-        {
-         "n": "Reuters (WHTC)",
-         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
-        },
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        }
-       ]
-      },
-      {
-       "t": "L'écart entre le plus haut et le plus bas du S&P 500 reste sous 0,8 % : la séance est courte, sans chiffre ni discours de la Fed. Une annonce de Trump sur les puces serait le principal risque.",
-       "s": [
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        },
-        {
-         "n": "Reuters (WHTC)",
-         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "Horaires (heure de Paris) : ouverture à 15 h 30, clôture dès 19 h. Les obligations s'arrêtent à 20 h. New York est fermée vendredi 25 et rouvre lundi 28.",
-       "s": [
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        },
-        {
-         "n": "NYSE",
-         "u": "https://www.nyse.com/trade/hours-calendars"
-        }
-       ]
-      },
-      {
-       "t": "S&P 500 : 7 388 est le niveau clé, sa moyenne des 200 derniers jours (notre calcul), à 10 points seulement. Au-dessus, 7 406 (clôture du 2 décembre). En bas, 7 317 (plus bas de mercredi).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "ZeroHedge",
-         "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
-        }
-       ]
-      },
-      {
-       "t": "Taux à 10 ans vers 5,02 %. Le marché estime à environ 85 % la probabilité d'une hausse de la Fed en janvier : une nouvelle montée des taux pèserait sur la technologie.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
-        }
-       ]
-      },
-      {
-       "t": "Dollar : EUR/USD vers 1,070 et GBP/USD vers 1,2775. Le dollar-yen est tout près de 162, niveau où une intervention de Tokyo est redoutée. Avec peu d'échanges, un mouvement peut être brusque.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
-        }
-       ]
-      },
-      {
-       "t": "Le « rallye de Noël » commence aujourd'hui : ce sont les cinq dernières séances de l'année et les deux premières de janvier. C'est une tendance statistique, pas une garantie.",
-       "s": [
-        {
-         "n": "Reuters (WHTC)",
-         "u": "https://whtc.com/2026/12/24/us-stock-futures-edge-higher-as-us-china-trade-truce-lifts-sentiment/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-24T16:49:30Z",
-   "slot": "close-ldn",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Sixième hausse de suite pour Londres et Paris : FTSE 100 +0,36 % à 10 946,3 et CAC 40 +0,32 % à 8 382,2. Sur la semaine, le CAC 40 gagne 2,79 %.",
-       "s": [
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        },
-        {
-         "n": "AFP (Bourse Direct)",
-         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Séance courte et très calme : clôture à 13 h 30 à Londres et 14 h 05 à Paris (heure de Paris), avec moins de 700 millions d'euros échangés à Paris. Francfort, Zurich et Milan étaient fermées : le DAX (26 305,6) et l'Euro Stoxx 50 (6 241,5) affichent encore leurs niveaux de mercredi.",
-       "s": [
-        {
-         "n": "AFP (Bourse Direct)",
-         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
-        },
-        {
-         "n": "Reuters (WKZO)",
-         "u": "https://wkzo.com/2026/12/24/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil/"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Deux soutiens : la trêve commerciale entre Washington et Pékin, prolongée jusqu'au 10 juillet 2027, et un pétrole un peu plus bas.",
-       "s": [
-        {
-         "n": "Reuters (WKZO)",
-         "u": "https://wkzo.com/2026/12/24/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil/"
-        },
-        {
-         "n": "BFM Bourse (Shango)",
-         "u": "https://www.shango.media/bfm-bourse-cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-lextension-de-la-treve-commerciale-entre-pekin-et-washington-12178091"
-        }
-       ]
-      },
-      {
-       "t": "À Londres, Imperial Brands finit en tête (+4,9 % à 3 835 pence). Son conseil se dit prêt à recommander l'offre d'Altria et Japan Tobacco, à 4 000 pence par action. Suivent Barratt Redrow (+2,6 %) et Endeavour Mining (+1,8 %).",
-       "s": [
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        }
-       ]
-      },
-      {
-       "t": "À Paris, Renault gagne 2,1 %, dans le sillage du bond de Nissan à Tokyo, puis Stellantis 1,5 % et Accor 1,4 %. 34 valeurs du CAC 40 sur 40 montent.",
-       "s": [
-        {
-         "n": "AFP (Bourse Direct)",
-         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
-        },
-        {
-         "n": "Idéal Investisseur",
-         "u": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-stable-a-la-cloture-anticipee-de-noel-34336.html"
-        }
-       ]
-      },
-      {
-       "t": "Les baisses sont petites : British American Tobacco −1,0 %, BT −0,9 % et Experian −0,9 % à Londres, TotalEnergies −0,2 % à Paris.",
-       "s": [
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        },
-        {
-         "n": "Idéal Investisseur",
-         "u": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-stable-a-la-cloture-anticipee-de-noel-34336.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le CAC 40 ouvre entre −0,1 et +0,5 %. Résultat : environ +0,2 %, à 8 371,6 sur notre premier relevé après l'ouverture.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le FTSE 100 finit au-dessus de 10 907,4, pour une sixième hausse de suite. Résultat : 10 946,3.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : moins de 0,8 % d'écart entre le plus haut et le plus bas du CAC 40. Résultat : environ 0,25 % dans nos relevés, pris toutes les 5 minutes environ (de 8 369 à 8 389).",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : British American Tobacco fait moins bien que le FTSE 100, car son dividende est détaché. Résultat : −1,0 % contre +0,36 %, plus forte baisse de l'indice.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        },
-        {
-         "n": "Alliance News (Yahoo Finance)",
-         "u": "https://uk.finance.yahoo.com/news/festive-run-continues-altria-ups-171849856.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : EUR/USD entre 1,064 et 1,073. Résultat : entre 1,068 et 1,072 environ depuis 9 h.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "5 prévisions sur 5 confirmées, mais c'était une journée facile à prévoir : peu d'échanges et aucun grand chiffre. Une hausse avec si peu de volume prouve peu de choses, à confirmer lundi.",
-       "s": [
-        {
-         "n": "AFP (Bourse Direct)",
-         "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le CAC 40 dépasse sa plus haute clôture de décembre (8 376). Le FTSE 100 reste à environ 30 points de sa plus haute clôture en un an (10 978).",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'échéance d'Imperial Brands, fixée à ce soir, est repoussée au 15 janvier à 18 h (heure de Paris). L'action reste environ 4 % sous l'offre : le marché garde un doute.",
-       "s": [
-        {
-         "n": "Stock Analysis",
-         "u": "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
-        },
-        {
-         "n": "Alliance News (LSE.co.uk)",
-         "u": "https://www.lse.co.uk/news/london-market-close-ftse-100-extends-santa-rally-amid-ma-activity-79v0purnatq6hgr.html"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-24T21:49:13Z",
    "slot": "close-ny",
    "blocks": [
@@ -5754,72 +5142,597 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-30T06:51:17Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'ASX 200 finit presque inchangé : −0,02 % à 9 075,8. Sa série de sept hausses s'arrête, pour deux points.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'indice est descendu vers 9 040 en début de séance, puis il a remonté presque toute sa baisse jusqu'à la clôture.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'immobilier, l'or et la technologie ont pesé. Une partie de la baisse de l'immobilier est mécanique : plusieurs sociétés se négociaient sans leur dividende.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Kalkine Media",
+         "u": "https://kalkinemedia.com/au/news/market-updates/asx-lunch-wrap-30-dec-2026-asx-200-dips-at-midday-as-miners-fall-and-nasdaq-weakness-lingers"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes baisses : Centuria Capital (environ −7,7 %), Champion Iron (environ −6,7 %) et Growthpoint Properties (−5,4 %).",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes hausses : DroneShield (+3,75 %) et Iluka Resources (+3,7 %). En séance, les supermarchés Woolworths et Coles résistaient aussi.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Kalkine Media",
+         "u": "https://kalkinemedia.com/au/news/market-updates/asx-lunch-wrap-30-dec-2026-asx-200-dips-at-midday-as-miners-fall-and-nasdaq-weakness-lingers"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD bouge à peine, vers 0,65. Le dollar fort le freine, avant le compte rendu de la Fed ce soir.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://www.fxstreet.com/news/australian-dollar-declines-below-06500-ahead-of-fed-minutes-202612300141"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : l'ASX 200 entre 9 055 et 9 110 après le premier quart d'heure. Résultat : entre 9 063 et 9 074 dans nos relevés.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit entre 9 030 et 9 108. Résultat : 9 075,8. La huitième hausse, jugée possible, a été manquée de peu.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'ASX 200 fait mieux que le Nikkei. Résultat : −0,02 % contre +0,50 %. Tokyo a mieux résisté que prévu à la baisse des puces.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'AUD/USD reste entre 0,646 et 0,653 jusqu'à 7 h 30. Résultat : entre 0,6495 et 0,651 dans nos relevés.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "3 prévisions sur 4 confirmées. Les niveaux étaient bons, mais la comparaison avec Tokyo était fausse.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Il y a eu plus de baisses (600) que de hausses (414) : le marché était un peu plus faible que l'indice ne le montre.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T06:51:17Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 gagne 0,50 % à 61 060,46 pour la dernière séance de l'année. Le Topix, plus large, prend 0,63 % à 3 981,45.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Kyodo (OANDA)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000714/"
+        }
+       ]
+      },
+      {
+       "t": "Sur 2026, le Nikkei gagne 21,3 %, sa quatrième année de hausse de suite. Il reste loin de son record de clôture de juin, 72 366.",
+       "s": [
+        {
+         "n": "BigGo Finance",
+         "u": "https://finance.biggo.jp/news/12b6a8cc-19f5-4a5a-8f6b-a6ff8c0551f8"
+        }
+       ]
+      },
+      {
+       "t": "La baisse du pétrole a soutenu le marché : le Japon importe presque toute son énergie, donc un baril moins cher l'aide.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000714/"
+        }
+       ]
+      },
+      {
+       "t": "À la pause, le transport maritime menait (+4,5 %), devant l'automobile et l'acier (environ +1,75 % chacun). Le yen faible aide Toyota et Honda.",
+       "s": [
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261230/885032.html"
+        }
+       ]
+      },
+      {
+       "t": "Les puces ont freiné l'indice : à la pause, Tokyo Electron et Advantest lui retiraient environ 104 points à eux deux.",
+       "s": [
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        }
+       ]
+      },
+      {
+       "t": "Le yen s'est un peu repris : le dollar est descendu jusqu'à 162,05 yens, puis il est remonté vers 162,5.",
+       "s": [
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        },
+        {
+         "n": "ZaiFX",
+         "u": "https://zai.diamond.jp/articles/-/501610"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le Nikkei ouvre entre 60 391 et 60 999. Résultat : 60 564,52, soit environ −0,3 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261230/885032.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit l'année au-dessus de 60 000. Résultat : 61 060,46, avec plus de 1 000 points de marge.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le Nikkei fait moins bien que le Topix. Résultat : +0,50 % contre +0,63 %. Les puces ont bien pesé, comme attendu.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le dollar-yen reste entre 162,0 et 163,2 jusqu'à 7 h 30. Résultat : il est resté dans la zone, mais de peu, avec un plus bas à 162,05.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        },
+        {
+         "n": "ZaiFX",
+         "u": "https://zai.diamond.jp/articles/-/501610"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 4 confirmées. La hausse ne dépendait pas des puces : à la pause, 28 secteurs sur 33 montaient.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        }
+       ]
+      },
+      {
+       "t": "Tokyo est fermée jusqu'au 3 janvier. Le yen, lui, continue de s'échanger : avec moins d'acteurs présents, ses mouvements peuvent être plus brusques.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T06:51:17Z",
+   "slot": "pre-ldn",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Mardi, l'Europe a peu bougé : FTSE 100 −0,01 % à 10 945,5, CAC 40 −0,06 % à 8 396,1. Le DAX a gagné 0,15 % à 26 493,6, sa septième hausse de suite.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "MS Aktuell",
+         "u": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
+        }
+       ]
+      },
+      {
+       "t": "Ensuite, New York a baissé : S&P 500 −0,34 % et Nasdaq −0,61 %. En cause : le vol de code chez Google, la baisse des puces et des taux élevés.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "Reuters (onvista)",
+         "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+        }
+       ]
+      },
+      {
+       "t": "Ce matin, le ton est meilleur. Vers 7 h, les futures du S&P 500 gagnaient 0,2 % et ceux du Nasdaq 0,5 %.",
+       "s": [
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        }
+       ]
+      },
+      {
+       "t": "L'Asie est partagée : Nikkei +0,50 %, Hang Seng environ +1 %, ASX 200 stable, mais Kospi (Corée) environ −1 %.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole recule d'environ 1 %, avec un Brent vers 88,5 $. Pourtant, les Houthis disent avoir attaqué des sites d'énergie saoudiens.",
+       "s": [
+        {
+         "n": "dpa-AFX (Ariva)",
+         "u": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-12254077"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le DAX ouvre entre 0 et +0,4 % (26 494 à 26 600). Le courtier CMC l'indiquait vers 26 550 deux heures avant l'ouverture.",
+       "s": [
+        {
+         "n": "dpa-AFX (Ariva)",
+         "u": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-12254077"
+        },
+        {
+         "n": "Finanzen.net",
+         "u": "https://www.finanzen.net/nachricht/aktien/dax-flash-sieben-tage-rally-geht-zum-jahresausklang-weiter-16137430"
+        }
+       ]
+      },
+      {
+       "t": "Le DAX finit l'année sur une huitième hausse, au-dessus de 26 493,6. Les futures vont dans ce sens. Le risque : des ventes de fin d'année avant la fermeture à 14 h.",
+       "s": [
+        {
+         "n": "Reuters (onvista)",
+         "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+        },
+        {
+         "n": "MS Aktuell",
+         "u": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
+        }
+       ]
+      },
+      {
+       "t": "Le FTSE 100 se situe entre −0,2 % et +0,3 % après le premier quart d'heure (10 923 à 10 978). Le baril en baisse peut freiner BP et Shell, qui avaient monté mardi.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "dpa-AFX (Ariva)",
+         "u": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-12254077"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-after-christmas-break-as-oil-firms-5053664"
+        }
+       ]
+      },
+      {
+       "t": "Le FTSE 100 finit entre 10 890 et 11 000. Le grand rendez-vous, la Fed, tombe après la clôture : peu de raisons de prendre de gros risques avant.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (onvista)",
+         "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+        }
+       ]
+      },
+      {
+       "t": "L'EUR/USD reste entre 1,059 et 1,067 jusqu'à 17 h 30. Le dollar est fort, mais le marché attend la Fed pour choisir une direction.",
+       "s": [
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Heures de Paris : ouverture à 9 h. Francfort ferme dès 14 h, pour sa dernière séance de 2026. Londres et Paris ferment à 17 h 30, comme d'habitude.",
+       "s": [
+        {
+         "n": "Reuters (onvista)",
+         "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+        },
+        {
+         "n": "MS Aktuell",
+         "u": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
+        }
+       ]
+      },
+      {
+       "t": "8 h : prix des logements au Royaume-Uni (Nationwide), prévus à −0,1 % sur un mois. 9 h : inflation en Espagne, attendue à 3,7 % après 4,1 %. Un chiffre plus haut pourrait soutenir l'euro.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+        }
+       ]
+      },
+      {
+       "t": "11 h : le Japon publie le montant de ses interventions sur le yen. Cela peut faire bouger le dollar-yen, vers 162,5 ce matin.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388367"
+        },
+        {
+         "n": "ZaiFX",
+         "u": "https://zai.diamond.jp/articles/-/501610"
+        }
+       ]
+      },
+      {
+       "t": "20 h : compte rendu de la Fed. Le marché voit environ 83 % de chances d'une hausse de taux en janvier.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+        },
+        {
+         "n": "FXBrokerTrust",
+         "u": "https://www.fxbrokertrust.com/insights/fed-minutes-preview-markets-bet-on-january-rate-rise"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : 26 435 (plus bas de mardi) et 27 002 (record) pour le DAX ; 11 000 pour le FTSE 100 ; 8 416 pour le CAC 40 (plus haut de mardi) ; 1,063 pour l'EUR/USD.",
+       "s": [
+        {
+         "n": "MS Aktuell",
+         "u": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-29T22:50:15Z",
+  "at": "2026-12-30T06:51:17Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "New York finit en baisse : S&P 500 −0,34 %, Nasdaq −0,61 %, Dow Jones −0,05 %. La technologie pèse, le reste du marché bouge peu.",
+      "t": "L'Asie finit sans direction commune : Tokyo gagne 0,50 % pour sa dernière séance de 2026, Sydney s'arrête après sept hausses (−0,02 %).",
+      "s": [
+       {
+        "n": "Zaikei (Fisco)",
+        "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+       },
+       {
+        "n": "Investing.com",
+        "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+       }
+      ]
+     },
+     {
+      "t": "L'Europe devrait ouvrir en légère hausse : le DAX est indiqué vers 26 550, soit +0,2 %. Francfort ferme dès 14 h.",
+      "s": [
+       {
+        "n": "dpa-AFX (Ariva)",
+        "u": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-12254077"
+       },
+       {
+        "n": "Reuters (onvista)",
+        "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+       }
+      ]
+     },
+     {
+      "t": "New York a baissé mardi, surtout la technologie (Nasdaq −0,61 %). Ses futures remontent un peu ce matin.",
+      "s": [
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+       },
+       {
+        "n": "Bloomberg (Swissinfo)",
+        "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar reste au plus haut depuis 22 mois, avec un EUR/USD vers 1,063. Le compte rendu de la Fed, à 20 h, peut le faire bouger.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "AP (WPTF)",
-        "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
-       }
-      ]
-     },
-     {
-      "t": "Deux causes propres à la technologie : le vol de code chez Google (Alphabet −1,6 %) et la baisse des puces (Micron environ −4,5 %).",
-      "s": [
-       {
-        "n": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        "n": "Reuters (onvista)",
+        "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
        },
        {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
-       }
-      ]
-     },
-     {
-      "t": "Les taux américains restent hauts, vers 5,06 % à 10 ans, après une vente d'obligations à 7 ans peu demandée.",
-      "s": [
-       {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
-       },
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "L'euro tombe vers 1,063 dollar, au plus bas depuis 22 mois. Le dollar profite de son rôle de refuge et de l'attente de hausses de taux de la Fed.",
-      "s": [
-       {
-        "n": "Reuters (Investing.com)",
-        "u": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
-       }
-      ]
-     },
-     {
-      "t": "Cette nuit, Sydney et Tokyo devraient ouvrir près de leur clôture de mardi : futures à +0,15 % pour l'ASX 200, et à 60 700 pour le Nikkei, contre 60 755,81 en clôture.",
-      "s": [
-       {
-        "n": "Motley Fool Australie",
-        "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
-       },
-       {
-        "n": "Radio Nikkei",
-        "u": "https://www.radionikkei.jp/marketpress/post_16378.html"
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
        }
       ]
      }
@@ -5829,45 +5742,45 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Sydney : l'ASX 200 vise une huitième hausse de suite, depuis 9 078. Le frein est le minerai de fer, tombé mardi au plus bas depuis quatre ans (611 yuans la tonne).",
+      "t": "Sydney : ASX 200 à 9 075,8. L'immobilier, l'or et la technologie baissent, mais l'indice a effacé presque toute sa perte du matin.",
       "s": [
        {
-        "n": "Motley Fool Australie",
-        "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
+        "n": "Investing.com",
+        "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
        },
        {
-        "n": "Shanghai Metals Market",
-        "u": "https://news.metal.com/newscontent/N2PBXRFHCOIJLKPATL6L775JYCAYCCDVO3WF7QA-mmi-daily-iron-ore-index-prices-for-29th-december-2026"
-       },
-       {
-        "n": "Squawk News",
-        "u": "https://squawknews.com/news/1169061-dalian-iron-ore-hits-4-year-low-as-coking-coal-costs-spur-steel-output-cut-fears"
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      },
      {
-      "t": "Tokyo : dernière séance de l'année. Le Nikkei part de 60 755,81, avec l'enjeu de finir 2026 au-dessus de 60 000 malgré la baisse des puces à New York.",
+      "t": "Tokyo : Nikkei à 61 060,46, soit +21,3 % sur l'année. Le transport maritime et l'automobile ont compensé la baisse des puces.",
       "s": [
+       {
+        "n": "BigGo Finance",
+        "u": "https://finance.biggo.jp/news/12b6a8cc-19f5-4a5a-8f6b-a6ff8c0551f8"
+       },
        {
         "n": "Media IR",
-        "u": "https://www.media-ir.com/news/?p=193162"
-       },
-       {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        "u": "https://www.media-ir.com/news/?p=193172"
        }
       ]
      },
      {
-      "t": "Devises : l'AUD/USD est juste sous 0,65. Le dollar-yen est vers 162,75, proche de 163, le seuil où une intervention est redoutée.",
+      "t": "Devises : l'AUD/USD est vers 0,65 et le dollar-yen vers 162,5, après un passage à 162,05.",
       "s": [
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Gaitame",
-        "u": "https://www.gaitame.com/media/entry/2026/12/30/062053"
+        "n": "Bloomberg (Swissinfo)",
+        "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+       },
+       {
+        "n": "ZaiFX",
+        "u": "https://zai.diamond.jp/articles/-/501610"
        }
       ]
      }
@@ -5877,45 +5790,37 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Londres rouvre sans élan : le FTSE 100 finit à 10 945,5, moins d'un point sous sa clôture de jeudi. BP et Shell montent, sans suffire à porter l'indice.",
+      "t": "Mardi, le FTSE 100 a fini à 10 945,5 (−0,01 %) et le CAC 40 à 8 396,1 (−0,06 %).",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Le DAX vise une huitième hausse de suite. Il est à environ 500 points de son record de 27 002.",
+      "s": [
+       {
+        "n": "MS Aktuell",
+        "u": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
        },
        {
-        "n": "BBN Times",
-        "u": "https://www.bbntimes.com/global-economy/ftse-100-closed-for-boxing-day-bank-holiday-at-10-946-32-what-the-cuba-strike-and-chip-curbs-mean-for-tuesday-s-reopening"
+        "n": "Reuters (onvista)",
+        "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+       }
+      ]
+     },
+     {
+      "t": "Le pétrole recule d'environ 1 % ce matin : à surveiller pour BP et Shell, qui avaient soutenu Londres mardi.",
+      "s": [
+       {
+        "n": "dpa-AFX (Ariva)",
+        "u": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet-12254077"
        },
        {
         "n": "Investing.com",
         "u": "https://uk.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-after-christmas-break-as-oil-firms-5053664"
-       }
-      ]
-     },
-     {
-      "t": "Le CAC 40 a touché 8 416, au plus haut depuis trois mois, puis finit à 8 396. Le DAX reste au-dessus de 26 420, son ancien sommet.",
-      "s": [
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Idéal Investisseur",
-        "u": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-frole-un-nouveau-record-en-milieu-d-apres-midi-mais-la-seance-reste-indecise-34355.html"
-       },
-       {
-        "n": "aktiencheck",
-        "u": "https://aktiencheck.de/artikel/dax-futures-heute-29-12-2026"
-       }
-      ]
-     },
-     {
-      "t": "Les secteurs du pétrole (+1,4 %) et des banques (+0,45 %) montent. La santé perd environ 1,1 %.",
-      "s": [
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5925,20 +5830,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "S&P 500 à 7 393,4, juste sous ses moyennes des 50 et 200 derniers jours (7 394 et 7 399). La première est passée sous la seconde, un signal de prudence suivi par les traders.",
-      "s": [
-       {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
-       },
-       {
-        "n": "MarketWatch",
-        "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
-       }
-      ]
-     },
-     {
-      "t": "Meilleur secteur : l'énergie (+1,3 %). Le plus faible : la communication, avec Alphabet et Meta.",
+      "t": "Mardi : S&P 500 −0,34 % à 7 393,4, Nasdaq −0,61 %, Dow Jones −0,05 %. Alphabet (−1,6 %) et les puces ont pesé.",
       "s": [
        {
         "n": "TheStreet Pro",
@@ -5951,11 +5843,11 @@
       ]
      },
      {
-      "t": "Moderna gagne près de 7 %. Les compagnies aériennes et les croisiéristes reculent encore après la frappe sur Cuba : American Airlines −1,3 %, Norwegian −2,7 %.",
+      "t": "Le taux américain à 10 ans reste haut, vers 5,07 %. Cela pèse surtout sur la technologie.",
       "s": [
        {
-        "n": "AP (WPTF)",
-        "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+        "n": "Bloomberg (Swissinfo)",
+        "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
        },
        {
         "n": "TheStreet Pro",
@@ -5969,15 +5861,15 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Sur les derniers récaps de clôture des 4 places : 16 prévisions sur 20 confirmées, 1 en partie, 1 démentie (le FTSE 100, manqué de moins d'un point) et 2 sans verdict. Advantest passe de « en partie » à « confirmée », car sa clôture est maintenant connue (+3,3 %).",
+      "t": "Sur les derniers récaps de clôture des 4 places : 14 prévisions sur 18 confirmées, 2 démenties (la hausse du FTSE 100, et Sydney devant Tokyo) et 2 sans verdict.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Crypto Times",
-        "u": "https://crypto-times.jp/news-nikkei-808-yen-60755-close-1229"
+        "n": "Zaikei (Fisco)",
+        "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
        }
       ]
      }
@@ -5987,49 +5879,49 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Cette nuit : ouverture de Sydney à 0 h et de Tokyo à 1 h (heure de Paris). À suivre : les mines de fer, les valeurs des puces et le dollar-yen face à 163.",
+      "t": "Aujourd'hui (heure de Paris) : inflation espagnole à 9 h, interventions japonaises à 11 h, fermeture de Francfort à 14 h, activité à Chicago à 15 h 45, Fed à 20 h.",
       "s": [
        {
-        "n": "ASX",
-        "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
        },
-       {
-        "n": "JPX",
-        "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-       },
-       {
-        "n": "Gaitame",
-        "u": "https://www.gaitame.com/media/entry/2026/12/30/062053"
-       }
-      ]
-     },
-     {
-      "t": "Mercredi (heure de Paris) : bilan des interventions japonaises à 11 h, fermeture de Francfort vers 14 h, indice d'activité de Chicago à 15 h 45, puis compte rendu de la Fed à 20 h, le rendez-vous de la semaine pour le dollar.",
-      "s": [
        {
         "n": "Minkabu",
         "u": "https://fx.minkabu.jp/news/388367"
        },
        {
-        "n": "Newsquawk",
-        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-       },
-       {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+        "n": "Reuters (onvista)",
+        "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
        }
       ]
      },
      {
-      "t": "Niveaux : 7 399 pour le S&P 500 (moyenne des 200 derniers jours), 7 379 en dessous (plus bas de lundi et de mardi), et 1,063 pour l'EUR/USD.",
+      "t": "Jeudi : Francfort et Tokyo sont fermées. Sydney ferme à 4 h 10, Londres à 13 h 30 et Paris à 14 h.",
       "s": [
        {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+       },
+       {
+        "n": "ASX",
+        "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+       }
+      ]
+     },
+     {
+      "t": "Niveaux : 26 435 et 27 002 pour le DAX, 11 000 pour le FTSE 100, 7 399 pour le S&P 500 (moyenne des 200 derniers jours).",
+      "s": [
+       {
+        "n": "MS Aktuell",
+        "u": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
        },
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
        }
       ]
      }
