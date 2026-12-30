@@ -176,517 +176,6 @@
    ]
   },
   {
-   "at": "2026-12-24T22:49:28Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Jeudi, le Nikkei 225 a gagné 0,70 % à 60 615,39 et le Topix 0,66 %. Le Nikkei a calé vers 61 000 dès les premières minutes.",
-       "s": [
-        {
-         "n": "Zaikei",
-         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        }
-       ]
-      },
-      {
-       "t": "Les futures du Nikkei montaient à 61 100 à 18 h (heure de Paris), puis ont fini la nuit à 60 700. Entre-temps, Trump a dit qu'il signerait la loi sur les puces.",
-       "s": [
-        {
-         "n": "Kabutan (relevé de 18 h)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612250022"
-        },
-        {
-         "n": "Kabutan (clôture de nuit)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612250050"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
-        }
-       ]
-      },
-      {
-       "t": "Cette loi durcit les ventes de puces d'IA à la Chine et demande aux pays alliés de limiter leurs ventes de machines pour les fabriquer. Le Japon, patrie de Tokyo Electron, est directement concerné.",
-       "s": [
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        },
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122501000079/"
-        }
-       ]
-      },
-      {
-       "t": "À New York, les fabricants de ces machines ont baissé : Applied Materials −1,5 %, Lam Research −1,2 %. Nvidia a gagné 0,7 % et le S&P 500 0,71 %.",
-       "s": [
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        },
-        {
-         "n": "Reuters (Kitco)",
-         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen est monté à 162,03 à New York sans tenir au-dessus de 162 : la crainte d'une intervention de Tokyo freine les acheteurs.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/062556"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei ouvre près de l'équilibre, entre −0,4 % et +0,5 % : les futures à 60 700 ne sont que 0,1 % au-dessus de la clôture de jeudi.",
-       "s": [
-        {
-         "n": "Kabutan (clôture de nuit)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612250050"
-        },
-        {
-         "n": "Zaikei",
-         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
-        }
-       ]
-      },
-      {
-       "t": "Il finit entre 60 200 et 61 000. Sans les investisseurs étrangers, les gros mouvements sont moins probables, et 61 000 a déjà bloqué la hausse jeudi.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        }
-       ]
-      },
-      {
-       "t": "Tokyo Electron finit en baisse et fait moins bien que le Nikkei, après l'annonce de Trump et le recul de ses concurrents américains.",
-       "s": [
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        },
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122501000079/"
-        }
-       ]
-      },
-      {
-       "t": "Le Topix fait mieux que le Nikkei : il dépend moins des puces, et les banques et la sidérurgie sont mieux orientées.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        },
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste entre 161,4 et 162,2, sans intervention. Une inflation de Tokyo au-dessus de 3,2 % le ferait plutôt baisser, car le yen se renforcerait.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        },
-        {
-         "n": "Minkabu FX",
-         "u": "https://fx.minkabu.jp/news/388108"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0 h 30 (heure de Paris) : inflation de Tokyo hors produits frais, attendue à 3,2 % sur un an après 2,8 %. Au même moment, taux de chômage, attendu stable à 2,4 %.",
-       "s": [
-        {
-         "n": "Minkabu FX",
-         "u": "https://fx.minkabu.jp/news/388108"
-        }
-       ]
-      },
-      {
-       "t": "1 h (heure de Paris) : ouverture ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30. Tokyo est l'une des rares grandes places ouvertes ce vendredi.",
-       "s": [
-        {
-         "n": "Bourse de Tokyo (JPX)",
-         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux Nikkei : 61 000 en haut ; 60 300, puis 60 000 (seuil surveillé) en bas.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen à 162 : plus il s'en approche, plus le risque d'intervention monte. Avec peu d'échanges, le mouvement pourrait être brutal.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/062556"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        }
-       ]
-      },
-      {
-       "t": "Signature de la loi sur les puces et réponse de Pékin, qui a promis des contre-mesures. À suivre : Tokyo Electron, Advantest et Lasertec.",
-       "s": [
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122501000079/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9907691/China-repeats-call-for-US-to-stop-politicizing-and-weaponizing-trade-and-tech-issues-and-halt-the-legislation-process---Chinese-Embassy-in-Washington.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-25T06:50:32Z",
-   "slot": "close-syd",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Pas de séance à Sydney ce vendredi : la Bourse est fermée pour Noël. L'ASX 200 reste à 9 026,9, sa clôture de jeudi. Réouverture mardi 29 décembre.",
-       "s": [
-        {
-         "n": "Newsquawk",
-         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD n'a presque pas bougé cette nuit : entre 0,6517 et 0,6520 dans nos relevés, pris toutes les 5 minutes environ.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La Chine, premier client de l'Australie, menace de contre-mesures « résolues » si la loi américaine sur les puces est signée. L'AUD n'a pas réagi.",
-       "s": [
-        {
-         "n": "Al Jazeera",
-         "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : l'AUD/USD reste entre 0,649 et 0,654. Résultat : entre 0,6517 et 0,6520.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il ne dépasse pas 0,6543, sa moyenne des 20 derniers jours. Résultat : son plus haut est à 0,6520 environ.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/aud-usd-price-forecast-rally-might-end-near-20-day-ema-202612241120"
-        }
-       ]
-      },
-      {
-       "t": "Pas de prévision sur l'ASX 200, puisque la Bourse était fermée. Le scénario de risque (une riposte concrète de Pékin qui fait baisser l'AUD) ne s'est pas produit cette nuit.",
-       "s": [
-        {
-         "n": "Newsquawk",
-         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-        },
-        {
-         "n": "Al Jazeera",
-         "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "2 prévisions sur 2 confirmées, mais sans grand mérite : les jours fériés, presque personne n'échange et les prix bougent peu.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Newsquawk",
-         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-        }
-       ]
-      },
-      {
-       "t": "L'ASX 200 rattrapera mardi quatre jours de nouvelles d'un coup. À suivre d'ici là : les puces, Pékin et le minerai de fer.",
-       "s": [
-        {
-         "n": "Newsquawk",
-         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-        },
-        {
-         "n": "Al Jazeera",
-         "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-        },
-        {
-         "n": "Business Recorder",
-         "u": "https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-25T06:50:32Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 perd 0,61 % à 60 245,04 (−370,35 points) et efface une bonne partie de sa hausse de jeudi. Le Topix, plus large, limite la baisse à 0,37 %, à 3 910,96.",
-       "s": [
-        {
-         "n": "Zaikei (clôture)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
-        }
-       ]
-      },
-      {
-       "t": "Ouverture à 60 493, court passage dans le vert (vers 60 690), puis repli. Le plus bas de nos relevés, vers 60 176, date de 5 h 25 (heure de Paris).",
-       "s": [
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884422.html"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Trois valeurs font l'essentiel de la baisse. Vers 7 h (heure de Paris), Advantest retirait 115 points au Nikkei, SoftBank 76 et Tokyo Electron 66.",
-       "s": [
-        {
-         "n": "Kabutan (Yahoo Japon)",
-         "u": "https://finance.yahoo.co.jp/news/detail/610bbb41a06f6fbc9847865596364f969e5b0dfa"
-        }
-       ]
-      },
-      {
-       "t": "En cause : le recul des puces à New York jeudi et la loi américaine qui limite leurs ventes à la Chine. Beaucoup d'investisseurs étrangers étaient absents pour Noël.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884422.html"
-        },
-        {
-         "n": "AP (ClickOnDetroit)",
-         "u": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
-        }
-       ]
-      },
-      {
-       "t": "À l'inverse, Fast Retailing (Uniqlo) soutenait l'indice. Assurance et acier montaient ; métaux non ferreux, machines et banques baissaient.",
-       "s": [
-        {
-         "n": "Kabutan (Yahoo Japon)",
-         "u": "https://finance.yahoo.co.jp/news/detail/610bbb41a06f6fbc9847865596364f969e5b0dfa"
-        },
-        {
-         "n": "Zaikei (secteurs)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884462.html"
-        }
-       ]
-      },
-      {
-       "t": "L'inflation de Tokyo hors produits frais monte à 3,1 % sur un an, un peu sous les 3,2 % attendus. Le chômage passe à 2,5 %, contre 2,4 % attendu. Le dollar-yen est resté vers 161,9.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9907745/Tokyo-area-December-core-CPI-rises-31-yryr-govt-Poll-forecast-32.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9907749/Japanese-Unemployment-Rate-Actual-25-Forecast-24-Previous-24.aspx?xy=rss"
-        },
-        {
-         "n": "Zaikei (dollar-yen)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884458.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le Nikkei ouvre entre −0,4 % et +0,5 %. Résultat : −0,2 %, à 60 493.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884422.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit entre 60 200 et 61 000. Résultat : 60 245, tout près du bas de la fourchette.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (clôture)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Tokyo Electron baisse et fait moins bien que le Nikkei. Résultat : environ −1,7 % à 6 h 55 (heure de Paris), contre −0,6 % pour l'indice à la clôture. Son cours de clôture exact n'a pas été trouvé.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Chip Dispatch",
-         "u": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
-        },
-        {
-         "n": "Zaikei (clôture)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le Topix fait mieux que le Nikkei. Résultat : −0,37 % contre −0,61 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (clôture)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le dollar-yen reste entre 161,4 et 162,2. Résultat : entre 161,87 et 162,03 (relevé de 6 h 34, heure de Paris).",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (dollar-yen)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884458.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "5 prévisions sur 5 confirmées. La baisse vient surtout des puces, pas de tout le marché : à 7 h, 687 valeurs montaient et 790 baissaient.",
-       "s": [
-        {
-         "n": "Kabutan (Yahoo Japon)",
-         "u": "https://finance.yahoo.co.jp/news/detail/610bbb41a06f6fbc9847865596364f969e5b0dfa"
-        },
-        {
-         "n": "Zaikei (clôture)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
-        }
-       ]
-      },
-      {
-       "t": "L'indice de volatilité du Nikkei bondissait de 29 %, à 30,4, vers 6 h 15 (heure de Paris). Les investisseurs paient plus cher pour se protéger, à cause des doutes sur l'IA. Une partie de la hausse corrige une baisse inhabituelle la veille.",
-       "s": [
-        {
-         "n": "Zaikei (volatilité)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884454.html"
-        }
-       ]
-      },
-      {
-       "t": "Correction du récap de jeudi : Tokyo Electron a fini à 8 165 yens, soit environ +1,3 %, et non à 8 265 yens (+2,5 %), qui était un cours de matinée. La prévision de ce jour-là reste confirmée.",
-       "s": [
-        {
-         "n": "Zaikei (contributions)",
-         "u": "https://www.zaikei.co.jp/article/20261225/884431.html"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-25T06:50:32Z",
    "slot": "pre-ldn",
    "blocks": [
@@ -878,6 +367,309 @@
         {
          "n": "Newsquawk",
          "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-25T06:50:32Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 perd 0,61 % à 60 245,04 (−370,35 points) et efface une bonne partie de sa hausse de jeudi. Le Topix, plus large, limite la baisse à 0,37 %, à 3 910,96.",
+       "s": [
+        {
+         "n": "Zaikei (clôture)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
+        }
+       ]
+      },
+      {
+       "t": "Ouverture à 60 493, court passage dans le vert (vers 60 690), puis repli. Le plus bas de nos relevés, vers 60 176, date de 5 h 25 (heure de Paris).",
+       "s": [
+        {
+         "n": "Zaikei (Fisco, mi-séance)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884422.html"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Trois valeurs font l'essentiel de la baisse. Vers 7 h (heure de Paris), Advantest retirait 115 points au Nikkei, SoftBank 76 et Tokyo Electron 66.",
+       "s": [
+        {
+         "n": "Kabutan (Yahoo Japon)",
+         "u": "https://finance.yahoo.co.jp/news/detail/610bbb41a06f6fbc9847865596364f969e5b0dfa"
+        }
+       ]
+      },
+      {
+       "t": "En cause : le recul des puces à New York jeudi et la loi américaine qui limite leurs ventes à la Chine. Beaucoup d'investisseurs étrangers étaient absents pour Noël.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco, mi-séance)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884422.html"
+        },
+        {
+         "n": "AP (ClickOnDetroit)",
+         "u": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        }
+       ]
+      },
+      {
+       "t": "À l'inverse, Fast Retailing (Uniqlo) soutenait l'indice. Assurance et acier montaient ; métaux non ferreux, machines et banques baissaient.",
+       "s": [
+        {
+         "n": "Kabutan (Yahoo Japon)",
+         "u": "https://finance.yahoo.co.jp/news/detail/610bbb41a06f6fbc9847865596364f969e5b0dfa"
+        },
+        {
+         "n": "Zaikei (secteurs)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884462.html"
+        }
+       ]
+      },
+      {
+       "t": "L'inflation de Tokyo hors produits frais monte à 3,1 % sur un an, un peu sous les 3,2 % attendus. Le chômage passe à 2,5 %, contre 2,4 % attendu. Le dollar-yen est resté vers 161,9.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907745/Tokyo-area-December-core-CPI-rises-31-yryr-govt-Poll-forecast-32.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9907749/Japanese-Unemployment-Rate-Actual-25-Forecast-24-Previous-24.aspx?xy=rss"
+        },
+        {
+         "n": "Zaikei (dollar-yen)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884458.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le Nikkei ouvre entre −0,4 % et +0,5 %. Résultat : −0,2 %, à 60 493.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco, mi-séance)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884422.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit entre 60 200 et 61 000. Résultat : 60 245, tout près du bas de la fourchette.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (clôture)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : Tokyo Electron baisse et fait moins bien que le Nikkei. Résultat : environ −1,7 % à 6 h 55 (heure de Paris), contre −0,6 % pour l'indice à la clôture. Son cours de clôture exact n'a pas été trouvé.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Chip Dispatch",
+         "u": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
+        },
+        {
+         "n": "Zaikei (clôture)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le Topix fait mieux que le Nikkei. Résultat : −0,37 % contre −0,61 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (clôture)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le dollar-yen reste entre 161,4 et 162,2. Résultat : entre 161,87 et 162,03 (relevé de 6 h 34, heure de Paris).",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (dollar-yen)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884458.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "5 prévisions sur 5 confirmées. La baisse vient surtout des puces, pas de tout le marché : à 7 h, 687 valeurs montaient et 790 baissaient.",
+       "s": [
+        {
+         "n": "Kabutan (Yahoo Japon)",
+         "u": "https://finance.yahoo.co.jp/news/detail/610bbb41a06f6fbc9847865596364f969e5b0dfa"
+        },
+        {
+         "n": "Zaikei (clôture)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
+        }
+       ]
+      },
+      {
+       "t": "L'indice de volatilité du Nikkei bondissait de 29 %, à 30,4, vers 6 h 15 (heure de Paris). Les investisseurs paient plus cher pour se protéger, à cause des doutes sur l'IA. Une partie de la hausse corrige une baisse inhabituelle la veille.",
+       "s": [
+        {
+         "n": "Zaikei (volatilité)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884454.html"
+        }
+       ]
+      },
+      {
+       "t": "Correction du récap de jeudi : Tokyo Electron a fini à 8 165 yens, soit environ +1,3 %, et non à 8 265 yens (+2,5 %), qui était un cours de matinée. La prévision de ce jour-là reste confirmée.",
+       "s": [
+        {
+         "n": "Zaikei (contributions)",
+         "u": "https://www.zaikei.co.jp/article/20261225/884431.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-25T06:50:32Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Pas de séance à Sydney ce vendredi : la Bourse est fermée pour Noël. L'ASX 200 reste à 9 026,9, sa clôture de jeudi. Réouverture mardi 29 décembre.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD n'a presque pas bougé cette nuit : entre 0,6517 et 0,6520 dans nos relevés, pris toutes les 5 minutes environ.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La Chine, premier client de l'Australie, menace de contre-mesures « résolues » si la loi américaine sur les puces est signée. L'AUD n'a pas réagi.",
+       "s": [
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : l'AUD/USD reste entre 0,649 et 0,654. Résultat : entre 0,6517 et 0,6520.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il ne dépasse pas 0,6543, sa moyenne des 20 derniers jours. Résultat : son plus haut est à 0,6520 environ.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://www.fxstreet.com/news/aud-usd-price-forecast-rally-might-end-near-20-day-ema-202612241120"
+        }
+       ]
+      },
+      {
+       "t": "Pas de prévision sur l'ASX 200, puisque la Bourse était fermée. Le scénario de risque (une riposte concrète de Pékin qui fait baisser l'AUD) ne s'est pas produit cette nuit.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "2 prévisions sur 2 confirmées, mais sans grand mérite : les jours fériés, presque personne n'échange et les prix bougent peu.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        }
+       ]
+      },
+      {
+       "t": "L'ASX 200 rattrapera mardi quatre jours de nouvelles d'un coup. À suivre d'ici là : les puces, Pékin et le minerai de fer.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
+         "n": "Business Recorder",
+         "u": "https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china"
         }
        ]
       }
@@ -1417,6 +1209,198 @@
   },
   {
    "at": "2026-12-27T22:50:03Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Vendredi, le Nikkei 225 a perdu 0,61 % à 60 245,04 et le Topix 0,37 % à 3 910,96. Les puces ont pesé.",
+       "s": [
+        {
+         "n": "Zaikei",
+         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
+        }
+       ]
+      },
+      {
+       "t": "Les futures du Nikkei ont fini la nuit de vendredi à samedi à 60 240, presque au niveau de la clôture. Mais c'était avant les nouvelles du week-end.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261226/884543.html"
+        },
+        {
+         "n": "Media-IR",
+         "u": "https://www.media-ir.com/news/?p=192973"
+        }
+       ]
+      },
+      {
+       "t": "Dimanche, Trump a annoncé que la loi sur les puces entrera en vigueur sans sa signature. Elle pousse aussi les pays alliés à limiter leurs ventes de machines à fabriquer des puces : Tokyo Electron est concerné.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5052286"
+        },
+        {
+         "n": "PBS",
+         "u": "https://pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+        }
+       ]
+      },
+      {
+       "t": "Le bitcoin, ouvert le week-end, est passé d'environ 50 100 $ à 49 400 $ dimanche soir. C'est un petit signe de prudence, pas une panique.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen est stable, entre 161,84 et 161,99 vers 23 h (heure de Paris).",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://oanda.jp/lab-education/market_news/kn_2026122802000020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le Nikkei ouvre entre −0,8 % et +0,3 % : les futures étaient stables, mais la loi sur les puces et les attaques dans le Golfe pèsent un peu.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261226/884543.html"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5052286"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908626/Ukmto-tanker-hit-by-unidentified-projectile-while-passing-through-Strait-of-Hormuz-inbound.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Il finit au-dessus de 60 000. Ce seuil est défendu à trois séances de la fin de l'année, et c'est le dernier jour pour acheter avec droit au dividende de fin décembre. Marge : seulement 0,4 %.",
+       "s": [
+        {
+         "n": "Media-IR",
+         "u": "https://www.media-ir.com/news/?p=192973"
+        },
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2026/12/25/163956"
+        }
+       ]
+      },
+      {
+       "t": "Tokyo Electron fait moins bien que le Nikkei. La loi était en partie attendue, donc une forte chute est moins probable.",
+       "s": [
+        {
+         "n": "PBS",
+         "u": "https://pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5052286"
+        }
+       ]
+      },
+      {
+       "t": "Les valeurs de l'énergie font mieux que le Topix si le pétrole monte après l'attaque dans le détroit d'Ormuz.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908626/Ukmto-tanker-hit-by-unidentified-projectile-while-passing-through-Strait-of-Hormuz-inbound.aspx?xy=rss"
+        },
+        {
+         "n": "The Company Chronicle",
+         "u": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen reste entre 161,1 et 162,5, sans intervention de Tokyo. C'est aussi la fourchette de Gaitame pour la matinée.",
+       "s": [
+        {
+         "n": "Gaitame",
+         "u": "https://gaitame.com/media/entry/2026/12/28/073542"
+        },
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388150"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "0 h 50 (heure de Paris) : la Banque du Japon publie le résumé des avis de sa réunion des 17 et 18 décembre. Un ton favorable à d'autres hausses de taux renforcerait le yen. Au même moment : production industrielle et ventes au détail de novembre.",
+       "s": [
+        {
+         "n": "Gaitame",
+         "u": "https://gaitame.com/media/entry/2026/12/28/073542"
+        },
+        {
+         "n": "Media-IR",
+         "u": "https://www.media-ir.com/news/?p=192973"
+        }
+       ]
+      },
+      {
+       "t": "1 h (heure de Paris) : ouverture ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30.",
+       "s": [
+        {
+         "n": "JPX",
+         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux Nikkei : 60 000 en bas ; 61 000, puis 61 632 (sommet du 21 décembre) en haut.",
+       "s": [
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2026/12/25/163956"
+        }
+       ]
+      },
+      {
+       "t": "Dollar-yen : 162,26, son plus haut du 17 décembre. Plus il s'en approche, plus le risque d'intervention monte. Avec peu d'échanges, le mouvement pourrait être brutal.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388150"
+        }
+       ]
+      },
+      {
+       "t": "Dernière séance de l'année à Tokyo mercredi 30 décembre, puis reprise le 4 janvier.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261226/884543.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-27T22:50:03Z",
    "slot": "pre-syd",
    "blocks": [
     {
@@ -1616,519 +1600,6 @@
         {
          "n": "Business Recorder",
          "u": "https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-27T22:50:03Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Vendredi, le Nikkei 225 a perdu 0,61 % à 60 245,04 et le Topix 0,37 % à 3 910,96. Les puces ont pesé.",
-       "s": [
-        {
-         "n": "Zaikei",
-         "u": "https://www.zaikei.co.jp/article/20261225/884466.html"
-        }
-       ]
-      },
-      {
-       "t": "Les futures du Nikkei ont fini la nuit de vendredi à samedi à 60 240, presque au niveau de la clôture. Mais c'était avant les nouvelles du week-end.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://zaikei.co.jp/article/20261226/884543.html"
-        },
-        {
-         "n": "Media-IR",
-         "u": "https://www.media-ir.com/news/?p=192973"
-        }
-       ]
-      },
-      {
-       "t": "Dimanche, Trump a annoncé que la loi sur les puces entrera en vigueur sans sa signature. Elle pousse aussi les pays alliés à limiter leurs ventes de machines à fabriquer des puces : Tokyo Electron est concerné.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5052286"
-        },
-        {
-         "n": "PBS",
-         "u": "https://pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
-        }
-       ]
-      },
-      {
-       "t": "Le bitcoin, ouvert le week-end, est passé d'environ 50 100 $ à 49 400 $ dimanche soir. C'est un petit signe de prudence, pas une panique.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen est stable, entre 161,84 et 161,99 vers 23 h (heure de Paris).",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://oanda.jp/lab-education/market_news/kn_2026122802000020"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei ouvre entre −0,8 % et +0,3 % : les futures étaient stables, mais la loi sur les puces et les attaques dans le Golfe pèsent un peu.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://zaikei.co.jp/article/20261226/884543.html"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5052286"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908626/Ukmto-tanker-hit-by-unidentified-projectile-while-passing-through-Strait-of-Hormuz-inbound.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 60 000. Ce seuil est défendu à trois séances de la fin de l'année, et c'est le dernier jour pour acheter avec droit au dividende de fin décembre. Marge : seulement 0,4 %.",
-       "s": [
-        {
-         "n": "Media-IR",
-         "u": "https://www.media-ir.com/news/?p=192973"
-        },
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/163956"
-        }
-       ]
-      },
-      {
-       "t": "Tokyo Electron fait moins bien que le Nikkei. La loi était en partie attendue, donc une forte chute est moins probable.",
-       "s": [
-        {
-         "n": "PBS",
-         "u": "https://pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5052286"
-        }
-       ]
-      },
-      {
-       "t": "Les valeurs de l'énergie font mieux que le Topix si le pétrole monte après l'attaque dans le détroit d'Ormuz.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908626/Ukmto-tanker-hit-by-unidentified-projectile-while-passing-through-Strait-of-Hormuz-inbound.aspx?xy=rss"
-        },
-        {
-         "n": "The Company Chronicle",
-         "u": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste entre 161,1 et 162,5, sans intervention de Tokyo. C'est aussi la fourchette de Gaitame pour la matinée.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://gaitame.com/media/entry/2026/12/28/073542"
-        },
-        {
-         "n": "Minkabu",
-         "u": "https://fx.minkabu.jp/news/388150"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0 h 50 (heure de Paris) : la Banque du Japon publie le résumé des avis de sa réunion des 17 et 18 décembre. Un ton favorable à d'autres hausses de taux renforcerait le yen. Au même moment : production industrielle et ventes au détail de novembre.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://gaitame.com/media/entry/2026/12/28/073542"
-        },
-        {
-         "n": "Media-IR",
-         "u": "https://www.media-ir.com/news/?p=192973"
-        }
-       ]
-      },
-      {
-       "t": "1 h (heure de Paris) : ouverture ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30.",
-       "s": [
-        {
-         "n": "JPX",
-         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux Nikkei : 60 000 en bas ; 61 000, puis 61 632 (sommet du 21 décembre) en haut.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/163956"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen : 162,26, son plus haut du 17 décembre. Plus il s'en approche, plus le risque d'intervention monte. Avec peu d'échanges, le mouvement pourrait être brutal.",
-       "s": [
-        {
-         "n": "Minkabu",
-         "u": "https://fx.minkabu.jp/news/388150"
-        }
-       ]
-      },
-      {
-       "t": "Dernière séance de l'année à Tokyo mercredi 30 décembre, puis reprise le 4 janvier.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://zaikei.co.jp/article/20261226/884543.html"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-28T06:50:50Z",
-   "slot": "close-syd",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Pas de séance à Sydney ce lundi (jour férié). L'ASX 200 reste à 9 026,9, sa clôture de jeudi. Réouverture mardi, à minuit cette nuit (heure de Paris).",
-       "s": [
-        {
-         "n": "ASX",
-         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD a reculé : environ 0,6492 à 7 h, contre 0,6526 vendredi, soit −0,5 %. Son plus bas dans nos relevés est à 0,6491.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-        }
-       ]
-      },
-      {
-       "t": "La cause principale : la loi américaine sur les puces entre en vigueur, ce qui tend la relation avec Pékin, premier client de l'Australie. Le dollar américain est aussi un peu plus fort.",
-       "s": [
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : l'AUD/USD reste entre 0,647 et 0,655. Résultat : entre 0,6491 et 0,6526.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il baisse un peu et se trouve sous 0,6526 à 7 h 30. Résultat : environ 0,6492.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il ne dépasse pas 0,6543, sa moyenne des 20 derniers jours. Résultat : il n'est jamais remonté au-dessus de son niveau de vendredi.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/aud-usd-price-forecast-rally-might-end-near-20-day-ema-202612241120"
-        }
-       ]
-      },
-      {
-       "t": "Le scénario de risque ne s'est pas produit : aucune riposte concrète de Pékin n'avait été annoncée ce matin.",
-       "s": [
-        {
-         "n": "Crypto Times Japon",
-         "u": "https://crypto-times.jp/news-trump-wont-sign-chip-export-bill-1228/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "3 prévisions sur 3 confirmées. L'AUD réagit bien comme un baromètre des tensions avec la Chine.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
-        }
-       ]
-      },
-      {
-       "t": "Cette nuit, l'ASX 200 devra rattraper d'un coup la loi sur les puces, le Golfe et la baisse de l'AUD. Premier niveau à tenir : 9 000.",
-       "s": [
-        {
-         "n": "ASX",
-         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-28T06:50:50Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 perd 0,49 % à 59 947,27 (−297,77 points) et finit sous 60 000. Le Topix, plus large, gagne 0,14 % à 3 916,57.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        }
-       ]
-      },
-      {
-       "t": "Il a ouvert vers 60 100, puis a tourné autour de 60 000 toute la séance. Le plus bas de nos relevés, vers 59 806, date de 6 h 36 (heure de Paris).",
-       "s": [
-        {
-         "n": "Kabutan (ouverture)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612280221"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La crainte des limites américaines sur les puces a pesé. À la pause, Fast Retailing (Uniqlo) retirait 86 points au Nikkei et Advantest 40. SoftBank en ajoutait 24.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
-        }
-       ]
-      },
-      {
-       "t": "Les fonds cotés qui suivent la pharmacie (+2,3 %) et les banques (+1,2 %) ont monté. Cela aide à comprendre la hausse du Topix.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le yen est au plus bas depuis juillet : le dollar est monté jusqu'à 162,48 yens. Un membre de la Banque du Japon jugeait risqué de retarder la hausse des taux, à cause de la faiblesse du yen.",
-       "s": [
-        {
-         "n": "Fisco (Investing.com)",
-         "u": "https://jp.investing.com/news/forex-news/article-1799251"
-        },
-        {
-         "n": "NHK",
-         "u": "https://news.web.nhk/newsweb/na/nd-20261228de98910"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908673/BoJ-summary-one-member-said-risk-of-delaying-rate-hike-at-this-meeting-is-large-amid-concerns-over-inflation-impact-from-recent-yen-decline.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "La production industrielle de novembre déçoit : +0,2 % sur un mois, contre +1,4 % attendu.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908674/Japanese-Industrial-Output-Prelim-MoM-SA-Actual-02-Forecast-14-Previous--14.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le Nikkei ouvre entre −0,8 % et +0,3 %. Résultat : environ −0,2 % (143 points de baisse).",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Kabutan (ouverture)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612280221"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit au-dessus de 60 000. Résultat : 59 947, raté de 53 points.",
-       "v": "ko",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Tokyo Electron fait moins bien que le Nikkei. Résultat : égalité à la pause (−0,4 % tous les deux). Son cours de clôture n'a pas été trouvé.",
-       "v": "mixte",
-       "s": [
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : l'énergie fait mieux que le Topix si le pétrole monte. Résultat : le pétrole a à peine monté, et le fonds coté de l'énergie a perdu 0,6 % quand le Topix gagnait 0,1 %.",
-       "v": "ko",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "AP (WSLS)",
-         "u": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le dollar-yen reste entre 161,1 et 162,5, sans intervention. Résultat : entre 161,86 et 162,48 (relevé de 7 h 14), tout près du haut de la fourchette.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Fisco (Investing.com)",
-         "u": "https://jp.investing.com/news/forex-news/article-1799251"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "2 prévisions confirmées, 1 en partie, 2 démenties. La marge de 0,4 % au-dessus de 60 000 était trop mince.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le Nikkei et le Topix ont divergé : la baisse vient de quelques grosses valeurs, pas de tout le marché.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
-        }
-       ]
-      },
-      {
-       "t": "Plus le dollar-yen monte, plus le risque d'une intervention de Tokyo augmente. La dernière date de juillet, avec l'aide des États-Unis.",
-       "s": [
-        {
-         "n": "NHK",
-         "u": "https://news.web.nhk/newsweb/na/nd-20261228de98910"
-        },
-        {
-         "n": "Fisco (Investing.com)",
-         "u": "https://jp.investing.com/news/forex-news/article-1799251"
         }
        ]
       }
@@ -2354,6 +1825,327 @@
         {
          "n": "Mediaterranee",
          "u": "https://www.mediaterranee.com/2332026-la-bourse-de-paris-ecourte-les-24-et-31-decembre-francfort-ferme.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-28T06:50:50Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 perd 0,49 % à 59 947,27 (−297,77 points) et finit sous 60 000. Le Topix, plus large, gagne 0,14 % à 3 916,57.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        }
+       ]
+      },
+      {
+       "t": "Il a ouvert vers 60 100, puis a tourné autour de 60 000 toute la séance. Le plus bas de nos relevés, vers 59 806, date de 6 h 36 (heure de Paris).",
+       "s": [
+        {
+         "n": "Kabutan (ouverture)",
+         "u": "https://kabutan.jp/news/marketnews/?b=n202612280221"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La crainte des limites américaines sur les puces a pesé. À la pause, Fast Retailing (Uniqlo) retirait 86 points au Nikkei et Advantest 40. SoftBank en ajoutait 24.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        },
+        {
+         "n": "Zaikei (Fisco, mi-séance)",
+         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
+        }
+       ]
+      },
+      {
+       "t": "Les fonds cotés qui suivent la pharmacie (+2,3 %) et les banques (+1,2 %) ont monté. Cela aide à comprendre la hausse du Topix.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le yen est au plus bas depuis juillet : le dollar est monté jusqu'à 162,48 yens. Un membre de la Banque du Japon jugeait risqué de retarder la hausse des taux, à cause de la faiblesse du yen.",
+       "s": [
+        {
+         "n": "Fisco (Investing.com)",
+         "u": "https://jp.investing.com/news/forex-news/article-1799251"
+        },
+        {
+         "n": "NHK",
+         "u": "https://news.web.nhk/newsweb/na/nd-20261228de98910"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908673/BoJ-summary-one-member-said-risk-of-delaying-rate-hike-at-this-meeting-is-large-amid-concerns-over-inflation-impact-from-recent-yen-decline.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "La production industrielle de novembre déçoit : +0,2 % sur un mois, contre +1,4 % attendu.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9908674/Japanese-Industrial-Output-Prelim-MoM-SA-Actual-02-Forecast-14-Previous--14.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le Nikkei ouvre entre −0,8 % et +0,3 %. Résultat : environ −0,2 % (143 points de baisse).",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Kabutan (ouverture)",
+         "u": "https://kabutan.jp/news/marketnews/?b=n202612280221"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit au-dessus de 60 000. Résultat : 59 947, raté de 53 points.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : Tokyo Electron fait moins bien que le Nikkei. Résultat : égalité à la pause (−0,4 % tous les deux). Son cours de clôture n'a pas été trouvé.",
+       "v": "mixte",
+       "s": [
+        {
+         "n": "Zaikei (Fisco, mi-séance)",
+         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'énergie fait mieux que le Topix si le pétrole monte. Résultat : le pétrole a à peine monté, et le fonds coté de l'énergie a perdu 0,6 % quand le Topix gagnait 0,1 %.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        },
+        {
+         "n": "AP (WSLS)",
+         "u": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le dollar-yen reste entre 161,1 et 162,5, sans intervention. Résultat : entre 161,86 et 162,48 (relevé de 7 h 14), tout près du haut de la fourchette.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Fisco (Investing.com)",
+         "u": "https://jp.investing.com/news/forex-news/article-1799251"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "2 prévisions confirmées, 1 en partie, 2 démenties. La marge de 0,4 % au-dessus de 60 000 était trop mince.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le Nikkei et le Topix ont divergé : la baisse vient de quelques grosses valeurs, pas de tout le marché.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        },
+        {
+         "n": "Zaikei (Fisco, mi-séance)",
+         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
+        }
+       ]
+      },
+      {
+       "t": "Plus le dollar-yen monte, plus le risque d'une intervention de Tokyo augmente. La dernière date de juillet, avec l'aide des États-Unis.",
+       "s": [
+        {
+         "n": "NHK",
+         "u": "https://news.web.nhk/newsweb/na/nd-20261228de98910"
+        },
+        {
+         "n": "Fisco (Investing.com)",
+         "u": "https://jp.investing.com/news/forex-news/article-1799251"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-28T06:50:50Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Pas de séance à Sydney ce lundi (jour férié). L'ASX 200 reste à 9 026,9, sa clôture de jeudi. Réouverture mardi, à minuit cette nuit (heure de Paris).",
+       "s": [
+        {
+         "n": "ASX",
+         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD a reculé : environ 0,6492 à 7 h, contre 0,6526 vendredi, soit −0,5 %. Son plus bas dans nos relevés est à 0,6491.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (Yahoo)",
+         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+        }
+       ]
+      },
+      {
+       "t": "La cause principale : la loi américaine sur les puces entre en vigueur, ce qui tend la relation avec Pékin, premier client de l'Australie. Le dollar américain est aussi un peu plus fort.",
+       "s": [
+        {
+         "n": "FXStreet",
+         "u": "https://www.fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
+        },
+        {
+         "n": "Reuters (Yahoo)",
+         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : l'AUD/USD reste entre 0,647 et 0,655. Résultat : entre 0,6491 et 0,6526.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il baisse un peu et se trouve sous 0,6526 à 7 h 30. Résultat : environ 0,6492.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (Yahoo)",
+         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il ne dépasse pas 0,6543, sa moyenne des 20 derniers jours. Résultat : il n'est jamais remonté au-dessus de son niveau de vendredi.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://www.fxstreet.com/news/aud-usd-price-forecast-rally-might-end-near-20-day-ema-202612241120"
+        }
+       ]
+      },
+      {
+       "t": "Le scénario de risque ne s'est pas produit : aucune riposte concrète de Pékin n'avait été annoncée ce matin.",
+       "s": [
+        {
+         "n": "Crypto Times Japon",
+         "u": "https://crypto-times.jp/news-trump-wont-sign-chip-export-bill-1228/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "3 prévisions sur 3 confirmées. L'AUD réagit bien comme un baromètre des tensions avec la Chine.",
+       "s": [
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://www.fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
+        }
+       ]
+      },
+      {
+       "t": "Cette nuit, l'ASX 200 devra rattraper d'un coup la loi sur les puces, le Golfe et la baisse de l'AUD. Premier niveau à tenir : 9 000.",
+       "s": [
+        {
+         "n": "ASX",
+         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+        },
+        {
+         "n": "Flying (cours Yahoo Finance)",
+         "u": "https://mullls.github.io/Flying/"
         }
        ]
       }
@@ -2947,6 +2739,202 @@
   },
   {
    "at": "2026-12-28T22:49:23Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Lundi, le Nikkei 225 a fini sous 60 000, à 59 947,27 (−0,49 %). Le Topix, plus large, a gagné 0,14 %, avec 931 hausses contre 552 baisses sur le marché principal.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        },
+        {
+         "n": "DZH (Gaitame)",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
+        }
+       ]
+      },
+      {
+       "t": "Les futures du Nikkei ont rebondi pendant la nuit : 60 750 à la clôture de 22 h (heure de Paris), soit 690 points de plus que leur clôture de la journée.",
+       "s": [
+        {
+         "n": "Radio Nikkei",
+         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
+        },
+        {
+         "n": "Kabutan",
+         "u": "https://kabutan.jp/news/marketnews/?b=n202612290050"
+        }
+       ]
+      },
+      {
+       "t": "À New York, l'indice des puces est passé de −1,7 % à l'ouverture à +0,8 % en clôture. C'est un soutien pour les valeurs japonaises du secteur.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar est monté jusqu'à 162,91 yens, au plus haut depuis fin juillet, puis est revenu vers 162,70. Un yen faible aide les exportateurs japonais.",
+       "s": [
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le Nikkei ouvre entre +0,4 % et +1,5 %, soit entre 60 187 et 60 846. Les futures pointent vers le haut de cette fourchette.",
+       "s": [
+        {
+         "n": "Radio Nikkei",
+         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
+        },
+        {
+         "n": "Kabutan",
+         "u": "https://kabutan.jp/news/marketnews/?b=n202612290050"
+        }
+       ]
+      },
+      {
+       "t": "Il finit au-dessus de 60 000 : il part avec de l'avance si les futures disent vrai. Le risque est une vague de ventes avant la fin de l'année.",
+       "s": [
+        {
+         "n": "Radio Nikkei",
+         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
+        },
+        {
+         "n": "DZH (Gaitame)",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
+        }
+       ]
+      },
+      {
+       "t": "Advantest fait mieux que le Nikkei. Le titre a pesé lundi, et le rebond des puces à New York devrait l'aider.",
+       "s": [
+        {
+         "n": "DZH (Gaitame)",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        }
+       ]
+      },
+      {
+       "t": "Le Nikkei monte plus que le Topix, à l'inverse de lundi, car les grosses valeurs des puces comptent davantage dans le Nikkei.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA Japon)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen reste entre 161,8 et 163,3 jusqu'à 7 h 30 (heure de Paris), sans intervention de Tokyo.",
+       "s": [
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "1 h (heure de Paris) : ouverture ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30.",
+       "s": [
+        {
+         "n": "JPX",
+         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
+        }
+       ]
+      },
+      {
+       "t": "Dollar-yen : 163 est le seuil clé. Plus il s'en approche, plus le risque d'intervention de Tokyo est élevé, et un tel mouvement serait brutal.",
+       "s": [
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux du Nikkei : 60 000 en bas, 60 750 en haut (clôture des futures cette nuit).",
+       "s": [
+        {
+         "n": "Radio Nikkei",
+         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
+        },
+        {
+         "n": "DZH (Gaitame)",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
+        }
+       ]
+      },
+      {
+       "t": "Les puces : Advantest, Lasertec et Disco diront si le rebond de New York se transmet à Tokyo.",
+       "s": [
+        {
+         "n": "DZH (Gaitame)",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
+        }
+       ]
+      },
+      {
+       "t": "Pas de grand chiffre japonais mardi. À 15 h (heure de Paris), les prix des logements américains, puis en soirée une vente d'obligations américaines à 7 ans.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388271"
+        },
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
+        }
+       ]
+      },
+      {
+       "t": "Il reste deux séances à Tokyo cette année : mardi et mercredi. Reprise le 4 janvier.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261226/884543.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-28T22:49:23Z",
    "slot": "pre-syd",
    "blocks": [
     {
@@ -3150,560 +3138,6 @@
         {
          "n": "IBTimes Australie",
          "u": "https://www.ibtimes.com.au/asx-closed-boxing-day-trading-reopens-tuesday-1882057"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-28T22:49:23Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Lundi, le Nikkei 225 a fini sous 60 000, à 59 947,27 (−0,49 %). Le Topix, plus large, a gagné 0,14 %, avec 931 hausses contre 552 baisses sur le marché principal.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Les futures du Nikkei ont rebondi pendant la nuit : 60 750 à la clôture de 22 h (heure de Paris), soit 690 points de plus que leur clôture de la journée.",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612290050"
-        }
-       ]
-      },
-      {
-       "t": "À New York, l'indice des puces est passé de −1,7 % à l'ouverture à +0,8 % en clôture. C'est un soutien pour les valeurs japonaises du secteur.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar est monté jusqu'à 162,91 yens, au plus haut depuis fin juillet, puis est revenu vers 162,70. Un yen faible aide les exportateurs japonais.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei ouvre entre +0,4 % et +1,5 %, soit entre 60 187 et 60 846. Les futures pointent vers le haut de cette fourchette.",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612290050"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 60 000 : il part avec de l'avance si les futures disent vrai. Le risque est une vague de ventes avant la fin de l'année.",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Advantest fait mieux que le Nikkei. Le titre a pesé lundi, et le rebond des puces à New York devrait l'aider.",
-       "s": [
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Le Nikkei monte plus que le Topix, à l'inverse de lundi, car les grosses valeurs des puces comptent davantage dans le Nikkei.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste entre 161,8 et 163,3 jusqu'à 7 h 30 (heure de Paris), sans intervention de Tokyo.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "1 h (heure de Paris) : ouverture ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30.",
-       "s": [
-        {
-         "n": "JPX",
-         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen : 163 est le seuil clé. Plus il s'en approche, plus le risque d'intervention de Tokyo est élevé, et un tel mouvement serait brutal.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux du Nikkei : 60 000 en bas, 60 750 en haut (clôture des futures cette nuit).",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Les puces : Advantest, Lasertec et Disco diront si le rebond de New York se transmet à Tokyo.",
-       "s": [
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Pas de grand chiffre japonais mardi. À 15 h (heure de Paris), les prix des logements américains, puis en soirée une vente d'obligations américaines à 7 ans.",
-       "s": [
-        {
-         "n": "Minkabu",
-         "u": "https://fx.minkabu.jp/news/388271"
-        },
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        }
-       ]
-      },
-      {
-       "t": "Il reste deux séances à Tokyo cette année : mardi et mercredi. Reprise le 4 janvier.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://zaikei.co.jp/article/20261226/884543.html"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-29T06:50:13Z",
-   "slot": "close-syd",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "L'ASX 200 gagne 0,57 % à 9 078 points. C'est sa septième hausse de suite, malgré la frappe américaine sur Cuba.",
-       "s": [
-        {
-         "n": "Beloud",
-         "u": "https://www.beloud.com/news/154574656"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        }
-       ]
-      },
-      {
-       "t": "L'élan s'est vite calmé : l'indice a touché environ 9 108 en début de séance (+0,9 %), puis il est resté presque toute la journée entre 9 062 et 9 093.",
-       "s": [
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Stocks Down Under",
-         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
-        }
-       ]
-      },
-      {
-       "t": "Les terres rares ont brillé : Lynas gagne 3,6 %, après une pointe à +7,3 % le matin. Le marché craint que Pékin limite ses ventes pour répondre à la loi américaine sur les puces.",
-       "s": [
-        {
-         "n": "Beloud",
-         "u": "https://www.beloud.com/news/154574656"
-        },
-        {
-         "n": "Finimize",
-         "u": "https://finimize.com/content/australian-shares-rise-for-a-seventh-straight-session"
-        },
-        {
-         "n": "ShareCafe",
-         "u": "https://www.sharecafe.com.au/2026/12/29/australian-shares-extend-rally-as-rare-earths-surge/"
-        }
-       ]
-      },
-      {
-       "t": "Les banques ont soutenu l'indice : Commonwealth Bank gagnait environ 1 % à la mi-journée.",
-       "s": [
-        {
-         "n": "ShareCafe",
-         "u": "https://www.sharecafe.com.au/2026/12/29/australian-shares-extend-rally-as-rare-earths-surge/"
-        }
-       ]
-      },
-      {
-       "t": "Fortescue (minerai de fer) perd environ 3,2 % et Liontown (lithium) 5,65 %, la plus forte baisse de l'ASX 200. En tête : Meridian Energy, +5 %.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD a peu bougé, vers 0,651. Il est resté entre 0,650 et 0,652 dans nos relevés.",
-       "s": [
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : l'ASX 200 entre 9 000 et 9 108 après le premier quart d'heure. Résultat : 9 105,9 à 0 h 21 (heure de Paris), tout en haut de la fourchette.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Stocks Down Under",
-         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit au-dessus de 9 000. Résultat : 9 078.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        },
-        {
-         "n": "Beloud",
-         "u": "https://www.beloud.com/news/154574656"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Northern Star et Evolution font moins bien que l'ASX 200. Résultat : vrai pour Evolution en début de séance (−1,1 %), comme pour l'indice des mines d'or (−0,9 %). Nous n'avons pas trouvé leurs clôtures, ni de cours pour Northern Star.",
-       "v": "mixte",
-       "s": [
-        {
-         "n": "Stocks Down Under",
-         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Lynas fait mieux que l'ASX 200. Résultat : +3,6 % contre +0,57 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Beloud",
-         "u": "https://www.beloud.com/news/154574656"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : l'AUD/USD reste entre 0,647 et 0,655. Résultat : entre 0,650 et 0,652.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "4 prévisions sur 5 confirmées, 1 en partie. Les 9 000 points ont tenu sans être testés.",
-       "s": [
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        }
-       ]
-      },
-      {
-       "t": "La hausse est portée par les banques et les terres rares, pas par les grandes mines. Si le minerai de fer continue de baisser, l'indice perdra un de ses moteurs.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        },
-        {
-         "n": "ShareCafe",
-         "u": "https://www.sharecafe.com.au/2026/12/29/australian-shares-extend-rally-as-rare-earths-surge/"
-        },
-        {
-         "n": "Stocks Down Under",
-         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-29T06:50:13Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 rebondit de 1,35 % à 60 755,81 (+808,54 points) et repasse au-dessus de 60 000. Le Topix, plus large, gagne 1,02 % à 3 956,62.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
-        }
-       ]
-      },
-      {
-       "t": "Il a ouvert à 60 295 (+0,6 %), puis a accéléré dans la dernière heure. Il finit au plus haut de nos relevés.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
-        },
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Les puces ont tiré l'indice. À la pause, Advantest gagnait 2,8 % et apportait 160 points à lui seul, Tokyo Electron 90. Ils étaient encore en tête 40 minutes avant la clôture.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
-        },
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884900.html"
-        }
-       ]
-      },
-      {
-       "t": "Les métaux, le transport maritime et les machines ont aussi monté. La pharmacie et le caoutchouc ont baissé : Chugai et Bridgestone perdaient environ 2 % à la pause.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884900.html"
-        },
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen est resté calme, entre 162,55 et 162,79 à la mi-journée. La crainte d'une intervention de Tokyo a freiné la hausse du dollar.",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://oanda.jp/lab-education/market_news/mn_1051027_202612291206"
-        },
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884876.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le Nikkei ouvre entre +0,4 % et +1,5 %. Résultat : +0,6 %, à 60 295.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit au-dessus de 60 000. Résultat : 60 755,81.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Advantest fait mieux que le Nikkei. Résultat : vrai à la pause (+2,8 % contre +1,0 %), et le titre était toujours le premier soutien de l'indice vers 6 h 50 (heure de Paris). Son cours de clôture n'a pas été trouvé.",
-       "v": "mixte",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
-        },
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884900.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le Nikkei monte plus que le Topix. Résultat : +1,35 % contre +1,02 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le dollar-yen reste entre 161,8 et 163,3, sans intervention. Résultat : entre 162,55 et 162,79 à la mi-journée, puis vers 162,75 à 7 h 30.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "OANDA Japon",
-         "u": "https://oanda.jp/lab-education/market_news/mn_1051027_202612291206"
-        },
-        {
-         "n": "dpa-AFX",
-         "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet/70708530"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "4 prévisions sur 5 confirmées, 1 en partie. Les futures de la nuit (60 750) donnaient presque exactement le niveau de clôture.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
-        },
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le rebond des puces à New York s'est bien transmis à Tokyo. Cette fois, le reste du marché a suivi, contrairement à lundi.",
-       "s": [
-        {
-         "n": "TheStreet",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        },
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
-        }
-       ]
-      },
-      {
-       "t": "Mercredi est la dernière séance de l'année à Tokyo. Le dollar-yen reste proche de 163, la zone où une intervention est redoutée.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261229/884876.html"
-        },
-        {
-         "n": "dpa-AFX",
-         "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet/70708530"
         }
        ]
       }
@@ -3924,6 +3358,364 @@
         {
          "n": "Forex Factory",
          "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-29T06:50:13Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 rebondit de 1,35 % à 60 755,81 (+808,54 points) et repasse au-dessus de 60 000. Le Topix, plus large, gagne 1,02 % à 3 956,62.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
+        }
+       ]
+      },
+      {
+       "t": "Il a ouvert à 60 295 (+0,6 %), puis a accéléré dans la dernière heure. Il finit au plus haut de nos relevés.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les puces ont tiré l'indice. À la pause, Advantest gagnait 2,8 % et apportait 160 points à lui seul, Tokyo Electron 90. Ils étaient encore en tête 40 minutes avant la clôture.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884900.html"
+        }
+       ]
+      },
+      {
+       "t": "Les métaux, le transport maritime et les machines ont aussi monté. La pharmacie et le caoutchouc ont baissé : Chugai et Bridgestone perdaient environ 2 % à la pause.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884900.html"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen est resté calme, entre 162,55 et 162,79 à la mi-journée. La crainte d'une intervention de Tokyo a freiné la hausse du dollar.",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://oanda.jp/lab-education/market_news/mn_1051027_202612291206"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884876.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le Nikkei ouvre entre +0,4 % et +1,5 %. Résultat : +0,6 %, à 60 295.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit au-dessus de 60 000. Résultat : 60 755,81.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : Advantest fait mieux que le Nikkei. Résultat : vrai à la pause (+2,8 % contre +1,0 %), et le titre était toujours le premier soutien de l'indice vers 6 h 50 (heure de Paris). Son cours de clôture n'a pas été trouvé.",
+       "v": "mixte",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884873.html"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884900.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le Nikkei monte plus que le Topix. Résultat : +1,35 % contre +1,02 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le dollar-yen reste entre 161,8 et 163,3, sans intervention. Résultat : entre 162,55 et 162,79 à la mi-journée, puis vers 162,75 à 7 h 30.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "OANDA Japon",
+         "u": "https://oanda.jp/lab-education/market_news/mn_1051027_202612291206"
+        },
+        {
+         "n": "dpa-AFX",
+         "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet/70708530"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 5 confirmées, 1 en partie. Les futures de la nuit (60 750) donnaient presque exactement le niveau de clôture.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le rebond des puces à New York s'est bien transmis à Tokyo. Cette fois, le reste du marché a suivi, contrairement à lundi.",
+       "s": [
+        {
+         "n": "TheStreet",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884921.html"
+        }
+       ]
+      },
+      {
+       "t": "Mercredi est la dernière séance de l'année à Tokyo. Le dollar-yen reste proche de 163, la zone où une intervention est redoutée.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261229/884876.html"
+        },
+        {
+         "n": "dpa-AFX",
+         "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet/70708530"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-29T06:50:13Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'ASX 200 gagne 0,57 % à 9 078 points. C'est sa septième hausse de suite, malgré la frappe américaine sur Cuba.",
+       "s": [
+        {
+         "n": "Beloud",
+         "u": "https://www.beloud.com/news/154574656"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        }
+       ]
+      },
+      {
+       "t": "L'élan s'est vite calmé : l'indice a touché environ 9 108 en début de séance (+0,9 %), puis il est resté presque toute la journée entre 9 062 et 9 093.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Stocks Down Under",
+         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
+        }
+       ]
+      },
+      {
+       "t": "Les terres rares ont brillé : Lynas gagne 3,6 %, après une pointe à +7,3 % le matin. Le marché craint que Pékin limite ses ventes pour répondre à la loi américaine sur les puces.",
+       "s": [
+        {
+         "n": "Beloud",
+         "u": "https://www.beloud.com/news/154574656"
+        },
+        {
+         "n": "Finimize",
+         "u": "https://finimize.com/content/australian-shares-rise-for-a-seventh-straight-session"
+        },
+        {
+         "n": "ShareCafe",
+         "u": "https://www.sharecafe.com.au/2026/12/29/australian-shares-extend-rally-as-rare-earths-surge/"
+        }
+       ]
+      },
+      {
+       "t": "Les banques ont soutenu l'indice : Commonwealth Bank gagnait environ 1 % à la mi-journée.",
+       "s": [
+        {
+         "n": "ShareCafe",
+         "u": "https://www.sharecafe.com.au/2026/12/29/australian-shares-extend-rally-as-rare-earths-surge/"
+        }
+       ]
+      },
+      {
+       "t": "Fortescue (minerai de fer) perd environ 3,2 % et Liontown (lithium) 5,65 %, la plus forte baisse de l'ASX 200. En tête : Meridian Energy, +5 %.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD a peu bougé, vers 0,651. Il est resté entre 0,650 et 0,652 dans nos relevés.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : l'ASX 200 entre 9 000 et 9 108 après le premier quart d'heure. Résultat : 9 105,9 à 0 h 21 (heure de Paris), tout en haut de la fourchette.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Stocks Down Under",
+         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit au-dessus de 9 000. Résultat : 9 078.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        },
+        {
+         "n": "Beloud",
+         "u": "https://www.beloud.com/news/154574656"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : Northern Star et Evolution font moins bien que l'ASX 200. Résultat : vrai pour Evolution en début de séance (−1,1 %), comme pour l'indice des mines d'or (−0,9 %). Nous n'avons pas trouvé leurs clôtures, ni de cours pour Northern Star.",
+       "v": "mixte",
+       "s": [
+        {
+         "n": "Stocks Down Under",
+         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : Lynas fait mieux que l'ASX 200. Résultat : +3,6 % contre +0,57 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Beloud",
+         "u": "https://www.beloud.com/news/154574656"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'AUD/USD reste entre 0,647 et 0,655. Résultat : entre 0,650 et 0,652.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 5 confirmées, 1 en partie. Les 9 000 points ont tenu sans être testés.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        }
+       ]
+      },
+      {
+       "t": "La hausse est portée par les banques et les terres rares, pas par les grandes mines. Si le minerai de fer continue de baisser, l'indice perdra un de ses moteurs.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        },
+        {
+         "n": "ShareCafe",
+         "u": "https://www.sharecafe.com.au/2026/12/29/australian-shares-extend-rally-as-rare-earths-surge/"
+        },
+        {
+         "n": "Stocks Down Under",
+         "u": "https://stocksdownunder.com/asx-200-morning-snapshot-29-december-2026/"
         }
        ]
       }
@@ -4551,205 +4343,6 @@
   },
   {
    "at": "2026-12-29T22:50:15Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Mardi, l'ASX 200 a gagné 0,57 % à 9 078 points, sa septième hausse de suite. Les banques et les terres rares ont porté l'indice, pas les mines de fer.",
-       "s": [
-        {
-         "n": "Beloud",
-         "u": "https://www.beloud.com/news/154574656"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        }
-       ]
-      },
-      {
-       "t": "Depuis, New York a baissé : S&P 500 −0,34 % et Nasdaq −0,61 %, à cause d'Alphabet et des puces. Le Dow Jones est resté presque stable (−0,05 %).",
-       "s": [
-        {
-         "n": "AP (WPTF)",
-         "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
-        }
-       ]
-      },
-      {
-       "t": "Le minerai de fer a chuté de 2,32 % mardi en Chine, à 611 yuans la tonne. Il a touché son plus bas depuis quatre ans : le marché craint que les aciéries chinoises réduisent leur production.",
-       "s": [
-        {
-         "n": "Shanghai Metals Market",
-         "u": "https://news.metal.com/newscontent/N2PBXRFHCOIJLKPATL6L775JYCAYCCDVO3WF7QA-mmi-daily-iron-ore-index-prices-for-29th-december-2026"
-        },
-        {
-         "n": "Squawk News",
-         "u": "https://squawknews.com/news/1169061-dalian-iron-ore-hits-4-year-low-as-coking-coal-costs-spur-steel-output-cut-fears"
-        }
-       ]
-      },
-      {
-       "t": "L'or a perdu 1,4 %, vers 3 554 $ l'once, et le pétrole WTI 1,2 %, à 78,93 $. Le dollar fort et des taux américains au-dessus de 5 % pèsent sur l'or.",
-       "s": [
-        {
-         "n": "Motley Fool Australie",
-         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD a cédé 0,25 % et repasse juste sous 0,65, vers 0,6495.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
-        },
-        {
-         "n": "Khanlist",
-         "u": "https://khanlist.com/story/asx-set-to-rise-stocks-drop-on-wall-street-as-big-tech-db45c601"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "L'ASX 200 se situe entre −0,25 % et +0,35 % après le premier quart d'heure (9 055 à 9 110). Les futures annoncent +12 points, soit environ +0,15 %.",
-       "s": [
-        {
-         "n": "Motley Fool Australie",
-         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
-        },
-        {
-         "n": "Archyde",
-         "u": "https://www.archyde.com/asx-200-extends-winning-streak-seven-sessions-futures-point/"
-        }
-       ]
-      },
-      {
-       "t": "Il finit entre 9 030 et 9 108. Une huitième hausse est possible, mais le fer en baisse, la technologie américaine et des dividendes détachés limitent l'élan. 9 108 est le plus haut de mardi.",
-       "s": [
-        {
-         "n": "Motley Fool Australie",
-         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
-        },
-        {
-         "n": "Shanghai Metals Market",
-         "u": "https://news.metal.com/newscontent/N2PBXRFHCOIJLKPATL6L775JYCAYCCDVO3WF7QA-mmi-daily-iron-ore-index-prices-for-29th-december-2026"
-        },
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'ASX 200 fait mieux que le Nikkei. Les futures montent un peu à Sydney et reculent un peu à Tokyo, plus exposée aux puces.",
-       "s": [
-        {
-         "n": "Motley Fool Australie",
-         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
-        },
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16378.html"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD reste entre 0,646 et 0,653 jusqu'à 7 h 30 (heure de Paris). Le marché attend surtout le compte rendu de la Fed, mercredi soir.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
-        },
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0 h (heure de Paris) : ouverture ; clôture vers 6 h. Jeudi, la séance sera raccourcie : fin à 14 h 10 à Sydney, soit 4 h 10 à Paris.",
-       "s": [
-        {
-         "n": "ASX",
-         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-        }
-       ]
-      },
-      {
-       "t": "BHP, Rio Tinto et Fortescue après la chute du minerai de fer. Fortescue a déjà perdu environ 3,2 % mardi.",
-       "s": [
-        {
-         "n": "Shanghai Metals Market",
-         "u": "https://news.metal.com/newscontent/N2PBXRFHCOIJLKPATL6L775JYCAYCCDVO3WF7QA-mmi-daily-iron-ore-index-prices-for-29th-december-2026"
-        },
-        {
-         "n": "Investing.com",
-         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
-        }
-       ]
-      },
-      {
-       "t": "Goodman, Transurban et Charter Hall se négocient sans leur dividende à partir d'aujourd'hui. Leur cours peut baisser d'autant à l'ouverture : c'est mécanique, pas une mauvaise nouvelle.",
-       "s": [
-        {
-         "n": "Motley Fool Australie",
-         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux : 9 000 en bas et 9 108 en haut pour l'ASX 200 ; 0,65 pour l'AUD/USD, qui vient de passer dessous.",
-       "s": [
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
-        }
-       ]
-      },
-      {
-       "t": "Le pétrole rouvre à minuit. Tard mardi, un pétrolier a été touché près du détroit d'Ormuz et les Houthis ont demandé l'évacuation des ports saoudiens de la mer Rouge.",
-       "s": [
-        {
-         "n": "Financial Juice (Ormuz)",
-         "u": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice (mer Rouge)",
-         "u": "https://www.financialjuice.com/News/9910947/Yemens-Houthi-run-humanitarian-operations-coordination-centre-calls-for-immediate-evacuation-of-all-Saudi-ports-on-Red-Sea-statement.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-29T22:50:15Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -4944,316 +4537,197 @@
    ]
   },
   {
-   "at": "2026-12-30T06:51:17Z",
-   "slot": "close-syd",
+   "at": "2026-12-29T22:50:15Z",
+   "slot": "pre-syd",
    "blocks": [
     {
-     "title": "La séance",
+     "title": "Ce qui s'est passé",
      "points": [
       {
-       "t": "L'ASX 200 finit presque inchangé : −0,02 % à 9 075,8. Sa série de sept hausses s'arrête, pour deux points.",
+       "t": "Mardi, l'ASX 200 a gagné 0,57 % à 9 078 points, sa septième hausse de suite. Les banques et les terres rares ont porté l'indice, pas les mines de fer.",
        "s": [
         {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+         "n": "Beloud",
+         "u": "https://www.beloud.com/news/154574656"
         },
         {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'indice est descendu vers 9 040 en début de séance, puis il a remonté presque toute sa baisse jusqu'à la clôture.",
-       "s": [
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'immobilier, l'or et la technologie ont pesé. Une partie de la baisse de l'immobilier est mécanique : plusieurs sociétés se négociaient sans leur dividende.",
-       "s": [
-        {
          "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        }
+       ]
+      },
+      {
+       "t": "Depuis, New York a baissé : S&P 500 −0,34 % et Nasdaq −0,61 %, à cause d'Alphabet et des puces. Le Dow Jones est resté presque stable (−0,05 %).",
+       "s": [
+        {
+         "n": "AP (WPTF)",
+         "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
         },
         {
-         "n": "Kalkine Media",
-         "u": "https://kalkinemedia.com/au/news/market-updates/asx-lunch-wrap-30-dec-2026-asx-200-dips-at-midday-as-miners-fall-and-nasdaq-weakness-lingers"
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
         }
        ]
       },
       {
-       "t": "Plus fortes baisses : Centuria Capital (environ −7,7 %), Champion Iron (environ −6,7 %) et Growthpoint Properties (−5,4 %).",
+       "t": "Le minerai de fer a chuté de 2,32 % mardi en Chine, à 611 yuans la tonne. Il a touché son plus bas depuis quatre ans : le marché craint que les aciéries chinoises réduisent leur production.",
        "s": [
         {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
-        }
-       ]
-      },
-      {
-       "t": "Plus fortes hausses : DroneShield (+3,75 %) et Iluka Resources (+3,7 %). En séance, les supermarchés Woolworths et Coles résistaient aussi.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+         "n": "Shanghai Metals Market",
+         "u": "https://news.metal.com/newscontent/N2PBXRFHCOIJLKPATL6L775JYCAYCCDVO3WF7QA-mmi-daily-iron-ore-index-prices-for-29th-december-2026"
         },
         {
-         "n": "Kalkine Media",
-         "u": "https://kalkinemedia.com/au/news/market-updates/asx-lunch-wrap-30-dec-2026-asx-200-dips-at-midday-as-miners-fall-and-nasdaq-weakness-lingers"
+         "n": "Squawk News",
+         "u": "https://squawknews.com/news/1169061-dalian-iron-ore-hits-4-year-low-as-coking-coal-costs-spur-steel-output-cut-fears"
         }
        ]
       },
       {
-       "t": "L'AUD/USD bouge à peine, vers 0,65. Le dollar fort le freine, avant le compte rendu de la Fed ce soir.",
+       "t": "L'or a perdu 1,4 %, vers 3 554 $ l'once, et le pétrole WTI 1,2 %, à 78,93 $. Le dollar fort et des taux américains au-dessus de 5 % pèsent sur l'or.",
        "s": [
         {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
+         "n": "Motley Fool Australie",
+         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
         },
         {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/australian-dollar-declines-below-06500-ahead-of-fed-minutes-202612300141"
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD a cédé 0,25 % et repasse juste sous 0,65, vers 0,6495.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+        },
+        {
+         "n": "Khanlist",
+         "u": "https://khanlist.com/story/asx-set-to-rise-stocks-drop-on-wall-street-as-big-tech-db45c601"
         }
        ]
       }
      ]
     },
     {
-     "title": "Prévisions vs résultats",
+     "title": "Ce qui pourrait se passer",
      "points": [
       {
-       "t": "Prévu : l'ASX 200 entre 9 055 et 9 110 après le premier quart d'heure. Résultat : entre 9 063 et 9 074 dans nos relevés.",
-       "v": "ok",
+       "t": "L'ASX 200 se situe entre −0,25 % et +0,35 % après le premier quart d'heure (9 055 à 9 110). Les futures annoncent +12 points, soit environ +0,15 %.",
        "s": [
         {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit entre 9 030 et 9 108. Résultat : 9 075,8. La huitième hausse, jugée possible, a été manquée de peu.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (relevés)",
-         "u": "https://mullls.github.io/Flying/"
+         "n": "Motley Fool Australie",
+         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
         },
         {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+         "n": "Archyde",
+         "u": "https://www.archyde.com/asx-200-extends-winning-streak-seven-sessions-futures-point/"
         }
        ]
       },
       {
-       "t": "Prévu : l'ASX 200 fait mieux que le Nikkei. Résultat : −0,02 % contre +0,50 %. Tokyo a mieux résisté que prévu à la baisse des puces.",
-       "v": "ko",
+       "t": "Il finit entre 9 030 et 9 108. Une huitième hausse est possible, mais le fer en baisse, la technologie américaine et des dividendes détachés limitent l'élan. 9 108 est le plus haut de mardi.",
        "s": [
         {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+         "n": "Motley Fool Australie",
+         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
         },
         {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : l'AUD/USD reste entre 0,646 et 0,653 jusqu'à 7 h 30. Résultat : entre 0,6495 et 0,651 dans nos relevés.",
-       "v": "ok",
-       "s": [
+         "n": "Shanghai Metals Market",
+         "u": "https://news.metal.com/newscontent/N2PBXRFHCOIJLKPATL6L775JYCAYCCDVO3WF7QA-mmi-daily-iron-ore-index-prices-for-29th-december-2026"
+        },
         {
          "n": "Flying (relevés)",
          "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'ASX 200 fait mieux que le Nikkei. Les futures montent un peu à Sydney et reculent un peu à Tokyo, plus exposée aux puces.",
+       "s": [
+        {
+         "n": "Motley Fool Australie",
+         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
+        },
+        {
+         "n": "Radio Nikkei",
+         "u": "https://www.radionikkei.jp/marketpress/post_16378.html"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD reste entre 0,646 et 0,653 jusqu'à 7 h 30 (heure de Paris). Le marché attend surtout le compte rendu de la Fed, mercredi soir.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
         }
        ]
       }
      ]
     },
     {
-     "title": "Ce qu'on en retient",
+     "title": "À regarder",
      "points": [
       {
-       "t": "3 prévisions sur 4 confirmées. Les niveaux étaient bons, mais la comparaison avec Tokyo était fausse.",
+       "t": "0 h (heure de Paris) : ouverture ; clôture vers 6 h. Jeudi, la séance sera raccourcie : fin à 14 h 10 à Sydney, soit 4 h 10 à Paris.",
+       "s": [
+        {
+         "n": "ASX",
+         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+        }
+       ]
+      },
+      {
+       "t": "BHP, Rio Tinto et Fortescue après la chute du minerai de fer. Fortescue a déjà perdu environ 3,2 % mardi.",
+       "s": [
+        {
+         "n": "Shanghai Metals Market",
+         "u": "https://news.metal.com/newscontent/N2PBXRFHCOIJLKPATL6L775JYCAYCCDVO3WF7QA-mmi-daily-iron-ore-index-prices-for-29th-december-2026"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://in.investing.com/news/stock-market-news/australia-shares-higher-at-close-of-trade-spasx-200-up-057-5774544"
+        }
+       ]
+      },
+      {
+       "t": "Goodman, Transurban et Charter Hall se négocient sans leur dividende à partir d'aujourd'hui. Leur cours peut baisser d'autant à l'ouverture : c'est mécanique, pas une mauvaise nouvelle.",
+       "s": [
+        {
+         "n": "Motley Fool Australie",
+         "u": "https://fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : 9 000 en bas et 9 108 en haut pour l'ASX 200 ; 0,65 pour l'AUD/USD, qui vient de passer dessous.",
        "s": [
         {
          "n": "Flying (relevés)",
          "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Il y a eu plus de baisses (600) que de hausses (414) : le marché était un peu plus faible que l'indice ne le montre.",
-       "s": [
-        {
-         "n": "Investing.com",
-         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-30T06:51:17Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 gagne 0,50 % à 61 060,46 pour la dernière séance de l'année. Le Topix, plus large, prend 0,63 % à 3 981,45.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
         },
         {
-         "n": "Kyodo (OANDA)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000714/"
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
         }
        ]
       },
       {
-       "t": "Sur 2026, le Nikkei gagne 21,3 %, sa quatrième année de hausse de suite. Il reste loin de son record de clôture de juin, 72 366.",
+       "t": "Le pétrole rouvre à minuit. Tard mardi, un pétrolier a été touché près du détroit d'Ormuz et les Houthis ont demandé l'évacuation des ports saoudiens de la mer Rouge.",
        "s": [
         {
-         "n": "BigGo Finance",
-         "u": "https://finance.biggo.jp/news/12b6a8cc-19f5-4a5a-8f6b-a6ff8c0551f8"
-        }
-       ]
-      },
-      {
-       "t": "La baisse du pétrole a soutenu le marché : le Japon importe presque toute son énergie, donc un baril moins cher l'aide.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000714/"
-        }
-       ]
-      },
-      {
-       "t": "À la pause, le transport maritime menait (+4,5 %), devant l'automobile et l'acier (environ +1,75 % chacun). Le yen faible aide Toyota et Honda.",
-       "s": [
-        {
-         "n": "Media IR",
-         "u": "https://www.media-ir.com/news/?p=193172"
+         "n": "Financial Juice (Ormuz)",
+         "u": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx?xy=rss"
         },
         {
-         "n": "Zaikei (Fisco)",
-         "u": "https://zaikei.co.jp/article/20261230/885032.html"
-        }
-       ]
-      },
-      {
-       "t": "Les puces ont freiné l'indice : à la pause, Tokyo Electron et Advantest lui retiraient environ 104 points à eux deux.",
-       "s": [
-        {
-         "n": "Media IR",
-         "u": "https://www.media-ir.com/news/?p=193172"
-        }
-       ]
-      },
-      {
-       "t": "Le yen s'est un peu repris : le dollar est descendu jusqu'à 162,05 yens, puis il est remonté vers 162,5.",
-       "s": [
-        {
-         "n": "Bloomberg (Swissinfo)",
-         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
-        },
-        {
-         "n": "ZaiFX",
-         "u": "https://zai.diamond.jp/articles/-/501610"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le Nikkei ouvre entre 60 391 et 60 999. Résultat : 60 564,52, soit environ −0,3 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://zaikei.co.jp/article/20261230/885032.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit l'année au-dessus de 60 000. Résultat : 61 060,46, avec plus de 1 000 points de marge.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le Nikkei fait moins bien que le Topix. Résultat : +0,50 % contre +0,63 %. Les puces ont bien pesé, comme attendu.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
-        },
-        {
-         "n": "Media IR",
-         "u": "https://www.media-ir.com/news/?p=193172"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le dollar-yen reste entre 162,0 et 163,2 jusqu'à 7 h 30. Résultat : il est resté dans la zone, mais de peu, avec un plus bas à 162,05.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Bloomberg (Swissinfo)",
-         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
-        },
-        {
-         "n": "ZaiFX",
-         "u": "https://zai.diamond.jp/articles/-/501610"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "4 prévisions sur 4 confirmées. La hausse ne dépendait pas des puces : à la pause, 28 secteurs sur 33 montaient.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
-        },
-        {
-         "n": "Media IR",
-         "u": "https://www.media-ir.com/news/?p=193172"
-        }
-       ]
-      },
-      {
-       "t": "Tokyo est fermée jusqu'au 3 janvier. Le yen, lui, continue de s'échanger : avec moins d'acteurs présents, ses mouvements peuvent être plus brusques.",
-       "s": [
-        {
-         "n": "Newsquawk",
-         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-        },
-        {
-         "n": "Bloomberg (Swissinfo)",
-         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+         "n": "Financial Juice (mer Rouge)",
+         "u": "https://www.financialjuice.com/News/9910947/Yemens-Houthi-run-humanitarian-operations-coordination-centre-calls-for-immediate-evacuation-of-all-Saudi-ports-on-Red-Sea-statement.aspx?xy=rss"
         }
        ]
       }
@@ -5474,6 +4948,324 @@
    ]
   },
   {
+   "at": "2026-12-30T06:51:17Z",
+   "slot": "close-tyo",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Le Nikkei 225 gagne 0,50 % à 61 060,46 pour la dernière séance de l'année. Le Topix, plus large, prend 0,63 % à 3 981,45.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Kyodo (OANDA)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000714/"
+        }
+       ]
+      },
+      {
+       "t": "Sur 2026, le Nikkei gagne 21,3 %, sa quatrième année de hausse de suite. Il reste loin de son record de clôture de juin, 72 366.",
+       "s": [
+        {
+         "n": "BigGo Finance",
+         "u": "https://finance.biggo.jp/news/12b6a8cc-19f5-4a5a-8f6b-a6ff8c0551f8"
+        }
+       ]
+      },
+      {
+       "t": "La baisse du pétrole a soutenu le marché : le Japon importe presque toute son énergie, donc un baril moins cher l'aide.",
+       "s": [
+        {
+         "n": "Kyodo (OANDA)",
+         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000714/"
+        }
+       ]
+      },
+      {
+       "t": "À la pause, le transport maritime menait (+4,5 %), devant l'automobile et l'acier (environ +1,75 % chacun). Le yen faible aide Toyota et Honda.",
+       "s": [
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261230/885032.html"
+        }
+       ]
+      },
+      {
+       "t": "Les puces ont freiné l'indice : à la pause, Tokyo Electron et Advantest lui retiraient environ 104 points à eux deux.",
+       "s": [
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        }
+       ]
+      },
+      {
+       "t": "Le yen s'est un peu repris : le dollar est descendu jusqu'à 162,05 yens, puis il est remonté vers 162,5.",
+       "s": [
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        },
+        {
+         "n": "ZaiFX",
+         "u": "https://zai.diamond.jp/articles/-/501610"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le Nikkei ouvre entre 60 391 et 60 999. Résultat : 60 564,52, soit environ −0,3 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://zaikei.co.jp/article/20261230/885032.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit l'année au-dessus de 60 000. Résultat : 61 060,46, avec plus de 1 000 points de marge.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le Nikkei fait moins bien que le Topix. Résultat : +0,50 % contre +0,63 %. Les puces ont bien pesé, comme attendu.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le dollar-yen reste entre 162,0 et 163,2 jusqu'à 7 h 30. Résultat : il est resté dans la zone, mais de peu, avec un plus bas à 162,05.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        },
+        {
+         "n": "ZaiFX",
+         "u": "https://zai.diamond.jp/articles/-/501610"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 4 confirmées. La hausse ne dépendait pas des puces : à la pause, 28 secteurs sur 33 montaient.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Media IR",
+         "u": "https://www.media-ir.com/news/?p=193172"
+        }
+       ]
+      },
+      {
+       "t": "Tokyo est fermée jusqu'au 3 janvier. Le yen, lui, continue de s'échanger : avec moins d'acteurs présents, ses mouvements peuvent être plus brusques.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Bloomberg (Swissinfo)",
+         "u": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T06:51:17Z",
+   "slot": "close-syd",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'ASX 200 finit presque inchangé : −0,02 % à 9 075,8. Sa série de sept hausses s'arrête, pour deux points.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'indice est descendu vers 9 040 en début de séance, puis il a remonté presque toute sa baisse jusqu'à la clôture.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "L'immobilier, l'or et la technologie ont pesé. Une partie de la baisse de l'immobilier est mécanique : plusieurs sociétés se négociaient sans leur dividende.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Kalkine Media",
+         "u": "https://kalkinemedia.com/au/news/market-updates/asx-lunch-wrap-30-dec-2026-asx-200-dips-at-midday-as-miners-fall-and-nasdaq-weakness-lingers"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes baisses : Centuria Capital (environ −7,7 %), Champion Iron (environ −6,7 %) et Growthpoint Properties (−5,4 %).",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        }
+       ]
+      },
+      {
+       "t": "Plus fortes hausses : DroneShield (+3,75 %) et Iluka Resources (+3,7 %). En séance, les supermarchés Woolworths et Coles résistaient aussi.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Kalkine Media",
+         "u": "https://kalkinemedia.com/au/news/market-updates/asx-lunch-wrap-30-dec-2026-asx-200-dips-at-midday-as-miners-fall-and-nasdaq-weakness-lingers"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD bouge à peine, vers 0,65. Le dollar fort le freine, avant le compte rendu de la Fed ce soir.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "FXStreet",
+         "u": "https://www.fxstreet.com/news/australian-dollar-declines-below-06500-ahead-of-fed-minutes-202612300141"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : l'ASX 200 entre 9 055 et 9 110 après le premier quart d'heure. Résultat : entre 9 063 et 9 074 dans nos relevés.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit entre 9 030 et 9 108. Résultat : 9 075,8. La huitième hausse, jugée possible, a été manquée de peu.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'ASX 200 fait mieux que le Nikkei. Résultat : −0,02 % contre +0,50 %. Tokyo a mieux résisté que prévu à la baisse des puces.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        },
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'AUD/USD reste entre 0,646 et 0,653 jusqu'à 7 h 30. Résultat : entre 0,6495 et 0,651 dans nos relevés.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "3 prévisions sur 4 confirmées. Les niveaux étaient bons, mais la comparaison avec Tokyo était fausse.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Il y a eu plus de baisses (600) que de hausses (414) : le marché était un peu plus faible que l'indice ne le montre.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://uk.investing.com/news/stock-market-news/australia-shares-lower-at-close-of-trade-spasx-200-down-002-5054805"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": "2026-12-30T13:49:35Z",
    "slot": "pre-ny",
    "blocks": [
@@ -5684,63 +5476,280 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-30T16:57:02Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "L'Europe finit en légère hausse : FTSE 100 à 10 948,6 (+0,03 %), CAC 40 à 8 405,0 (+0,11 %), Euro Stoxx 50 à 6 311,3 (+0,23 %).",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "ABC Bourse",
+         "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-hausse-symbolique-avant-les-minutes-de-la_708228"
+        }
+       ]
+      },
+      {
+       "t": "Le DAX termine 2026 à 26 585,1 (+0,35 %), sa huitième hausse de suite. Il gagne 8,6 % sur l'année et reste à environ 1,6 % de son record de 27 002.",
+       "s": [
+        {
+         "n": "dpa-AFX (Finanzen.net)",
+         "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
+        },
+        {
+         "n": "Aktiencheck",
+         "u": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+        }
+       ]
+      },
+      {
+       "t": "Encore une fois, le meilleur niveau a été atteint tôt. Le CAC 40 a touché vers 8 421, son plus haut depuis trois mois, et le FTSE 100 environ 10 990. Les gains ont ensuite fondu avant la Fed.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-091810887.html"
+        }
+       ]
+      },
+      {
+       "t": "À Paris, Kering finit dernier du CAC 40 (−2,1 %). Selon le Financial Times, son directeur général a comparé les plus gros clients du groupe à des vaches à traire. Il s'est excusé dans l'après-midi.",
+       "s": [
+        {
+         "n": "ABC Bourse",
+         "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-hausse-symbolique-avant-les-minutes-de-la_708228"
+        },
+        {
+         "n": "BBC",
+         "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+         "n": "MoneyVox",
+         "u": "https://www.moneyvox.fr/bourse/actualites/111929/bourse-de-paris-le-cac-40-atone-kering-souffre"
+        }
+       ]
+      },
+      {
+       "t": "À Londres, vers midi, Reckitt gagnait 1,7 % après un accord pouvant atteindre 425 millions de dollars sur ses procès américains. RS Group perdait 8,4 % à cause d'une cyberattaque.",
+       "s": [
+        {
+         "n": "Share Talk",
+         "u": "https://www.share-talk.com/ftse-100-holds-above-10960-at-midday-as-reckitt-shares-climb/"
+        },
+        {
+         "n": "Investing.com (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-091810887.html"
+        }
+       ]
+      },
+      {
+       "t": "À Francfort, SAP mène (+1,2 %), devant Continental (+0,9 %). Hochtief est la plus forte baisse (−0,9 %).",
+       "s": [
+        {
+         "n": "Finanzen.net",
+         "u": "https://www.finanzen.net/nachricht/aktien/freundlicher-handel-in-frankfurt-dax-zeigt-sich-am-nachmittag-fester-16138102"
+        },
+        {
+         "n": "dpa-AFX (Finanzen.net)",
+         "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le DAX ouvre entre 26 494 et 26 600. Résultat : 26 541,2, soit +0,18 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Finanzen.net",
+         "u": "https://www.finanzen.net/nachricht/aktien/freundlicher-handel-in-frankfurt-dax-zeigt-sich-am-nachmittag-fester-16138102"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit l'année sur une huitième hausse, au-dessus de 26 493,6. Résultat : 26 585,1. Les ventes de fin d'année redoutées n'ont pas eu lieu.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "dpa-AFX (Finanzen.net)",
+         "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
+        },
+        {
+         "n": "Aktiencheck",
+         "u": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le FTSE 100 entre 10 923 et 10 978 après le premier quart d'heure. Résultat : environ 10 981 dans nos relevés, soit 3 points au-dessus de la zone. Le départ a été un peu plus fort que prévu.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le FTSE 100 finit entre 10 890 et 11 000. Résultat : 10 948,6, en plein milieu de la zone.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'EUR/USD reste entre 1,059 et 1,067 jusqu'à 17 h 30. Résultat : entre 1,060 et 1,063 dans nos relevés.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 5 confirmées, 1 démentie de peu. L'idée d'un marché prudent avant la Fed était la bonne.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "dpa-AFX (Finanzen.net)",
+         "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
+        }
+       ]
+      },
+      {
+       "t": "La livre est près de son plus bas depuis un an, vers 1,271 dollar à midi. Le dollar est fort, et les prix des logements britanniques ont reculé de 0,4 % en décembre, contre −0,1 % attendu.",
+       "s": [
+        {
+         "n": "Share Talk",
+         "u": "https://www.share-talk.com/ftse-100-holds-above-10960-at-midday-as-reckitt-shares-climb/"
+        },
+        {
+         "n": "Investing.com (Yahoo Finance)",
+         "u": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-091810887.html"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+        }
+       ]
+      },
+      {
+       "t": "Londres et Paris ont fermé avant le compte rendu de la Fed (20 h). Elles y réagiront jeudi, dans une séance écourtée et sans Francfort, fermée jusqu'au lundi 4 janvier.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+        },
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Aktiencheck",
+         "u": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-30T13:49:35Z",
+  "at": "2026-12-30T16:57:02Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Tout le monde attend la Fed : le compte rendu de sa réunion de décembre sort à 20 h (heure de Paris). Le marché voit 85 % de chances d'une hausse de taux en janvier.",
+      "t": "L'Europe finit en petite hausse, et le DAX clôt 2026 sur un gain de 8,6 %. Tout le monde attend le compte rendu de la Fed, à 20 h (heure de Paris).",
       "s": [
+       {
+        "n": "dpa-AFX (Finanzen.net)",
+        "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
+       },
+       {
+        "n": "ABC Bourse",
+        "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-hausse-symbolique-avant-les-minutes-de-la_708228"
+       },
        {
         "n": "Newsquawk",
         "u": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
-       },
-       {
-        "n": "Link Newspaper",
-        "u": "https://thelinkpaper.ca/us-10-year-treasury-yield-tops-5-07-as-investors-await-fed-minutes-for-clues-on-january-rate-hike/"
        }
       ]
      },
      {
-      "t": "New York est attendue stable ou en légère hausse (futures S&P 500 +0,15 %, Nasdaq 100 +0,5 %), après deux séances de baisse de la technologie.",
-      "s": [
-       {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-       },
-       {
-        "n": "Reuters (WHTC)",
-        "u": "https://whtc.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/"
-       }
-      ]
-     },
-     {
-      "t": "L'Europe monte un peu. Le DAX finit 2026 sur une hausse d'environ 0,35 %, vers 26 585, et Francfort est maintenant fermée jusqu'à l'an prochain.",
+      "t": "New York baisse pour l'instant : vers 17 h 55, le S&P 500 perd 0,6 %, vers 7 349, et le Nasdaq 0,65 %. Le Dow Jones cède 0,7 %.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "Reuters (onvista)",
-        "u": "https://onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
        }
       ]
      },
      {
-      "t": "Le dollar reste près de son plus haut depuis 22 mois : EUR/USD vers 1,061, et la livre est au plus bas depuis un an.",
+      "t": "L'activité des entreprises à Chicago déçoit : 53,9, contre environ 56 attendu. Au-dessus de 50, elle progresse encore, mais moins vite qu'en novembre (57,4).",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx?xy=rss"
+       },
+       {
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+       }
+      ]
+     },
+     {
+      "t": "Le pétrole WTI recule d'environ 2,7 %, vers 76,8 $. Les stocks américains ont augmenté de près de 5 millions de barils, contre 0,5 million attendu.",
+      "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9911827/EIA-Crude-Oil-Inventories-Actual-496M-Forecast-05M-Previous-0828M.aspx?xy=rss"
+       },
+       {
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar reste près de son plus haut depuis 22 mois. L'EUR/USD est vers 1,060, et la livre est près de son plus bas depuis un an.",
       "s": [
        {
         "n": "Reuters (Devdiscourse)",
         "u": "https://www.devdiscourse.com/article/international/4027028-global-markets-world-stocks-dollar-steady-ahead-of-fed-minutes"
        },
        {
-        "n": "Investing.com",
-        "u": "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186"
+        "n": "Investing.com (Yahoo Finance)",
+        "u": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-091810887.html"
        },
        {
         "n": "Flying (relevés)",
@@ -5754,16 +5763,7 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "Tokyo : le Nikkei a gagné 0,50 % à 61 060,46 pour sa dernière séance de 2026.",
-      "s": [
-       {
-        "n": "Zaikei (Fisco)",
-        "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
-       }
-      ]
-     },
-     {
-      "t": "Sydney : l'ASX 200 a fini stable à 9 075,8 (−0,02 %), après sept hausses de suite.",
+      "t": "L'ASX 200 finit stable (−0,02 % à 9 075,8), après sept hausses de suite. L'immobilier, l'or et la technologie ont pesé.",
       "s": [
        {
         "n": "Investing.com",
@@ -5772,15 +5772,15 @@
       ]
      },
      {
-      "t": "Le Japon n'est pas intervenu sur le yen entre le 27 novembre et le 28 décembre : 0 yen dépensé. Le dollar-yen était vers 162,5 ce matin.",
+      "t": "Le Nikkei gagne 0,50 % à 61 060,5 pour sa dernière séance de 2026. Tokyo est maintenant fermée jusqu'au 3 janvier.",
       "s": [
        {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9911534/Japans-currency-intervention-amounted-to-0-Yen-from-November-27th-to-December-28th---MoF.aspx?xy=rss"
+        "n": "Zaikei (Fisco)",
+        "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
        },
        {
-        "n": "Reuters (Devdiscourse)",
-        "u": "https://www.devdiscourse.com/article/international/4027028-global-markets-world-stocks-dollar-steady-ahead-of-fed-minutes"
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
        }
       ]
      }
@@ -5790,33 +5790,32 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Vers 14 h 45, le FTSE 100 gagne 0,1 % à 10 958 et le CAC 40 est stable à 8 399. Ils ferment à 17 h 30.",
+      "t": "FTSE 100 +0,03 % à 10 948,6, CAC 40 +0,11 % à 8 405,0, DAX +0,35 % à 26 585,1. Les gains du matin ont en partie fondu.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "L'inflation espagnole ralentit à 3,5 % en décembre, contre 3,7 % attendu et 4,1 % avant. C'est plutôt un frein pour l'euro.",
-      "s": [
-       {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
        },
        {
-        "n": "investingLive",
-        "u": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/"
+        "n": "ABC Bourse",
+        "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-hausse-symbolique-avant-les-minutes-de-la_708228"
+       },
+       {
+        "n": "dpa-AFX (Finanzen.net)",
+        "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
        }
       ]
      },
      {
-      "t": "À Paris, l'action Kering (Gucci) baisse après des propos de son patron sur les clients les plus dépensiers.",
+      "t": "Kering finit dernier du CAC 40 (−2,1 %), après des propos de son directeur général sur ses plus gros clients. SAP mène le DAX (+1,2 %).",
       "s": [
        {
-        "n": "BBC",
-        "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+        "n": "ABC Bourse",
+        "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-hausse-symbolique-avant-les-minutes-de-la_708228"
+       },
+       {
+        "n": "Finanzen.net",
+        "u": "https://www.finanzen.net/nachricht/aktien/freundlicher-handel-in-frankfurt-dax-zeigt-sich-am-nachmittag-fester-16138102"
        }
       ]
      }
@@ -5826,7 +5825,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "Mardi : S&P 500 −0,34 % à 7 393,4, Nasdaq −0,61 %, Dow Jones −0,05 %. Alphabet et les puces ont pesé.",
+      "t": "Mardi : S&P 500 −0,34 % à 7 393,4 et Nasdaq −0,61 %, à cause des puces et d'Alphabet.",
       "s": [
        {
         "n": "TheStreet Pro",
@@ -5839,24 +5838,20 @@
       ]
      },
      {
-      "t": "Avant l'ouverture, les puces se reprennent un peu et la cybersécurité monte nettement (CrowdStrike +3,7 %). Alphabet cède encore 0,5 %.",
-      "s": [
-       {
-        "n": "Reuters (WHTC)",
-        "u": "https://whtc.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/"
-       }
-      ]
-     },
-     {
-      "t": "Le taux américain à 10 ans est vers 5,09 %, ce qui gêne surtout la technologie.",
+      "t": "Ce mercredi, vers 17 h 55, Nvidia perd 2,1 %, Meta 2,1 % et Alphabet 1,3 %. La baisse est large : les onze grands secteurs du S&P 500 reculent.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
-       },
+       }
+      ]
+     },
+     {
+      "t": "Le taux à 10 ans américain est vers 5,06 %. Le VIX, l'indice de la peur, monte à 16,3, un niveau qui reste calme.",
+      "s": [
        {
-        "n": "Link Newspaper",
-        "u": "https://thelinkpaper.ca/us-10-year-treasury-yield-tops-5-07-as-investors-await-fed-minutes-for-clues-on-january-rate-hike/"
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5866,15 +5861,20 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Sur les derniers récaps de clôture des 4 places : 14 prévisions sur 18 confirmées, 2 démenties (la hausse du FTSE 100, et Sydney devant Tokyo) et 2 sans verdict. Celles d'aujourd'hui pour Londres et New York seront jugées ce soir.",
+      "t": "Sur les derniers récaps des 4 places, 15 prévisions sur 18 sont confirmées, 2 sont démenties et 1 est sans verdict.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
-       },
+       }
+      ]
+     },
+     {
+      "t": "Détail : Tokyo 4 sur 4, Londres et l'Europe 4 sur 5, New York (mardi) 4 sur 5, Sydney 3 sur 4. Celles de New York pour ce mercredi seront jugées après 22 h.",
+      "s": [
        {
-        "n": "Zaikei (Fisco)",
-        "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
@@ -5884,16 +5884,29 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Ce soir (heure de Paris) : activité à Chicago à 15 h 45, stocks de pétrole à 16 h 30, compte rendu de la Fed à 20 h, clôture de New York à 22 h.",
+      "t": "20 h : compte rendu de la Fed. Si beaucoup de membres voulaient une hausse de taux plus forte, cela aiderait plutôt le dollar et pèserait sur la technologie. Un ton plus doux ferait l'inverse.",
       "s": [
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
        }
       ]
      },
      {
-      "t": "Jeudi : Francfort et Tokyo sont fermées, Londres ferme à 13 h 30 et Paris à 14 h. New York est ouverte ; demandes d'allocations chômage américaines à 14 h 30 (188 000 attendues, contre 181 000).",
+      "t": "S&P 500 : le bas de la zone prévue pour la clôture est à 7 342, tout près du niveau actuel. Au-dessus, 7 399 est la moyenne des 200 derniers jours.",
+      "s": [
+       {
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+       }
+      ]
+     },
+     {
+      "t": "Jeudi 31, séances écourtées : Londres ferme à 13 h 30 et Paris à 14 h (heure de Paris). Francfort et Tokyo sont fermées. À 14 h 30, inscriptions au chômage américaines, attendues à 188 000.",
       "s": [
        {
         "n": "Newsquawk",
@@ -5902,23 +5915,6 @@
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec31.2026"
-       },
-       {
-        "n": "Yahoo Finance",
-        "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-       }
-      ]
-     },
-     {
-      "t": "Niveaux : 7 399 pour le S&P 500 (moyenne des 200 derniers jours), 11 000 pour le FTSE 100 et 1,060 pour l'EUR/USD.",
-      "s": [
-       {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
-       },
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
        }
       ]
      }
