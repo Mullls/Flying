@@ -1,214 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-24T22:49:28Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Jeudi, le Nikkei 225 a gagné 0,70 % à 60 615,39 et le Topix 0,66 %. Le Nikkei a calé vers 61 000 dès les premières minutes.",
-       "s": [
-        {
-         "n": "Zaikei",
-         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        }
-       ]
-      },
-      {
-       "t": "Les futures du Nikkei montaient à 61 100 à 18 h (heure de Paris), puis ont fini la nuit à 60 700. Entre-temps, Trump a dit qu'il signerait la loi sur les puces.",
-       "s": [
-        {
-         "n": "Kabutan (relevé de 18 h)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612250022"
-        },
-        {
-         "n": "Kabutan (clôture de nuit)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612250050"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
-        }
-       ]
-      },
-      {
-       "t": "Cette loi durcit les ventes de puces d'IA à la Chine et demande aux pays alliés de limiter leurs ventes de machines pour les fabriquer. Le Japon, patrie de Tokyo Electron, est directement concerné.",
-       "s": [
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        },
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122501000079/"
-        }
-       ]
-      },
-      {
-       "t": "À New York, les fabricants de ces machines ont baissé : Applied Materials −1,5 %, Lam Research −1,2 %. Nvidia a gagné 0,7 % et le S&P 500 0,71 %.",
-       "s": [
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        },
-        {
-         "n": "Reuters (Kitco)",
-         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen est monté à 162,03 à New York sans tenir au-dessus de 162 : la crainte d'une intervention de Tokyo freine les acheteurs.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/062556"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei ouvre près de l'équilibre, entre −0,4 % et +0,5 % : les futures à 60 700 ne sont que 0,1 % au-dessus de la clôture de jeudi.",
-       "s": [
-        {
-         "n": "Kabutan (clôture de nuit)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612250050"
-        },
-        {
-         "n": "Zaikei",
-         "u": "https://www.zaikei.co.jp/article/20261224/884261.html"
-        }
-       ]
-      },
-      {
-       "t": "Il finit entre 60 200 et 61 000. Sans les investisseurs étrangers, les gros mouvements sont moins probables, et 61 000 a déjà bloqué la hausse jeudi.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        }
-       ]
-      },
-      {
-       "t": "Tokyo Electron finit en baisse et fait moins bien que le Nikkei, après l'annonce de Trump et le recul de ses concurrents américains.",
-       "s": [
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        },
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122501000079/"
-        }
-       ]
-      },
-      {
-       "t": "Le Topix fait mieux que le Nikkei : il dépend moins des puces, et les banques et la sidérurgie sont mieux orientées.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        },
-        {
-         "n": "Investing.com Japon",
-         "u": "https://jp.investing.com/news/stock-market-news/article-1798809"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste entre 161,4 et 162,2, sans intervention. Une inflation de Tokyo au-dessus de 3,2 % le ferait plutôt baisser, car le yen se renforcerait.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        },
-        {
-         "n": "Minkabu FX",
-         "u": "https://fx.minkabu.jp/news/388108"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0 h 30 (heure de Paris) : inflation de Tokyo hors produits frais, attendue à 3,2 % sur un an après 2,8 %. Au même moment, taux de chômage, attendu stable à 2,4 %.",
-       "s": [
-        {
-         "n": "Minkabu FX",
-         "u": "https://fx.minkabu.jp/news/388108"
-        }
-       ]
-      },
-      {
-       "t": "1 h (heure de Paris) : ouverture ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30. Tokyo est l'une des rares grandes places ouvertes ce vendredi.",
-       "s": [
-        {
-         "n": "Bourse de Tokyo (JPX)",
-         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux Nikkei : 61 000 en haut ; 60 300, puis 60 000 (seuil surveillé) en bas.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/035513"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen à 162 : plus il s'en approche, plus le risque d'intervention monte. Avec peu d'échanges, le mouvement pourrait être brutal.",
-       "s": [
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/062556"
-        },
-        {
-         "n": "Gaitame.com",
-         "u": "https://www.gaitame.com/media/entry/2026/12/25/073053"
-        }
-       ]
-      },
-      {
-       "t": "Signature de la loi sur les puces et réponse de Pékin, qui a promis des contre-mesures. À suivre : Tokyo Electron, Advantest et Lasertec.",
-       "s": [
-        {
-         "n": "OANDA Japon (Kyodo)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122501000079/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9907691/China-repeats-call-for-US-to-stop-politicizing-and-weaponizing-trade-and-tech-issues-and-halt-the-legislation-process---Chinese-Embassy-in-Washington.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-25T06:50:32Z",
    "slot": "close-syd",
    "blocks": [
@@ -5713,34 +5505,255 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-30T21:49:16Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Troisième baisse de suite à New York : S&P 500 −0,84 % à 7 331,4, Nasdaq −0,83 % à 24 729,8 et Dow Jones −0,98 % à 49 962,5, sous les 50 000 points.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investment Executive",
+         "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+        }
+       ]
+      },
+      {
+       "t": "La baisse est large : environ 86 % des valeurs du S&P 500 reculent, et ses onze secteurs aussi. Les matériaux (−1,5 %) et la communication (−1,4 %) sont les plus faibles. La santé et la consommation discrétionnaire résistent le mieux (−0,6 %).",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+        },
+        {
+         "n": "Investment Executive",
+         "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+        }
+       ]
+      },
+      {
+       "t": "Baisses : Nvidia −2,5 %, Meta −2,3 %, Micron environ −2 %. Une loi américaine qui limite l'accès de la Chine aux puces avancées entre en vigueur vendredi. Le constructeur de maisons Lennar perd 4,2 %.",
+       "s": [
+        {
+         "n": "Investment Executive",
+         "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+        }
+       ]
+      },
+      {
+       "t": "Hausses : la cybersécurité monte encore après le vol de code chez Google, avec Okta +4,8 %, CrowdStrike +3,4 % et Fortinet +3,3 %. Snap gagne 5,7 % après un accord sur des plaintes liées aux adolescents.",
+       "s": [
+        {
+         "n": "Investment Executive",
+         "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+        },
+        {
+         "n": "StockTitan",
+         "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+        }
+       ]
+      },
+      {
+       "t": "Compte rendu de la Fed : presque tous les membres jugent que d'autres hausses de taux seront sans doute nécessaires. Deux environ voyaient un intérêt à monter de 0,50 point en décembre. Pour la plupart, la baisse de l'inflation est bloquée.",
+       "s": [
+        {
+         "n": "StockAnalysis",
+         "u": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+        },
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
+        }
+       ]
+      },
+      {
+       "t": "Les autres marchés bougent peu après la Fed : 10 ans américain vers 5,06 %, EUR/USD vers 1,060, dollar près de son plus haut depuis 22 mois. Le pétrole WTI perd 3,3 % à 76,36 $. Le VIX, l'indice de la peur, monte à 16,8.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx?xy=rss"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Prévu : le S&P 500 ouvre entre 7 379 et 7 423. Résultat : 7 396,7 dans notre premier relevé, vers 15 h 30, soit +0,04 %.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : il finit entre 7 342 et 7 438. Résultat : 7 331,4, soit 11 points sous la zone. Il est même descendu vers 7 302 à 20 h 36, dans nos relevés.",
+       "v": "ko",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le Nasdaq fait mieux que le Dow Jones. Résultat : −0,83 % contre −0,98 %. C'est juste, mais de peu, et les deux baissent.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investment Executive",
+         "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : le taux à 10 ans finit entre 5,03 % et 5,13 %. Résultat : environ 5,06 %, presque comme mardi. Le compte rendu de la Fed n'a pas surpris les obligations.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+        }
+       ]
+      },
+      {
+       "t": "Prévu : l'EUR/USD reste entre 1,054 et 1,067 jusqu'à 22 h. Résultat : entre 1,060 et 1,062 environ dans nos relevés.",
+       "v": "ok",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "4 prévisions sur 5 confirmées, 1 démentie : la clôture du S&P 500. La baisse des actions a été plus forte que prévu, alors que les taux et le dollar sont restés dans leur zone.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "La Fed n'explique pas tout : le S&P 500 perdait déjà environ 1 % juste avant 20 h. Il a encore glissé après la publication, puis a repris une partie du terrain avant la clôture.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        }
+       ]
+      },
+      {
+       "t": "Le S&P 500 s'éloigne de sa moyenne des 200 derniers jours (7 399 mardi). Il est aussi en légère baisse sur décembre (−0,2 %) : sans rebond jeudi, ce serait un quatrième mois de recul de suite.",
+       "s": [
+        {
+         "n": "TheStreet Pro (mardi)",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+        },
+        {
+         "n": "Investment Executive",
+         "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-30T16:57:02Z",
+  "at": "2026-12-30T21:49:16Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "L'Europe finit en petite hausse, et le DAX clôt 2026 sur un gain de 8,6 %. Tout le monde attend le compte rendu de la Fed, à 20 h (heure de Paris).",
+      "t": "New York baisse pour la troisième fois de suite : S&P 500 −0,84 % à 7 331,4. Le Dow Jones finit sous 50 000 points. L'Europe, fermée avant la Fed, avait fini en légère hausse.",
       "s": [
        {
-        "n": "dpa-AFX (Finanzen.net)",
-        "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "ABC Bourse",
-        "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-hausse-symbolique-avant-les-minutes-de-la_708228"
-       },
-       {
-        "n": "Newsquawk",
-        "u": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+        "n": "Investment Executive",
+        "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
        }
       ]
      },
      {
-      "t": "New York baisse pour l'instant : vers 17 h 55, le S&P 500 perd 0,6 %, vers 7 349, et le Nasdaq 0,65 %. Le Dow Jones cède 0,7 %.",
+      "t": "Compte rendu de la Fed : presque tous ses membres s'attendent à de nouvelles hausses de taux. Une hausse en janvier est jugée probable à 85 %.",
       "s": [
+       {
+        "n": "StockAnalysis",
+        "u": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+       },
+       {
+        "n": "StockTitan",
+        "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar reste près de son plus haut depuis 22 mois. L'EUR/USD est vers 1,060, et le dollar-yen était vers 162,3 après la publication.",
+      "s": [
+       {
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
+       },
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
@@ -5748,45 +5761,15 @@
       ]
      },
      {
-      "t": "L'activité des entreprises à Chicago déçoit : 53,9, contre environ 56 attendu. Au-dessus de 50, elle progresse encore, mais moins vite qu'en novembre (57,4).",
+      "t": "Le pétrole WTI perd 3,3 % à 76,36 $, après une hausse de près de 5 millions de barils des stocks américains.",
       "s": [
        {
         "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx?xy=rss"
+        "u": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx?xy=rss"
        },
        {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec30.2026"
-       }
-      ]
-     },
-     {
-      "t": "Le pétrole WTI recule d'environ 2,7 %, vers 76,8 $. Les stocks américains ont augmenté de près de 5 millions de barils, contre 0,5 million attendu.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://www.financialjuice.com/News/9911827/EIA-Crude-Oil-Inventories-Actual-496M-Forecast-05M-Previous-0828M.aspx?xy=rss"
-       },
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Le dollar reste près de son plus haut depuis 22 mois. L'EUR/USD est vers 1,060, et la livre est près de son plus bas depuis un an.",
-      "s": [
-       {
-        "n": "Reuters (Devdiscourse)",
-        "u": "https://www.devdiscourse.com/article/international/4027028-global-markets-world-stocks-dollar-steady-ahead-of-fed-minutes"
-       },
-       {
-        "n": "Investing.com (Yahoo Finance)",
-        "u": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-091810887.html"
-       },
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
        }
       ]
      }
@@ -5858,33 +5841,45 @@
     "title": "New York",
     "points": [
      {
-      "t": "Mardi : S&P 500 −0,34 % à 7 393,4 et Nasdaq −0,61 %, à cause des puces et d'Alphabet.",
+      "t": "S&P 500 −0,84 %, Nasdaq −0,83 %, Dow Jones −0,98 %. Les onze secteurs du S&P 500 reculent, et environ 86 % de ses valeurs.",
       "s": [
        {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Investment Executive",
+        "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+       },
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
        }
       ]
      },
      {
-      "t": "Ce mercredi, vers 17 h 55, Nvidia perd 2,1 %, Meta 2,1 % et Alphabet 1,3 %. La baisse est large : les onze grands secteurs du S&P 500 reculent.",
+      "t": "Nvidia (−2,5 %) et Meta (−2,3 %) pèsent. La cybersécurité monte : Okta +4,8 %, CrowdStrike +3,4 %.",
       "s": [
        {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Investment Executive",
+        "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+       },
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
        }
       ]
      },
      {
-      "t": "Le taux à 10 ans américain est vers 5,06 %. Le VIX, l'indice de la peur, monte à 16,3, un niveau qui reste calme.",
+      "t": "Le 10 ans américain reste vers 5,06 %. Le VIX, l'indice de la peur, monte de 15,6 à 16,8.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "TheStreet Pro",
+        "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
        }
       ]
      }
@@ -5894,7 +5889,7 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Sur les derniers récaps des 4 places, 15 prévisions sur 18 sont confirmées, 2 sont démenties et 1 est sans verdict.",
+      "t": "Sur les derniers récaps des 4 places, 15 prévisions sur 18 sont confirmées et 3 sont démenties.",
       "s": [
        {
         "n": "Flying (relevés)",
@@ -5903,7 +5898,7 @@
       ]
      },
      {
-      "t": "Détail : Tokyo 4 sur 4, Londres et l'Europe 4 sur 5, New York (mardi) 4 sur 5, Sydney 3 sur 4. Celles de New York pour ce mercredi seront jugées après 22 h.",
+      "t": "Détail : Tokyo 4 sur 4, Londres et l'Europe 4 sur 5, New York 4 sur 5, Sydney 3 sur 4. À New York, c'est la clôture du S&P 500 qui a déçu : 11 points sous la zone prévue.",
       "s": [
        {
         "n": "Flying (relevés)",
@@ -5917,29 +5912,16 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "20 h : compte rendu de la Fed. Si beaucoup de membres voulaient une hausse de taux plus forte, cela aiderait plutôt le dollar et pèserait sur la technologie. Un ton plus doux ferait l'inverse.",
+      "t": "Cette nuit, Sydney réagit en premier à la baisse de New York, dans une séance écourtée qui finit vers 4 h 10 (heure de Paris). Tokyo est fermée jusqu'au 3 janvier.",
       "s": [
        {
         "n": "Newsquawk",
-        "u": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
        }
       ]
      },
      {
-      "t": "S&P 500 : le bas de la zone prévue pour la clôture est à 7 342, tout près du niveau actuel. Au-dessus, 7 399 est la moyenne des 200 derniers jours.",
-      "s": [
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
-       }
-      ]
-     },
-     {
-      "t": "Jeudi 31, séances écourtées : Londres ferme à 13 h 30 et Paris à 14 h (heure de Paris). Francfort et Tokyo sont fermées. À 14 h 30, inscriptions au chômage américaines, attendues à 188 000.",
+      "t": "Jeudi 31 : Londres ferme à 13 h 30 et Paris à 14 h, Francfort est fermée. New York garde ses horaires normaux. À 14 h 30, inscriptions au chômage américaines, attendues à 188 000 après 181 000.",
       "s": [
        {
         "n": "Newsquawk",
@@ -5948,6 +5930,19 @@
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=dec31.2026"
+       }
+      ]
+     },
+     {
+      "t": "À surveiller : le plus bas du S&P 500 ce mercredi, vers 7 302, et une réunion de Donald Trump sur l'Iran prévue dans la soirée, qui peut faire bouger le pétrole.",
+      "s": [
+       {
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
+       },
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9912119/Trumps-meeting-on-Iran-expected-Wednesday-evening---Axios-citing-two-US-officials.aspx?xy=rss"
        }
       ]
      }
