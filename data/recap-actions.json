@@ -2,327 +2,6 @@
  "items": [
   {
    "at": "2026-12-28T06:50:50Z",
-   "slot": "close-syd",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Pas de séance à Sydney ce lundi (jour férié). L'ASX 200 reste à 9 026,9, sa clôture de jeudi. Réouverture mardi, à minuit cette nuit (heure de Paris).",
-       "s": [
-        {
-         "n": "ASX",
-         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD a reculé : environ 0,6492 à 7 h, contre 0,6526 vendredi, soit −0,5 %. Son plus bas dans nos relevés est à 0,6491.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-        }
-       ]
-      },
-      {
-       "t": "La cause principale : la loi américaine sur les puces entre en vigueur, ce qui tend la relation avec Pékin, premier client de l'Australie. Le dollar américain est aussi un peu plus fort.",
-       "s": [
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : l'AUD/USD reste entre 0,647 et 0,655. Résultat : entre 0,6491 et 0,6526.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il baisse un peu et se trouve sous 0,6526 à 7 h 30. Résultat : environ 0,6492.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (Yahoo)",
-         "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il ne dépasse pas 0,6543, sa moyenne des 20 derniers jours. Résultat : il n'est jamais remonté au-dessus de son niveau de vendredi.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/aud-usd-price-forecast-rally-might-end-near-20-day-ema-202612241120"
-        }
-       ]
-      },
-      {
-       "t": "Le scénario de risque ne s'est pas produit : aucune riposte concrète de Pékin n'avait été annoncée ce matin.",
-       "s": [
-        {
-         "n": "Crypto Times Japon",
-         "u": "https://crypto-times.jp/news-trump-wont-sign-chip-export-bill-1228/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "3 prévisions sur 3 confirmées. L'AUD réagit bien comme un baromètre des tensions avec la Chine.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
-        }
-       ]
-      },
-      {
-       "t": "Cette nuit, l'ASX 200 devra rattraper d'un coup la loi sur les puces, le Golfe et la baisse de l'AUD. Premier niveau à tenir : 9 000.",
-       "s": [
-        {
-         "n": "ASX",
-         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-28T06:50:50Z",
-   "slot": "close-tyo",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Le Nikkei 225 perd 0,49 % à 59 947,27 (−297,77 points) et finit sous 60 000. Le Topix, plus large, gagne 0,14 % à 3 916,57.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        }
-       ]
-      },
-      {
-       "t": "Il a ouvert vers 60 100, puis a tourné autour de 60 000 toute la séance. Le plus bas de nos relevés, vers 59 806, date de 6 h 36 (heure de Paris).",
-       "s": [
-        {
-         "n": "Kabutan (ouverture)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612280221"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "La crainte des limites américaines sur les puces a pesé. À la pause, Fast Retailing (Uniqlo) retirait 86 points au Nikkei et Advantest 40. SoftBank en ajoutait 24.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
-        }
-       ]
-      },
-      {
-       "t": "Les fonds cotés qui suivent la pharmacie (+2,3 %) et les banques (+1,2 %) ont monté. Cela aide à comprendre la hausse du Topix.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le yen est au plus bas depuis juillet : le dollar est monté jusqu'à 162,48 yens. Un membre de la Banque du Japon jugeait risqué de retarder la hausse des taux, à cause de la faiblesse du yen.",
-       "s": [
-        {
-         "n": "Fisco (Investing.com)",
-         "u": "https://jp.investing.com/news/forex-news/article-1799251"
-        },
-        {
-         "n": "NHK",
-         "u": "https://news.web.nhk/newsweb/na/nd-20261228de98910"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908673/BoJ-summary-one-member-said-risk-of-delaying-rate-hike-at-this-meeting-is-large-amid-concerns-over-inflation-impact-from-recent-yen-decline.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "La production industrielle de novembre déçoit : +0,2 % sur un mois, contre +1,4 % attendu.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908674/Japanese-Industrial-Output-Prelim-MoM-SA-Actual-02-Forecast-14-Previous--14.aspx?xy=rss"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le Nikkei ouvre entre −0,8 % et +0,3 %. Résultat : environ −0,2 % (143 points de baisse).",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Kabutan (ouverture)",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612280221"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit au-dessus de 60 000. Résultat : 59 947, raté de 53 points.",
-       "v": "ko",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Tokyo Electron fait moins bien que le Nikkei. Résultat : égalité à la pause (−0,4 % tous les deux). Son cours de clôture n'a pas été trouvé.",
-       "v": "mixte",
-       "s": [
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : l'énergie fait mieux que le Topix si le pétrole monte. Résultat : le pétrole a à peine monté, et le fonds coté de l'énergie a perdu 0,6 % quand le Topix gagnait 0,1 %.",
-       "v": "ko",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "AP (WSLS)",
-         "u": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le dollar-yen reste entre 161,1 et 162,5, sans intervention. Résultat : entre 161,86 et 162,48 (relevé de 7 h 14), tout près du haut de la fourchette.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Fisco (Investing.com)",
-         "u": "https://jp.investing.com/news/forex-news/article-1799251"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "2 prévisions confirmées, 1 en partie, 2 démenties. La marge de 0,4 % au-dessus de 60 000 était trop mince.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le Nikkei et le Topix ont divergé : la baisse vient de quelques grosses valeurs, pas de tout le marché.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "Zaikei (Fisco, mi-séance)",
-         "u": "https://www.zaikei.co.jp/article/20261228/884677.html"
-        }
-       ]
-      },
-      {
-       "t": "Plus le dollar-yen monte, plus le risque d'une intervention de Tokyo augmente. La dernière date de juillet, avec l'aide des États-Unis.",
-       "s": [
-        {
-         "n": "NHK",
-         "u": "https://news.web.nhk/newsweb/na/nd-20261228de98910"
-        },
-        {
-         "n": "Fisco (Investing.com)",
-         "u": "https://jp.investing.com/news/forex-news/article-1799251"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-28T06:50:50Z",
    "slot": "pre-ldn",
    "blocks": [
     {
@@ -5879,10 +5558,379 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-31T22:49:55Z",
+   "slot": "pre-syd",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Pas de séance vendredi 1er janvier : la Bourse de Sydney est fermée. Elle rouvre le lundi 4 janvier à 0 h (heure de Paris). Ce récap prépare donc lundi.",
+       "s": [
+        {
+         "n": "FinanceCalendar",
+         "u": "https://www.financecalendar.com/event/asx-new-year-s-day-2027/"
+        }
+       ]
+      },
+      {
+       "t": "Jeudi, l'ASX 200 a fini l'année à 8 994,5 points (−0,90 %), sous les 9 000. Il gagne 3,2 % sur 2026.",
+       "s": [
+        {
+         "n": "Beloud",
+         "u": "https://www.beloud.com/news/154899233"
+        }
+       ]
+      },
+      {
+       "t": "Depuis, New York a encore baissé : S&P 500 −0,90 %, Nasdaq −0,96 % et Dow Jones −0,88 %. Le taux américain à 10 ans est monté à 5,20 %.",
+       "s": [
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole a bondi (Brent +7,1 % à 90,33 $) et le cuivre a monté, avec la taxe américaine de 15 % sur le cuivre raffiné. À New York, BHP gagnait 4,8 % et Rio Tinto 2,6 % avant l'ouverture. Le minerai de fer est resté stable en Chine, à 606,5 yuans la tonne.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9913245/Brent-crude-futures-settle-at-9033bbl-up-601-713.aspx?xy=rss"
+        },
+        {
+         "n": "Reuters (WNCY)",
+         "u": "https://wncy.com/2026/12/31/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports/"
+        },
+        {
+         "n": "Shanghai Metals Market",
+         "u": "https://news.metal.com/newscontent/3MU36BRI6JC32IGV3SQUZZXERVU7A3AH5VX2NAQ-mmi-daily-iron-ore-index-prices-for-31th-december-2026"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD finit vers 0,648, après être passé de 0,650 à 0,647 dans la journée. Le dollar est soutenu par les taux américains et la peur d'un conflit avec l'Iran.",
+       "s": [
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Lundi, l'ASX 200 se situe entre 8 920 et 8 995 après le premier quart d'heure (−0,8 % à 0 %). La baisse de New York pèse, mais le pétrole et le cuivre limitent les dégâts. C'est notre estimation : nous n'avons pas trouvé de cours récent des futures.",
+       "s": [
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        },
+        {
+         "n": "Reuters (WNCY)",
+         "u": "https://wncy.com/2026/12/31/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports/"
+        }
+       ]
+      },
+      {
+       "t": "Le secteur de l'énergie finit lundi en hausse et fait mieux que l'ASX 200. L'essentiel du bond du pétrole a eu lieu après la clôture de Sydney. Une détente avec l'Iran ce week-end annulerait ce scénario.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9913224/NYMEX-WTI-crude-futures-settle-at-8087-a-barrel-up-451-591.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "L'AUD/USD reste entre 0,641 et 0,653 lundi jusqu'à 7 h 30 (heure de Paris). Le dollar fort le freine, le cuivre le soutient.",
+       "s": [
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
+        }
+       ]
+      },
+      {
+       "t": "Ces prévisions restent provisoires : le week-end est long et l'Iran peut tout changer. Le récap de dimanche soir les mettra à jour.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss"
+        },
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Ce week-end : l'Iran. Donald Trump dit n'avoir pas encore décidé de nouvelles frappes, et Téhéran prévoit une réunion avec les pays de la région.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss"
+        },
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9913270/Irans-Foreign-Ministry-Spokesperson-Planning-to-hold-a-meeting-in-the-coming-days-in-Iran-with-the-participation-of-regional-countries.aspx?xy=rss"
+        }
+       ]
+      },
+      {
+       "t": "Dimanche 3 à 23 h (heure de Paris) : PMI australien de l'industrie, à 45,7 le mois dernier. Sous 50, l'activité recule.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=jan3.2027"
+        }
+       ]
+      },
+      {
+       "t": "Mercredi 6 à 1 h 30 : inflation australienne de novembre, attendue à 4,5 % sur un an après 4,9 %. C'est le chiffre clé pour le dollar australien avant la réunion de la banque centrale (RBA) du 9 février. Son taux est à 4,85 %.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=jan5.2027"
+        },
+        {
+         "n": "Admiral Markets",
+         "u": "https://admiralmarkets.com/analytics/traders-blog/rba-decision-february-2027"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux : 8 969 en bas (plus bas de jeudi) et 9 000 en haut pour l'ASX 200 ; 0,647 en bas et 0,650 en haut pour l'AUD/USD.",
+       "s": [
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T22:49:55Z",
+   "slot": "pre-tyo",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Pas de séance vendredi 1er janvier à Tokyo, ni sur les futures d'Osaka. La Bourse rouvre le lundi 4 janvier à 1 h (heure de Paris).",
+       "s": [
+        {
+         "n": "Souba",
+         "u": "https://souba.japan-release.net/clock/kyujitsu-2027/"
+        }
+       ]
+      },
+      {
+       "t": "Le Nikkei 225 n'a pas coté depuis mercredi 30 décembre : 61 060,46 points, +21,3 % sur 2026.",
+       "s": [
+        {
+         "n": "Zaikei (Fisco)",
+         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
+        },
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les futures du Nikkei cotés à Chicago étaient à 60 120 jeudi vers 21 h 20 (heure de Paris), soit 1 090 points de moins qu'à Osaka mercredi (−1,8 %). Tokyo devra rattraper deux baisses de New York.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388533"
+        },
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen est monté autour de 163 en fin de soirée, contre 162,41 jeudi matin. La hausse des taux américains soutient le dollar.",
+       "s": [
+        {
+         "n": "Kyodo (Yahoo Japon)",
+         "u": "https://news.yahoo.co.jp/articles/e0aba6209e0237ae1739e408b4309e0bec2c0d16"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
+        },
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/mn_1051459_202612311506/"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole cher est une mauvaise nouvelle pour le Japon, qui importe presque toute son énergie : WTI +5,9 % à 80,87 $.",
+       "s": [
+        {
+         "n": "Financial Juice",
+         "u": "https://www.financialjuice.com/News/9913224/NYMEX-WTI-crude-futures-settle-at-8087-a-barrel-up-451-591.aspx?xy=rss"
+        },
+        {
+         "n": "Reuters (Business Recorder)",
+         "u": "https://brecorder.com/news/40456135/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Lundi, le Nikkei ouvre sous 61 060. Cette prévision de mercredi soir est maintenue, et les futures de Chicago la renforcent.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388533"
+        }
+       ]
+      },
+      {
+       "t": "Il se situe entre 59 600 et 60 600 après le premier quart d'heure, donc autour du niveau des futures de Chicago.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388533"
+        }
+       ]
+      },
+      {
+       "t": "Il finit lundi en baisse, mais au-dessus de 59 000. Deux analyses japonaises placent ce début janvier entre 59 000 et 62 000.",
+       "s": [
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2027/01/01/070000"
+        },
+        {
+         "n": "Zai Online",
+         "u": "https://diamond.jp/zai/articles/-/1077490"
+        }
+       ]
+      },
+      {
+       "t": "Le dollar-yen reste entre 161,5 et 164,0 lundi jusqu'à 7 h 30 (heure de Paris). Les taux américains le poussent, la crainte d'une intervention du Japon le retient.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388532"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
+        }
+       ]
+      },
+      {
+       "t": "Le scénario à risque : une intervention du Japon ferait chuter le dollar-yen d'un coup, d'autant plus que les échanges sont faibles. Fin juillet, Tokyo avait dépensé un montant record de 50 milliards de dollars en un jour.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
+        },
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388532"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Lundi 4 à 1 h (heure de Paris) : première séance de 2027. Les futures d'Osaka reprennent un quart d'heure avant, à 0 h 45.",
+       "s": [
+        {
+         "n": "Souba",
+         "u": "https://souba.japan-release.net/clock/kyujitsu-2027/"
+        }
+       ]
+      },
+      {
+       "t": "Dollar-yen : 163 est le seuil surveillé. En bas, 162,2 (plus bas de la journée de jeudi à Tokyo).",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388532"
+        },
+        {
+         "n": "OANDA Japon",
+         "u": "https://www.oanda.jp/lab-education/market_news/mn_1051459_202612311506/"
+        }
+       ]
+      },
+      {
+       "t": "Nikkei : 60 000, chiffre rond proche des futures, puis 59 000 en bas. En haut, 61 060, la clôture de mercredi.",
+       "s": [
+        {
+         "n": "Minkabu",
+         "u": "https://fx.minkabu.jp/news/388533"
+        },
+        {
+         "n": "Gaitame",
+         "u": "https://www.gaitame.com/media/entry/2027/01/01/070000"
+        }
+       ]
+      },
+      {
+       "t": "L'Iran ce week-end, puis l'emploi américain vendredi 8 à 14 h 30 : ces deux sujets peuvent faire bouger le pétrole, les taux et donc le yen.",
+       "s": [
+        {
+         "n": "Reuters",
+         "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=jan8.2027"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-31T21:49:44Z",
+  "at": "2026-12-31T22:49:55Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5931,15 +5979,15 @@
       ]
      },
      {
-      "t": "Le dollar signe sa meilleure année depuis 2014. L'EUR/USD finit vers 1,054 et le dollar-yen approche 163, un seuil où le marché craint une intervention du Japon.",
+      "t": "Le dollar signe sa meilleure année depuis 2014. L'EUR/USD finit vers 1,054 et le dollar-yen est monté autour de 163, un seuil où le marché craint une intervention du Japon.",
       "s": [
        {
         "n": "Investing.com",
         "u": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
        },
        {
-        "n": "Flying (relevés Yahoo)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Kyodo (Yahoo Japon)",
+        "u": "https://news.yahoo.co.jp/articles/e0aba6209e0237ae1739e408b4309e0bec2c0d16"
        }
       ]
      },
@@ -5962,24 +6010,41 @@
     "title": "Sydney et Tokyo",
     "points": [
      {
-      "t": "L'ASX 200 finit à 8 994,5 (−0,90 %). Sur 2026, il gagne 3,2 %, sa plus faible hausse annuelle depuis 2014.",
+      "t": "Les deux Bourses sont fermées vendredi 1er janvier et rouvrent dans la nuit de dimanche à lundi : Sydney à 0 h, Tokyo à 1 h (heure de Paris).",
       "s": [
        {
-        "n": "Beloud",
-        "u": "https://www.beloud.com/news/154899233"
+        "n": "FinanceCalendar",
+        "u": "https://www.financecalendar.com/event/asx-new-year-s-day-2027/"
+       },
+       {
+        "n": "Souba",
+        "u": "https://souba.japan-release.net/clock/kyujitsu-2027/"
        }
       ]
      },
      {
-      "t": "Tokyo est fermée jusqu'au lundi 4 janvier. Le Nikkei a fini 2026 à 61 060,5. Pendant la journée de Tokyo, le dollar-yen est resté entre 162,22 et 162,46.",
+      "t": "L'ASX 200 a fini 2026 à 8 994,5 (−0,90 % jeudi, +3,2 % sur l'année). Lundi, New York pèse, mais le pétrole et le cuivre peuvent aider l'énergie et les mines.",
       "s": [
        {
-        "n": "Zaikei",
+        "n": "Beloud",
+        "u": "https://www.beloud.com/news/154899233"
+       },
+       {
+        "n": "Reuters (WNCY)",
+        "u": "https://wncy.com/2026/12/31/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports/"
+       }
+      ]
+     },
+     {
+      "t": "Le Nikkei a fini 2026 à 61 060,5. Les futures de Chicago, à 60 120, annoncent une reprise en baisse.",
+      "s": [
+       {
+        "n": "Zaikei (Fisco)",
         "u": "https://www.zaikei.co.jp/article/20261230/885071.html"
        },
        {
-        "n": "OANDA Japon",
-        "u": "https://www.oanda.jp/lab-education/market_news/mn_1051459_202612311506/"
+        "n": "Minkabu",
+        "u": "https://fx.minkabu.jp/news/388533"
        }
       ]
      }
@@ -6077,7 +6142,7 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Sur les derniers récaps, 15 prévisions sur 16 sont confirmées et 1 l'est en partie. L'ouverture du Nikkei sera jugée lundi.",
+      "t": "Sur les derniers récaps, 15 prévisions sur 16 sont confirmées et 1 l'est en partie. Les nouvelles prévisions pour Sydney et Tokyo seront jugées lundi.",
       "s": [
        {
         "n": "Flying (relevés Yahoo)",
@@ -6113,8 +6178,12 @@
       ]
      },
      {
-      "t": "À surveiller ce week-end : l'Iran, car le pétrole peut bouger dès la reprise. Les États-Unis vont aussi porter la taxe sur les voitures canadiennes de 25 % à 35 %, à une date non fixée : à suivre pour le dollar canadien.",
+      "t": "À surveiller ce week-end : l'Iran. Donald Trump dit n'avoir pas encore décidé de frappes, et le pétrole peut bouger dès la reprise. À suivre aussi pour le dollar canadien : la taxe américaine sur les voitures canadiennes doit passer de 25 % à 35 %.",
       "s": [
+       {
+        "n": "Financial Juice",
+        "u": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss"
+       },
        {
         "n": "Reuters",
         "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
@@ -6126,12 +6195,8 @@
       ]
      },
      {
-      "t": "Semaine prochaine : PMI de l'industrie en Europe lundi, ISM de l'industrie américaine mardi à 16 h (55,1 attendu après 55,4) et emploi américain vendredi 8 à 14 h 30.",
+      "t": "Semaine prochaine : inflation australienne mercredi 6 à 1 h 30 (4,5 % attendu après 4,9 %), ISM de l'industrie américaine mardi à 16 h et emploi américain vendredi 8 à 14 h 30.",
       "s": [
-       {
-        "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=jan4.2027"
-       },
        {
         "n": "Forex Factory",
         "u": "https://www.forexfactory.com/calendar?day=jan5.2027"
