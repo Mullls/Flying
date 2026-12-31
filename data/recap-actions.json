@@ -1,170 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-25T21:48:22Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "Pas de séance ce vendredi : New York est fermée pour Noël. Elle rouvre lundi 28 décembre à 15 h 30 (heure de Paris).",
-       "s": [
-        {
-         "n": "Newsquawk",
-         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-        },
-        {
-         "n": "Kalkine",
-         "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
-        }
-       ]
-      },
-      {
-       "t": "Les niveaux restent ceux de jeudi : S&P 500 à 7 430,9, Nasdaq à 25 187,2, Dow Jones à 50 539,2, et VIX (l'indice de la peur) à 14,82.",
-       "s": [
-        {
-         "n": "Reuters (Kitco)",
-         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Bilan de la semaine de quatre séances : S&P 500 +1,78 %, Dow Jones +1,95 %, Nasdaq +1,2 %. Depuis janvier, le S&P 500 gagne environ 8,5 %, mais il reste plus de 5 % sous son record du 6 octobre.",
-       "s": [
-        {
-         "n": "Reuters (Kitco)",
-         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
-        },
-        {
-         "n": "Reuters (Kitco)",
-         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Loi sur les puces : nous n'avons toujours pas trouvé de confirmation de la signature de Trump. Pékin avertit que le texte risque de créer le chaos dans les chaînes d'approvisionnement mondiales.",
-       "s": [
-        {
-         "n": "NPR",
-         "u": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-        },
-        {
-         "n": "Al Jazeera",
-         "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
-        }
-       ]
-      },
-      {
-       "t": "Moyen-Orient : une milice irakienne dit avoir frappé jeudi une base américaine au Koweït, et un pétrolier a été touché vendredi au large de l'Arabie saoudite. Le pétrole pourra y réagir à la reprise des échanges.",
-       "s": [
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908078/Iraqs-Kataib-Hezbollah-says-it-struck-US-base-in-Kuwait-Thursday---groups-Telegram-page.aspx?xy=rss"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9908034/UKMTO-third-party-reports-tanker-hit-by-unidentified-projectile-fire-extinguished.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Le bitcoin, lui, s'échange même à Noël. Il a dépassé 50 000 $ dans la matinée (jusqu'à environ 50 440 $ dans nos relevés), puis est revenu vers 49 900 $.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Cointelegraph",
-         "u": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Rien à vérifier ce soir : les prévisions de cet après-midi portent toutes sur lundi, car New York était fermée.",
-       "s": [
-        {
-         "n": "Newsquawk",
-         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-        }
-       ]
-      },
-      {
-       "t": "À vérifier lundi soir : une ouverture du S&P 500 entre −0,5 % et +0,4 %, puis une clôture au-dessus de 7 391. Ces chiffres pourront être ajustés lundi vers 14 h 45.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Également en attente : Applied Materials et Lam Research moins bien que le S&P 500, des échanges sous 18,6 milliards d'actions, et MP Materials en hausse si Pékin limite ses terres rares.",
-       "s": [
-        {
-         "n": "Reuters (Kitco)",
-         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
-        },
-        {
-         "n": "Chip Dispatch (d'après Reuters)",
-         "u": "https://chipdispatch.com/articles/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "Le week-end est long et l'actualité continue. Un écart à l'ouverture lundi est possible si Trump signe la loi ou si Pékin riposte.",
-       "s": [
-        {
-         "n": "Al Jazeera",
-         "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-        },
-        {
-         "n": "Financial Juice",
-         "u": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Mercredi 30 à 20 h (heure de Paris), le compte rendu de la Fed montrera à quel point ses membres sont divisés sur les hausses de taux de 2027. Le marché en attend au moins deux.",
-       "s": [
-        {
-         "n": "Reuters (Kitco)",
-         "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
-        },
-        {
-         "n": "Réserve fédérale",
-         "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-27T22:50:03Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5771,71 +5607,316 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2026-12-31T13:48:51Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Wall Street est attendue en baisse pour la quatrième séance de suite. Vers midi (heure de Paris), les futures du S&P 500 et du Nasdaq 100 perdaient environ 0,4 % et ceux du Dow Jones 0,5 %. Mercredi, le S&P 500 avait fini à 7 331,4 (−0,84 %).",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole bondit de 5 à 6 % : WTI vers 80,7 $ et Brent vers 89 $. Selon le New York Times, Donald Trump étudie de nouvelles frappes sur l'Iran. Rien n'est décidé, et l'Iran se dit prêt à répondre.",
+       "s": [
+        {
+         "n": "Benzinga",
+         "u": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+        },
+        {
+         "n": "Quartz",
+         "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+        },
+        {
+         "n": "BBC",
+         "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+       ]
+      },
+      {
+       "t": "Le taux américain à 10 ans remonte à environ 5,14 %, contre 5,06 % mercredi soir. Un pétrole plus cher fait craindre plus d'inflation, donc plus de hausses de taux de la Fed.",
+       "s": [
+        {
+         "n": "Quartz",
+         "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Les mines de cuivre s'envolent avant l'ouverture : Freeport-McMoRan gagne 11 à 13 % et Southern Copper environ 7 %, grâce à la taxe de 15 % sur le cuivre raffiné importé. Les puces baissent : Micron −1,4 %, AMD −1 %, Nvidia −0,7 %.",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+        },
+        {
+         "n": "Benzinga",
+         "u": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+        }
+       ]
+      },
+      {
+       "t": "14 h 30 : 188 000 inscriptions au chômage, après 182 000 (chiffre révisé). C'est proche des attentes et toujours bas : l'emploi ne pousse pas la Fed à s'arrêter.",
+       "s": [
+        {
+         "n": "ActionForex",
+         "u": "https://actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=dec31.2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Le S&P 500 ouvre en baisse, entre −0,6 % et −0,1 %, soit entre 7 287 et 7 324. C'est ce qu'indiquent les futures, et le chiffre du chômage n'a rien changé d'important.",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+        },
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        },
+        {
+         "n": "ActionForex",
+         "u": "https://actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline"
+        }
+       ]
+      },
+      {
+       "t": "Il finit entre 7 258 et 7 361 (−1,0 % à +0,4 %). Les taux et le pétrole pèsent, mais un rebond reste possible après trois baisses. Le peu d'échanges peut grossir les mouvements.",
+       "s": [
+        {
+         "n": "Quartz",
+         "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Il finit décembre en baisse, donc sous 7 344,7, sa clôture de fin novembre. Ce serait un quatrième mois de recul de suite, de septembre à décembre : du jamais vu depuis la création de l'indice en 1957.",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le secteur de l'énergie (fonds XLE) fait mieux que la technologie (fonds XLK). Le pétrole aide le premier, les taux gênent la seconde. Un démenti sur l'Iran pourrait renverser ce scénario.",
+       "s": [
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+        },
+        {
+         "n": "Quartz",
+         "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le taux à 10 ans finit entre 5,08 % et 5,18 %, et l'EUR/USD reste entre 1,051 et 1,064 jusqu'à 22 h. Le dollar a peu réagi à la hausse des taux ce matin.",
+       "s": [
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/"
+        },
+        {
+         "n": "Quartz",
+         "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+        },
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Heures de Paris : ouverture à 15 h 30 et clôture à 22 h, comme d'habitude. Le marché des obligations ferme plus tôt, à 20 h. Vendredi 1er janvier, tout est fermé. Reprise lundi 4 janvier.",
+       "s": [
+        {
+         "n": "Yahoo Finance",
+         "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        },
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        }
+       ]
+      },
+      {
+       "t": "Iran : c'est le risque principal. Une annonce de frappes ferait sans doute monter le pétrole et baisser les actions, un apaisement ferait l'inverse. Avec trois jours de fermeture, certains peuvent vouloir réduire leurs positions avant 22 h.",
+       "s": [
+        {
+         "n": "Quartz",
+         "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+        },
+        {
+         "n": "BBC",
+         "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux du S&P 500 : 7 302, le plus bas de mercredi dans nos relevés, puis 7 300. Au-dessus, 7 331 (clôture de mercredi) et 7 345 (fin novembre).",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+        }
+       ]
+      },
+      {
+       "t": "Dollar et pétrole : 1,0567, le plus bas du jour de l'EUR/USD dans nos relevés, et 80 $ pour le WTI. investingLive se demande si le pétrole tiendra ce seuil quand les échanges redeviendront normaux en janvier.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "investingLive",
+         "u": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/"
+        }
+       ]
+      },
+      {
+       "t": "Bilan 2026 avant cette séance : S&P 500 +7,1 %, Nasdaq +6,4 %, Dow Jones +4 %. Ce serait la plus faible année depuis 2022.",
+       "s": [
+        {
+         "n": "Flying (relevés)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Reuters (WHTC)",
+         "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2026-12-31T06:49:53Z",
+  "at": "2026-12-31T13:48:51Z",
   "blocks": [
    {
     "title": "L'essentiel",
     "points": [
      {
-      "t": "Le pétrole rebondit d'environ 4 %, avec un Brent vers 87,5 $. Selon le New York Times, Donald Trump envisage de nouvelles frappes sur l'Iran. Rien n'est décidé.",
+      "t": "Le pétrole bondit de 5 à 6 % : Brent vers 89 $ et WTI vers 80,7 $. Donald Trump étudie de nouvelles frappes sur l'Iran, selon le New York Times. Rien n'est décidé.",
       "s": [
        {
-        "n": "Reuters (Business Recorder)",
-        "u": "https://brecorder.com/news/40456135/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
+        "n": "Benzinga",
+        "u": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
        },
+       {
+        "n": "Quartz",
+        "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+       }
+      ]
+     },
+     {
+      "t": "Les taux américains suivent : le 10 ans est vers 5,14 %, contre 5,06 % mercredi soir. Cela gêne les actions, surtout la technologie.",
+      "s": [
+       {
+        "n": "Quartz",
+        "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+       },
+       {
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/"
+       }
+      ]
+     },
+     {
+      "t": "New York est attendue en baisse de 0,4 à 0,5 % pour sa dernière séance de 2026, après trois reculs de suite.",
+      "s": [
+       {
+        "n": "Reuters (WHTC)",
+        "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+       },
+       {
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+       }
+      ]
+     },
+     {
+      "t": "Le cuivre profite de la taxe américaine de 15 %, qui commence demain. Freeport-McMoRan gagne plus de 11 % avant l'ouverture.",
+      "s": [
+       {
+        "n": "Reuters (WHTC)",
+        "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+       },
+       {
+        "n": "Benzinga",
+        "u": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+       }
+      ]
+     },
+     {
+      "t": "Le dollar bouge peu malgré la hausse des taux : EUR/USD vers 1,058. Le dollar australien est la devise la plus forte du jour.",
+      "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
-       }
-      ]
-     },
-     {
-      "t": "Le cuivre bondit d'environ 8 % à Londres : les États-Unis le taxeront à 15 % dès le 1er janvier, puis à 30 % en 2028.",
-      "s": [
-       {
-        "n": "Investing.com",
-        "u": "https://uk.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5056018"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://features.financialjuice.com/2026/12/31/oil-jumps-on-iran-reports-copper-surges-asia-market-wrap/"
-       }
-      ]
-     },
-     {
-      "t": "New York a baissé pour la troisième fois de suite mercredi, avec une Fed qui prévoit d'autres hausses de taux. Sydney a suivi cette nuit (−0,90 %).",
-      "s": [
-       {
-        "n": "Investment Executive",
-        "u": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
-       },
-       {
-        "n": "StockAnalysis",
-        "u": "https://stockanalysis.com/news/fed-minutes-december-2026/"
-       },
-       {
-        "n": "Beloud",
-        "u": "https://www.beloud.com/news/154899233"
-       }
-      ]
-     },
-     {
-      "t": "Le dollar reste fort : EUR/USD vers 1,059 et dollar-yen vers 162,4. Le dollar australien résiste mieux, vers 0,650, grâce au cuivre.",
-      "s": [
-       {
-        "n": "Flying (relevés)",
-        "u": "https://mullls.github.io/Flying/"
-       },
-       {
-        "n": "OANDA Japon",
-        "u": "https://www.oanda.jp/lab-education/market_news/mn_1051459_202612311506/"
-       },
-       {
-        "n": "Bloomberg (Swissinfo)",
-        "u": "https://www.swissinfo.ch/eng/oil-gains-on-iran-report,-copper-jumps-on-tariff:-markets-wrap/92616744"
+        "n": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/"
        }
       ]
      }
@@ -5889,32 +5970,24 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "Mercredi : FTSE 100 +0,03 % à 10 948,6, CAC 40 +0,11 % à 8 405,0, DAX +0,35 % à 26 585,1.",
+      "t": "Séances écourtées terminées : le FTSE 100 finit presque stable à 10 954,2 (+0,05 %), et le CAC 40 recule de 0,32 % à 8 377,9. Le bilan des prévisions arrive dans le récap de clôture.",
+      "s": [
+       {
+        "n": "Flying (relevés)",
+        "u": "https://mullls.github.io/Flying/"
+       }
+      ]
+     },
+     {
+      "t": "Paris gagne environ 2,8 % sur 2026, bien moins que Londres (+10,3 %) et Francfort (+8,55 %). Reprise lundi 4 janvier à 9 h.",
       "s": [
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "ABC Bourse",
-        "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-hausse-symbolique-avant-les-minutes-de-la_708228"
-       },
-       {
-        "n": "dpa-AFX (Finanzen.net)",
-        "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972"
-       }
-      ]
-     },
-     {
-      "t": "Ce matin, les futures européens sont en hausse. Le pétrole et le cuivre peuvent aider Londres. Séance écourtée : Londres ferme à 13 h 30 et Paris vers 14 h.",
-      "s": [
-       {
-        "n": "Financial Juice",
-        "u": "https://features.financialjuice.com/2026/12/31/oil-jumps-on-iran-reports-copper-surges-asia-market-wrap/"
-       },
-       {
-        "n": "Newsquawk",
-        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        "n": "AFP (Bourse Direct)",
+        "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-en-baisse-sur-sa-derniere-seance-de-l-annee-afp-4b0da5b0cc1156f14f74babf0c0b0a7023802771"
        }
       ]
      }
@@ -5924,7 +5997,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "S&P 500 −0,84 % à 7 331,4, Nasdaq −0,83 %, Dow Jones −0,98 %, sous les 50 000 points. Les onze secteurs du S&P 500 reculent.",
+      "t": "Mercredi : S&P 500 −0,84 % à 7 331,4, Nasdaq −0,83 % et Dow Jones −0,98 %. Les onze secteurs du S&P 500 ont reculé.",
       "s": [
        {
         "n": "Flying (relevés)",
@@ -5937,19 +6010,28 @@
       ]
      },
      {
-      "t": "Ce matin, les futures du S&P 500 cédaient 0,1 à 0,2 %. New York ouvre aux horaires normaux aujourd'hui et ferme demain.",
+      "t": "Aujourd'hui, ouverture attendue en baisse. Les mines de cuivre montent, les puces baissent (Micron −1,4 %, AMD −1 %).",
       "s": [
        {
-        "n": "Bloomberg (Swissinfo)",
-        "u": "https://www.swissinfo.ch/eng/oil-gains-on-iran-report,-copper-jumps-on-tariff:-markets-wrap/92616744"
+        "n": "Reuters (WHTC)",
+        "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
        },
        {
-        "n": "Financial Juice",
-        "u": "https://features.financialjuice.com/2026/12/31/oil-jumps-on-iran-reports-copper-surges-asia-market-wrap/"
+        "n": "Benzinga",
+        "u": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+       }
+      ]
+     },
+     {
+      "t": "Inscriptions au chômage : 188 000, proche des attentes. L'emploi reste solide, ce qui laisse la Fed libre de monter encore ses taux.",
+      "s": [
+       {
+        "n": "ActionForex",
+        "u": "https://actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline"
        },
        {
-        "n": "Newsquawk",
-        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=dec31.2026"
        }
       ]
      }
@@ -5990,45 +6072,45 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Londres et Paris à 9 h : le FTSE 100 peut-il approcher ou passer 11 000 avec le pétrole et le cuivre ?",
+      "t": "15 h 30 : ouverture de New York. S'il finit sous 7 344,7, le S&P 500 signe un quatrième mois de baisse de suite. Clôture à 22 h, et à 20 h pour les obligations.",
       "s": [
+       {
+        "n": "Reuters (WHTC)",
+        "u": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+       },
        {
         "n": "Flying (relevés)",
         "u": "https://mullls.github.io/Flying/"
        },
        {
-        "n": "Investing.com",
-        "u": "https://uk.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5056018"
-       },
-       {
-        "n": "Reuters (Business Recorder)",
-        "u": "https://brecorder.com/news/40456135/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
        }
       ]
      },
      {
-      "t": "14 h 30 : inscriptions au chômage aux États-Unis (188 000 attendues). 15 h 30 : ouverture de la dernière séance de l'année à New York.",
+      "t": "À tout moment : une décision sur l'Iran. Les Bourses sont fermées vendredi, donc la réaction complète pourrait attendre lundi 4 janvier.",
+      "s": [
+       {
+        "n": "Quartz",
+        "u": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+       },
+       {
+        "n": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+       }
+      ]
+     },
+     {
+      "t": "Semaine prochaine : inflation allemande et ISM de l'industrie américaine mardi 5 janvier, puis emploi américain vendredi 8 janvier à 14 h 30.",
       "s": [
        {
         "n": "Forex Factory",
-        "u": "https://www.forexfactory.com/calendar?day=dec31.2026"
+        "u": "https://www.forexfactory.com/calendar?day=jan5.2027"
        },
        {
-        "n": "Newsquawk",
-        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
-       }
-      ]
-     },
-     {
-      "t": "À tout moment : une décision de Donald Trump sur l'Iran. Vendredi 1er janvier, les grandes Bourses sont fermées, donc la réaction complète pourrait attendre lundi.",
-      "s": [
-       {
-        "n": "Reuters (Business Recorder)",
-        "u": "https://brecorder.com/news/40456135/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
-       },
-       {
-        "n": "Newsquawk",
-        "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        "n": "Forex Factory",
+        "u": "https://www.forexfactory.com/calendar?day=jan8.2027"
        }
       ]
      }
