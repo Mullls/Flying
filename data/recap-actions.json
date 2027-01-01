@@ -2,218 +2,6 @@
  "items": [
   {
    "at": "2026-12-28T22:49:23Z",
-   "slot": "pre-syd",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Sydney rouvre cette nuit après quatre jours de fermeture. L'ASX 200 repart de 9 026,9, sa clôture de jeudi, après six hausses de suite (+3,5 % au total).",
-       "s": [
-        {
-         "n": "ASX",
-         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-        },
-        {
-         "n": "ShareCafe",
-         "u": "https://www.sharecafe.com.au/2026/12/28/australian-shares-set-to-open-higher-after-wall-street-gains/"
-        }
-       ]
-      },
-      {
-       "t": "Depuis, New York a gagné du terrain jeudi (S&P 500 +0,7 %), puis en a peu rendu lundi (−0,16 %), malgré la frappe américaine sur Cuba.",
-       "s": [
-        {
-         "n": "ShareCafe",
-         "u": "https://www.sharecafe.com.au/2026/12/28/australian-shares-set-to-open-higher-after-wall-street-gains/"
-        },
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        }
-       ]
-      },
-      {
-       "t": "La loi américaine qui limite les ventes de puces à la Chine va entrer en vigueur. Pékin menace de répondre, sans rien annoncer de précis. C'est important pour l'Australie, dont la Chine est le premier client.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        },
-        {
-         "n": "investingLive (terres rares)",
-         "u": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/"
-        }
-       ]
-      },
-      {
-       "t": "L'or a perdu 1,1 % lundi, vers 3 594 $ l'once, à cause du dollar plus fort. Le Brent a reculé de 0,7 % à 90,15 $.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        },
-        {
-         "n": "Financial Juice (Brent)",
-         "u": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar australien a cédé 0,23 % lundi. L'AUD/USD est vers 0,651, après un passage à 0,649 dans la matinée.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "L'ASX 200 se situe entre −0,3 % et +0,9 % après le premier quart d'heure (9 000 à 9 108). Avant la séance de New York de lundi, une ouverture à +0,8 % était attendue. Nous n'avons pas trouvé d'indication plus récente, d'où une fourchette large.",
-       "s": [
-        {
-         "n": "ShareCafe",
-         "u": "https://www.sharecafe.com.au/2026/12/28/australian-shares-set-to-open-higher-after-wall-street-gains/"
-        },
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 9 000 : New York a bien résisté. La marge est mince (0,3 %) et six hausses de suite peuvent donner envie de prendre ses gains.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        }
-       ]
-      },
-      {
-       "t": "Les mines d'or Northern Star et Evolution font moins bien que l'ASX 200, car l'or a baissé pendant la fermeture.",
-       "s": [
-        {
-         "n": "IBTimes Australie",
-         "u": "https://www.ibtimes.com.au/asx-closed-boxing-day-trading-reopens-tuesday-1882057"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        }
-       ]
-      },
-      {
-       "t": "Lynas (terres rares) fait mieux que l'ASX 200. Lundi à New York, USA Rare Earth a pris 13,1 %, car Pékin pourrait limiter ses exportations.",
-       "s": [
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        },
-        {
-         "n": "investingLive (terres rares)",
-         "u": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/"
-        }
-       ]
-      },
-      {
-       "t": "L'AUD/USD reste entre 0,647 et 0,655 jusqu'à 7 h 30 (heure de Paris), sauf riposte concrète de Pékin.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "0 h (heure de Paris) : ouverture ; clôture vers 6 h. Les ordres accumulés pendant les fêtes passent d'un coup, donc certaines actions peuvent ouvrir loin de leur dernier prix.",
-       "s": [
-        {
-         "n": "ASX",
-         "u": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-        },
-        {
-         "n": "IBTimes Australie",
-         "u": "https://www.ibtimes.com.au/asx-closed-boxing-day-trading-reopens-tuesday-1882057"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux : 9 000 pour l'ASX 200. Pour l'AUD/USD, 0,65 en bas et 0,6543 en haut (moyenne des 20 derniers jours, calculée jeudi).",
-       "s": [
-        {
-         "n": "IBTimes Australie",
-         "u": "https://www.ibtimes.com.au/asx-closed-boxing-day-trading-reopens-tuesday-1882057"
-        },
-        {
-         "n": "FXStreet",
-         "u": "https://www.fxstreet.com/news/aud-usd-price-forecast-rally-might-end-near-20-day-ema-202612241120"
-        }
-       ]
-      },
-      {
-       "t": "Minerai de fer : il baissait encore vendredi en Chine (619 yuans la tonne, −0,56 %), car les aciéries réduisent leur production. À suivre pour BHP, Rio Tinto et Fortescue.",
-       "s": [
-        {
-         "n": "Reuters (Business Recorder)",
-         "u": "https://www.brecorder.com/news/40455292/iron-ore-set-for-third-weekly-loss-as-china-demand-sags-supply-looms"
-        }
-       ]
-      },
-      {
-       "t": "La réponse de Pékin sur les puces ou les terres rares : c'est la nouvelle qui peut le plus faire bouger l'AUD et les mines.",
-       "s": [
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        },
-        {
-         "n": "investingLive (terres rares)",
-         "u": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/"
-        }
-       ]
-      },
-      {
-       "t": "Aucun chiffre australien important n'est au calendrier mardi. Les échanges seront sans doute faibles.",
-       "s": [
-        {
-         "n": "Forex Factory",
-         "u": "https://www.forexfactory.com/calendar?day=dec29.2026"
-        },
-        {
-         "n": "IBTimes Australie",
-         "u": "https://www.ibtimes.com.au/asx-closed-boxing-day-trading-reopens-tuesday-1882057"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "at": "2026-12-28T22:49:23Z",
    "slot": "pre-tyo",
    "blocks": [
     {
@@ -5722,10 +5510,127 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2027-01-01T16:48:26Z",
+   "slot": "close-ldn",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Pas de séance ce vendredi 1er janvier : Londres, Paris et Francfort sont restées fermées. L'Europe rouvre lundi 4 janvier à 9 h (heure de Paris).",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        }
+       ]
+      },
+      {
+       "t": "Les dernières clôtures restent donc la référence : FTSE 100 à 10 954,15 et CAC 40 à 8 377,92 jeudi, DAX à 26 585,06 mercredi.",
+       "s": [
+        {
+         "n": "LBC (PA)",
+         "u": "https://www.lbc.co.uk/article/c100adac48eb489d9a575a0da83cd88a-5Hjdq9J_2/"
+        },
+        {
+         "n": "Boursorama",
+         "u": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-rouge-le-petrole-pese-sur-la-derniere-seance-de-2026-d77c32c7d24d83dc90b3be30b3fd72d3"
+        },
+        {
+         "n": "aktiencheck",
+         "u": "https://aktiencheck.de/artikel/dax-ausblick-xetra-pause-bis-4-januar-welche-termine-koennten-wall-street-ohne"
+        }
+       ]
+      },
+      {
+       "t": "L'Iran affirme que des pétroliers ont heurté des mines près du détroit d'Ormuz, dont quatre ce vendredi. Les États-Unis contestent cette version, et des rapports maritimes attribuent plusieurs incidents à des missiles ou des drones.",
+       "s": [
+        {
+         "n": "World Today News",
+         "u": "https://www.world-today-news.com/iran-13-tankers-hit-mines-nights-india-reports-2/"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        }
+       ]
+      },
+      {
+       "t": "Pour 2027, les banques sont partagées sur le Stoxx 600 (662,7 points jeudi) : Citi vise 730 et Deutsche Bank 750, alors que Bank of America attend une baisse d'environ 10 %.",
+       "s": [
+        {
+         "n": "Euronews",
+         "u": "https://www.euronews.com/2026/12/31/your-money-in-2027-what-top-banks-expect-for-europes-stock-markets"
+        },
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Rien à juger aujourd'hui. Les cinq prévisions écrites ce matin (CAC 40, FTSE 100, DAX, Londres contre Paris, EUR/USD) portent sur lundi 4 janvier. Elles seront revues lundi matin, puis comparées lundi soir.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Lundi, l'Europe devra rattraper d'un coup la fin de séance de New York (S&P 500 −0,90 % jeudi) et les nouvelles du week-end sur l'Iran. Un écart à l'ouverture est donc possible.",
+       "s": [
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        }
+       ]
+      },
+      {
+       "t": "Le pétrole est un risque particulier pour l'Europe : selon la banque BBVA, ses entreprises souffrent plus que les américaines quand il reste cher.",
+       "s": [
+        {
+         "n": "Euronews",
+         "u": "https://www.euronews.com/2026/12/31/your-money-in-2027-what-top-banks-expect-for-europes-stock-markets"
+        }
+       ]
+      },
+      {
+       "t": "À noter pour 2027 : la dette de la France et l'élection présidentielle des 11 et 25 avril. La banque ABN AMRO y voit peut-être le plus grand risque pour la zone euro.",
+       "s": [
+        {
+         "n": "Euronews",
+         "u": "https://www.euronews.com/2026/12/31/your-money-in-2027-what-top-banks-expect-for-europes-stock-markets"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2027-01-01T13:49:25Z",
+  "at": "2027-01-01T16:48:26Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5744,28 +5649,28 @@
       ]
      },
      {
-      "t": "Le sujet du week-end est l'Iran. Il affirme que quatre pétroliers ont heurté des mines vendredi, dans le détroit d'Ormuz ou tout près (non vérifié). Donald Trump dit que « rien n'est imminent » côté frappes.",
+      "t": "L'Iran affirme que des pétroliers ont heurté des mines près du détroit d'Ormuz, dont quatre ce vendredi. Les États-Unis contestent cette version, et des rapports maritimes attribuent plusieurs incidents à des missiles ou des drones.",
       "s": [
        {
-        "n": "Nation Press",
-        "u": "https://www.nationpress.com/international/iran-says-4-more-tankers-ablaze-in-hormuz"
+        "n": "World Today News",
+        "u": "https://www.world-today-news.com/iran-13-tankers-hit-mines-nights-india-reports-2/"
        },
        {
-        "n": "Euronews",
-        "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
        }
       ]
      },
      {
-      "t": "New York finit 2026 par une quatrième baisse de suite : S&P 500 −0,90 % à 7 265,6. Sur l'année, il gagne tout de même 6,1 %.",
+      "t": "Donald Trump dit que de nouvelles frappes sur l'Iran ne sont pas imminentes. Dimanche, l'Iran doit recevoir à Téhéran les ministres de cinq pays de la région (Pakistan, Turquie, Égypte, Arabie saoudite et Qatar).",
       "s": [
        {
-        "n": "JBizNews",
-        "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        "n": "Euronews",
+        "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
        },
        {
-        "n": "TheStreet Pro",
-        "u": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
        }
       ]
      },
@@ -5862,15 +5767,15 @@
       ]
      },
      {
-      "t": "Sur 2026, Londres gagne 10,3 %, Francfort 8,5 % et Paris 2,8 %. Le Stoxx 600 signe sa quatrième année de hausse de suite.",
+      "t": "Sur 2026, Londres gagne 10,3 %, Francfort 8,5 % et Paris 2,8 %. Pour 2027, les banques sont partagées : Citi et Deutsche Bank voient le Stoxx 600 monter, Bank of America le voit perdre environ 10 %.",
       "s": [
        {
         "n": "Boursorama",
         "u": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-rouge-le-petrole-pese-sur-la-derniere-seance-de-2026-d77c32c7d24d83dc90b3be30b3fd72d3"
        },
        {
-        "n": "Business Recorder (Reuters)",
-        "u": "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+        "n": "Euronews",
+        "u": "https://www.euronews.com/2026/12/31/your-money-in-2027-what-top-banks-expect-for-europes-stock-markets"
        }
       ]
      },
