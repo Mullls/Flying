@@ -1,198 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-28T21:49:41Z",
-   "slot": "close-ny",
-   "blocks": [
-    {
-     "title": "La séance",
-     "points": [
-      {
-       "t": "New York finit en légère baisse, loin de ses plus bas du matin : S&P 500 −0,16 % à 7 418,97, Nasdaq −0,38 % à 25 090,63 et Dow Jones −0,11 % à 50 481,92.",
-       "s": [
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-        }
-       ]
-      },
-      {
-       "t": "Deux nouvelles ont pesé dès l'ouverture : la frappe américaine sur Cuba et la loi qui limite les ventes de puces à la Chine. Au plus bas, le S&P 500 est passé à 7 379, soit −0,7 %.",
-       "s": [
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Les puces se sont retournées : leur indice (Philadelphia Semiconductor) a ouvert à −1,7 % et fini à +0,8 %. Lam Research gagne 3,8 % et KLA 2,3 %. Nvidia finit stable, Micron perd 1,8 %.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Les géants ont tiré l'indice vers le bas : Tesla −2 %, Meta −1,1 %, Alphabet −0,9 %. L'énergie est le meilleur secteur, la communication le moins bon.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Plus fortes hausses : les terres rares, avec Critical Metals +19,4 % et USA Rare Earth +13,1 %, car Pékin pourrait limiter ses exportations. Parmi les baisses, Moderna perd 6,4 %.",
-       "s": [
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Autres marchés : le taux américain à 10 ans est presque stable vers 5,04 %, le dollar monte (EUR/USD vers 1,067) et l'or perd 1,1 %. Le VIX, l'indice de la peur, remonte à 15,43.",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Prévisions vs résultats",
-     "points": [
-      {
-       "t": "Prévu : le S&P 500 ouvre entre −0,9 % et −0,3 % (7 364 à 7 409). Résultat : 7 394 dans notre premier relevé, vers 15 h 33, soit −0,5 %.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        },
-        {
-         "n": "Yahoo Finance",
-         "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : il finit en baisse, mais au-dessus de 7 318. Résultat : −0,16 % à 7 418,97, soit 101 points au-dessus.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : le Nasdaq fait moins bien que le S&P 500, et le Dow Jones fait mieux. Résultat : −0,38 %, −0,16 % et −0,11 %. L'ordre est bon, mais l'écart entre le Dow Jones et le S&P 500 est mince.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : Applied Materials et Lam Research font moins bien que le S&P 500, MP Materials fait mieux. Résultat : c'est faux pour Lam (+3,8 % en clôture). Applied gagnait 0,6 % et MP 2,6 % en séance ; nous n'avons pas trouvé leurs clôtures.",
-       "v": "mixte",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        },
-        {
-         "n": "JKN",
-         "u": "https://news.jkn.co.kr/editions/english/post/1205116"
-        },
-        {
-         "n": "Longbridge",
-         "u": "https://longbridge.com/en/news/309901697"
-        }
-       ]
-      },
-      {
-       "t": "Prévu : moins de 18,6 milliards d'actions échangées. Résultat : 14,76 milliards, contre 18,75 en moyenne sur 20 séances.",
-       "v": "ok",
-       "s": [
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qu'on en retient",
-     "points": [
-      {
-       "t": "4 prévisions sur 5 confirmées, 1 en partie. L'erreur ressemble à celle d'ASML cet après-midi : les fabricants de machines à puces ont monté alors que la loi les vise. La mauvaise nouvelle était sans doute déjà dans les cours.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        },
-        {
-         "n": "Flying (cours Yahoo Finance)",
-         "u": "https://mullls.github.io/Flying/"
-        }
-       ]
-      },
-      {
-       "t": "Le S&P 500 est passé sous sa moyenne des 200 derniers jours (environ 7 395), puis a fini au-dessus. Ce repère a tenu, mais avec peu d'échanges, donc le signal reste fragile.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        },
-        {
-         "n": "Reuters (Devdiscourse)",
-         "u": "https://www.devdiscourse.com/article/international/4026412-us-stocks-wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
-        }
-       ]
-      },
-      {
-       "t": "La demande était un peu faible aux ventes d'obligations américaines à 2 et 5 ans, avec des taux de 4,864 % et 4,888 %. À suivre pour le dollar.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-28T22:49:23Z",
    "slot": "pre-syd",
    "blocks": [
@@ -5690,10 +5498,234 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2027-01-01T13:49:25Z",
+   "slot": "pre-ny",
+   "blocks": [
+    {
+     "title": "Ce qui s'est passé",
+     "points": [
+      {
+       "t": "Pas de séance ce vendredi 1er janvier : New York est fermée. Elle rouvre lundi 4 janvier à 15 h 30 (heure de Paris). Ce récap prépare donc lundi.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Nacionale",
+         "u": "https://www.nacionale.com/en/articles/is-stock-market-open-tomorrow-january-1-2027-when-does-it-reopen-monday-january-4"
+        }
+       ]
+      },
+      {
+       "t": "Jeudi, le S&P 500 a perdu 0,90 % à 7 265,6, sa quatrième baisse de suite. Le Nasdaq a fini à 24 493,2 (−0,96 %) et le Dow Jones à 49 520,8 (−0,88 %). Le taux américain à 10 ans est monté à 5,20 %.",
+       "s": [
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        }
+       ]
+      },
+      {
+       "t": "Nouveau depuis ce matin : l'Iran affirme que quatre pétroliers ont pris feu vendredi après avoir heurté des mines, dans le détroit d'Ormuz ou tout près. Il en compte 13 en deux nuits. Ces annonces ne sont pas vérifiées de source indépendante.",
+       "s": [
+        {
+         "n": "Nation Press",
+         "u": "https://www.nationpress.com/international/iran-says-4-more-tankers-ablaze-in-hormuz"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        }
+       ]
+      },
+      {
+       "t": "Les explosions de la nuit dans le sud de l'Iran et près d'Ispahan restent sans cause confirmée. L'armée américaine et l'Iran démentent toute frappe.",
+       "s": [
+        {
+         "n": "Euronews",
+         "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+        }
+       ]
+      },
+      {
+       "t": "Jeudi soir, après la clôture, Donald Trump a annoncé une taxe de 35 % sur les voitures et pièces canadiennes, contre 25 % avant. La date d'application n'est pas fixée. La Bourse n'a pas encore pu réagir.",
+       "s": [
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511"
+        },
+        {
+         "n": "CBT News",
+         "u": "https://www.cbtnews.com/canada-35-percent-auto-tariff/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qui pourrait se passer",
+     "points": [
+      {
+       "t": "Lundi, le S&P 500 ouvre entre 7 200 et 7 287 (−0,9 % à +0,3 %). Le pétrole et l'Iran pèsent, mais un rebond est possible après quatre baisses. C'est notre estimation : les futures sont fermés aujourd'hui.",
+       "s": [
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        },
+        {
+         "n": "Nation Press",
+         "u": "https://www.nationpress.com/international/iran-says-4-more-tankers-ablaze-in-hormuz"
+        }
+       ]
+      },
+      {
+       "t": "Il finit lundi entre 7 170 et 7 338 (−1,3 % à +1,0 %). Aucun grand chiffre ni résultat d'entreprise n'est prévu ce jour-là : les nouvelles d'Iran et les taux devraient donc dominer.",
+       "s": [
+        {
+         "n": "Charles Schwab",
+         "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+        },
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        }
+       ]
+      },
+      {
+       "t": "Le secteur de l'énergie (fonds XLE) fait mieux que la technologie (fonds XLK) lundi, comme jeudi. Une détente avec l'Iran ferait baisser le pétrole et inverserait ce scénario.",
+       "s": [
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "Nation Press",
+         "u": "https://www.nationpress.com/international/iran-says-4-more-tankers-ablaze-in-hormuz"
+        }
+       ]
+      },
+      {
+       "t": "Le taux à 10 ans finit lundi entre 5,12 % et 5,28 %. Le pétrole cher et la Fed le poussent vers le haut. Jeudi matin, le marché voyait environ 87 % de chances d'une hausse de taux en janvier.",
+       "s": [
+        {
+         "n": "Charles Schwab",
+         "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        }
+       ]
+      },
+      {
+       "t": "L'EUR/USD reste entre 1,046 et 1,062 lundi jusqu'à 22 h. Il est vers 1,055. Toutes ces prévisions sont provisoires et seront revues lundi à 14 h 45.",
+       "s": [
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "FX Leaders",
+         "u": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "À regarder",
+     "points": [
+      {
+       "t": "Ce week-end : l'Iran, avec une réunion de pays de la région prévue à Téhéran. Première réaction des marchés dimanche à minuit (heure de Paris), quand les futures américains et le pétrole rouvrent.",
+       "s": [
+        {
+         "n": "Reuters (Arab News)",
+         "u": "https://www.arabnews.pk/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3011635"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        },
+        {
+         "n": "Nacionale",
+         "u": "https://www.nacionale.com/en/articles/is-stock-market-open-tomorrow-january-1-2027-when-does-it-reopen-monday-january-4"
+        }
+       ]
+      },
+      {
+       "t": "Lundi, heure de Paris : PMI de l'industrie (S&P Global) à 15 h 45, 52,2 le mois dernier, puis dépenses de construction à 16 h (+0,5 % attendu). Ce sont des chiffres secondaires.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=jan4.2027"
+        }
+       ]
+      },
+      {
+       "t": "Mardi 5 : ISM de l'industrie (55,1 attendu après 55,4) et offres d'emploi JOLTS (7,75 millions attendus), à 16 h. Le patron de Nvidia, Jensen Huang, doit aussi parler à Las Vegas pendant le salon CES, à 21 h selon la presse.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=jan5.2027"
+        },
+        {
+         "n": "BigGo Finance",
+         "u": "https://finance.biggo.com/news/d0398eb0-bb99-49ec-a21f-71ed63cd1322"
+        },
+        {
+         "n": "FPSgen",
+         "u": "https://fpsgen.com/news/ces-2027-schedule-nvidia-amd-intel-keynote-times"
+        }
+       ]
+      },
+      {
+       "t": "Ensuite, heure de Paris : emploi privé ADP mercredi à 14 h 15, ISM des services jeudi à 16 h, puis l'emploi américain vendredi 8 à 14 h 30 (+70 000 postes attendus après −6 000). C'est le dernier avant la réunion de la Fed du 27 janvier.",
+       "s": [
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=jan6.2027"
+        },
+        {
+         "n": "Forex Factory",
+         "u": "https://www.forexfactory.com/calendar?day=jan7.2027"
+        },
+        {
+         "n": "FX Leaders",
+         "u": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+        }
+       ]
+      },
+      {
+       "t": "Niveaux du S&P 500 : 7 218 en bas (plus bas de jeudi), puis 7 200. En haut, 7 331 (clôture de mercredi). L'indice est sous sa moyenne des 200 derniers jours, vers 7 405. Pour le pétrole WTI : 80,87 $ jeudi, avec 78,3 $ comme seuil à surveiller.",
+       "s": [
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        },
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        },
+        {
+         "n": "OilPrice",
+         "u": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2027-01-01T06:49:29Z",
+  "at": "2027-01-01T13:49:25Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5712,15 +5744,15 @@
       ]
      },
      {
-      "t": "Le sujet du week-end est l'Iran. Donald Trump dit que « rien n'est imminent ». Des explosions ont été signalées cette nuit dans le sud du pays, mais l'armée américaine dément toute frappe.",
+      "t": "Le sujet du week-end est l'Iran. Il affirme que quatre pétroliers ont heurté des mines vendredi, dans le détroit d'Ormuz ou tout près (non vérifié). Donald Trump dit que « rien n'est imminent » côté frappes.",
       "s": [
        {
-        "n": "Reuters (Arab News)",
-        "u": "https://www.arabnews.pk/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3011635"
+        "n": "Nation Press",
+        "u": "https://www.nationpress.com/international/iran-says-4-more-tankers-ablaze-in-hormuz"
        },
        {
-        "n": "Iran International",
-        "u": "https://www.iranintl.com/en/liveblog/202612267802"
+        "n": "Euronews",
+        "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
        }
       ]
      },
@@ -5874,28 +5906,32 @@
       ]
      },
      {
-      "t": "Le taux américain à 10 ans finit l'année à 5,20 %, contre 5,06 % mercredi. Le marché craint plus d'inflation et d'autres hausses de taux de la Fed.",
+      "t": "Le taux américain à 10 ans finit l'année à 5,20 %, contre 5,06 % mercredi. Le marché craint plus d'inflation et voit une hausse de taux de la Fed en janvier comme très probable (environ 87 % jeudi matin).",
       "s": [
        {
         "n": "TheStreet Pro",
         "u": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+       },
+       {
+        "n": "Charles Schwab",
+        "u": "https://www.schwab.com/learn/story/stock-market-update-open"
        }
       ]
      },
      {
-      "t": "Les compagnies aériennes souffrent du pétrole cher (JetBlue −13,1 %, United −4,2 %). Micron perd environ 3 % et Nvidia 1,3 %.",
+      "t": "Lundi à 15 h 30, nous attendons une ouverture du S&P 500 entre 7 200 et 7 287, avec l'énergie plus solide que la technologie. La taxe de 35 % sur les voitures canadiennes, annoncée après la clôture, sera aussi à digérer.",
       "s": [
-       {
-        "n": "Motley Fool",
-        "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
-       },
        {
         "n": "JBizNews",
         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
        },
        {
-        "n": "Flying (relevés Yahoo)",
-        "u": "https://mullls.github.io/Flying/"
+        "n": "Nation Press",
+        "u": "https://www.nationpress.com/international/iran-says-4-more-tankers-ablaze-in-hormuz"
+       },
+       {
+        "n": "Investing.com",
+        "u": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511"
        }
       ]
      }
@@ -5905,7 +5941,7 @@
     "title": "Prévisions : bilan",
     "points": [
      {
-      "t": "Rien à juger ce matin, car aucune Bourse n'a ouvert. Les prévisions pour Sydney, Tokyo et l'Europe portent sur lundi 4 janvier.",
+      "t": "Rien à juger aujourd'hui, car aucune des quatre places n'a ouvert. Les prévisions pour Sydney, Tokyo, l'Europe et New York portent toutes sur lundi 4 janvier.",
       "s": [
        {
         "n": "Newsquawk",
@@ -5932,11 +5968,15 @@
     "title": "Pour la suite",
     "points": [
      {
-      "t": "Dimanche : réunion de pays de la région en Iran, selon Axios. Les futures américains rouvrent à minuit (heure de Paris), et donneront la première réaction.",
+      "t": "Ce week-end : l'Iran et le détroit d'Ormuz, avec une réunion de pays de la région prévue à Téhéran. Les futures américains rouvrent dimanche à minuit (heure de Paris) et donneront la première réaction.",
       "s": [
        {
         "n": "Reuters (Arab News)",
         "u": "https://www.arabnews.pk/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3011635"
+       },
+       {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
        },
        {
         "n": "Nacionale",
@@ -5962,7 +6002,7 @@
       ]
      },
      {
-      "t": "Semaine prochaine : inflation allemande mardi à 14 h, inflation australienne mercredi à 1 h 30, inflation de la zone euro mercredi à 11 h et emploi américain vendredi 8 à 14 h 30.",
+      "t": "Semaine prochaine, heure de Paris : ISM américain de l'industrie mardi à 16 h, inflation australienne mercredi à 1 h 30, inflation de la zone euro mercredi à 11 h et emploi américain vendredi 8 à 14 h 30.",
       "s": [
        {
         "n": "Forex Factory",
