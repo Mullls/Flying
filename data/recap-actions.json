@@ -1,202 +1,6 @@
 {
  "items": [
   {
-   "at": "2026-12-28T22:49:23Z",
-   "slot": "pre-tyo",
-   "blocks": [
-    {
-     "title": "Ce qui s'est passé",
-     "points": [
-      {
-       "t": "Lundi, le Nikkei 225 a fini sous 60 000, à 59 947,27 (−0,49 %). Le Topix, plus large, a gagné 0,14 %, avec 931 hausses contre 552 baisses sur le marché principal.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Les futures du Nikkei ont rebondi pendant la nuit : 60 750 à la clôture de 22 h (heure de Paris), soit 690 points de plus que leur clôture de la journée.",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612290050"
-        }
-       ]
-      },
-      {
-       "t": "À New York, l'indice des puces est passé de −1,7 % à l'ouverture à +0,8 % en clôture. C'est un soutien pour les valeurs japonaises du secteur.",
-       "s": [
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar est monté jusqu'à 162,91 yens, au plus haut depuis fin juillet, puis est revenu vers 162,70. Un yen faible aide les exportateurs japonais.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Ce qui pourrait se passer",
-     "points": [
-      {
-       "t": "Le Nikkei ouvre entre +0,4 % et +1,5 %, soit entre 60 187 et 60 846. Les futures pointent vers le haut de cette fourchette.",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "Kabutan",
-         "u": "https://kabutan.jp/news/marketnews/?b=n202612290050"
-        }
-       ]
-      },
-      {
-       "t": "Il finit au-dessus de 60 000 : il part avec de l'avance si les futures disent vrai. Le risque est une vague de ventes avant la fin de l'année.",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Advantest fait mieux que le Nikkei. Le titre a pesé lundi, et le rebond des puces à New York devrait l'aider.",
-       "s": [
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Le Nikkei monte plus que le Topix, à l'inverse de lundi, car les grosses valeurs des puces comptent davantage dans le Nikkei.",
-       "s": [
-        {
-         "n": "Kyodo (OANDA Japon)",
-         "u": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000916/"
-        },
-        {
-         "n": "TheStreet Pro",
-         "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-       ]
-      },
-      {
-       "t": "Le dollar-yen reste entre 161,8 et 163,3 jusqu'à 7 h 30 (heure de Paris), sans intervention de Tokyo.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        },
-        {
-         "n": "investingLive",
-         "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "À regarder",
-     "points": [
-      {
-       "t": "1 h (heure de Paris) : ouverture ; pause de 3 h 30 à 4 h 30 ; clôture à 7 h 30.",
-       "s": [
-        {
-         "n": "JPX",
-         "u": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"
-        }
-       ]
-      },
-      {
-       "t": "Dollar-yen : 163 est le seuil clé. Plus il s'en approche, plus le risque d'intervention de Tokyo est élevé, et un tel mouvement serait brutal.",
-       "s": [
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        }
-       ]
-      },
-      {
-       "t": "Niveaux du Nikkei : 60 000 en bas, 60 750 en haut (clôture des futures cette nuit).",
-       "s": [
-        {
-         "n": "Radio Nikkei",
-         "u": "https://www.radionikkei.jp/marketpress/post_16374.html"
-        },
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Les puces : Advantest, Lasertec et Disco diront si le rebond de New York se transmet à Tokyo.",
-       "s": [
-        {
-         "n": "DZH (Gaitame)",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/034521"
-        }
-       ]
-      },
-      {
-       "t": "Pas de grand chiffre japonais mardi. À 15 h (heure de Paris), les prix des logements américains, puis en soirée une vente d'obligations américaines à 7 ans.",
-       "s": [
-        {
-         "n": "Minkabu",
-         "u": "https://fx.minkabu.jp/news/388271"
-        },
-        {
-         "n": "Gaitame",
-         "u": "https://www.gaitame.com/media/entry/2026/12/29/061821"
-        }
-       ]
-      },
-      {
-       "t": "Il reste deux séances à Tokyo cette année : mardi et mercredi. Reprise le 4 janvier.",
-       "s": [
-        {
-         "n": "Zaikei (Fisco)",
-         "u": "https://zaikei.co.jp/article/20261226/884543.html"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "at": "2026-12-29T06:50:13Z",
    "slot": "close-syd",
    "blocks": [
@@ -5627,10 +5431,135 @@
      ]
     }
    ]
+  },
+  {
+   "at": "2027-01-01T21:48:08Z",
+   "slot": "close-ny",
+   "blocks": [
+    {
+     "title": "La séance",
+     "points": [
+      {
+       "t": "Pas de séance ce vendredi 1er janvier : New York est restée fermée. Elle rouvre lundi 4 janvier à 15 h 30 (heure de Paris).",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        }
+       ]
+      },
+      {
+       "t": "Les clôtures de jeudi restent la référence : S&P 500 à 7 265,6, Nasdaq à 24 493,2 et Dow Jones à 49 520,8. Le taux américain à 10 ans est à 5,20 % et le pétrole WTI à 80,87 $.",
+       "s": [
+        {
+         "n": "JBizNews",
+         "u": "https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"
+        },
+        {
+         "n": "TheStreet Pro",
+         "u": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        },
+        {
+         "n": "FinFlash",
+         "u": "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
+        }
+       ]
+      },
+      {
+       "t": "Nouveau ce soir : le Royaume-Uni retire temporairement le personnel de son ambassade en Iran. Donald Trump répète que rien d'imminent n'est prévu contre l'Iran. Dimanche, Téhéran doit recevoir les ministres de cinq pays de la région.",
+       "s": [
+        {
+         "n": "BBC",
+         "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+         "n": "Al Jazeera",
+         "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        }
+       ]
+      },
+      {
+       "t": "Pour 2027, les banques sont partagées sur le S&P 500 : JPMorgan vise 7 700 points (environ +6 %) et Deutsche Bank 9 000 (environ +24 %).",
+       "s": [
+        {
+         "n": "Kalkine",
+         "u": "https://kalkine.com/news/general-news/deutsche-banks-9000-versus-jpmorgans-7700-how-wide-wall-streets-2027-sp-500-targets-run"
+        },
+        {
+         "n": "FA Magazine",
+         "u": "https://www.fa-mag.com/news/jpmorgan-slashes-2027-s-p-500-target-to-7-700-on-ai-risks-89599.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Prévisions vs résultats",
+     "points": [
+      {
+       "t": "Rien à juger ce soir. Les cinq prévisions écrites à 14 h 45 (ouverture et clôture du S&P 500, énergie contre technologie, taux à 10 ans, EUR/USD) portent sur lundi 4 janvier. Elles seront revues lundi après-midi, puis comparées lundi soir.",
+       "s": [
+        {
+         "n": "Newsquawk",
+         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+        },
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ce qu'on en retient",
+     "points": [
+      {
+       "t": "Deux nouvelles sont tombées depuis la clôture de jeudi et la Bourse n'a pas encore pu y réagir : les tensions avec l'Iran et la taxe de 35 % sur les voitures canadiennes. Un écart à l'ouverture lundi est donc possible, dans un sens ou dans l'autre.",
+       "s": [
+        {
+         "n": "BBC",
+         "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+         "n": "Investing.com",
+         "u": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511"
+        }
+       ]
+      },
+      {
+       "t": "Repère pour mardi 5 janvier : le S&P 500 doit finir au-dessus de 7 378,4 pour que la « hausse de Noël » (les 5 dernières séances de l'année et les 2 premières de la suivante) soit positive. Il lui manque environ 1,6 %.",
+       "s": [
+        {
+         "n": "FinFlash",
+         "u": "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
+        },
+        {
+         "n": "Flying (relevés Yahoo)",
+         "u": "https://mullls.github.io/Flying/"
+        }
+       ]
+      },
+      {
+       "t": "Le marché voit une hausse de taux de la Fed fin janvier comme très probable, autour de 80 à 87 % selon les sources. L'emploi américain du vendredi 8 janvier peut encore changer la donne.",
+       "s": [
+        {
+         "n": "FinFlash",
+         "u": "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
+        },
+        {
+         "n": "Charles Schwab",
+         "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "gen": {
-  "at": "2027-01-01T16:48:26Z",
+  "at": "2027-01-01T21:48:08Z",
   "blocks": [
    {
     "title": "L'essentiel",
@@ -5662,11 +5591,11 @@
       ]
      },
      {
-      "t": "Donald Trump dit que de nouvelles frappes sur l'Iran ne sont pas imminentes. Dimanche, l'Iran doit recevoir à Téhéran les ministres de cinq pays de la région (Pakistan, Turquie, Égypte, Arabie saoudite et Qatar).",
+      "t": "Nouveau ce soir : le Royaume-Uni retire temporairement le personnel de son ambassade en Iran. Donald Trump répète que rien d'imminent n'est prévu contre l'Iran. Dimanche, Téhéran doit recevoir les ministres de cinq pays de la région.",
       "s": [
        {
-        "n": "Euronews",
-        "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+        "n": "BBC",
+        "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
        },
        {
         "n": "Al Jazeera",
@@ -5675,7 +5604,7 @@
       ]
      },
      {
-      "t": "Le pétrole bondit : Brent +7,1 % à 90,33 $ et WTI +5,9 % à 80,87 $. Donald Trump étudie de nouvelles frappes sur l'Iran, qui se dit prêt à la guerre.",
+      "t": "Jeudi, le pétrole a bondi : Brent +7,1 % à 90,33 $ et WTI +5,9 % à 80,87 $. Donald Trump étudie de nouvelles frappes sur l'Iran, qui se dit prêt à la guerre.",
       "s": [
        {
         "n": "Financial Juice",
@@ -5754,7 +5683,7 @@
     "title": "Londres et l'Europe",
     "points": [
      {
-      "t": "FTSE 100 +0,05 % à 10 954,15 et CAC 40 −0,32 % à 8 377,92. Les mines ont soutenu Londres, Kering et LVMH ont reculé à Paris.",
+      "t": "Jeudi : FTSE 100 +0,05 % à 10 954,15 et CAC 40 −0,32 % à 8 377,92. Les mines ont soutenu Londres, Kering et LVMH ont reculé à Paris.",
       "s": [
        {
         "n": "LBC (PA)",
@@ -5798,7 +5727,7 @@
     "title": "New York",
     "points": [
      {
-      "t": "S&P 500 −0,90 %, Nasdaq −0,96 % et Dow Jones −0,88 %. L'énergie est le seul secteur en hausse. L'industrie, l'immobilier et la technologie reculent le plus.",
+      "t": "Jeudi : S&P 500 −0,90 %, Nasdaq −0,96 % et Dow Jones −0,88 %. L'énergie est le seul secteur en hausse. L'industrie, l'immobilier et la technologie reculent le plus.",
       "s": [
        {
         "n": "JBizNews",
@@ -5811,7 +5740,7 @@
       ]
      },
      {
-      "t": "Le taux américain à 10 ans finit l'année à 5,20 %, contre 5,06 % mercredi. Le marché craint plus d'inflation et voit une hausse de taux de la Fed en janvier comme très probable (environ 87 % jeudi matin).",
+      "t": "Le taux américain à 10 ans finit l'année à 5,20 %, contre 5,06 % mercredi. Le marché craint plus d'inflation et voit une hausse de taux de la Fed en janvier comme très probable, autour de 80 à 87 % selon les sources.",
       "s": [
        {
         "n": "TheStreet Pro",
@@ -5820,6 +5749,10 @@
        {
         "n": "Charles Schwab",
         "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+       },
+       {
+        "n": "FinFlash",
+        "u": "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
        }
       ]
      },
@@ -5890,19 +5823,15 @@
       ]
      },
      {
-      "t": "Lundi 4, heure de Paris : Sydney à 0 h, Tokyo à 1 h, l'Europe à 9 h et New York à 15 h 30.",
+      "t": "Lundi 4, heure de Paris : Sydney à 0 h, Tokyo à 1 h, l'Europe à 9 h et New York à 15 h 30. Mardi soir, le S&P 500 doit finir au-dessus de 7 378,4 pour que la « hausse de Noël » soit positive.",
       "s": [
        {
         "n": "Newsquawk",
         "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
        },
        {
-        "n": "FinanceCalendar",
-        "u": "https://www.financecalendar.com/event/asx-new-year-s-day-2027/"
-       },
-       {
-        "n": "Souba",
-        "u": "https://souba.japan-release.net/clock/kyujitsu-2027/"
+        "n": "FinFlash",
+        "u": "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
        }
       ]
      },
