@@ -30,6 +30,20 @@ async function quote(sym, n, extra = {}, long = false) {
   if (long) { o.ytd = pc(px, ytdBase); o.ch252 = pc(px, C[0]); o.cl = c.pts.slice(-130).map(p => +p[1].toFixed(2)); o.t0 = c.pts.at(-130)?.[0] ?? c.pts[0][0]; }
   return o;
 }
+// Clôture de la séance précédente. Yahoo omet parfois une séance dans les bougies quotidiennes, et chartPreviousClose peut
+// lui aussi avoir un jour de retard : on repère donc les séances avec les bougies de 30 min (w) avant de choisir le chiffre.
+function prevClose(w, daily, cpc) {
+  const day = (t, m) => new Date(t + (m.gmtoffset || 0) * 1000).toISOString().slice(0, 10);
+  if (!w?.pts.length) return null;
+  const last = day(w.pts.at(-1)[0], w.meta), before = w.pts.filter(p => day(p[0], w.meta) < last).at(-1);
+  if (!before) return null;
+  const d = day(before[0], w.meta), bar = daily?.pts.find(p => day(p[0], daily.meta) === d);
+  if (bar) return bar[1];                                                 // bougie quotidienne de cette séance
+  // clôture officielle, sauf si c'est en fait celle d'une autre séance ou si elle s'écarte trop du dernier cours de 30 min
+  const old = daily?.pts.slice(-10).some(p => Math.abs(cpc / p[1] - 1) < 1e-5);
+  if (cpc && !old && Math.abs(cpc / before[1] - 1) < 0.005) return cpc;
+  return before[1];                                                       // à défaut, dernier cours de la séance
+}
 async function main() {
   let old = null; try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
   const IDX = [['^GSPC', 'S&P 500', 'US'], ['^IXIC', 'Nasdaq', 'US'], ['^DJI', 'Dow Jones', 'US'], ['^RUT', 'Russell 2000', 'US'],
@@ -51,6 +65,8 @@ async function main() {
     // Hebdo 10 ans : rafraîchi toutes les 6 h seulement.
     if (prev?.y10 && prev.t10 > Date.now() - 6 * 36e5) { p.y10 = prev.y10; p.y5 = prev.y5; p.t10 = prev.t10; }
     else { const w = await chart(s, '10y', '1wk'); if (w && w.pts.length) { const W = w.pts.map(x => r2(x[1])); p.y5 = W.slice(-261); p.y10 = W.filter((_, i) => i % 2 === (W.length - 1) % 2); p.t10 = Date.now(); } else if (prev?.y10) { p.y10 = prev.y10; p.y5 = prev.y5; p.t10 = prev.t10; } }
+    const pcl = prevClose(w1, y1, d1?.meta.chartPreviousClose ?? d1?.meta.previousClose);
+    if (pcl) { q.ch1 = pc(q.px, pcl); if (p.d1) { if (d1.meta.chartPreviousClose ?? d1.meta.previousClose) p.d1[0] = r2(pcl); else p.d1.unshift(r2(pcl)); } }
     for (const k of ['d1', 'w1', 'm1', 'y1']) if (!p[k] && prev?.[k]) p[k] = prev[k];
     q.p = p; indices.push(q);
   }
